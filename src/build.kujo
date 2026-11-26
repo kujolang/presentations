@@ -18,6 +18,35 @@ func run(command, cwd) {
     if !result.success { fail(result.stdout + result.stderr) }
     return result.stdout
 }
+func deck_model(deck_dir) {
+    path := deck_dir + "/deck.json"
+    if !path_is_file(path) || path_is_symlink(path) { fail("Deck manifest must be a regular file: " + path) }
+    deck := parse_json(read_file_beneath(deck_dir, "deck.json", 8388608))
+    validate(deck, deck_dir)
+    check_assets(deck_dir + "/assets", 0)
+    return deck
+}
+
+func checked_directory(parent, name) {
+    if !path_is_dir(parent) { return }
+    path := parent + "/" + name
+    # Kujo 1.5 path_exists follows links. A directory lookup also detects
+    # dangling entries without invoking path_is_symlink on a missing path.
+    if !path_exists(path) && !contains(list_dir(parent), name) { return }
+    if path_is_symlink(path) || !path_is_dir(path) {
+        fail("Build directory must be a real directory: " + path)
+    }
+}
+
+func check_build_directories(id) {
+    checked_directory(".", ".build")
+    checked_directory(".", "output")
+    checked_directory(".build", ".locks")
+    checked_directory(".build", id)
+    checked_directory(".build", id + ".previous")
+    checked_directory("output", id)
+}
+
 func copy_tree(source, target) {
     if path_is_symlink(source) { fail("Asset symlinks are not supported: " + source) }
     create_dir(target)
@@ -84,9 +113,7 @@ export func build(argv) {
     }
     root := trim(run(["pwd"], "."))
     deck_dir := option(argv, "--deck", "examples/reference")
-    deck := parse_json(read_file(deck_dir + "/deck.json"))
-    validate(deck, deck_dir)
-    check_assets(deck_dir + "/assets", 0)
+    deck := deck_model(deck_dir)
     if contains(argv, "--check") { print("Valid deck: " + deck["id"]); exit(0) }
     ssg_default := ".deps/ssg"
     sitekit_default := ".deps/site-kit/dist"
@@ -101,6 +128,7 @@ export func build(argv) {
     site_url = regex_replace(site_url, "/+$", "")
     social_image := option(argv, "--social-image", "")
     if len(social_image) > 0 && regex_replace(social_image, "^https?://[^\\s/?#]+[^\\s?#]*$", "") != "" { fail("--social-image must be an absolute HTTP(S) URL without query or fragment") }
+    check_build_directories(deck["id"])
     stage := root + "/.build/" + deck["id"]
     # Only package-owned stage/output names derived from a validated slug are rebuilt.
     if path_exists(stage) { run(["rm", "-rf", "--", stage], root) }
@@ -170,11 +198,10 @@ export func main(argv) {
     # The child owns fallible generation. Its exit cannot bypass parent cleanup.
     if contains(argv, "--check") || contains(argv, "--help") { build(argv); return }
     deck_dir := option(argv, "--deck", "examples/reference")
-    deck := parse_json(read_file(deck_dir + "/deck.json"))
-    validate(deck, deck_dir)
-    check_assets(deck_dir + "/assets", 0)
+    deck := deck_model(deck_dir)
     root := trim(run(["pwd"], "."))
     id := deck["id"]
+    check_build_directories(id)
     create_dir(root + "/.build/.locks")
     create_dir(root + "/output")
     lock := root + "/.build/.locks/" + id
@@ -186,6 +213,7 @@ export func main(argv) {
     # The worker owns generation and publication; ordinary failures release the lock.
     result := spawn_process(command, {"cwd": root, "inherit_env": true, "timeout_ms": 1200000, "max_output_bytes": 2097152})
     if result.timed_out || result.exitcode < 0 { fail("Build worker interrupted or timed out; stop all child builds before removing lock: " + lock) }
+    check_build_directories(id)
     if !result.success && !path_exists(root + "/output/" + id) && path_exists(root + "/.build/" + id + ".previous") {
         rename_file(root + "/.build/" + id + ".previous", root + "/output/" + id)
     }
@@ -196,12 +224,11 @@ export func main(argv) {
 }
 
 export func publish(argv) {
-    deck := parse_json(read_file(option(argv, "--deck", "examples/reference") + "/deck.json"))
-    validate(deck, option(argv, "--deck", "examples/reference"))
+    deck := deck_model(option(argv, "--deck", "examples/reference"))
     id := deck["id"]
     output := "output/" + id
     backup := ".build/" + id + ".previous"
-    if (path_exists(output) && path_is_symlink(output)) || (path_exists(backup) && path_is_symlink(backup)) || (path_exists(".build/" + id) && path_is_symlink(".build/" + id)) { fail("Build paths must not be symlinks") }
+    check_build_directories(id)
     # Recover an interrupted swap before generation can fail or clear staging.
     if path_exists(backup) {
         if !path_exists(output) { rename_file(backup, output) }

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdirSync, writeFileSync, readFileSync, existsSync, rmSync, symlinkSync, renameSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, existsSync, rmSync, symlinkSync, renameSync, readdirSync, cpSync } from 'node:fs';
 import { spawnSync, spawn } from 'node:child_process';
 import { once } from 'node:events';
 
@@ -78,4 +78,27 @@ test('failed and conflicting builds preserve output; interrupted publication is 
     assert(readFileSync(`${f.output}/index.html`,'utf8').includes('Build safety'));
     assert(!existsSync(f.backup));assert(!existsSync(f.lock));
   } finally {if(child?.exitCode===null) child.kill();f.clean();}
+});
+
+test('the native builder requires real staging, locks, and output roots', () => {
+  const f=fixture('roots');
+  const root='.build/root-fixture-'+f.id, elsewhere='.build/root-target-'+f.id;
+  try {
+    mkdirSync(root);mkdirSync(elsewhere);
+    for(const name of ['build.kujo','src','layouts','locales'])
+      cpSync(name,root+'/'+name,{recursive:true});
+    const deckPath=process.cwd()+'/'+f.source;
+    for(const [link,pattern] of [['.build',/\.build/],['output',/output/],['.build/.locks',/\.build\/\.locks/]]) {
+      if (link.endsWith('/.locks')) mkdirSync(root+'/.build');
+      symlinkSync(process.cwd()+'/'+elsewhere,root+'/'+link);
+      const result=spawnSync(kujo,['run','build.kujo','--','--deck',deckPath],{cwd:root,encoding:'utf8',timeout:15000});
+      assert.notEqual(result.status,0);
+      assert.match(result.stdout+result.stderr,/Build directory must be a real directory/);
+      assert.match(result.stdout,pattern);
+      rmSync(root+'/'+link);
+    }
+    assert.deepEqual(readdirSync(elsewhere),[]);
+  } finally {
+    rmSync(root,{recursive:true,force:true});rmSync(elsewhere,{recursive:true,force:true});f.clean();
+  }
 });
