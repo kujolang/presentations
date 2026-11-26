@@ -20,7 +20,8 @@ const checks = [
 ];
 const results = [];
 for (const [path, type] of checks) {
-  const response = await fetch(new URL(path, base), { redirect: 'manual' });
+  const response = await fetch(new URL(path, base), { redirect: 'manual', signal: AbortSignal.timeout(10_000) });
+  await response.body?.cancel();
   assert.equal(response.status, 200, `${path || '/'}: direct URL failed`);
   assert(response.headers.get('content-type')?.includes(type), `${path || '/'}: incorrect MIME type`);
   assert.equal(response.headers.get('x-content-type-options'), 'nosniff', `${path || '/'}: missing nosniff`);

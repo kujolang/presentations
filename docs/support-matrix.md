@@ -30,13 +30,12 @@ or a visual animation as the only way to convey a fact.
 npm run verify:host -- https://your-host.example/deck/
 ```
 
-For an HTTP-authenticated private host, set `PRESENTATION_AUTHORIZATION` through
-your secret manager/environment and append `--private`. The checker sends no
-credentials on its first request and requires 401/403 for every tested HTML and
-asset route, then checks authorized responses. It never prints the credential.
+For a private deck with HTTP authentication, use an HTTPS URL and append
+`--private`. Set `PRESENTATION_AUTHORIZATION` through your secret manager or
+environment. Public checks ignore that variable. Private checks require a
+401 or 403 before sending the credential for each tested route and reject
+explicit shared caching. The report contains response metadata only.
 Redirect-based SSO requires a separate signed-out/signed-in browser review; the
 checker fails rather than treating a login redirect as proof of protection.
 
-No real deployment URL or hosting account is recorded in this repository. Host
-acceptance remains blocked until the owner supplies that target and its intended
-audience. Do not deploy confidential content merely to test the checker.
+The public showcase is available at [presentations.kujolang.ai](https://presentations.kujolang.ai/). Private-host acceptance requires a separate target and its intended audience. Use a sample deck for that verification.
