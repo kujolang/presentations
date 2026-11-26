@@ -21,6 +21,11 @@ try {
   const memory=result.stderr.match(/(\d+)\s+maximum resident set size/)||result.stderr.match(/Maximum resident set size \(kbytes\):\s*(\d+)/);
   row.peakRssBytes=memory?Number(memory[1])*(platform()==='darwin'?1:1024):null;
   if(result.status!==0){row.error=(result.stdout+result.stderr).slice(-3000);report.results.push(row);break;}
+  if(n>=404){
+    const slide=readFileSync('output/'+id+'/404/index.html','utf8');
+    if(!slide.includes('<title>Slide 404 — Measured presentation</title>')||slide.includes('content="noindex,follow"'))
+      throw Error('Slide 404 must keep its slide metadata and remain indexable');
+  }
   row.outputBytes=bytes(`output/${id}`);
   const page=await browser.newPage({viewport:{width:1440,height:1000}}),ready=performance.now();
   await page.goto(`http://127.0.0.1:8094/${id}/`,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);

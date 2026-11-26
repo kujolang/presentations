@@ -73,11 +73,11 @@ func document_html(deck, title, content, prefix, url, social_image, route, slide
         description = field(slide, "copy", slide["title"])
         title = title + " — " + deck["title"]
     }
-    utility := route == "print" || route == "presenter" || route == "404"
+    utility := route == "print" || route == "presenter" || route == "not-found"
     if route == "reading" { description = "Read the complete presentation: " + deck["description"] }
     if route == "print" { title = deck["title"] + " — Print"; description = "Printable slides for " + deck["title"] }
     if route == "presenter" { title = deck["title"] + " — Presenter"; description = "Presenter controls for " + deck["title"] }
-    if route == "404" { description = "This page was not found. Open the presentation overview to choose a slide." }
+    if route == "not-found" { description = "This page was not found. Open the presentation overview to choose a slide." }
     twitter_card := "summary"
     if len(social_image) > 0 { twitter_card = "summary_large_image" }
     metadata := "<meta property=\"og:type\" content=\"website\"><meta property=\"og:title\" content=\"" + text(title) + "\"><meta property=\"og:description\" content=\"" + text(description) + "\"><meta name=\"twitter:card\" content=\"" + twitter_card + "\"><meta name=\"twitter:title\" content=\"" + text(title) + "\"><meta name=\"twitter:description\" content=\"" + text(description) + "\">"
@@ -154,7 +154,7 @@ func generate(argv, deck_dir, deck, root, stage) {
     write_file(stage + "/templates/layout.html", "{{content}}")
     write_file(stage + "/templates/page-home.html", document_html(deck, deck["title"], overview(deck), "./", site_url + "/", social_image, "", null))
     write_file(stage + "/templates/page-blog.html", document_html(deck, deck["title"], overview(deck), "./", site_url + "/", social_image, "", null))
-    write_file(stage + "/templates/404.html", document_html(deck, "Slide not found", "<main id=\"main-content\" class=\"p-reading sk-container\"><h1>Slide not found</h1><p>Open the deck overview to choose a slide.</p><a href=\"" + text(site_url) + "/\">Overview</a></main>", site_url + "/", "", "", "404", null))
+    write_file(stage + "/templates/404.html", document_html(deck, "Slide not found", "<main id=\"main-content\" class=\"p-reading sk-container\"><h1>Slide not found</h1><p>Open the deck overview to choose a slide.</p><a href=\"" + text(site_url) + "/\">Overview</a></main>", site_url + "/", "", "", "not-found", null))
     i := 1
     for slide in deck["slides"] { page(stage, to_string(i), slide["title"], viewer(deck, slide, i), deck, site_url, social_image, slide); i = i + 1 }
     page(stage, "print", deck["title"], print_deck(deck), deck, site_url, social_image, null)
