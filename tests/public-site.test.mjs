@@ -1,6 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, mkdtempSync, mkdirSync, writeFileSync, readdirSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, resolve } from 'node:path';
+import { spawnSync } from 'node:child_process';
 
 test('public showcase stages four complete decks behind a collection landing page', () => {
   const root = '.build/public-site';
@@ -33,4 +36,23 @@ test('public showcase stages four complete decks behind a collection landing pag
   assert(readFileSync(`${root}/assets/site.css`, 'utf8').includes('font-size:3.5rem'));
   assert.equal((sitemap.match(/<loc>/g) || []).length, 45);
   assert(readFileSync(`${root}/404.html`, 'utf8').includes('noindex,follow'));
+});
+
+test('failed showcase staging preserves the existing publication and releases its lock', () => {
+  const workspace=mkdtempSync(join(tmpdir(),'presentations-showcase-'));
+  const target=join(workspace,'.build','public-site');
+  mkdirSync(target,{recursive:true});
+  writeFileSync(join(target,'index.html'),'last good showcase');
+  try {
+    // Bypass deck generation so this fixture reaches the missing-site-input error.
+    const result=spawnSync(process.execPath,[resolve('scripts/build-site.mjs')],{
+      cwd:workspace,env:{...process.env,KUJO_BIN:'/usr/bin/true'},encoding:'utf8',timeout:15000,
+    });
+    assert.notEqual(result.status,0);
+    assert.match(result.stderr,/deployment[/\\]index\.html/);
+    assert.equal(readFileSync(join(target,'index.html'),'utf8'),'last good showcase');
+    assert.deepEqual(readdirSync(join(workspace,'.build')),['public-site']);
+  } finally {
+    rmSync(workspace,{recursive:true,force:true});
+  }
 });
