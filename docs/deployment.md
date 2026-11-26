@@ -40,22 +40,23 @@ Linux, not Windows.
 
 The native entry point locks each deck ID under `.build/.locks/`. Different IDs
 can build independently; a second build for the same ID fails with a clear error.
-SSG writes to `.build/<id>/site` first. Only a successful build replaces
-`output/<id>`. Copy and generation errors leave the last successful output intact.
+SSG generates the deck inside a private temporary directory under `.build/`.
+A successful build replaces `output/<id>`. Staging cleanup preserves inspection
+reports and other files in `.build/<id>/`. Copy and generation errors leave the
+last successful output intact.
 
-Replacement uses two filesystem renames, with the previous deck held at
-`.build/<id>.previous`. There can be a brief gap between renames; this is not an
-atomic live-site deployment. Upload the finished output through your host's own
-release mechanism. After an interrupted swap, the next build restores a missing
-output from the backup before generating anything. A completed swap keeps the
-new output and removes the old backup on the next build.
+Replacement uses two filesystem renames with the previous deck held at
+`.build/<id>.previous`. There can be a brief gap between renames. Upload finished
+output through your host's release mechanism. After an interrupted swap, the
+next build restores missing output from the backup before generating anything.
+If both directories exist, the builder preserves both. Review the backup before
+moving it out of the build directory.
 
-An interrupted parent process can leave a lock. Stop all builds for that ID,
-including child Kujo processes, before removing the empty lock directory with
-`rmdir .build/.locks/<id>`. Then repeat the normal build command. Never remove an
-active build's lock. The internal `src/build-worker.kujo` bypasses locking and is
-not a public entry point. Build directories must remain private and trusted;
-this is not protection against a process changing files during a build.
+Stop all builds for that ID, including child Kujo processes, before removing a
+stale empty lock with `rmdir .build/.locks/<id>`. Then repeat the normal build.
+Use `build.kujo` as the entry point and keep the build directories private and
+trusted throughout generation. The contract test runs the pinned SSG in both
+interpreter and VM modes and compares generated files.
 
 ## Host fixture
 

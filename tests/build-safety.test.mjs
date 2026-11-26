@@ -74,9 +74,25 @@ test('failed and conflicting builds preserve output; interrupted publication is 
     assert.notEqual(recovered.status,0);assert.match(recovered.stdout,/Expected SSG failure/);
     assert.equal(readFileSync(`${f.output}/index.html`,'utf8'),'last good deck');
     assert(!existsSync(f.backup));assert(!existsSync(f.lock));
+    const badUrl=f.run('--site-url','https://fixture@example.invalid/deck');
+    assert.notEqual(badUrl.status,0);
+    assert.match(badUrl.stdout,/without credentials/);
+    assert.equal(readFileSync(f.output+'/index.html','utf8'),'last good deck');
+    const review='.build/'+f.id+'/review';
+    mkdirSync(review,{recursive:true});
+    writeFileSync(review+'/report.json','previous review');
     const success=f.run();assert.equal(success.status,0,success.stdout+success.stderr);
     assert(readFileSync(`${f.output}/index.html`,'utf8').includes('Build safety'));
     assert(!existsSync(f.backup));assert(!existsSync(f.lock));
+    assert.equal(readFileSync(review+'/report.json','utf8'),'previous review');
+    assert(!readdirSync('.build').some(path=>path.startsWith('deck-'+f.id+'-')));
+    mkdirSync(f.backup);writeFileSync(f.backup+'/review','preserve existing data');
+    const conflict=f.run();
+    assert.notEqual(conflict.status,0);
+    assert.match(conflict.stdout,/Both output and previous deck exist/);
+    assert.equal(readFileSync(f.backup+'/review','utf8'),'preserve existing data');
+    assert(!existsSync(f.lock));
+
   } finally {if(child?.exitCode===null) child.kill();f.clean();}
 });
 
