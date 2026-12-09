@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>The reader highlights one card column and one punched data position</title>
+
+<defs><pattern id="rows" width="22" height="24" patternUnits="userSpaceOnUse"><path d="M0 0h22M0 0v24" fill="none" stroke="#60464C" stroke-opacity=".28"/></pattern></defs>
+<path d="M35 90h570v209H35Z" fill="#D8AD89" stroke="#F6D1A9" stroke-width="2"/>
+<path d="M48 106h544v177H48Z" fill="url(#rows)"/>
+<path d="M49 275h543m-544-168h543" stroke="#907067" stroke-width="2"/>
+<path d="M111 128h11v15h-11zm89 46h11v15h-11zm69-22h11v15h-11zm88 47h11v15h-11zm67-49h11v15h-11zm89 74h11v15h-11Z" fill="#2D2639"/><path d="M192 109h25v168h-25Z" fill="#EBC993" fill-opacity=".36" stroke="#8B534D" stroke-width="3"/><path d="M200 174h11v15h-11Z" fill="#241A31"/><path d="M205 286v57m-8-10 8 10 8-10" fill="none" stroke="#FBB981" stroke-width="3"/>
+</svg>

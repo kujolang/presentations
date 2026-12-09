@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Record the consent flag</title>
+<rect x="0" y="0" width="640" height="400" fill="#f4e7d9" stroke="none" stroke-width="2"/>
+<g font-family="system-ui,sans-serif">
+<text x="24" y="38" fill="#34212a" font-size="23" font-weight="650">Record the consent flag</text>
+<path d="M24 54H616 M24 353H616" stroke="#8d304c" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<rect x="31" y="86" width="579" height="47" fill="#e3c8bb" stroke="none" stroke-width="2"/><text x="49" y="115" fill="#34212a" font-size="19" font-weight="650">Consent register  /  Customer agreement</text><path d="M31 150H610 M31 223H610 M31 296H610" stroke="#8d304c" stroke-width="1" fill="none" stroke-linejoin="round"/><text x="32" y="180" fill="#8d304c" font-size="14" font-weight="650">TRANSFER CASE</text><text x="256" y="184" fill="#34212a" font-size="19" font-weight="650">Awaiting review</text><text x="32" y="253" fill="#8d304c" font-size="14" font-weight="650">HOLD CASE</text><text x="256" y="258" fill="#34212a" font-size="19" font-weight="650">Awaiting review</text>
+<text x="25" y="379" fill="#34212a" font-size="13" font-weight="650">ILLUSTRATIVE  /  COMMITTEE PAPERS</text>
+</g>
+</svg>

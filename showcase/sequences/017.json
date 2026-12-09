@@ -1,0 +1,103 @@
+[
+  {
+    "slide": "Show the earnings bridge",
+    "label": "Reconcile reported and adjusted earnings",
+    "steps": [
+      {
+        "title": "Start with reported earnings",
+        "text": "Illustrative reported operating earnings were $3.2 million.",
+        "art": "bridge-1",
+        "point": [
+          192,
+          158
+        ]
+      },
+      {
+        "title": "Add documented relocation costs",
+        "text": "A $0.3 million one-time relocation adjustment brings the intermediate total to $3.5 million.",
+        "art": "bridge-2",
+        "point": [
+          327,
+          144
+        ]
+      },
+      {
+        "title": "Deduct essential recruiting budget",
+        "text": "Subtract the $0.2 million cost of filling an essential vacancy to reach $3.3 million adjusted.",
+        "art": "bridge-3",
+        "point": [
+          591,
+          154
+        ]
+      }
+    ],
+    "transition": "dissolve",
+    "marker": "Running earnings total"
+  },
+  {
+    "slide": "Agree on a service transition",
+    "label": "Keep customer and employee services open",
+    "steps": [
+      {
+        "title": "Record the existing obligations",
+        "text": "Reconcile the employee roster, active jobs, due dates and job ownership before closing.",
+        "art": "service-1"
+      },
+      {
+        "title": "Test the change window",
+        "text": "Check payroll setup and route a sample support call before announcing the new contacts.",
+        "art": "service-2"
+      },
+      {
+        "title": "Verify the first ordinary shift",
+        "text": "Confirm payroll and open active dispatch jobs with staff who handle the work daily.",
+        "art": "service-3"
+      }
+    ],
+    "transition": "cut"
+  },
+  {
+    "slide": "Put contract flags in the model",
+    "label": "Make consent visible in both underwriting cases",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Record the consent flag",
+        "text": "The diligence team records a customer change-of-control consent as a condition. It does not substitute a guess about whether the contract will transfer.",
+        "art": "contract-cases-1"
+      },
+      {
+        "title": "Place the risk in both cases",
+        "text": "Under the transfer case, the contract remains in earnings. Under the hold case, the committee sees the affected earnings separately while consent is pending.",
+        "art": "contract-cases-2"
+      },
+      {
+        "title": "Return with a decision date",
+        "text": "The open condition goes into the committee pack with an accountable owner and a date for checking the consent. The forecast retains both cases until then.",
+        "art": "contract-cases-3"
+      }
+    ]
+  },
+  {
+    "slide": "Stress the first winter",
+    "label": "Test the winter downside before pricing the deal",
+    "steps": [
+      {
+        "title": "Rebuild the operating baseline",
+        "text": "Put committed service visits beside scheduled replacements. Tie staffing and expected receipts to the same calendar.",
+        "art": "winter-1"
+      },
+      {
+        "title": "Separate receipts from workload",
+        "text": "Move project collections later in the example while emergency work needs labor sooner. Find dates when payroll or parts payments arrive before receipts.",
+        "art": "winter-2"
+      },
+      {
+        "title": "Make the downside a decision condition",
+        "text": "Require adequate staffing and liquidity under the tested conditions before supporting the valuation range. Carry any shortfall or unverified assumption back to the committee.",
+        "art": "winter-3"
+      }
+    ],
+    "transition": "dissolve"
+  }
+]

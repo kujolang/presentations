@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>The repeated order number</title>
+<rect x="0" y="0" width="640" height="400" fill="#131828" stroke="none" stroke-width="2"/>
+<g font-family="system-ui,sans-serif">
+<text x="24" y="38" fill="#eef2ff" font-size="23" font-weight="650">The repeated order number</text>
+<path d="M24 54H616 M24 353H616" stroke="#b9ed72" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<rect x="32" y="101" width="164" height="176" fill="#242c44" stroke="#63708d" stroke-width="2"/><text x="44" y="127" fill="#eef5f5" font-size="14" font-weight="650">RECEIPT A</text><text x="42" y="168" fill="#eef5f5" font-size="23" font-weight="650">PO 4821</text><text x="44" y="217" fill="#9ba7bf" font-size="19" font-weight="650">T-019</text><text x="44" y="252" fill="#eef5f5" font-size="14" font-weight="650">MONDAY</text><rect x="239" y="101" width="164" height="176" fill="#242c44" stroke="#63708d" stroke-width="2"/><text x="251" y="127" fill="#eef5f5" font-size="14" font-weight="650">RECEIPT B</text><text x="249" y="168" fill="#eef5f5" font-size="23" font-weight="650">PO 4821</text><text x="251" y="217" fill="#9ba7bf" font-size="19" font-weight="650">T-072</text><text x="251" y="252" fill="#eef5f5" font-size="14" font-weight="650">TUESDAY</text><rect x="446" y="101" width="164" height="176" fill="#242c44" stroke="#63708d" stroke-width="2"/><text x="458" y="127" fill="#eef5f5" font-size="14" font-weight="650">DRAFT INVOICE</text><text x="456" y="168" fill="#eef5f5" font-size="23" font-weight="650">PO 4821</text><text x="458" y="217" fill="#9ba7bf" font-size="19" font-weight="650">T-072</text><text x="458" y="252" fill="#eef5f5" font-size="14" font-weight="650">OPEN</text><path d="M86 183H538" stroke="#fda984" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="35" y="309" fill="#eef5f5" font-size="17" font-weight="650">One repeated lookup field</text>
+<text x="25" y="379" fill="#eef2ff" font-size="13" font-weight="650">ILLUSTRATIVE  /  FREIGHT REVIEW</text>
+</g>
+</svg>

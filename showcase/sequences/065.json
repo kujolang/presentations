@@ -1,0 +1,121 @@
+[
+  {
+    "slide": "Hold the program constant",
+    "label": "One housing program, three footprints",
+    "steps": [
+      {
+        "title": "Tower district",
+        "text": "Sixteen blocks of 200 homes cluster at the central interchange. Eight blocks sit elsewhere. The most intense foot traffic converges on one stop.",
+        "art": "program-tower"
+      },
+      {
+        "title": "Station streets",
+        "text": "Eight blocks of 200 homes sit by each of the west, central and east stops. Three separate starts distribute construction and create more street interfaces.",
+        "art": "program-stations"
+      },
+      {
+        "title": "Distributed courts",
+        "text": "Four courts receive six blocks of 200 homes each. The total holds while the number of places needing separate access and utilities grows.",
+        "art": "program-courts"
+      }
+    ]
+  },
+  {
+    "slide": "Trace one delivery",
+    "label": "Follow a parcel and two competing trips",
+    "steps": [
+      {
+        "title": "Unload at the curb",
+        "text": "The parcel starts at the designated curb bay. The pedestrian through-route remains visible alongside it, so the team can check whether unloading blocks the sidewalk.",
+        "art": "delivery-curb",
+        "point": [
+          110,
+          259
+        ]
+      },
+      {
+        "title": "Find the crossing",
+        "text": "The parcel turns into managed space. At the junction, test the trolley and the morning walking route at the same time, including visibility from both approaches.",
+        "art": "delivery-turn",
+        "point": [
+          294,
+          259
+        ]
+      },
+      {
+        "title": "Keep the service door free",
+        "text": "The parcel reaches the lobby. A separate approach lets a maintenance worker reach the plant room while a resident retrieves the parcel.",
+        "art": "delivery-lobby",
+        "point": [
+          394,
+          181
+        ]
+      }
+    ],
+    "marker": "Parcel position"
+  },
+  {
+    "slide": "Watch one stop grow",
+    "label": "Open the station route before closing the frontage",
+    "steps": [
+      {
+        "title": "Open the temporary path",
+        "text": "Set the temporary step-free approach first. Verify that it reaches the station door from the existing crossing before any frontage closes.",
+        "art": "stop-detour"
+      },
+      {
+        "title": "Release one frontage",
+        "text": "Close just the work frontage while the temporary path stays open. Move the service truck entrance away from the pedestrian turn.",
+        "art": "stop-frontage"
+      },
+      {
+        "title": "Open the durable sidewalk",
+        "text": "Hand over the permanent sidewalk, shade and wayfinding. A later construction fence can now close without sending station users back into the road.",
+        "art": "stop-public"
+      }
+    ]
+  },
+  {
+    "slide": "What does 2040 feel like at 5:40?",
+    "label": "A weekday lasts beyond the drawing",
+    "marker": "Traveler on the common path",
+    "steps": [
+      {
+        "title": "Start at the bus door",
+        "text": "A level route connects the bus stop to the main path. One traveler can continue toward the station block while another takes a break nearby.",
+        "art": "evening-bus",
+        "point": [
+          218,
+          196
+        ]
+      },
+      {
+        "title": "Meet a child before heading home",
+        "text": "Childcare opens directly onto the common path. A caregiver can make the pickup without crossing the street where the bus and other vehicles travel.",
+        "art": "evening-child",
+        "point": [
+          303,
+          159
+        ]
+      },
+      {
+        "title": "Buy milk and find a place to sit",
+        "text": "The grocery door sits across the common path from childcare. A bench near the quieter court gives another traveler a choice about where to wait.",
+        "art": "evening-shop",
+        "point": [
+          303,
+          222
+        ]
+      },
+      {
+        "title": "Take the shared route home",
+        "text": "A route lit after dusk reaches the housing door. The arrivals, pickup, errand and rest stop fit because the site plan makes room for them all.",
+        "art": "evening-home",
+        "point": [
+          486,
+          161
+        ]
+      }
+    ]
+  }
+]

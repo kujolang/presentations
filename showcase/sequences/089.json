@@ -1,0 +1,104 @@
+[
+  {
+    "slide": "Follow a deep water mass",
+    "label": "Surface transport, sinking, and return",
+    "steps": [
+      {
+        "title": "Travel with surface water",
+        "text": "Surface currents can carry heat across a basin. Track this illustrative water parcel to the region where it can lose heat to the air.",
+        "art": "current-surface",
+        "point": [
+          284,
+          101
+        ]
+      },
+      {
+        "title": "Follow a denser branch",
+        "text": "In suitable high-latitude regions, water can become dense enough to sink. Inside the basin, deep currents take multiple paths rather than following one conveyor track.",
+        "art": "current-sink",
+        "point": [
+          494,
+          208
+        ]
+      },
+      {
+        "title": "Bring deep water back upward",
+        "text": "Mixing and wind-driven upwelling can bring some deep water toward the surface. Follow one possible return, with a second branch left visible.",
+        "art": "current-return",
+        "point": [
+          196,
+          160
+        ]
+      }
+    ],
+    "marker": "Illustrative water parcel"
+  },
+  {
+    "slide": "Find the edge of useful sunlight",
+    "label": "Follow the change in usable light",
+    "steps": [
+      {
+        "title": "Enough light for photosynthesis",
+        "text": "Near the surface, light can supply the energy phytoplankton use to make organic matter. The productive layer is deeper in clearer water and shallower in turbid water.",
+        "art": "light-surface",
+        "point": [
+          342,
+          99
+        ]
+      },
+      {
+        "title": "Too dim to support photosynthesis",
+        "text": "Below the sunlit layer, limited natural light can still help animals detect shapes. This twilight band is distinct from the water where sunlight is no longer detectable.",
+        "art": "light-twilight",
+        "point": [
+          341,
+          193
+        ]
+      },
+      {
+        "title": "Sunlight no longer reaches here",
+        "text": "At greater depths, sunlight does not illuminate the scene. A light produced by an organism or carried by an observing instrument is a different source.",
+        "art": "light-dark",
+        "point": [
+          341,
+          302
+        ]
+      }
+    ],
+    "marker": "Depth being viewed"
+  },
+  {
+    "slide": "Let a float build the middle view",
+    "label": "Three acts in one Argo-style profile",
+    "steps": [
+      {
+        "title": "Descend and drift",
+        "text": "The float sinks to its programmed parking depth and drifts with the surrounding water. It covers ground far from the launch point before making another profile.",
+        "art": "float-drift",
+        "point": [
+          299,
+          190
+        ]
+      },
+      {
+        "title": "Profile during ascent",
+        "text": "The float first descends to its deeper programmed limit. On ascent it samples temperature, conductivity and pressure at intervals. Those readings also support a salinity estimate.",
+        "art": "float-ascent",
+        "point": [
+          473,
+          224
+        ]
+      },
+      {
+        "title": "Send the profile from the surface",
+        "text": "At the surface the float fixes its position and transmits the recorded profile. Comparing many profiles over time helps separate local movement from changes across an ocean region.",
+        "art": "float-report",
+        "point": [
+          521,
+          83
+        ]
+      }
+    ],
+    "marker": "Profiling float position"
+  }
+]

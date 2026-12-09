@@ -1,0 +1,134 @@
+[
+  {
+    "slide": "The route starts on a workday",
+    "label": "From the waterfront to the county road",
+    "steps": [
+      {
+        "title": "Wait at the market",
+        "text": "Begin beside the fish market while deliveries and bikes already use the shore. The first stretch belongs to workers and residents starting an ordinary day.",
+        "art": "lake-market",
+        "point": [
+          80,
+          145
+        ]
+      },
+      {
+        "title": "Cross when the drawbridge closes",
+        "text": "The bridge briefly belongs to water traffic. The paused line of cars gets its turn when the crossing returns to street level.",
+        "art": "lake-bridge",
+        "point": [
+          171,
+          136
+        ]
+      },
+      {
+        "title": "Leave through the working edge",
+        "text": "After crossing the canal, the route skirts warehouses and turns onto the county road. One journey widens as a local workday continues.",
+        "art": "lake-county",
+        "point": [
+          557,
+          99
+        ]
+      }
+    ],
+    "marker": "Travelers’ position"
+  },
+  {
+    "slide": "The first mountain reads as a cloud",
+    "label": "Three views from the same road",
+    "steps": [
+      {
+        "title": "A haze line at first",
+        "text": "From the open plains, a distant ridge and low cloud bank share a tone. Notice which edge stays put as the cloud moves.",
+        "art": "ridge-haze"
+      },
+      {
+        "title": "A ridge behind the foothills",
+        "text": "Closer in, foothills separate from the pale bands of sky. The higher edge stays fixed even as cloud shadows cross it.",
+        "art": "ridge-foothill"
+      },
+      {
+        "title": "A fixed wall around the basin",
+        "text": "The outlines grow above the windshield. At the first high basin, depth comes from overlapping slopes rather than one low line.",
+        "art": "ridge-basin"
+      }
+    ]
+  },
+  {
+    "slide": "Follow the river toward heavier air",
+    "label": "Track the river from terrace to tidewater",
+    "steps": [
+      {
+        "title": "Read the terraces",
+        "text": "River bends repeat between raised slopes. Inland, the road stays beside the river for long stretches with comparatively few crossings.",
+        "art": "river-terraces",
+        "point": [
+          168,
+          184
+        ]
+      },
+      {
+        "title": "Compare bridge approaches",
+        "text": "A crossing town concentrates movements onto a short connection. Look at how far each bridge puts the road from the river once it returns to the bank.",
+        "art": "river-crossing",
+        "point": [
+          330,
+          151
+        ]
+      },
+      {
+        "title": "Reach the coastal plain",
+        "text": "At the coast, a wider plain makes room for more bridge routes and longer views across water. The river reaches the coast as traffic begins to organize around the port.",
+        "art": "river-coast",
+        "point": [
+          556,
+          246
+        ]
+      }
+    ],
+    "marker": "Travelers’ position"
+  },
+  {
+    "slide": "Carry the line home",
+    "label": "Reconstruct the line to the seawall",
+    "marker": "Travelers along the schematic route",
+    "steps": [
+      {
+        "title": "Start on the inland shore",
+        "text": "Recollect the departure from the lakeshore. The market and canal bridge mark the first part of the line before the road heads out across working towns.",
+        "art": "atlas-lakes",
+        "point": [
+          426,
+          149
+        ]
+      },
+      {
+        "title": "Cross the plains and meet the foothills",
+        "text": "The route continues west across grain country. Low ridges replace the open horizon as the travelers approach the first foothills.",
+        "art": "atlas-plains",
+        "point": [
+          286,
+          173
+        ]
+      },
+      {
+        "title": "Enter the high basin",
+        "text": "The next stretch passes from foothills to enclosed, pale basin terrain. A short walk beyond the road becomes one of the most distinct stops in memory.",
+        "art": "atlas-basin",
+        "point": [
+          172,
+          204
+        ]
+      },
+      {
+        "title": "Follow the river to the Pacific",
+        "text": "The last leg arcs toward a coastal river and the port. The car stops inland of the seawall and the travelers complete the journey on a local bus.",
+        "art": "atlas-pacific",
+        "point": [
+          58,
+          159
+        ]
+      }
+    ]
+  }
+]

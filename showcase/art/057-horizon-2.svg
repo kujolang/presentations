@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Bus moves toward the center while the buildings shift a little and the horizon remains fixed</title>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#50466B"/><stop offset="1" stop-color="#A37C8A"/></linearGradient></defs>
+    <path d="M29 53h582v283H29Z" fill="url(#sky)" stroke="#B897A8" stroke-width="2"/>
+    <path d="M29 220h582v116H29Z" fill="#2B334A"/>
+    <path d="M29 220h582" stroke="#F7D3BA" stroke-width="2" stroke-dasharray="7 5"/>
+    <circle cx="204" cy="136" r="26" fill="#FFD7AF"/>
+    <path d="M29 293h582v43H29Z" fill="#201F31"/>
+    <path d="M413 219v-64h49v64Zm55 0v-40h36v40Z" fill="#665673" stroke="#B895A6" stroke-width="2"/>
+    <path d="M187 270h97v37h-97Z" fill="#F4A877" stroke="#261E2F" stroke-width="2"/>
+    <path d="M201 274h25v16h-25Zm32 0h24v16h-24Z" fill="#40344E"/>
+    <circle cx="205" cy="306" r="7" fill="#161623"/><circle cx="263" cy="306" r="7" fill="#161623"/>
+
+</svg>

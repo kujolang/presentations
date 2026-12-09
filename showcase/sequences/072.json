@@ -1,0 +1,103 @@
+[
+  {
+    "slide": "Take a card in your hand",
+    "label": "From blank positions to machine-readable marks",
+    "steps": [
+      {
+        "title": "Start with possible positions",
+        "text": "A blank card already has positions a machine can test. The card and reader share a convention for interpreting those positions.",
+        "art": "card-read-1"
+      },
+      {
+        "title": "Encode a pattern",
+        "text": "Make holes at particular row and column positions. This illustration uses a simplified pattern to show physical marks clearly, without representing a specific historical card format.",
+        "art": "card-read-2"
+      },
+      {
+        "title": "Read a column",
+        "text": "A reader registers which positions are punched and interprets them under the agreed convention. The highlighted column has one opening and other positions left intact.",
+        "art": "card-read-3"
+      }
+    ],
+    "transition": "cut"
+  },
+  {
+    "slide": "Put the instructions in memory",
+    "label": "An instruction moves from input to execution",
+    "steps": [
+      {
+        "title": "Represent instructions as data",
+        "text": "Encode the instruction in a form that the machine can hold. The program has a representation before the processor executes it.",
+        "art": "stored-1",
+        "point": [
+          111,
+          185
+        ]
+      },
+      {
+        "title": "Store it at an address",
+        "text": "Copy the instruction into a memory location. Its position is now addressable, so the machine can retrieve it later.",
+        "art": "stored-2",
+        "point": [
+          303,
+          173
+        ]
+      },
+      {
+        "title": "Fetch it for execution",
+        "text": "The machine fetches the instruction from memory to the processor. The next instruction can come from another address without rearranging a patch panel.",
+        "art": "stored-3",
+        "point": [
+          521,
+          186
+        ]
+      }
+    ],
+    "transition": "dissolve",
+    "marker": "Highlighted instruction location"
+  },
+  {
+    "slide": "Follow a reference across machines",
+    "label": "A link becomes a document request",
+    "steps": [
+      {
+        "title": "Read a link in its source page",
+        "text": "A linked phrase identifies where the reader can go next. Its destination can live on another machine even when the source looks like an ordinary document.",
+        "art": "reference-1"
+      },
+      {
+        "title": "Request the linked resource",
+        "text": "Activating the link directs the browser to request the resource from its destination. A reference connects documents without storing the destination inside the source.",
+        "art": "reference-2"
+      },
+      {
+        "title": "Display the returned document",
+        "text": "The browser reads the response and presents the linked page. The reader may follow another reference from there, carrying the navigation across another machine.",
+        "art": "reference-3"
+      }
+    ],
+    "transition": "wipe"
+  },
+  {
+    "slide": "A handset changes the threshold",
+    "label": "One pocket computer across one ordinary day",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Wait with the schedule",
+        "text": "At the stop, open the schedule at the moment it matters. The same kind of information that once belonged to a stationary terminal is now useful in the street.",
+        "art": "handset-schedule"
+      },
+      {
+        "title": "Capture the receipt in context",
+        "text": "After a purchase, a handset can photograph the paper record before it leaves the shopper’s hand. The saved copy can travel with the rest of the day.",
+        "art": "handset-receipt"
+      },
+      {
+        "title": "Consult a map on the next block",
+        "text": "On foot, a person can open a route from the current block. The device combines an immediate decision, a small screen and networked information in the same place.",
+        "art": "handset-map"
+      }
+    ]
+  }
+]

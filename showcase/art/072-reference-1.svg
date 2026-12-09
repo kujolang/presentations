@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>An underlined reference appears in a browser page beside an inactive diagram of a remote server</title>
+
+<path d="M44 82h224v219H44Z" fill="#463750" stroke="#B28D9B" stroke-width="2"/>
+<path d="M44 82h224v40H44Z" fill="#835D79"/>
+<circle cx="65" cy="102" r="4" fill="#EED1B5"/><circle cx="80" cy="102" r="4" fill="#EED1B5"/><circle cx="95" cy="102" r="4" fill="#EED1B5"/>
+<path d="M66 145h180v123H66Z" fill="#F3D7BD"/>
+<path d="M387 118h207v151H387Z" fill="#484460" stroke="#ACA1BB" stroke-width="2"/>
+<path d="M412 139h155v30H412Zm0 39h155v30H412Zm0 39h155v30H412Z" fill="#2B2B44" stroke="#817A9B"/>
+<g fill="#CBB2D0"><circle cx="429" cy="154" r="4"/><circle cx="429" cy="193" r="4"/><circle cx="429" cy="232" r="4"/></g>
+<g fill="#F4D8BF" font-family="monospace" font-size="14" text-anchor="middle"><text x="157" y="328">Reader's browser</text><text x="491" y="328">Remote server</text></g>
+<path d="M84 171h141m-141 24h141m-141 26h82" stroke="#5D4C63" stroke-width="4"/><path d="M84 226h82" stroke="#8B5073" stroke-width="2"/>
+</svg>

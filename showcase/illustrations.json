@@ -5,13 +5,15 @@
   },
   "096": {
     "The borrowed atlas": "atlas",
-    "How the plains make room": "elevators"
+    "How the plains make room": "elevators",
+    "What gets carried forward": "keepsakes"
   },
   "047": {
     "The cap gets its own frame": "cap",
     "The package opens in one direction": "box",
     "Place the objects in reach": "objects",
-    "Paper can set the tempo": "card"
+    "Paper can set the tempo": "card",
+    "Leave the light on the object": "art"
   },
   "003": {
     "A finding needs a reason": "evidence",
@@ -19,7 +21,9 @@
   },
   "008": {
     "Place a boundary on ownership": "ownership",
-    "Separate migration from deployment": "migration"
+    "Separate migration from deployment": "migration",
+    "Assign the platform contract": "platform-contract",
+    "Schedule removal of the old path": "retire-path"
   },
   "065": {
     "Draw the floodable edge first": "flood-edge",
@@ -29,11 +33,15 @@
   "072": {
     "Take a card in your hand": "punched-card",
     "A wired program has a geography": "wired-program",
-    "Memory changes its materials": "memory-materials"
+    "Memory changes its materials": "memory-materials",
+    "Disks move the project between sessions": "removable-disk",
+    "The server room never left": "server-room"
   },
   "017": {
     "The business in one job": "pump",
-    "Show the earnings bridge": "earnings"
+    "Show the earnings bridge": "earnings",
+    "Track the source of price changes": "price-shift",
+    "Ask what the seller will retain": "retained-assets"
   },
   "021": {
     "The plan begins with an object": "casting",

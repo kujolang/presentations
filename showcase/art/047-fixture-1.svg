@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Top view of the narrow boutique counter with one bottle and a small stack of scent cards</title>
+
+<defs>
+  <linearGradient id="wood"><stop stop-color="#D6A17C"/><stop offset="1" stop-color="#81503C"/></linearGradient>
+  <radialGradient id="pool"><stop stop-color="#C57A4A" stop-opacity=".39"/><stop offset="1" stop-color="#A05B44" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="320" cy="215" rx="291" ry="166" fill="url(#pool)"/>
+<path d="M66 336h508m-508-17h508" stroke="#AA806C" stroke-width="2" stroke-dasharray="4 7" opacity=".55"/>
+<rect x="220" y="154" width="200" height="123" rx="8" fill="url(#wood)" stroke="#ECC299" stroke-width="2"/><path d="M229 265h182" stroke="#573B37" stroke-width="2"/><rect x="267" y="193" width="44" height="39" rx="8" fill="#624039" stroke="#E7AE79" stroke-width="2"/><rect x="280" y="184" width="17" height="10" fill="#302429" stroke="#B58B77"/><path d="M276 205h26v15h-26Z" fill="#E1BB96"/><path d="m335 202 55-4 4 32-53 5Zm-7-5 55-4 5 31-55 5Z" fill="#EBD8B9" stroke="#AA7C61" stroke-width="2"/>
+</svg>

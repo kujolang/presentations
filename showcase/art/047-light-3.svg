@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Amber bottle fully visible with a light label and textured cap under a focused beam</title>
+
+<defs>
+  <linearGradient id="glass"><stop stop-color="#F8D697"/><stop offset=".11" stop-color="#A45943"/><stop offset=".46" stop-color="#43232C"/><stop offset=".86" stop-color="#A96043"/><stop offset=".96" stop-color="#F4BD78"/><stop offset="1" stop-color="#734034"/></linearGradient>
+  <linearGradient id="beam" x2="1" y2="1"><stop stop-color="#FFD8A0" stop-opacity=".75"/><stop offset=".8" stop-color="#98524C" stop-opacity=".04"/></linearGradient>
+  <radialGradient id="falloff"><stop stop-color="#634237"/><stop offset="1" stop-color="#2A1E24" stop-opacity="0"/></radialGradient>
+  <pattern id="knurl" width="6" height="8" patternUnits="userSpaceOnUse"><path d="M1 0v8" stroke="#B68A76" opacity=".7"/></pattern>
+</defs>
+<ellipse cx="319" cy="313" rx="289" ry="70" fill="url(#falloff)"/>
+<path d="M60 302h520v27H60z" fill="#3D2A2C"/>
+<path d="M60 302h520m-520 25h520" stroke="#7A5345" opacity=".8" stroke-width="2"/>
+<path d="M47 42h207l351 291H255Z" fill="url(#beam)"/><path d="M257 138h34v-24h58v24h35q21 0 21 23v122q0 23-22 27H258q-24-3-24-27V162q0-24 23-24Z" fill="url(#glass)" stroke="#EDB987" stroke-width="2"/><rect x="282" y="78" width="77" height="42" rx="4" fill="#39292A" stroke="#A37A65"/><rect x="287" y="82" width="67" height="34" fill="url(#knurl)"/><path d="M254 178h131v91H254z" fill="#EAC8A6"/>
+<path d="M260 184h119v79H260zM319 196l13 16-13 16-13-16Z" fill="none" stroke="#785345" stroke-width="1.8"/>
+<path d="M272 244h95m-80 8h64" stroke="#916A54" stroke-width="2"/>
+<path d="M249 164v119q0 12 12 16h118" fill="none" stroke="#FFD6A1" stroke-width="3" opacity=".64"/>
+</svg>

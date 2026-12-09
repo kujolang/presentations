@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Expanded boutique fixture annotated with a rear preparation strip and an unobstructed route in front</title>
+
+<defs>
+  <linearGradient id="wood"><stop stop-color="#D6A17C"/><stop offset="1" stop-color="#81503C"/></linearGradient>
+  <radialGradient id="pool"><stop stop-color="#C57A4A" stop-opacity=".39"/><stop offset="1" stop-color="#A05B44" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="320" cy="215" rx="291" ry="166" fill="url(#pool)"/>
+<path d="M66 336h508m-508-17h508" stroke="#AA806C" stroke-width="2" stroke-dasharray="4 7" opacity=".55"/>
+<rect x="107" y="131" width="429" height="123" rx="8" fill="url(#wood)" stroke="#ECC299" stroke-width="2"/><path d="M116 242h411" stroke="#573B37" stroke-width="2"/><rect x="267" y="181" width="44" height="39" rx="8" fill="#624039" stroke="#E7AE79" stroke-width="2"/><rect x="280" y="172" width="17" height="10" fill="#302429" stroke="#B58B77"/><path d="M276 193h26v15h-26Z" fill="#E1BB96"/><path d="M122 143h400v22H122Z" fill="#D9B194" opacity=".76"/><path d="m130 199 48-22 32 10-51 25Z" fill="#754734" stroke="#DE9E76" stroke-width="2"/><path d="M423 201q-10-21 13-24t21 20" fill="none" stroke="#D47539" stroke-width="6" stroke-linecap="round"/><ellipse cx="495" cy="196" rx="24" ry="18" fill="#AE9DA6" stroke="#E7D0BA" stroke-width="2"/><path d="M111 286h419l-23-14m23 14-23 14" fill="none" stroke="#EAC7A1" stroke-width="4" stroke-linecap="round"/>
+</svg>

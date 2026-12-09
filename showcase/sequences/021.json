@@ -1,0 +1,103 @@
+[
+  {
+    "slide": "Carry the casting through the plant",
+    "label": "See one housing become a traceable product",
+    "steps": [
+      {
+        "title": "Receive the cast housing",
+        "text": "Record the incoming lot and confirm the material against the approved purchase record.",
+        "art": "assembly-1",
+        "point": [
+          322,
+          192
+        ]
+      },
+      {
+        "title": "Machine the reference surfaces",
+        "text": "Locate the housing in the fixture, face the mounting surface and bore its bearing seat.",
+        "art": "assembly-2",
+        "point": [
+          322,
+          184
+        ]
+      },
+      {
+        "title": "Clean and inspect the housing",
+        "text": "Check the seating and reference dimensions after cleaning. Retain the inspection with the lot.",
+        "art": "assembly-3",
+        "point": [
+          322,
+          192
+        ]
+      },
+      {
+        "title": "Assemble and release the batch",
+        "text": "Pack the verified units and connect the shipment to the original receiving record.",
+        "art": "assembly-4",
+        "point": [
+          286,
+          179
+        ]
+      }
+    ],
+    "transition": "dissolve",
+    "marker": "Housing bearing seat"
+  },
+  {
+    "slide": "Plan a stop before production",
+    "label": "Resolve an out-of-range part without losing the record",
+    "steps": [
+      {
+        "title": "Make the abnormal reading visible",
+        "text": "Hold the affected housing and capture its lot, tool and measurement.",
+        "art": "inspection-1"
+      },
+      {
+        "title": "Define the scope of the hold",
+        "text": "Review the tool and earlier pieces back to the last verified output.",
+        "art": "inspection-2"
+      },
+      {
+        "title": "Verify the first part after correction",
+        "text": "Inspect a known reference using the agreed method and link restart approval to the hold.",
+        "art": "inspection-3"
+      }
+    ],
+    "transition": "cut"
+  },
+  {
+    "slide": "Prove one whole batch",
+    "label": "Trace one lot from its receipt to shipment",
+    "steps": [
+      {
+        "title": "Start at the receiving record",
+        "text": "Identify the material and retain the supplier lot before the housing enters production.",
+        "art": "lot-1",
+        "point": [
+          133,
+          183
+        ]
+      },
+      {
+        "title": "Attach the real process evidence",
+        "text": "Bind the machining setup, any rework and the actual inspection to the same lot.",
+        "art": "lot-2",
+        "point": [
+          316,
+          183
+        ]
+      },
+      {
+        "title": "Trace backward from the crate",
+        "text": "Use the shipment record to retrieve the approved inspection and original receiving record.",
+        "art": "lot-3",
+        "point": [
+          499,
+          183
+        ]
+      }
+    ],
+    "transition": "wipe",
+    "marker": "Traveler checkpoint"
+  }
+]

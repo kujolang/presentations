@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Reveal the answer at the decision in a staged question and answer</title>
+<rect width="640" height="400" fill="#262032"/>
+<g font-family="system-ui,sans-serif" font-weight="700">
+<text fill="#fda26f" x="55" y="63" font-size="17">THOUGHT AND TIMING  /  BEAT 3</text>
+<text fill="#fff2de" x="53" y="136" font-size="39">Where does the pause</text>
+<text fill="#fff2de" x="53" y="183" font-size="39">belong?</text>
+<path d="M55 212H585" stroke="#9a7d88" stroke-width="2"/>
+<text fill="#fda26f" x="53" y="273" font-size="39">Give the question time.</text>
+
+</g>
+</svg>

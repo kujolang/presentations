@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>The stored memory slot remains marked while a second highlight shows the processor fetching it</title>
+
+    <path d="M42 75h555v245H42Z" fill="#2D233A" stroke="#836679" stroke-width="2"/>
+    <path d="M63 141h105v93H63Z" fill="#6C526A" stroke="#BA91A0" stroke-width="2"/>
+    <path d="M80 167h72m-72 19h72m-72 19h52" stroke="#EDD1BA" stroke-width="3"/>
+    <rect x="230" y="110" width="180" height="155" rx="4" fill="#594763" stroke="#B595A9" stroke-width="2"/>
+    <path d="M248 131h144v113H248Z" fill="#3E354E"/>
+    <path d="M248 159h144m-144 28h144m-144 28h144m-107-84v113m36-113v113m36-113v113" stroke="#96819C" fill="none" stroke-width="1.8"/>
+    <rect x="471" y="136" width="101" height="103" rx="4" fill="#B08A79" stroke="#B595A9" stroke-width="2"/>
+    <path d="M488 154h66v67h-66Z" fill="none" stroke="#DAAA9B" stroke-width="2"/>
+    <path d="M506 172h30v29h-30Z" fill="#533B58" stroke="#EDD1BA" stroke-width="2"/>
+    <path d="M169 187h60m181 0h60m-253-8 11 8-11 8m243-16 11 8-11 8" fill="none" stroke="#F4B980" stroke-width="3" opacity=".75"/>
+    <g fill="#F4D8BF" font-family="monospace" font-size="14" text-anchor="middle"><text x="115" y="291">Program input</text><text x="320" y="291">Addressable memory</text><text x="522" y="291">Processor</text></g>
+    <path d="M286 159h35v28h-35Z" fill="#D18D81" stroke="#F7DBAC" stroke-width="2"/><path d="M325 175h89l39 15h46" fill="none" stroke="#FAD098" stroke-width="3.5" stroke-dasharray="5 5"/><path d="M507 173h28v27h-28Z" fill="#F4B980" stroke="#F7DBAC" stroke-width="2"/>
+</svg>

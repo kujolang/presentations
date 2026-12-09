@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Folded ivory scent card resting closed on dark textured linen</title>
+
+<defs>
+  <linearGradient id="paper"><stop stop-color="#EAD8BC"/><stop offset="1" stop-color="#B99179"/></linearGradient>
+  <pattern id="linen" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h5M0 0v5" stroke="#D1A38E" stroke-opacity=".17"/></pattern>
+</defs>
+<path d="M34 115 437 50 602 288 192 361Z" fill="#4A353A"/>
+<path d="M34 115 437 50 602 288 192 361Z" fill="url(#linen)"/>
+<path d="m184 173 176-74 115 82-178 81Z" fill="#906C60"/><path d="m180 160 177-74 111 82-173 79Z" fill="url(#paper)" stroke="#F1D2B5" stroke-width="2"/><path d="m275 151 24-24 24 13-24 24Z" fill="none" stroke="#83584C" stroke-width="2"/>
+</svg>

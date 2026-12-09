@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Orange square on the lower-left anchor of a continuous curved path</title>
+
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+  <path d="M0 0h22M0 0v22" fill="none" stroke="#C5AAB7" stroke-opacity=".2"/>
+</pattern></defs>
+<path d="M36 57h568v288H36Z" fill="#282239" stroke="#A48B9D" stroke-width="2"/>
+<path d="M36 57h568v288H36Z" fill="url(#grid)"/>
+<path d="M130 255Q320 338 514 145" fill="none" stroke="#CDA49E" stroke-dasharray="4 8" stroke-width="2"/><path d="M102 227h56v56h-56Z" fill="none" stroke="#E2B1A9" stroke-width="2" stroke-dasharray="4 4"/><path d="M90 255h80M130 215v80" stroke="#B190A9" stroke-opacity=".45" stroke-width="2"/><path d="M298 213h56v56h-56Z" fill="none" stroke="#E2B1A9" stroke-width="2" stroke-dasharray="4 4"/><path d="M286 241h80M326 201v80" stroke="#B190A9" stroke-opacity=".45" stroke-width="2"/><path d="M486 117h56v56h-56Z" fill="none" stroke="#E2B1A9" stroke-width="2" stroke-dasharray="4 4"/><path d="M474 145h80M514 105v80" stroke="#B190A9" stroke-opacity=".45" stroke-width="2"/><path d="M51 67h166v257H51Z" fill="#B97771" opacity=".18"/><rect x="107" y="232" width="46" height="46" fill="#FDA26F" stroke="#FFE0CA" stroke-width="2"/>
+</svg>

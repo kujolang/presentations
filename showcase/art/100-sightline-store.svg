@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Storefront</title>
+<rect x="0" y="0" width="640" height="400" fill="#221f2c" stroke="none" stroke-width="2"/>
+<path d="M22 347H618 M22 62H618" fill="none" stroke="#918999" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="23" y="39" fill="#f4dfbc" font-family="system-ui,sans-serif" font-weight="650" font-size="19">Storefront</text>
+<path d="M46 302V105H252V301 M52 295H591" fill="none" stroke="#918999" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="73" y="130" width="133" height="104" fill="#f4dfbc" stroke="none" stroke-width="2"/><path d="M204 136L472 174L475 263L203 222Z" fill="#f3b173" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity=".34"/><path d="M436 297V128H523V297" fill="none" stroke="#7cacc1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="460" y="169" width="44" height="75" fill="#f3b173" stroke="none" stroke-width="2"/><path d="M467 182H497 M467 199H497 M467 218H490" fill="none" stroke="#221f2c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><text x="65" y="322" fill="#f4dfbc" font-family="system-ui,sans-serif" font-weight="650" font-size="15">Storefront spill and display face</text>
+<text x="24" y="378" fill="#918999" font-family="system-ui,sans-serif" font-weight="650" font-size="13">EVENING TRANSIT STUDY</text>
+<text x="455" y="378" fill="#918999" font-family="system-ui,sans-serif" font-weight="650" font-size="13">SIGHTLINE / 02</text>
+</svg>

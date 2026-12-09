@@ -1,0 +1,125 @@
+[
+  {
+    "slide": "Prefer a measured split",
+    "label": "Separate the release clocks",
+    "steps": [
+      {
+        "title": "Find work that waits",
+        "text": "Search is ready, but the shared deployment bundle cannot move until billing completes its checks.",
+        "art": "release-1"
+      },
+      {
+        "title": "Build independent artifacts",
+        "text": "Each application produces a versioned artifact and owns a deployment schedule.",
+        "art": "release-2"
+      },
+      {
+        "title": "Keep the booking contract shared",
+        "text": "The search release verifies its event contract before shipping. Billing can keep its planned window.",
+        "art": "release-3"
+      }
+    ],
+    "transition": "push"
+  },
+  {
+    "slide": "Separate migration from deployment",
+    "label": "Change a schema without a synchronized release",
+    "steps": [
+      {
+        "title": "Add the compatible field",
+        "text": "Keep the old column readable while the new field becomes available.",
+        "art": "schema-1",
+        "point": [
+          96,
+          152
+        ]
+      },
+      {
+        "title": "Populate historical rows",
+        "text": "Backfill in a controlled interval with the old path still serving consumers.",
+        "art": "schema-2",
+        "point": [
+          241,
+          152
+        ]
+      },
+      {
+        "title": "Switch verified readers",
+        "text": "Compare canary results before moving reads to the new field.",
+        "art": "schema-3",
+        "point": [
+          386,
+          152
+        ]
+      },
+      {
+        "title": "Retire the old field",
+        "text": "Check for remaining readers, then remove the older schema dependency.",
+        "art": "schema-4",
+        "point": [
+          531,
+          152
+        ]
+      }
+    ],
+    "transition": "wipe",
+    "marker": "Current schema checkpoint"
+  },
+  {
+    "slide": "Show customer-visible measures",
+    "label": "Put each deployment beside the clock it can change",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Two customer clocks",
+        "text": "Start both clocks on the same booking journey. The search timer ends when results are useful. The billing timer ends at receipt of a valid invoice.",
+        "art": "customer-clocks-1"
+      },
+      {
+        "title": "Search ships independently",
+        "text": "The search deployment changes browse behavior. Observe the search cohort and preserve the billing baseline on the same journey.",
+        "art": "customer-clocks-2"
+      },
+      {
+        "title": "Billing owns the second clock",
+        "text": "Follow the confirmed booking through the event handoff and track invoice delivery. Mark a billing deployment beside the second clock when it can affect the result.",
+        "art": "customer-clocks-3"
+      }
+    ]
+  },
+  {
+    "slide": "Trace risk through dependencies",
+    "label": "Follow a shared change across separate rollouts",
+    "steps": [
+      {
+        "title": "Locate both consumers",
+        "text": "Search and billing ship on their own clocks, yet both depend on the package that handles confirmed bookings.",
+        "art": "dependencies-1",
+        "point": [
+          247,
+          195
+        ]
+      },
+      {
+        "title": "Replay both contract directions",
+        "text": "Let search publish a representative new event. Let billing read the new event and prior versions to check the compatibility window.",
+        "art": "dependencies-2",
+        "point": [
+          286,
+          146
+        ]
+      },
+      {
+        "title": "Use the result to release independently",
+        "text": "Promote a compatible library and allow teams to keep their rollouts independent. Hold the package if either consumer contract fails.",
+        "art": "dependencies-3",
+        "point": [
+          374,
+          245
+        ]
+      }
+    ],
+    "transition": "wipe",
+    "marker": "Active verification point"
+  }
+]

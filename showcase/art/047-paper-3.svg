@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Unfolded scent card with separate handwriting on both panels and a loose scent strip</title>
+
+<defs>
+  <linearGradient id="paper"><stop stop-color="#EAD8BC"/><stop offset="1" stop-color="#B99179"/></linearGradient>
+  <pattern id="linen" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h5M0 0v5" stroke="#D1A38E" stroke-opacity=".17"/></pattern>
+</defs>
+<path d="M34 115 437 50 602 288 192 361Z" fill="#4A353A"/>
+<path d="M34 115 437 50 602 288 192 361Z" fill="url(#linen)"/>
+
+<path d="m88 162 217-84 36 37-29 148L98 215Z" fill="url(#paper)" stroke="#E8CDB2" stroke-width="2"/>
+<path d="m312 263 29-148 208 51-56 134Z" fill="#D8BBA1" stroke="#E4C5A9" stroke-width="2"/>
+<path d="m341 116-29 146" stroke="#F4DFC0" stroke-width="3"/>
+<path d="m128 164 151-49m-146 75 139-44m-137 65 134-37m96-11 146 38m-151-10 136 32m-139-8 127 30" stroke="#78564B" stroke-width="1.6" opacity=".59"/>
+<path d="M148 179q15-25 26-12t24-9 26-9l17-10m139 42q14-16 23-4t24 5 29 13l24 4" fill="none" stroke="#9B4838" stroke-width="3" stroke-linecap="round"/><path d="M349 242q60-7 119 30l-10 22q-63-46-110-44Z" fill="#F8E6CD" stroke="#B9A295"/>
+</svg>

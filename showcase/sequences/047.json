@@ -1,0 +1,90 @@
+[
+  {
+    "slide": "Take away the overhead light",
+    "label": "A three-stage lighting study",
+    "steps": [
+      {
+        "title": "Read the silhouette",
+        "text": "With the overhead light off, the bottle becomes a dark outline against the cabinet. The outline establishes its width and shape.",
+        "art": "light-1"
+      },
+      {
+        "title": "Find the glass edge",
+        "text": "Move a narrow beam across the left side. The light catches the shoulder and the thickness of the bottom before the label becomes readable.",
+        "art": "light-2"
+      },
+      {
+        "title": "Hold the face",
+        "text": "Open the beam enough to light the paper face. The viewer can now read the label and still see the profile and thick glass base.",
+        "art": "light-3"
+      }
+    ],
+    "transition": "dissolve"
+  },
+  {
+    "slide": "Paper can set the tempo",
+    "label": "Two impressions on one scent card",
+    "steps": [
+      {
+        "title": "Leave room for a first response",
+        "text": "Offer the folded card unmarked and explain that the first prompt records the initial impression. The guest chooses whether to write.",
+        "art": "paper-1"
+      },
+      {
+        "title": "Capture the first impression",
+        "text": "Open the small fold and make the first field easy to find. The second panel remains blank while the guest takes time away from the counter.",
+        "art": "paper-2"
+      },
+      {
+        "title": "Make room for a later note",
+        "text": "The right panel records what persisted after the pause. Two distinct fields keep the later response beside the original without replacing it.",
+        "art": "paper-3"
+      }
+    ],
+    "transition": "wipe"
+  },
+  {
+    "slide": "Compare the two fixture sizes",
+    "label": "A boutique fixture in two footprints",
+    "steps": [
+      {
+        "title": "Fit the smaller counter",
+        "text": "Place the bottle and blank cards inside the smallest footprint. The two items identify the offer from the aisle and fit in one short reach.",
+        "art": "fixture-1"
+      },
+      {
+        "title": "Expand with the three reference objects",
+        "text": "Use the larger footprint for the wood, peel and ceramic. Keep the bottle in its original position so a returning guest can find it immediately.",
+        "art": "fixture-2"
+      },
+      {
+        "title": "Preserve a path past the offer",
+        "text": "Mark the open aisle on the larger plan and keep preparation on the back edge. Visitors can pause at the display or continue beside it.",
+        "art": "fixture-3"
+      }
+    ],
+    "transition": "dissolve"
+  },
+  {
+    "slide": "A photograph for each decision",
+    "label": "Select a view of Cabinet No. 1",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Front",
+        "text": "The front-on photograph establishes the wide proportions, centered cap and broad uninterrupted face.",
+        "art": "art"
+      },
+      {
+        "title": "Closure detail",
+        "text": "A narrow highlight separates the base of the cap from the shoulder and reveals how the two surfaces meet.",
+        "art": "cap"
+      },
+      {
+        "title": "In hand",
+        "text": "A hand beneath the bottle makes its size legible while keeping the front and cap in view.",
+        "art": "in-hand"
+      }
+    ]
+  }
+]

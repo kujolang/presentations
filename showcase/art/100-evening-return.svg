@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Back at the stop</title>
+<rect x="0" y="0" width="640" height="400" fill="#221f2c" stroke="none" stroke-width="2"/>
+<path d="M22 347H618 M22 62H618" fill="none" stroke="#918999" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="23" y="39" fill="#f4dfbc" font-family="system-ui,sans-serif" font-weight="650" font-size="19">Back at the stop</text>
+<path d="M24 336V132H168V335 M169 336V102H241V336 M511 335V155H607V336" fill="#312d3b" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><rect x="40" y="163" width="97" height="104" fill="#f3b173" stroke="none" stroke-width="2"/><path d="M25 325H610 M25 304H613" fill="none" stroke="#918999" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M289 308V139H506V308 M289 152H506" fill="none" stroke="#7cacc1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" /><rect x="442" y="178" width="46" height="73" fill="#312d3b" stroke="#918999" stroke-width="2"/><path d="M140 174L490 185L490 254L138 256Z" fill="#f3b173" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.09"/><circle cx="192" cy="242" r="11" fill="#f3b173" stroke="none" stroke-width="2"/><path d="M180 303L182 256H204L205 303Z" fill="#f3b173" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M185 304V322 M199 304V322" fill="none" stroke="#f3b173" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="24" y="378" fill="#918999" font-family="system-ui,sans-serif" font-weight="650" font-size="13">EVENING TRANSIT STUDY</text>
+<text x="455" y="378" fill="#918999" font-family="system-ui,sans-serif" font-weight="650" font-size="13">AFTER THE SHIFT / 01</text>
+</svg>

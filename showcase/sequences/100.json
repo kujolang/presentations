@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "The diagram marks a place to act",
+    "label": "Follow the crossing to the timetable",
+    "transition": "wipe",
+    "marker": "Rider position",
+    "steps": [
+      {
+        "title": "Corner crossing",
+        "text": "From the corner, the rider sees the crossing and the first opening in the continuous street wall.",
+        "point": [
+          116,
+          243
+        ],
+        "art": "street-corner"
+      },
+      {
+        "title": "Shelter opening",
+        "text": "From the far curb the open end of the shelter becomes visible. The empty corridor between the road and storefront marks the usable route.",
+        "point": [
+          382,
+          191
+        ],
+        "art": "street-shelter"
+      },
+      {
+        "title": "Timetable face",
+        "text": "At the shelter the drawing identifies the display face. Illumination enters from the storefront side of the street.",
+        "point": [
+          451,
+          183
+        ],
+        "art": "street-case"
+      }
+    ]
+  },
+  {
+    "slide": "Let the place keep talking",
+    "label": "Three sightlines around the same stop",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Corner",
+        "text": "Look for the shelter opening at the first point where the curb and road cross.",
+        "art": "sightline-corner"
+      },
+      {
+        "title": "Storefront",
+        "text": "See whether the available storefront light falls on the front of the timetable.",
+        "art": "sightline-store"
+      },
+      {
+        "title": "Bus approach",
+        "text": "Check whether the display and waiting position remain clear of the bus path.",
+        "art": "sightline-bus"
+      }
+    ]
+  },
+  {
+    "slide": "Another late shift",
+    "label": "A return after the trial fitting turns",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Back at the stop",
+        "text": "Jules returns with a bag of groceries and approaches from the same street corner.",
+        "art": "evening-return"
+      },
+      {
+        "title": "Light on the paper",
+        "text": "The pilot fitting turns the existing timetable toward the available storefront light.",
+        "art": "evening-light"
+      },
+      {
+        "title": "Shared reading",
+        "text": "Jules and a second rider can read the same timetable from the waiting side of the shelter.",
+        "art": "evening-shared"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Corner</title>
+<rect x="0" y="0" width="640" height="400" fill="#221f2c" stroke="none" stroke-width="2"/>
+<path d="M22 347H618 M22 62H618" fill="none" stroke="#918999" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="23" y="39" fill="#f4dfbc" font-family="system-ui,sans-serif" font-weight="650" font-size="19">Corner</text>
+<path d="M30 302L219 209L613 195L613 313Z" fill="#312d3b" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 302L218 208L613 197" fill="none" stroke="#7cacc1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M394 199V119L468 102L512 115V196 M399 124L467 109L505 120" fill="none" stroke="#f4dfbc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="465" y="154" width="17" height="35" fill="#f4dfbc" stroke="none" stroke-width="2"/><path d="M38 294L188 230L390 186" fill="none" stroke="#f3b173" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/><text x="82" y="310" fill="#f4dfbc" font-family="system-ui,sans-serif" font-weight="650" font-size="15">First sightline</text><circle cx="390" cy="186" r="11" fill="none" stroke="#f3b173" stroke-width="2"/>
+<text x="24" y="378" fill="#918999" font-family="system-ui,sans-serif" font-weight="650" font-size="13">EVENING TRANSIT STUDY</text>
+<text x="455" y="378" fill="#918999" font-family="system-ui,sans-serif" font-weight="650" font-size="13">SIGHTLINE / 01</text>
+</svg>

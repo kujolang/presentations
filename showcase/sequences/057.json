@@ -1,0 +1,103 @@
+[
+  {
+    "slide": "Let the object stay the same",
+    "label": "Preserve a subject through three layouts",
+    "steps": [
+      {
+        "title": "Establish its identity",
+        "text": "First show an orange square at the lower-left anchor. Its size and color will remain fixed when the surroundings change.",
+        "art": "identity-1",
+        "point": [
+          130,
+          255
+        ]
+      },
+      {
+        "title": "Keep the path continuous",
+        "text": "Follow the square through the middle anchor. The framing panel changes, but its dimensions, warmth and continuous path let the viewer follow the same subject.",
+        "art": "identity-2",
+        "point": [
+          326,
+          241
+        ]
+      },
+      {
+        "title": "Confirm the arrival",
+        "text": "Let the square settle at the raised right-hand anchor. The route resolves into the new panel with the same square still in view.",
+        "art": "identity-3",
+        "point": [
+          514,
+          145
+        ]
+      }
+    ],
+    "transition": "dissolve",
+    "marker": "Tracking point for the orange square"
+  },
+  {
+    "slide": "An opposite movement can divide the field",
+    "label": "Use opposing directions to show divergence",
+    "steps": [
+      {
+        "title": "Hold one starting point",
+        "text": "Place the two panels next to each other near the center line. Present their shared origin before introducing separate paths.",
+        "art": "divide-1"
+      },
+      {
+        "title": "Open a meaningful gap",
+        "text": "Move the panels in opposing directions. The growing gap shows that the outcomes have separated while the center line preserves their common point of departure.",
+        "art": "divide-2"
+      },
+      {
+        "title": "Hold both results",
+        "text": "At the final frame, leave both panels and the center line visible. An audience can inspect either outcome without having to replay the separation.",
+        "art": "divide-3"
+      }
+    ],
+    "transition": "cut"
+  },
+  {
+    "slide": "Give the environment a stable part",
+    "label": "Three depth layers, one reference line",
+    "steps": [
+      {
+        "title": "Fix the horizon",
+        "text": "Use the pale reference line and the sun as stationary features. The near vehicle and distant buildings start at different positions.",
+        "art": "horizon-1"
+      },
+      {
+        "title": "Move each layer at a different rate",
+        "text": "A foreground bus moves farther than the small cluster of buildings. Its greater displacement makes the near layer feel closer.",
+        "art": "horizon-2"
+      },
+      {
+        "title": "Check the fixed line again",
+        "text": "The bus travels on while the sun and the horizon remain aligned. The audience can follow the displacement against a common reference.",
+        "art": "horizon-3"
+      }
+    ],
+    "transition": "cut"
+  },
+  {
+    "slide": "Split a phrase at the decision",
+    "label": "A question, a held beat and a reply",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Show the question",
+        "text": "Pose the question on one beat. The line under it reserves room for a reply without presenting the answer early.",
+        "art": "phrase-1"
+      },
+      {
+        "title": "Leave the question on screen",
+        "text": "Use an explicit hold. The question and baseline stay in exactly the same place while the room thinks.",
+        "art": "phrase-2"
+      },
+      {
+        "title": "Reveal the answer at the decision",
+        "text": "Introduce a shorter reply below the baseline. The original question stays in view so the audience can connect the two.",
+        "art": "phrase-3"
+      }
+    ]
+  }
+]

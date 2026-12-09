@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>The rectangles begin moving left and right below arrows pointing away from the central origin</title>
+
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+  <path d="M0 0h22M0 0v22" fill="none" stroke="#C5AAB7" stroke-opacity=".2"/>
+</pattern></defs>
+<path d="M36 57h568v288H36Z" fill="#282239" stroke="#A48B9D" stroke-width="2"/>
+<path d="M36 57h568v288H36Z" fill="url(#grid)"/>
+<path d="M320 67v268M65 322h510" stroke="#D4B1BD" stroke-width="2" stroke-dasharray="4 7"/>
+      <rect x="150" y="201" width="120" height="83" rx="3" fill="#B4658A" stroke="#FAD6C7" stroke-width="2"/><rect x="366" y="201" width="120" height="83" rx="3" fill="#756698" stroke="#FAD6C7" stroke-width="2"/>
+      <path d="M308 135H105l19-12m-19 12 19 12m208-12h203l-19-12m19 12-19 12" fill="none" stroke="#FFC49C" stroke-width="3" opacity="0.79"/>
+      <circle cx="320" cy="135" r="6" fill="#FFC49C"/>
+      <path d="M167 228h87m382 228h87" stroke="#FFE7D8" stroke-width="3"/>
+
+</svg>

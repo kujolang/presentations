@@ -138,5 +138,10 @@
   "077": {
     "prompt": "Wide educational environmental photograph-style visualization of sunlight sloping through a temperate kelp forest, a few silvery small fish and the dark deep edge beyond, vivid natural colors, no writing. Landscape 16:10. No logos or text.",
     "alt": "Sunlight falling through kelp and schooling fish"
+  },
+  "047-in-hand": {
+    "prompt": "Generate a second original product editorial photo from the same fictional Maison Vale shoot. Match the exact low rectangular wide smoked glass flacon, recessed plain front, plain cylindrical dark cap and proportions in the reference. A single realistic adult hand holds the bottle, fingers cradling its base and thumb along one lower corner, to convey scale without obscuring the cap or broad front. Crop from the wrist, no face or other person, correct five fingers, warm concentrated side light against charcoal plaster, restrained serious fragrance editorial, muted copper amber highlight, low-key but readable glass and hands. Landscape approximately 16:10, center bottle and hand with margins, no writing or logos and no presentation text.",
+    "alt": "A hand cradles the broad smoked-glass bottle under warm side light",
+    "reference": "showcase/art/047.webp"
   }
 }

@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "An agent can assemble the case",
+    "label": "Assemble the evidence",
+    "steps": [
+      {
+        "title": "Receive three records",
+        "text": "The invoice, receipt and rate sheet enter the same case without changing their original systems.",
+        "art": "dossier-1"
+      },
+      {
+        "title": "Form a draft finding",
+        "text": "The receipt confirms Tuesday delivery. The draft explicitly holds the unverified contract condition open.",
+        "art": "dossier-2"
+      },
+      {
+        "title": "Send the decision to review",
+        "text": "A supervisor sees the linked evidence and the unresolved condition before choosing what to do.",
+        "art": "dossier-3"
+      }
+    ],
+    "transition": "wipe"
+  },
+  {
+    "slide": "Make pause a daily tool",
+    "label": "Keep invoice work moving during a pause",
+    "steps": [
+      {
+        "title": "Drafting through ordinary intake",
+        "text": "New invoices can create drafts while contract fields and reference documents continue arriving.",
+        "art": "pause-1",
+        "point": [
+          321,
+          196
+        ]
+      },
+      {
+        "title": "Pause automation and preserve cases",
+        "text": "Route new work to staff, retain existing case history and mark the source outage.",
+        "art": "pause-2",
+        "point": [
+          129,
+          226
+        ]
+      },
+      {
+        "title": "Resume after a representative check",
+        "text": "Verify the contract source and open a sample case before returning automatic intake to service.",
+        "art": "pause-3",
+        "point": [
+          510,
+          197
+        ]
+      }
+    ],
+    "transition": "cut",
+    "marker": "Current intake route"
+  },
+  {
+    "slide": "Test the quiet errors",
+    "label": "Follow the evidence past a plausible match",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "The repeated order number",
+        "text": "Both records list PO 4821. Matching on the order alone would attach the correct-looking receipt to the wrong case.",
+        "art": "quiet-errors-1"
+      },
+      {
+        "title": "A second field separates the records",
+        "text": "Shipment references T-019 and T-072 distinguish the delivery records. The invoice names T-072, so the workflow must cite that receipt.",
+        "art": "quiet-errors-2"
+      },
+      {
+        "title": "The condition stays in view",
+        "text": "The correct receipt establishes the day of delivery. A separate contract condition still needs a supervisor’s interpretation before money can move.",
+        "art": "quiet-errors-3"
+      }
+    ]
+  }
+]
