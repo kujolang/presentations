@@ -181,7 +181,7 @@ Connect light to a photosynthesizer, connect that cell to a grazer, then add a p
 Look at a whole patch of water again. Beneath the color are builders, grazers and recyclers shifting the form and location of matter you cannot see.
 
 @037 | Public health plan | Neighborhood coalitions and program directors | Community atlas | #EFF4DF #1D332D #275F4A | sans | Fold-out neighborhood map anchored at transit stops
-! https://www.cdc.gov/public-health-gateway/php/public-health-strategy/public-health-strategies-for-community-health-assessment-health-improvement-planning.html
+! https://www.cdc.gov/public-health-gateway/php/public-health-strategy/public-health-strategies-for-community-health-assessment-models-frameworks-tools.html
 ## Draw the missed trip
 Horizon is a fictional county coalition. A canceled bus leaves a resident halfway to a screening appointment and gives the coalition a journey it can measure.
 ## Map the route people take

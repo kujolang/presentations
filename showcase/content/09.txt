@@ -195,7 +195,7 @@ Ask purchasing and service teams to maintain a prior-year model that has moved o
 Pilot a single well-documented spare with a small customer group. Expand to another assembly only after service teams have repaired the first part using repeatable instructions.
 @088 | Conservation presentation | Landholders, conservation groups and donors | layered forest contour folio | #263c2e #f2f2d6 #d1df83 | serif | canopy gaps and riparian connections
 ! https://www.fao.org/forestry/our-focus/forest-management/assisted-natural-regeneration/en
-! https://www.fao.org/sustainable-forest-management/toolbox/modules/forest-and-landscape-restoration/basic-knowledge/en/
+! https://www.fao.org/sustainable-forest-management-toolbox/modules/forest-and-landscape-restoration/
 ## The forest has neighbors
 Boreal is a fictional conservation organization. A watershed example follows land where mature stands, working woods, streams and open patches meet.
 ## Start with mapping what can be verified
