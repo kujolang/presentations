@@ -1,0 +1,99 @@
+{
+  "implementation": "b212804",
+  "previewDecks": 104,
+  "localPublicDecks": 15,
+  "localPublicSitemapEntries": 76,
+  "accepted": {
+    "003": 88,
+    "008": 92,
+    "017": 92,
+    "021": 92,
+    "047": 93,
+    "057": 93,
+    "065": 93,
+    "072": 92,
+    "089": 92,
+    "096": 93,
+    "100": 92
+  },
+  "registeredAssets": 318,
+  "registeredAssetBytes": 3421715,
+  "routeAndAssetResponses": 2104,
+  "newSlideRoutes": 1338,
+  "signatureSequences": 40,
+  "signatureStageSelections": 124,
+  "signatureChecks": [
+    "Motion animates the authored marker",
+    "Replay restarts and advance cancels the previous sequence",
+    "Motion off settles on the completed stage",
+    "Step names present in the Chromium accessibility tree",
+    "No JavaScript preserves the completed art and complete transcript"
+  ],
+  "interfaceAxeSamples": 25,
+  "signatureAxeSamples": 11,
+  "axeViolations": 0,
+  "taggedPrintChecks": [
+    {
+      "id": "003",
+      "pages": 16,
+      "expected": 16
+    },
+    {
+      "id": "008",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "017",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "021",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "047",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "057",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "065",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "072",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "089",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "096",
+      "pages": 22,
+      "expected": 22
+    },
+    {
+      "id": "100",
+      "pages": 22,
+      "expected": 22
+    }
+  ],
+  "nodePasses": 21,
+  "legacyBrowser": {
+    "initialPasses": 86,
+    "diskRecoveryPasses": 11,
+    "configuredSkips": 2
+  },
+  "newDeployments": false
+}

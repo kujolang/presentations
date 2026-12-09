@@ -39,3 +39,13 @@ The player runs the stages once and keeps the final frame available. The replay 
 Reviewers inspected the revised routes and used browser evidence for manual keyboard selection, reduced motion, image loading and print. Automated accessibility samples and the Chromium accessibility tree supplement manual keyboard and static fallback checks. Full WCAG conformance and a full screen-reader audit remain unverified.
 
 The review decisions are in [the publication gate](../showcase/review.json). The previous scores, launch baseline and original route evidence remain in [the expansion report](showcase-expansion-report.md). This is a continuation checkpoint for the full 100-deck mission. Each remaining presentation requires its own acceptance evidence.
+
+## Verified outputs
+
+- All ten flagships and Vector Intelligence clear their individual rubric thresholds. The local public build contains these eleven additions and the four original decks. The review build retains all 104 decks. Production deployment was outside this checkpoint.
+- The review asset registry contains 318 original registered assets totaling 3,421,715 bytes. The 40 new sequences contain 124 stage selections across the eleven decks. The verification run exercised every selection at mobile width, checked replay, cancellation and the marker animation, and confirmed 11 tagged PDF page counts against their underlying slide counts. Eleven sampled axe scans reported zero violations.
+- The 21 Node regression tests passed. The legacy browser run hit disk exhaustion. The Firefox and WebKit retries on a temporary RAM disk resolved the four affected tests and ran the remaining seven. Across the initial run and retries, 97 browser cases passed and two configured skips remained.
+- The final preview and public build ran through the normal staging command on the temporary filesystem. Both copied local artifacts matched their staged files. The production sitemap contains 76 indexed routes. Local evidence is saved under `.build/mission-evidence/` with the sequence, collection, release and browser retry reports. Compact evidence is in [the checkpoint result](evidence/signature-sequence-verification.json).
+- The prepared Firefox cache was archived in `.build/firefox-transport-cache.tar.gz` to preserve it under disk pressure. Restore it from the repository root with `tar -xzf .build/firefox-transport-cache.tar.gz -C .build` when the host has sufficient free space.
+
+The remaining 89 new decks need independent acceptance and broader subject-specific creative treatment. The full collection remains in review.
