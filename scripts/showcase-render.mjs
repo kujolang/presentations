@@ -1,12 +1,13 @@
 import { escape as h, fontFamily } from './showcase-art.mjs';
 import { origin } from './showcase-model.mjs';
+import { screenLayout } from './showcase-layouts.mjs';
 
 const icon = id => `<svg aria-hidden="true" width="18" height="18"><use href="/assets/catalog/tabler.svg#${id}"/></svg>`;
 const link = (path, text, cls = '') => `<a ${cls} href="${h(path)}">${h(text)}</a>`;
 const disclosure = 'Named organizations, scenarios and datasets are illustrative where indicated. Source notes accompany factual material.';
 const indexPath = '/#collection';
 
-function shell({ title, description, route, image, body, script, preview, utility, className, theme, css = '/assets/catalog/catalog.css' }) {
+function shell({ title, description, route, image, body, script, preview, utility, className, theme, deckLayouts = false, css = '/assets/catalog/catalog.css' }) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${h(title)} | Kujo Presentations</title><meta name="description" content="${h(description)}">
@@ -15,7 +16,7 @@ ${preview || utility ? '<meta name="robots" content="noindex,follow">' : ''}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Kujo Presentations">
 <meta property="og:title" content="${h(title)}"><meta property="og:description" content="${h(description)}">
 <meta property="og:url" content="${origin}${h(route)}">${image ? `<meta property="og:image" content="${origin}${h(image)}"><meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="icon" href="/assets/kujo-logomark.svg" type="image/svg+xml"><link rel="stylesheet" href="${css}">${script ? `<script type="module" src="/assets/catalog/${script}.js"></script>` : ''}
+<link rel="icon" href="/assets/kujo-logomark.svg" type="image/svg+xml"><link rel="stylesheet" href="${css}">${deckLayouts ? '<link rel="stylesheet" href="/assets/catalog/deck-layouts.css">' : ''}${script ? `<script type="module" src="/assets/catalog/${script}.js"></script>` : ''}
 </head><body class="${className || ''}"${theme ? ` style="${h(theme)}"` : ''}><a class="skip" href="#main">Skip to content</a>
 ${body}
 </body></html>`;
@@ -176,8 +177,9 @@ function slideBody(deck, slide, index, mode) {
   const rendered = mode === 'screen';
   const sequence = deck.sequences?.get(index);
   const asset = deck.slideArt.get(index);
-  const bleed = rendered && asset?.extension === 'webp' && deck.direction?.bleedSlides?.includes(index + 1);
-  const composition = sequence ? 'signature' : bleed ? 'bleed' : layoutFor(deck, slide, index);
+  const bleed = asset?.extension === 'webp' && deck.direction?.bleedSlides?.includes(index + 1);
+  const layout = rendered ? screenLayout(deck, slide, index, { sequence, asset, bleed }) : undefined;
+  const composition = sequence ? 'signature' : layout === 'cinema' ? 'bleed' : layoutFor(deck, slide, index);
   const art = asset && !sequence ? originalArt(deck, asset, rendered) : '';
   const graphicMarkup = graphic(slide.visual, {
     staticMode: !rendered, id: 'choices-' + (index + 1),
@@ -186,7 +188,7 @@ function slideBody(deck, slide, index, mode) {
   const supplement = sequence && graphicMarkup && rendered
     ? `<details class="sequence-context"><summary>Supporting slide details</summary>${graphicMarkup}</details>`
     : graphicMarkup;
-  return `<article class="slide-frame layout-${composition}${art ? ' with-art' : ''}${art && slide.visual ? ' with-art-and-figure' : ''}"${rendered ? ` data-frame data-effect="${effects[(+deck.id + index) % effects.length]}"` : ''}>
+  return `<article class="slide-frame layout-${composition}${art ? ' with-art' : ''}${art && slide.visual ? ' with-art-and-figure' : ''}"${rendered ? ` data-frame data-layout="${layout}" data-effect="${effects[(+deck.id + index) % effects.length]}"` : ''}>
     <div class="slide-copy">${mode === 'reading' ? `<p class="eyebrow">Slide ${index + 1}</p>` : ''}
     <${rendered ? 'h1' : 'h2'}${rendered ? ' tabindex="-1" data-slide-title' : ''}>${h(slide.title)}</${rendered ? 'h1' : 'h2'}>
     <p>${h(slide.body)}</p></div>${sequence ? sequenceGraphic(deck, sequence, index, rendered) : ''}${supplement}${art}</article>`;
@@ -236,6 +238,6 @@ export function deckPage(deck, entry, mode, { preview, related = [], index = 0 }
     ${index > 0 ? link(entry.route + index + '/', '← Previous', 'data-prev') : link(entry.route, '← Overview', 'data-prev')}
     <span class="progress" aria-label="Slide ${index + 1} of ${entry.slideCount}">${index + 1} / ${entry.slideCount}</span>
     ${index + 1 < entry.slideCount ? link(entry.route + (index + 2) + '/', 'Next →', 'data-next') : link(entry.reading, 'Read the deck →', 'data-next')}</nav>
-    </main>`, { utility: true, script: 'player', theme: theme(deck),
+    </main>`, { utility: true, script: 'player', deckLayouts: true, theme: theme(deck),
     className: 'viewer-page design-' + profile(deck) + (deck.direction ? ' direction-' + deck.direction.style : '') });
 }

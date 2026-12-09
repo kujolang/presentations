@@ -88,3 +88,25 @@ test('collection design briefs bind each art direction to a cover and three or m
     assert(cover(deck, artwork).includes('xMidYMid meet'), deck.id + ' cover geometry');
   }
 });
+
+test('signature scenes use the deck’s visual direction with multiple screen compositions', async () => {
+  const {loadSequences} = await import('../scripts/showcase-sequences.mjs');
+  const {decks} = loadShowcase({requireComplete:true});
+  loadSequences(decks, JSON.parse(readFileSync('showcase/art/prompts.json', 'utf8')));
+  const layouts = new Map();
+  for (const deck of decks) {
+    deck.slideArt = new Map();
+    const entry = registryEntry(deck);
+    for (const index of deck.sequences.keys()) {
+      const html = deckPage(deck, entry, 'slide', {index});
+      const layout = html.match(/data-frame data-layout="([a-z-]+)"/)?.[1];
+      assert(layout, deck.title);
+      assert(html.includes('href="/assets/catalog/deck-layouts.css"'));
+      layouts.set(layout, (layouts.get(layout) ?? 0) + 1);
+    }
+    assert(!deckPage(deck, entry, 'print').includes('deck-layouts.css'));
+  }
+  const total = [...layouts.values()].reduce((sum, count) => sum + count, 0);
+  assert(layouts.size >= 9, 'Expected visibly different ways to stage a signature scene');
+  assert(Math.max(...layouts.values()) < total / 4, 'One layout dominates the signature catalog');
+});

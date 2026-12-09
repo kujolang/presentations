@@ -71,7 +71,8 @@ export function buildCatalog(target, { preview = false } = {}) {
   const dir = target + '/assets/catalog';
   mkdirSync(dir, { recursive: true });
   for (const [source, name] of [
-    ['showcase/catalog.css', 'catalog.css'], ['showcase/player.js', 'player.js'], ['showcase/gallery.js', 'gallery.js'],
+    ['showcase/catalog.css', 'catalog.css'], ['showcase/deck-layouts.css', 'deck-layouts.css'],
+    ['showcase/player.js', 'player.js'], ['showcase/gallery.js', 'gallery.js'],
     ['vendor/motion/motion-mini.js','motion-mini.js'], ['vendor/motion/LICENSE.md','MOTION-LICENSE.md'],
     ['.deps/site-kit/dist/icons/tabler.svg','tabler.svg'], ['.deps/site-kit/dist/icons/LICENSE.txt','TABLER-LICENSE.txt'],
   ]) copyFileSync(source, dir + '/' + name);
