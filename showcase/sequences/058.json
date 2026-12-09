@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "The bus redraws the frame",
+    "label": "Stay with one fixed view as a bus passes",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Hold both sidewalks in the same view",
+        "text": "The scene begins with both sides visible. Keep the camera still so a moving vehicle changes the image instead of reframing the street.",
+        "art": "bus-open"
+      },
+      {
+        "title": "Let a vehicle obscure the far curb",
+        "text": "The vehicle occupies the lower image and covers the far sidewalk. The temporary loss is the reason to pay attention to the windows.",
+        "art": "bus-block"
+      },
+      {
+        "title": "Read the building in the window strip",
+        "text": "The window strip catches part of the building the body hides. The drawn study shows how the moving surface can preserve a shorter, reflected view.",
+        "art": "bus-reflect"
+      }
+    ]
+  },
+  {
+    "slide": "Rain relocates the evening",
+    "label": "How rain moves people and light in a synthetic street essay",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Read the rainy street wide",
+        "text": "The wide synthetic documentary-style frame places the viaduct, wet street and light from a streetcar in the same fictional neighborhood. Reflections and scattered pedestrians reorganize the ground.",
+        "art": "art"
+      },
+      {
+        "title": "Find shelter beneath the projection",
+        "text": "The viewpoint shifts to a chair beneath a projecting roof. Watch where dry space ends and the brighter pavement begins.",
+        "art": "rain-chair"
+      },
+      {
+        "title": "Hold the reflected colors at ground level",
+        "text": "The wet paving retains separate warm and cool pools of light. The low viewpoint pushes façades to the margins, while their reflected colors move to the center of the frame.",
+        "art": "rain-reflection"
+      }
+    ]
+  },
+  {
+    "slide": "An open door becomes a light meter",
+    "label": "Let one doorway set the exposure change",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Wait on the closed door",
+        "text": "Settle at the fixed viewing position. The closed door leaves the paving darker than the brick and nearby window.",
+        "art": "door-closed"
+      },
+      {
+        "title": "Leave the bright strip in the frame",
+        "text": "When the door opens, spill reaches across the wet ground. The observer sees the brief change against an unchanged setting.",
+        "art": "door-open"
+      },
+      {
+        "title": "Wait for the street to darken again",
+        "text": "After the visitor leaves, the doorway closes and the pavement returns to the prior level. The held view makes the short-lived light easy to remember.",
+        "art": "door-rest"
+      }
+    ]
+  }
+]

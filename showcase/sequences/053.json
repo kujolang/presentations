@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Metal letters move between pages",
+    "label": "Reuse movable sorts across two lines",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Select individual characters",
+        "text": "Movable metal type permits a printer to select and arrange units. This conceptual specimen shows the reusable parts without reproducing historic printing.",
+        "art": "type-pick"
+      },
+      {
+        "title": "Assemble a line from chosen pieces",
+        "text": "Hold letters in a line from the case. Spacing pieces are part of the arrangement even when the final impression leaves them blank.",
+        "art": "type-set"
+      },
+      {
+        "title": "Reuse the same pieces in another order",
+        "text": "After printing, return the pieces for another composition. Changing the line uses a different arrangement of mostly the same stock.",
+        "art": "type-reuse"
+      }
+    ]
+  },
+  {
+    "slide": "Put the type off center",
+    "label": "See how a left anchor changes the reading path",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Follow the middle axis",
+        "text": "The centered treatment invites the reader from the large words to the two smaller lines. The original announcement is the same in both treatments.",
+        "art": "alignment-center"
+      },
+      {
+        "title": "Move the hierarchy to a left edge",
+        "text": "The asymmetrical notice uses a strong left anchor. The reader can scan the same words along a now-visible edge.",
+        "art": "alignment-edge"
+      },
+      {
+        "title": "Trace what stays aligned",
+        "text": "Compare where title, date and place line up. Keep the words and order fixed so the alignment change remains the observation.",
+        "art": "alignment-test"
+      }
+    ]
+  },
+  {
+    "slide": "Letters can respond to context",
+    "label": "Compare a weight axis without moving the specimen",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin with a quieter contour",
+        "text": "The specimen uses a fine stroke with fixed cap height and position. Preserve the surrounding measure when you compare weight.",
+        "art": "weight-light"
+      },
+      {
+        "title": "Increase stroke weight in place",
+        "text": "Widen the stroke while keeping the letter position and height unchanged. This isolates one possible axis from unrelated layout changes.",
+        "art": "weight-mid"
+      },
+      {
+        "title": "Look at counters and texture",
+        "text": "A heavier stroke changes texture and gives less space inside the letters. Check whether those spaces remain clear at the actual reading size.",
+        "art": "weight-heavy"
+      }
+    ]
+  }
+]

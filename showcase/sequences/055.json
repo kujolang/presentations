@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Use the print form deliberately",
+    "label": "Stay faithful to the photo sequence in print and on screen",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Compose the three photos across a spread",
+        "text": "Print provides the whole opening at once. The shop approach, the counter and the closing shutter sit in a specific order with a caption directly beside each view.",
+        "art": "media-spread"
+      },
+      {
+        "title": "Translate the sequence into a reading column",
+        "text": "The digital edition stacks the frames. The image, alternative text and its caption travel together so a reader can encounter them in the same order.",
+        "art": "media-scroll"
+      },
+      {
+        "title": "Check both forms with their own readers",
+        "text": "Review a spread in actual print size and scroll the digital story at narrow width. Keep the caption beside its image and verify useful text alternatives.",
+        "art": "media-check"
+      }
+    ]
+  },
+  {
+    "slide": "Read a sample distribution honestly",
+    "label": "Allocate copies and keep the units",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Allocate 600 to subscribers",
+        "text": "The simulated run sends 600 copies to subscribers. Copies supplied by subscription are a distribution measure rather than a count of individual readers.",
+        "art": "run-subs"
+      },
+      {
+        "title": "Send 300 to bookshops",
+        "text": "Bookshop deliveries allocate 300 more copies. Actual sales and pass-along reading would be measured separately.",
+        "art": "run-books"
+      },
+      {
+        "title": "Reserve 100 for event partners",
+        "text": "The last 100 copies go to event partners. The three groups sum to the run of 1,000, while readership remains a different question.",
+        "art": "run-events"
+      }
+    ]
+  },
+  {
+    "slide": "Count what each placement delivers",
+    "label": "Read placement evidence without merging the units",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Report a print insertion in copies",
+        "text": "The print delivery reports how many copies shipped with an insertion. It does not disclose who read a particular page.",
+        "art": "units-print"
+      },
+      {
+        "title": "Report a newsletter in messages and activity",
+        "text": "A newsletter can report delivered messages and the link activity allowed by its terms. State each definition and avoid merging these counts with print.",
+        "art": "units-mail"
+      },
+      {
+        "title": "Keep a clear summary for the partner",
+        "text": "Carry the unit and period on each line. The summary makes the commitments comparable as commitments without treating their measurements as the same kind of reach.",
+        "art": "units-summary"
+      }
+    ]
+  }
+]

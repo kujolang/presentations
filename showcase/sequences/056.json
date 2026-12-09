@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Draw the decision at the right size",
+    "label": "Move the same route across two sizes",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Show which gate leads to the ramp",
+        "text": "The venue has two entries. A window shaped like the program motif points to the accessible route rather than asking visitors to infer which gate they should use.",
+        "art": "river-window"
+      },
+      {
+        "title": "Use the street poster for the big decision",
+        "text": "Put the gate name and route near the top. At a distance the instructions should be readable before the poster's image is appreciated.",
+        "art": "river-street"
+      },
+      {
+        "title": "Use the pocket card for the last turn",
+        "text": "A smaller matching card carries the turn after the ramp. The route symbol stays recognizable across both printed sizes.",
+        "art": "river-pocket"
+      }
+    ]
+  },
+  {
+    "slide": "Let the system accept exceptions",
+    "label": "Replace a changed program without rebuilding the identity",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Establish three units for the window",
+        "text": "Place, day and activity are in separate panels. A passerby can read the standard arrangement in one waiting breath.",
+        "art": "library-setup"
+      },
+      {
+        "title": "Change only the day",
+        "text": "When the event moves from Thursday to Friday, hold the place and activity. The visual frame identifies exactly which part a staff member should replace.",
+        "art": "library-change"
+      },
+      {
+        "title": "Restore the reading order after the replacement",
+        "text": "The replacement panel fits the same grid, word size and mounting position. The other two panels do not need reprinting.",
+        "art": "library-print"
+      }
+    ]
+  },
+  {
+    "slide": "Use motion to transfer attention",
+    "label": "Let the square guide attention then come to rest",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Open on the afternoon reading",
+        "text": "A square marks the first event while the program listing remains legible. The movement cue tells a viewer which event begins the sequence.",
+        "art": "stage-reading",
+        "point": [
+          139,
+          132
+        ]
+      },
+      {
+        "title": "Hand attention to the performance",
+        "text": "The second event occupies the same program position and type scale. The same square advances, so the sequence feels like a progression through time.",
+        "art": "stage-performance",
+        "point": [
+          322,
+          132
+        ]
+      },
+      {
+        "title": "Hold the whole program for reading",
+        "text": "The last marker lands on the conversation. All three times remain on screen so a person can capture, scan or print the announcement.",
+        "art": "stage-hold",
+        "point": [
+          503,
+          132
+        ]
+      }
+    ],
+    "marker": "Program attention"
+  }
+]

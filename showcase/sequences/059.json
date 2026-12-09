@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A release date drives the sequence",
+    "label": "Make fulfillment visible before announcing a release",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Finish the master and artwork",
+        "text": "The record and artwork need to be ready before the band commits to a public date. Put work that blocks the later steps at the front of the plan.",
+        "art": "release-master"
+      },
+      {
+        "title": "Open tickets, then put the show on the clock",
+        "text": "The show follows confirmed production and gives local buyers a reason to collect the record. The schedule makes a distinct place for promotion and performance.",
+        "art": "release-show"
+      },
+      {
+        "title": "Leave room for fulfillment",
+        "text": "The public date is one milestone. Paid orders still need a ship or pickup plan and a verified contact before the band adds the next commitment.",
+        "art": "release-fulfill"
+      }
+    ]
+  },
+  {
+    "slide": "Stage receipts can help fund the run",
+    "label": "Show how the funding gap is calculated",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with net tickets",
+        "text": "In the fictional plan, net tickets contribute $1,100. The comparison uses net proceeds, not the number of tickets sold.",
+        "art": "money-ticket"
+      },
+      {
+        "title": "Add the expected preorders",
+        "text": "Preorders add $1,400, bringing planned receipts to $2,500 before considering settlement timing or other operating costs.",
+        "art": "money-order"
+      },
+      {
+        "title": "Keep the $500 still needed visible",
+        "text": "Together the two entries cover $2,500 of the $3,000 in direct costs. Show the $500 gap as its own piece so a receipt forecast never looks like cash already received.",
+        "art": "money-gap"
+      }
+    ]
+  },
+  {
+    "slide": "Try the alternate release plan",
+    "label": "Choose according to upfront risk and expected sales",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Remove the physical commitment",
+        "text": "The digital-first plan drops pressing costs and physical order handling. It still needs a finished recording, artwork and a clear launch.",
+        "art": "option-remove"
+      },
+      {
+        "title": "Tie a limited run to paid demand",
+        "text": "A smaller pressing can be sized around paid preorders and plausible show sales. The band keeps the deposit timing and any unsold stock explicit.",
+        "art": "option-evidence"
+      },
+      {
+        "title": "Compare both paths on one decision",
+        "text": "Use cash required before release, recorded paid demand and fulfillment effort to choose the run. Carry the decision into a next-project plan with any amount still owed.",
+        "art": "option-choose"
+      }
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Repeat a shape at several scales",
+    "label": "Keep the arch constant as its place changes",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin with an intimate print",
+        "text": "The smallest print invites a close reading of its edge. The wall holds other viewing positions until the visitor has seen the shape at this scale.",
+        "art": "arch-hand"
+      },
+      {
+        "title": "Meet the shape across a larger surface",
+        "text": "At a middle size the edge occupies more of a visitor’s view. Compare the arch with the one a person could hold in both hands.",
+        "art": "arch-window"
+      },
+      {
+        "title": "Stand beside the largest edge",
+        "text": "The last print lifts the arch to the scale of a doorway. Seeing all three together turns the repeated edge into a comparison about attention.",
+        "art": "arch-door"
+      }
+    ]
+  },
+  {
+    "slide": "A room can supply a frame",
+    "label": "Let the room provide more than one viewpoint",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Approach the brighter face",
+        "text": "The first view approaches the broad pale face. The work can be understood from this position without blocking the alternate route.",
+        "art": "gallery-front",
+        "point": [
+          223,
+          235
+        ]
+      },
+      {
+        "title": "Walk beside the edge",
+        "text": "A visitor can continue around the near edge at their own pace. The work and bench remain separate from the main approach path.",
+        "art": "gallery-side",
+        "point": [
+          466,
+          235
+        ]
+      },
+      {
+        "title": "Discover the dark reverse",
+        "text": "The far side offers different material and depth cues. A choice of approaches lets a visitor make the comparison without depending on a single direction.",
+        "art": "gallery-reverse",
+        "point": [
+          415,
+          145
+        ]
+      }
+    ],
+    "marker": "Gallery visitor"
+  },
+  {
+    "slide": "Let the mock-up expose problems",
+    "label": "Use the mock-up to reveal competing sightlines",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Set up the full-scale tape outline",
+        "text": "Test viewing positions and label height before deciding where furniture and queue controls go. The mock-up makes the real wall and access paths visible.",
+        "art": "mock-open"
+      },
+      {
+        "title": "Watch what a tight cluster obscures",
+        "text": "A queue of viewers can hide the label and block the exit route. Observe the congestion from the approach, not just from inside the gallery.",
+        "art": "mock-crowd"
+      },
+      {
+        "title": "Move the label and a waiting point",
+        "text": "Test a revised label location and keep room to approach, pause and pass. Recheck with people using different viewpoints and routes.",
+        "art": "mock-adjust"
+      }
+    ]
+  }
+]

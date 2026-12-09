@@ -143,5 +143,15 @@
     "prompt": "Generate a second original product editorial photo from the same fictional Maison Vale shoot. Match the exact low rectangular wide smoked glass flacon, recessed plain front, plain cylindrical dark cap and proportions in the reference. A single realistic adult hand holds the bottle, fingers cradling its base and thumb along one lower corner, to convey scale without obscuring the cap or broad front. Crop from the wrist, no face or other person, correct five fingers, warm concentrated side light against charcoal plaster, restrained serious fragrance editorial, muted copper amber highlight, low-key but readable glass and hands. Landscape approximately 16:10, center bottle and hand with margins, no writing or logos and no presentation text.",
     "alt": "A hand cradles the broad smoked-glass bottle under warm side light",
     "reference": "showcase/art/047.webp"
+  },
+  "058-rain-chair": {
+    "prompt": "Generate a fresh companion photograph using the supplied rainy street photograph only as a visual continuity reference. Close street-level edit of the same fictional North American city block in dusk rain, beyond the wide shot. An empty plain dark steel chair stands on the dry strip just below a modest projecting black storefront awning, close to a brick wall and amber shop window. Beyond the awning edge at right are wet stone, soft rails and the distant green elevated ironwork. Low-key film grain, muted green and amber, wet realism. Horizontally framed 16:10, focus on chair and dry threshold. No identifiable people, text, logos, watermarks, signage or borders.",
+    "alt": "An empty chair under a shop awning at the edge of the rain",
+    "reference": "showcase/art/058.webp"
+  },
+  "058-rain-reflection": {
+    "prompt": "Generate a fresh companion photograph using the supplied rainy street photograph only as a visual continuity reference. Go low to the wet paving along the same fictional dusk block beneath green overhead ironwork. In shallow rippling water, chalky cyan-green light and warm amber shop light form distinct narrow reflections among glistening charcoal slab joints and the soft line of a wet curb. Rain, naturally imperfect film grain, subdued cinematic mood, 16:10 wide composition. Include a little distant brick grain but no visible people, readable text, logos, signage, watermarks, or border.",
+    "alt": "Green and amber light reflected in wet paving beside the rail line",
+    "reference": "showcase/art/058.webp"
   }
 }

@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A capture has a date",
+    "label": "Read the page as a dated record",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Save the starting program",
+        "text": "Capture the public program before the stage moves. Its date gives the future reader a reference for what was visible at that moment.",
+        "art": "archive-first"
+      },
+      {
+        "title": "Keep the relocation as a second capture",
+        "text": "When the stage changes location, preserve the revised public page separately. The change should be traceable without overwriting the previous state.",
+        "art": "archive-revision"
+      },
+      {
+        "title": "Record the final context",
+        "text": "Keep the completed public program alongside the two earlier captures. A later reader can select a version by date and understand why the same URL showed different locations.",
+        "art": "archive-final"
+      }
+    ]
+  },
+  {
+    "slide": "A page depends on other files",
+    "label": "Distinguish HTML from the resources it needs",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Record the public page and its references",
+        "text": "The saved HTML gives structure, text and asset links. Follow the public references to see what is needed to read the page later.",
+        "art": "deps-shell"
+      },
+      {
+        "title": "Show the resource that did not replay",
+        "text": "The example has a captured route map and schedule but an unavailable display font. The gap belongs in the record rather than hidden within the rendered page.",
+        "art": "deps-gap"
+      },
+      {
+        "title": "Preserve a readable replay path",
+        "text": "The replay uses a readable fallback while exposing the missing-font note. A separate public schedule gives the patron the event location even if the original page scripts fail.",
+        "art": "deps-replay"
+      }
+    ]
+  },
+  {
+    "slide": "Look for the missing turn",
+    "label": "Find the route detail the existing replay missed",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Start from what the patron remembers",
+        "text": "The patron searches for a stage name and the festival rather than requiring the original address. The archive should connect terms with relevant dated captures.",
+        "art": "turn-query"
+      },
+      {
+        "title": "Compare the dated captures",
+        "text": "The patron can choose a version by year and stage location. When the archive lacks one interaction, its plain report helps the patron understand why the view differs.",
+        "art": "turn-view"
+      },
+      {
+        "title": "Use the route map to reconstruct the turn",
+        "text": "Open the preserved public map and compare it with the date in the capture catalog. The reader sees the route change with a clue to what remains uncertain.",
+        "art": "turn-evidence"
+      }
+    ]
+  }
+]

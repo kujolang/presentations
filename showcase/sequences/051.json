@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A storyboard can keep a crew small",
+    "label": "Build the film from three affordable setups",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Start on an empty deck",
+        "text": "Hold the wide position at first light. Footsteps begin before the walker appears, giving the audience something to listen for in the open frame.",
+        "art": "board-deck"
+      },
+      {
+        "title": "Pick up the close footstep",
+        "text": "The close view identifies the sound without explaining the entire crossing. Its detail is a deliberate extra setup, not a substitute for the establishing wide.",
+        "art": "board-shoe"
+      },
+      {
+        "title": "Return to the same wide",
+        "text": "Hold the first position until the walker reaches the distant side. Staying with one wide angle makes the far-bank reveal legible.",
+        "art": "board-bank"
+      }
+    ]
+  },
+  {
+    "slide": "The bridge supplies its own transition",
+    "label": "Keep the diagonal across a change of place",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Mark the bridge diagonal",
+        "text": "The opening crossing has a continuous rail rising from the near edge. Choose the moment when that line can lead into the next interior view.",
+        "art": "match-rail"
+      },
+      {
+        "title": "Line up the interior anchor",
+        "text": "Compare the new window line at the same horizontal and vertical position before committing to the edit. Preserve the cue that carries the eye through the cut.",
+        "art": "match-anchor"
+      },
+      {
+        "title": "Let the window announce the new room",
+        "text": "The interior replaces the bridge once the shared shape has done the work. Let the new space and its sound arrive together in the held frame.",
+        "art": "match-reveal"
+      }
+    ]
+  },
+  {
+    "slide": "Deliver the frame in three windows",
+    "label": "Test one master in real delivery shapes",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "See what the master establishes",
+        "text": "The wide master shows the lamp, the page and the chair. Caption placement is checked against the scene's decision area.",
+        "art": "format-wide"
+      },
+      {
+        "title": "Select a square with a useful subject",
+        "text": "In the square version, preserve the relationship between the lamp and page. Check the caption again at the shorter available measure.",
+        "art": "format-square"
+      },
+      {
+        "title": "Leave room to read in the tall crop",
+        "text": "The tall crop gives desk context and reserved room for dialogue or sound cues. Review the real layout with the final captions before delivery.",
+        "art": "format-vertical"
+      }
+    ]
+  }
+]

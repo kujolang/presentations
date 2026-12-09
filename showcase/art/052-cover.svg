@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320"><title>Three oscillator traces break an audio wave into separate components</title><g color="#F9F6E4"><path d="M45 77h470M45 160h470M45 243h470" stroke="currentColor" stroke-opacity=".24" stroke-width="3"/>
+<path d="M49 77q29-56 58 0t58 0t58 0t58 0t58 0t58 0t58 0t58 0" fill="none" stroke="#B9F073" stroke-width="6"/>
+<path d="M49 160q14-27 28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M49 243c41-79 81 83 125 0s83 82 125 0 80 80 124 0 83 81 92 6" fill="none" stroke="#B9F073" stroke-width="4" stroke-dasharray="10 6"/></g></svg>

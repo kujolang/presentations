@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Count a recurring cycle",
+    "label": "Read frequency without changing the axes",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Fix the time interval",
+        "text": "Compare both traces inside the same one-second sketch. The vertical scale is normalized and stays unchanged between the frames.",
+        "art": "cycle-window"
+      },
+      {
+        "title": "Count two repeats",
+        "text": "The top sample has two complete cycles in the one-second interval. A marker can show what counts as one repeat from the same phase.",
+        "art": "cycle-fewer"
+      },
+      {
+        "title": "Compare with five repeats",
+        "text": "The lower sample repeats five times in the same interval. The number of cycles, rather than height of the curve, distinguishes the frequencies here.",
+        "art": "cycle-more"
+      }
+    ]
+  },
+  {
+    "slide": "Listen for the room",
+    "label": "Follow direct sound and one reflection",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Start with the direct path",
+        "text": "A short impulse travels from source to listener. On a simplified recording, this direct sound arrives first.",
+        "art": "room-direct"
+      },
+      {
+        "title": "Compare a longer path",
+        "text": "Part of the sound reflects from the wall. This illustrated reflection travels a longer distance before it reaches the listener.",
+        "art": "room-reflect"
+      },
+      {
+        "title": "Read separate arrivals in the trace",
+        "text": "The later, smaller pulse belongs to one reflection in this simplified example. Real recordings can contain many arrivals with overlapping shapes and phases.",
+        "art": "room-arrive"
+      }
+    ]
+  },
+  {
+    "slide": "Separate a view in time from one in frequency",
+    "label": "Connect two named components to their spectrum",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Read the composite in time",
+        "text": "The trace combines a component at 2 Hz with a weaker component at 5 Hz. The time axis shows the resulting pressure variation.",
+        "art": "domain-time"
+      },
+      {
+        "title": "Locate the larger frequency component",
+        "text": "A spectrum locates the larger 2 Hz component as a peak, rather than showing the individual cycles marching across time.",
+        "art": "domain-strong"
+      },
+      {
+        "title": "Find the weaker component on the same spectrum",
+        "text": "The second peak marks the weaker 5 Hz component. The axes distinguish amplitude versus time from component size versus frequency.",
+        "art": "domain-weaker"
+      }
+    ]
+  }
+]
