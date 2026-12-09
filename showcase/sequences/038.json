@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Look for a changing angle",
+    "label": "Use the elbow as a fixed reference in one drawing",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Locate the elbow reference",
+        "text": "Use a schematic arm and mark the elbow before comparing the forearm in different positions.",
+        "art": "elbow-angle-1"
+      },
+      {
+        "title": "See the angle become smaller",
+        "text": "Flexion brings the forearm closer to the upper arm. Use the diagram as a description of movement, without prescribing a range.",
+        "art": "elbow-angle-2"
+      },
+      {
+        "title": "Compare with a return toward extension",
+        "text": "As the forearm returns, the angle widens relative to the same upper-arm reference.",
+        "art": "elbow-angle-3"
+      }
+    ]
+  },
+  {
+    "slide": "Turn the palm",
+    "label": "Compare forearm rotation with the elbow held steady",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Use a stable reference",
+        "text": "Imagine holding the elbow at one position while comparing what direction the palm faces.",
+        "art": "palm-turn-1"
+      },
+      {
+        "title": "Trace rotation within the forearm",
+        "text": "Pronation and supination involve joints between the radius and ulna. The plate simplifies the bone traces to emphasize rotation.",
+        "art": "palm-turn-2"
+      },
+      {
+        "title": "Describe the ending orientation",
+        "text": "Compare palm down and palm up using the same elbow reference. A drawing cannot describe any person’s individual range.",
+        "art": "palm-turn-3"
+      }
+    ]
+  },
+  {
+    "slide": "A longer reach changes the leverage",
+    "label": "Move the same illustrated cup farther from its reference joint",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Identify the load and reference joint",
+        "text": "In this thought experiment each drawing uses the same cup and weight, with the joint marked as a reference.",
+        "art": "cup-reach-1",
+        "point": [
+          305,
+          188
+        ]
+      },
+      {
+        "title": "Increase the perpendicular distance",
+        "text": "When the cup is farther from the reference joint horizontally, the distance to the vertical line of its force increases.",
+        "art": "cup-reach-2",
+        "point": [
+          380,
+          188
+        ]
+      },
+      {
+        "title": "Compare the turning effect",
+        "text": "With the same force, increasing that distance increases the turning effect. Real reaching can include multiple joints and muscle actions.",
+        "art": "cup-reach-3",
+        "point": [
+          481,
+          188
+        ]
+      }
+    ],
+    "marker": "Cup position"
+  }
+]

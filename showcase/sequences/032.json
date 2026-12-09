@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A chromosome is packed DNA",
+    "label": "Change scale from a cell nucleus to chromosomal DNA",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Find the genetic material in context",
+        "text": "Start with a simplified human cell nucleus and identify where chromosomal DNA is organized.",
+        "art": "packing-1"
+      },
+      {
+        "title": "Zoom into a chromosome",
+        "text": "In the human nucleus, proteins help organize long DNA molecules as chromosomes. The drawing changes scale to show what the organization means.",
+        "art": "packing-2"
+      },
+      {
+        "title": "Distinguish packaging from sequence",
+        "text": "The molecule is packaged in space, but the order of bases along it remains meaningful.",
+        "art": "packing-3"
+      }
+    ]
+  },
+  {
+    "slide": "Sequencing produces reads",
+    "label": "From local observations to overlapping evidence",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Read a small section",
+        "text": "A read reports the order of bases observed in a fragment. Here colored marks stand for invented symbols rather than any biological sequence.",
+        "art": "reads-1"
+      },
+      {
+        "title": "Recognize a shared region",
+        "text": "Where two observations overlap, a matching run of symbols can help establish how their positions relate.",
+        "art": "reads-2"
+      },
+      {
+        "title": "Show why alignment is an inference",
+        "text": "Several observations can support a placement. Repeated patterns may leave more than one plausible explanation.",
+        "art": "reads-3"
+      }
+    ]
+  },
+  {
+    "slide": "A reference supplies coordinates",
+    "label": "Separate a reference location from a person’s variation",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Locate the comparison",
+        "text": "A reference gives researchers a shared vocabulary for naming a location across human genome studies.",
+        "art": "human-reference-1"
+      },
+      {
+        "title": "Describe a difference without naming an owner",
+        "text": "A result reports how an observation relates to the reference. The representation is not the complete sequence of a single person.",
+        "art": "human-reference-2"
+      },
+      {
+        "title": "Consider representation and uncertainty",
+        "text": "A broader set of reference paths can better represent human variation. An observed difference still needs interpretation in context.",
+        "art": "human-reference-3"
+      }
+    ]
+  }
+]

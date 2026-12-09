@@ -223,6 +223,7 @@ Judge the work by how many people can book a realistic time, travel both ways an
 @038 | Illustrated lesson | Anatomy students and movement educators | Anatomical field plates | #EFF1F5 #293044 #815056 | serif | Frosted layers expose axes and tendons
 ! https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints
 ! https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements
+! https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium
 ## A cup leaves the table
 Follow the arm as it reaches for a cup, turns the palm and brings the rim up. Several joints contribute before the object has moved a foot.
 ## Start in anatomical position
@@ -253,6 +254,7 @@ Reverse the action one joint at a time in the diagram. Say which angles open, wh
 @039 | Research overview | Patient council and early-career research staff | Restrained research dossier | #EEEAF5 #241A3B #664898 | sans | Evidence tree branches at review decisions
 ! https://www.fda.gov/patients/learn-about-drug-and-device-approvals/drug-development-process
 ! https://www.fda.gov/patients/drug-development-process/step-3-clinical-research
+! https://www.fda.gov/patients/drug-development-process/step-4-fda-drug-review
 ## A finding has a long way to go
 Aster is a fictional research organization. It uses one anonymous candidate to show what evidence is needed between an early observation and a possible treatment.
 + flow | Discovery | Preclinical | Clinical | Review | Safety monitoring
@@ -283,6 +285,7 @@ Ask which question was answered at each stage and what remains unknown. This is 
 @040 | Science keynote | Planetarium audiences and astronomy clubs | Deep-space plate photography | #091226 #F5F5F0 #8DD8FC | sans | Transit silhouettes give way to a striped spectrum
 ! https://science.nasa.gov/exoplanets/can-we-find-life/
 ! https://science.nasa.gov/exoplanets/big-questions/
+! https://science.nasa.gov/exoplanets/whats-a-transit/
 ## Light reaches the instrument
 An exoplanet can be beyond reach for any spacecraft and still leave a measurable trace. The search for a habitable world starts by sorting traces of light.
 ## The star is the brightest object

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320"><title>Two contrasting night traces cross between a crescent moon and the first daylight</title><g color="#F5F0F4"><defs><linearGradient id="night"><stop stop-color="#BDB8FF" stop-opacity=".08"/><stop offset="1" stop-color="#BDB8FF" stop-opacity=".29"/></linearGradient></defs>
+<rect x="32" y="43" width="496" height="234" rx="30" fill="url(#night)"/>
+<path d="M61 233h439M61 185h439M61 137h439" stroke="currentColor" opacity=".2" fill="none"/>
+<path d="M64 213c158-85 170-101 224-77S423 245 497 181" fill="none" stroke="#BDB8FF" stroke-width="6"/>
+<path d="M64 180q75-9 174 48t259-73" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="9 9"/>
+<path d="M103 66a24 24 0 1 0 27 35 20 20 0 0 1-27-35" fill="#BDB8FF"/><circle cx="462" cy="91" r="21" fill="none" stroke="currentColor" stroke-width="3"/><path d="M462 63v-9m0 74v-9m-38-28h10m57 0h10" stroke="currentColor" stroke-width="2"/></g></svg>

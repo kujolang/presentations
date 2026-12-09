@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Ask without assigning a label",
+    "label": "Use observation, an open question and room to answer",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Start with what you observed",
+        "text": "Share a specific change or concern using plain language and let the other person describe their own experience.",
+        "art": "conversation-1"
+      },
+      {
+        "title": "Ask an open question",
+        "text": "A question about their week gives them room to mention something you did not anticipate.",
+        "art": "conversation-2"
+      },
+      {
+        "title": "Let them decide how to continue",
+        "text": "If they want to leave the subject there or return to it later, respect that choice and leave a clear opening for next time.",
+        "art": "conversation-3"
+      }
+    ]
+  },
+  {
+    "slide": "A useful offer has a time",
+    "label": "Turn a general offer into a choice someone can answer",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Make one modest offer",
+        "text": "Start with a manageable practical action so the invitation does not create a new project for the other person.",
+        "art": "specific-offer-1"
+      },
+      {
+        "title": "Offer a time and a way to decline",
+        "text": "A walk after Tuesday’s shift or a service lookup on Saturday gives them something definite to consider.",
+        "art": "specific-offer-2"
+      },
+      {
+        "title": "Follow their answer",
+        "text": "Let them decline, suggest another time or choose the second option. Confirm only what both people agree to do.",
+        "art": "specific-offer-3"
+      }
+    ]
+  },
+  {
+    "slide": "Remove one administrative hurdle",
+    "label": "Check that a published service detail helps someone act",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Notice the missing decision detail",
+        "text": "An otherwise useful listing can leave someone uncertain about whether they can arrive without an appointment.",
+        "art": "hurdle-1"
+      },
+      {
+        "title": "Check before publishing",
+        "text": "Confirm operating hours and access information directly with the service. Record when the information was checked.",
+        "art": "hurdle-2"
+      },
+      {
+        "title": "Make the result easy to use",
+        "text": "Write the verified route in plain language and assign someone to update it if those conditions change.",
+        "art": "hurdle-3"
+      }
+    ]
+  }
+]

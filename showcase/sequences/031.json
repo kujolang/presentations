@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Which door do I use?",
+    "label": "Follow an arrival from the street to a person",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start at the stop",
+        "text": "Jo starts with the entrance directions on the way from the bus, while there is still time to adjust the route.",
+        "art": "clinic-door-1",
+        "point": [
+          131,
+          211
+        ]
+      },
+      {
+        "title": "Use one identifiable entrance",
+        "text": "The message names the ramp door and shows its appearance so Jo can match the directions to the street.",
+        "art": "clinic-door-2",
+        "point": [
+          316,
+          212
+        ]
+      },
+      {
+        "title": "Find help at arrival",
+        "text": "The message includes a phone number staffed at arrival times and tells Jo what to ask for if the route is unclear.",
+        "art": "clinic-door-3",
+        "point": [
+          512,
+          210
+        ]
+      }
+    ],
+    "marker": "Arrival position"
+  },
+  {
+    "slide": "A plan the patient can carry",
+    "label": "Put the next action at the top of the visit summary",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Place the agreed action first",
+        "text": "The summary leads with something Jo can do next, while retaining the clinical details lower on the page.",
+        "art": "take-home-1"
+      },
+      {
+        "title": "Name the owner and time",
+        "text": "Set a specific time and write down the responsible role so both Jo and the coordinator can act on the same plan.",
+        "art": "take-home-2"
+      },
+      {
+        "title": "Use teach-back to close the gap",
+        "text": "Invite Jo to describe the next step in their own words. If the explanation differs, revise the instruction and check it together.",
+        "art": "take-home-3"
+      }
+    ]
+  },
+  {
+    "slide": "The handoff has a destination",
+    "label": "Keep a referral visible until Jo has an outcome",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Send to a specific destination",
+        "text": "The coordinator routes the referral to a receiving service and keeps it visible until a meaningful response arrives.",
+        "art": "referral-1"
+      },
+      {
+        "title": "Separate acknowledgment from a booking",
+        "text": "A receiving service can acknowledge the referral before offering an appointment. Give those states separate labels.",
+        "art": "referral-2"
+      },
+      {
+        "title": "Close on an outcome Jo can act on",
+        "text": "Record a confirmed appointment or the documented alternative Jo chose, and communicate the next step to everyone involved.",
+        "art": "referral-3"
+      }
+    ]
+  }
+]

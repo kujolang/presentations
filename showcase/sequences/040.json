@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Wait for another crossing",
+    "label": "Match the planet position to the observed light level",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with nearly steady starlight",
+        "text": "The diagram matches the visible stellar disk to an illustrative light trace before the planet crosses.",
+        "art": "transit-1",
+        "point": [
+          107,
+          204
+        ]
+      },
+      {
+        "title": "Watch the crossing produce a dip",
+        "text": "A planet passing in front of its star can block a small fraction of the measured light.",
+        "art": "transit-2",
+        "point": [
+          197,
+          204
+        ]
+      },
+      {
+        "title": "Look for recurrence",
+        "text": "The light returns towards its earlier level after the transit. A later similar crossing helps test the interpretation and estimate the interval.",
+        "art": "transit-3",
+        "point": [
+          289,
+          204
+        ]
+      }
+    ],
+    "marker": "Illustrated planet position"
+  },
+  {
+    "slide": "Let starlight skim the atmosphere",
+    "label": "Connect grazing starlight to a measured spectrum",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin with incoming starlight",
+        "text": "In this conceptual view, a star lights the planet from behind during a transit.",
+        "art": "starlight-1"
+      },
+      {
+        "title": "Focus on rays near the edge",
+        "text": "Some starlight can skim through part of the atmosphere rather than striking the planet’s surface.",
+        "art": "starlight-2"
+      },
+      {
+        "title": "Compare the wavelength pattern",
+        "text": "An instrument separates light by wavelength. Changes in the spectrum can inform questions about atmosphere, with the observation interpreted in context.",
+        "art": "starlight-3"
+      }
+    ]
+  },
+  {
+    "slide": "Keep three bins open",
+    "label": "Revisit an interpretation when a new observation arrives",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Record what was measured",
+        "text": "Write down an illustrative light dip and its observed time separately from a proposed explanation.",
+        "art": "evidence-bins-1"
+      },
+      {
+        "title": "Update the interpretation cautiously",
+        "text": "A similar dip changes how plausible a crossing looks. Keep uncertainties such as activity of the star visible.",
+        "art": "evidence-bins-2"
+      },
+      {
+        "title": "Preserve the unresolved questions",
+        "text": "Keep observations, explanations and unknowns in separate bins, and reconsider the interpretation if further evidence changes it.",
+        "art": "evidence-bins-3"
+      }
+    ]
+  }
+]

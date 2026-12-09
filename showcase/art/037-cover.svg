@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320"><title>A neighborhood accessibility map links three different service stops around a larger park</title><g color="#1D332D"><path d="M32 52h488v216H32z" fill="#275F4A" opacity=".13"/>
+<path d="M61 56l71 207M137 53l72 218M277 52l67 216m41-216 70 216M30 119h486M37 212h478" stroke="currentColor" stroke-opacity=".28" stroke-width="4"/>
+<path d="M284 128h110l17 76H306z" fill="#275F4A" opacity=".26"/>
+<path d="M97 213h91l-20-93h260l30 96" fill="none" stroke="#275F4A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="currentColor" stroke="#275F4A" stroke-width="4"><circle cx="97" cy="213" r="10"/><circle cx="168" cy="120" r="10"/><circle cx="458" cy="216" r="10"/></g>
+<path d="M470 100V63l-9 14m9-14 9 14" stroke="currentColor" stroke-width="3" fill="none"/></g></svg>

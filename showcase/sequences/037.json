@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Map the route people take",
+    "label": "Follow the actual appointment journey on the atlas",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with a realistic origin",
+        "text": "Use a resident’s route rather than a line from the neighborhood center. Work with neighborhood partners to check that the origin is representative.",
+        "art": "approach-1",
+        "point": [
+          134,
+          214
+        ]
+      },
+      {
+        "title": "Add the transfer and time",
+        "text": "Mark where someone changes buses and the time available for the connection.",
+        "art": "approach-2",
+        "point": [
+          316,
+          206
+        ]
+      },
+      {
+        "title": "Finish at the useful entrance",
+        "text": "Plot which clinic door the traveler can use and whether it is open when their actual route reaches it.",
+        "art": "approach-3",
+        "point": [
+          503,
+          216
+        ]
+      }
+    ],
+    "marker": "Resident’s position"
+  },
+  {
+    "slide": "Watch the return journey",
+    "label": "Put the trip home beside the trip to care",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Record the outbound route",
+        "text": "The coalition knows when a resident can reach the appointment under morning service.",
+        "art": "return-trip-1"
+      },
+      {
+        "title": "Check when the visit actually ends",
+        "text": "Compare that end time with the return bus schedule and stop conditions.",
+        "art": "return-trip-2"
+      },
+      {
+        "title": "Keep access both ways in view",
+        "text": "Invite residents to identify a workable return path and use the full trip when comparing pilot options.",
+        "art": "return-trip-3"
+      }
+    ]
+  },
+  {
+    "slide": "An illustrative starting point",
+    "label": "Keep terminal and pending outcomes separate",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Record the completed appointments",
+        "text": "Twenty-six of the 40 simulated accepted referrals have a recorded completed appointment.",
+        "art": "referrals-1"
+      },
+      {
+        "title": "Report cancellation as its own category",
+        "text": "Eight illustrative referrals were canceled. Counting them separately keeps the completed total interpretable.",
+        "art": "referrals-2"
+      },
+      {
+        "title": "Leave six outcomes pending",
+        "text": "Six illustrative referrals have no recorded outcome yet. Keep them visible instead of classifying them as completed or canceled.",
+        "art": "referrals-3"
+      }
+    ]
+  }
+]

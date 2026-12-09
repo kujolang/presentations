@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Participation depends on understanding",
+    "label": "Separate receiving information from choosing to enroll",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Explain relevant study information",
+        "text": "Discuss the purpose, procedures, known risks, possible benefits and alternatives in language a prospective participant can understand.",
+        "art": "consent-1"
+      },
+      {
+        "title": "Give questions time",
+        "text": "A person can ask for clarification or take more time to discuss the decision. Understanding matters before recording their choice.",
+        "art": "consent-2"
+      },
+      {
+        "title": "Respect the participant’s decision",
+        "text": "The person may accept or decline. Explain how they can ask further questions about their rights or participation.",
+        "art": "consent-3"
+      }
+    ]
+  },
+  {
+    "slide": "Comparison clarifies the result",
+    "label": "Answer one question under documented comparison rules",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with a definite study question",
+        "text": "Write down what the groups are being compared on and what the endpoint is meant to capture.",
+        "art": "study-compare-1"
+      },
+      {
+        "title": "Describe the comparison group",
+        "text": "Report what each group receives, while explaining how that comparison fits the study population and question.",
+        "art": "study-compare-2"
+      },
+      {
+        "title": "Read the groups with the same measurement",
+        "text": "Compare the relevant endpoint and preserve its uncertainty. A result alone does not establish that it applies to other populations.",
+        "art": "study-compare-3"
+      }
+    ]
+  },
+  {
+    "slide": "Review includes the entire record",
+    "label": "Distinguish clinical evidence from a regulatory decision",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Identify the record under review",
+        "text": "A US marketing application describes the proposed use and organizes the submitted evidence for review.",
+        "art": "review-record-1"
+      },
+      {
+        "title": "Read across the record",
+        "text": "The FDA examines submitted evidence and safety information for the proposed use. Different disciplines can contribute to the review.",
+        "art": "review-record-2"
+      },
+      {
+        "title": "Keep the decision separate from an individual result",
+        "text": "Aster’s case is fictional. A real marketing determination follows review of the application as a whole.",
+        "art": "review-record-3"
+      }
+    ]
+  }
+]

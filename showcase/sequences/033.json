@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "The clock keeps a separate schedule",
+    "label": "Compare time awake with time of day",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Track time awake conceptually",
+        "text": "One influence on sleep depends in part on how long a person has been awake.",
+        "art": "clock-1"
+      },
+      {
+        "title": "Add the circadian clock",
+        "text": "The clock coordinates timing with cues including light. This drawn signal is qualitative, without a numeric scale or personal prediction.",
+        "art": "clock-2"
+      },
+      {
+        "title": "Compare them at the same hour",
+        "text": "Pressure from staying awake and circadian timing can differ at the same moment, so a single clock reading tells only part of the story.",
+        "art": "clock-3"
+      }
+    ]
+  },
+  {
+    "slide": "A cycle repeats with variation",
+    "label": "Read repeating stages across an illustrative night",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Follow the order, with no numeric claim",
+        "text": "A simplified trace makes repeated shifts among stages easier to see.",
+        "art": "cycles-1"
+      },
+      {
+        "title": "Compare a second illustration",
+        "text": "The illustrated stage changes can differ between nights without contradicting the underlying description of sleep architecture.",
+        "art": "cycles-2"
+      },
+      {
+        "title": "Return to the whole night",
+        "text": "A comparison at one moment is easier to understand when the preceding and following changes stay visible.",
+        "art": "cycles-3"
+      }
+    ]
+  },
+  {
+    "slide": "Move one night by three hours",
+    "label": "Keep duration fixed and move the sleep window",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Place the earlier imagined night",
+        "text": "Start with a simple timeline. The band represents a fictional sleep window without sleep-stage measurements.",
+        "art": "shifted-night-1"
+      },
+      {
+        "title": "Move the entire window later",
+        "text": "Keep the duration fixed and shift the start three hours later to isolate clock timing from total time asleep.",
+        "art": "shifted-night-2"
+      },
+      {
+        "title": "Compare a single morning hour",
+        "text": "The earlier and later windows have different relationships to the same clock hour and the surrounding light environment.",
+        "art": "shifted-night-3"
+      }
+    ]
+  }
+]

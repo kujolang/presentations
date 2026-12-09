@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Express the job as an event",
+    "label": "Trace one room-cleaning request through its states",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Describe the requested action",
+        "text": "The job carries the room identifier, vacancy time, and cleaning category. Clinical details remain with the source system.",
+        "art": "room-event-1"
+      },
+      {
+        "title": "Attach the acknowledgment",
+        "text": "The recipient confirms ownership against the same job ID. The readiness status stays pending.",
+        "art": "room-event-2"
+      },
+      {
+        "title": "Close after verification",
+        "text": "Record that work finished and that a separate readiness check passed, with each event traceable to the same request.",
+        "art": "room-event-3"
+      }
+    ]
+  },
+  {
+    "slide": "Design the paper fallback first",
+    "label": "Move the active queue through a controlled feed outage",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Agree on the fallback while the feed works",
+        "text": "Identify the timestamped queue record, who owns it and how a staff member requests new work by phone.",
+        "art": "paper-queue-1"
+      },
+      {
+        "title": "Run the offline process",
+        "text": "Use the staffed number, keep the request times and assign each job explicitly in the paper queue.",
+        "art": "paper-queue-2"
+      },
+      {
+        "title": "Reconcile before restarting",
+        "text": "Compare paper with restored events to resolve duplicates and missing states before the status board becomes authoritative again.",
+        "art": "paper-queue-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare transitions, not just a mean",
+    "label": "Read the handoff by its component waits",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Separate the transitions",
+        "text": "Measure from request to acknowledgment, then from accepted work to completion and from completion to verified readiness.",
+        "art": "room-waits-1"
+      },
+      {
+        "title": "Compare like with like",
+        "text": "Review comparable room types and shifts. Differences in the mix of requests can change a summary across periods.",
+        "art": "room-waits-2"
+      },
+      {
+        "title": "Inspect unusual waits directly",
+        "text": "A long wait in one stage can be invisible in an average. The event history helps a coordinator identify which handoff needs attention.",
+        "art": "room-waits-3"
+      }
+    ]
+  }
+]

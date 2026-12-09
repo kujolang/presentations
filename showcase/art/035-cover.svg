@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320"><title>A signal follows a corridor and passes three labeled stations on a hospital floor plan</title><g color="#F0F6FA"><path d="M60 55H514V265H60zM60 125h454M60 194h454M164 55v70m118-70v70m116 0V55M164 194v71m118-71v71m116-71v71" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M91 156h198v72h155" fill="none" stroke="#67DAEE" stroke-width="5" stroke-linejoin="round"/>
+<path d="m429 214 15 14-15 14" fill="none" stroke="#67DAEE" stroke-width="5"/>
+<g fill="#67DAEE"><circle cx="91" cy="156" r="9"/><circle cx="289" cy="156" r="9"/><circle cx="444" cy="228" r="9"/></g>
+<g fill="currentColor" font-family="monospace" font-size="16"><text x="84" y="101">ROOM</text><text x="188" y="101">QUEUE</text><text x="408" y="98">STATUS</text></g></g></svg>

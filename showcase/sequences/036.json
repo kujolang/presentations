@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Start where the light reaches",
+    "label": "Read the lighted surface as a living layer",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Locate where sunlight enters",
+        "text": "In a simple ocean cross-section, light is most available near the surface and falls with depth.",
+        "art": "lighted-water-1"
+      },
+      {
+        "title": "Find microscopic producers",
+        "text": "Photosynthetic plankton use available sunlight. The silhouettes show the characteristic enclosures of schematic marine diatoms.",
+        "art": "lighted-water-2"
+      },
+      {
+        "title": "Connect production to a food web",
+        "text": "Some of the organic matter made by microscopic producers becomes food for animals, including small grazers.",
+        "art": "lighted-water-3"
+      }
+    ]
+  },
+  {
+    "slide": "A grazer changes the scale",
+    "label": "Follow one possible flow through a marine food web",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start at the microscopic scale",
+        "text": "Microscopic photosynthetic organisms can form the base of aquatic food webs.",
+        "art": "food-web-1"
+      },
+      {
+        "title": "Follow a single food relation",
+        "text": "A small grazer can consume cells and becomes a source of organic matter at a larger scale.",
+        "art": "food-web-2"
+      },
+      {
+        "title": "Leave other routes visible in the story",
+        "text": "A larger animal can eat a grazer. This route is one possible relation in a web with multiple pathways.",
+        "art": "food-web-3"
+      }
+    ]
+  },
+  {
+    "slide": "Small things can sink",
+    "label": "Follow organic particles below the surface",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Start with organic particles near the surface",
+        "text": "Some material produced near the surface gathers into particles that can settle.",
+        "art": "particle-descent-1",
+        "point": [
+          285,
+          155
+        ]
+      },
+      {
+        "title": "Follow a fraction downward",
+        "text": "As particles descend, organisms may consume or transform some of their organic material.",
+        "art": "particle-descent-2",
+        "point": [
+          318,
+          208
+        ]
+      },
+      {
+        "title": "Avoid a single destination for all material",
+        "text": "Some material is recycled above and some continues downward. The diagram is qualitative and shows no measured sinking rate.",
+        "art": "particle-descent-3",
+        "point": [
+          351,
+          261
+        ]
+      }
+    ],
+    "marker": "Illustrative particle trail"
+  }
+]
