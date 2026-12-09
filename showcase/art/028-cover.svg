@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#1f2724;--ink:#e7f4eb;--accent:#a7deaf">
+<title>Two material specimens reveal different grain and deformation</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M94 93h174l29 78 26 31-31 104H93zM346 93h194l-32 86-14 40 48 86H347z"/>
+<path d="m102 129 156 35m-155-12 157 38m-152-13 152 34m-152-6 160 39m-166-7 144 38" opacity=".59"/>
+<path d="m378 101 29 61-30 50 46 83m32-194 14 44-19 45 24 79m39-164 6 47-20 45 19 32" stroke="var(--accent)" stroke-width="4"/>
+<path d="m514 160-43 43 27 34-51 54" stroke="var(--ink)" stroke-width="6"/>
+</g>
+</svg>

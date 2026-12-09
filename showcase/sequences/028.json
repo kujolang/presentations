@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Watch a test begin",
+    "label": "Connect the specimen to the plotted curve",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Start with force and extension",
+        "text": "Record the specimen geometry and how the load and extension are measured. Those dimensions matter before comparing a curve with another specimen.",
+        "art": "tensile-start"
+      },
+      {
+        "title": "Plot the early response",
+        "text": "After normalization for initial geometry, small increases make an early stress–strain slope visible. The qualitative line shows what to compare, rather than assigning a measured modulus.",
+        "art": "tensile-ramp"
+      },
+      {
+        "title": "Read later deformation and fracture",
+        "text": "Later parts of a real curve can describe permanent deformation before fracture. Keep the conditions and method attached to the recorded measurement.",
+        "art": "tensile-end"
+      }
+    ]
+  },
+  {
+    "slide": "Keep direction in the label",
+    "label": "Put direction next to every result",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Mark the fiber direction first",
+        "text": "A cross section keeps orientation visible before drawing a load arrow. Fibers and their surrounding matrix can contribute differently depending on how the sample is loaded.",
+        "art": "fiber-record"
+      },
+      {
+        "title": "Follow the fibers",
+        "text": "Load along the fibers to show one test direction. Record the direction with the result so a later reviewer can compare like-for-like evidence.",
+        "art": "fiber-along"
+      },
+      {
+        "title": "Compare across the fibers",
+        "text": "A force across the fibers asks a different question of the laminate. Geometry, fiber arrangement and material conditions belong in the interpretation.",
+        "art": "fiber-across"
+      }
+    ]
+  },
+  {
+    "slide": "Pick material and shape together",
+    "label": "Compare two levers before choosing",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Define the required service behavior",
+        "text": "Start with the allowed deflection, supported load and available space. Change material or geometry only after the team has a checkable requirement.",
+        "art": "shape-base"
+      },
+      {
+        "title": "Consider a different material",
+        "text": "A stiffer material in the same form can meet a deflection requirement. Compare its mass, likely process and available test evidence as part of the choice.",
+        "art": "shape-material"
+      },
+      {
+        "title": "Consider a different section",
+        "text": "A change in profile can also influence bending behavior. Evaluate the manufacturing and assembly constraints of each option, then test the actual part.",
+        "art": "shape-profile"
+      }
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Build the illustration from legs",
+    "label": "Keep a record at every handoff",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Collect to the terminal",
+        "text": "The booked collection reaches the river terminal before its transfer window. The receiving scan connects the crate to its next booked leg.",
+        "art": "legs-pickup",
+        "point": [
+          267,
+          232
+        ]
+      },
+      {
+        "title": "Move on the shared line haul",
+        "text": "The terminal checks the transfer scan before departure. The regional depot expects the crate with its manifest and receiving owner.",
+        "art": "legs-linehaul",
+        "point": [
+          443,
+          172
+        ]
+      },
+      {
+        "title": "Hand it to the local carrier",
+        "text": "The final carrier takes ownership of the local delivery and records the result. Each handoff has a timestamp and an accountable receiver.",
+        "art": "legs-local",
+        "point": [
+          556,
+          204
+        ]
+      }
+    ],
+    "marker": "Spare-parts crate"
+  },
+  {
+    "slide": "Draw two feasible alternatives",
+    "label": "Compare options against the same promise",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Make the wrong assumption visible",
+        "text": "The original transfer is at risk. Show the original route and the expected cutoff before deciding whether the delivery promise can still hold.",
+        "art": "options-miss"
+      },
+      {
+        "title": "Preserve timing with an alternate hub",
+        "text": "Verify capacity at the alternate transfer and check that it connects to the promised delivery window. The route on paper is conditional until those checks pass.",
+        "art": "options-switch"
+      },
+      {
+        "title": "Keep the path and reset the window",
+        "text": "If retaining the original transfer changes the final delivery time, send a new commitment for customer agreement. Record which person confirmed the change.",
+        "art": "options-later"
+      }
+    ]
+  },
+  {
+    "slide": "Compare routes with a returning load",
+    "label": "Include the vehicle after delivery",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Start with the booked outgoing load",
+        "text": "Delivering the crate uses the vehicle until the stop is complete. Locate that point before assigning the same vehicle again.",
+        "art": "return-deliver"
+      },
+      {
+        "title": "Check the empty return",
+        "text": "An empty return can free the vehicle sooner but still uses driver and route time. Record when the vehicle can actually take its next booking.",
+        "art": "return-empty"
+      },
+      {
+        "title": "Test a returning load on the same clock",
+        "text": "An available return pickup can reuse capacity, provided load requirements and dates fit. Its extra handling and movement change the next booking window.",
+        "art": "return-load"
+      }
+    ]
+  }
+]

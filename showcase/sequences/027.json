@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Draw the service yard in section",
+    "label": "A section answers three clearance questions",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Record the working envelope",
+        "text": "The maintenance lead sees both the active lane and the shape of the truck movement. The proposed bridge has to respect this operating geometry.",
+        "art": "section-yard"
+      },
+      {
+        "title": "Place the route above it",
+        "text": "Join public approaches across the yard and show how the bridge structure projects below the walkway. Draw the route and the structure separately enough to compare them.",
+        "art": "section-insert"
+      },
+      {
+        "title": "Review the gap in both drawings",
+        "text": "The section shows where the vehicle envelope approaches bridge structure. Verify vertical, turn and service clearances against the surveyed yard before detailed design.",
+        "art": "section-check"
+      }
+    ]
+  },
+  {
+    "slide": "Coordinate drainage with adjacent work",
+    "label": "Keep water clear of working entrances",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Identify where water collects",
+        "text": "Start with the hard surface, slopes and relevant thresholds. Show the doors and drive aisle before proposing a drain.",
+        "art": "drain-source"
+      },
+      {
+        "title": "Route surface flow around crossings",
+        "text": "Sketch how the water moves to approved collection points without crossing a threshold, junction or main turn. An affected owner can see which interface needs coordination.",
+        "art": "drain-route"
+      },
+      {
+        "title": "Show how each drain is reached",
+        "text": "Mark where a maintenance crew can reach the inlet and where a brief closure would be needed. Put the access route on the same plan as the drain.",
+        "art": "drain-maintain"
+      }
+    ]
+  },
+  {
+    "slide": "Rehearse the temporary closure",
+    "label": "Rehearse access before the closure notice",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Show the ordinary route first",
+        "text": "Mark the public route and working drive aisle on one drawing. Review the baseline before telling anyone how it will change.",
+        "art": "close-old",
+        "point": [
+          167,
+          153
+        ]
+      },
+      {
+        "title": "Separate the temporary approaches",
+        "text": "A work fence closes part of the usual path. Set and verify the alternate public route before closing the affected truck lane.",
+        "art": "close-detour",
+        "point": [
+          448,
+          137
+        ]
+      },
+      {
+        "title": "Check both arrivals in the rehearsal",
+        "text": "Walk the alternate path and follow the truck approach with site staff. Confirm that signs, timing and role assignments agree with the route before issuing a public notice.",
+        "art": "close-test",
+        "point": [
+          448,
+          207
+        ]
+      }
+    ],
+    "marker": "Alternate public route"
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Plan the three moves",
+    "label": "One tote, three controlled positions",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Approach from the defined side",
+        "text": "The grip arrives at the recognized pickup position. Cell acceptance includes the approach path, not simply the time needed to complete a nominal pick.",
+        "art": "arm-approach",
+        "point": [
+          117,
+          205
+        ]
+      },
+      {
+        "title": "Confirm a secure grasp",
+        "text": "The cell verifies that the tote is secure before carrying it. The next station remains independent of a pick that has not been confirmed.",
+        "art": "arm-grip",
+        "point": [
+          249,
+          184
+        ]
+      },
+      {
+        "title": "Place and confirm release",
+        "text": "Travel to the assigned shelf, place the tote, and record whether it is resting in the correct location. A job record ties the placement to the original pickup.",
+        "art": "arm-release",
+        "point": [
+          527,
+          159
+        ]
+      }
+    ],
+    "marker": "Inspection tote"
+  },
+  {
+    "slide": "Recover from a shifted bin",
+    "label": "Make the abnormal pickup visible",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Compare with expected position",
+        "text": "The pickup state relies on the tote arriving inside a reviewed placement region. A visible region gives the operator a way to compare the actual tote against that expectation.",
+        "art": "skew-aligned"
+      },
+      {
+        "title": "Hold the affected cycle",
+        "text": "A skewed tote becomes an explicit hold when the placement check fails. The operator can see which job stopped and why movement did not proceed.",
+        "art": "skew-hold"
+      },
+      {
+        "title": "Record the reason before a revised cycle",
+        "text": "A reviewed response checks the tote and surrounding state. Only a confirmed condition lets an authorized restart become available, with the reason recorded.",
+        "art": "skew-record"
+      }
+    ]
+  },
+  {
+    "slide": "Model site acceptance",
+    "label": "Leave evidence the site can repeat",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Use representative placement",
+        "text": "Verify the configured arm and tote across documented loads and rack positions. A demonstration with an empty tote alone cannot establish performance for production.",
+        "art": "accept-work"
+      },
+      {
+        "title": "Check a documented abnormal case",
+        "text": "Use a reviewed abnormal scenario and ask whether the cell holds, shows the reason and exposes the approved recovery state. Do not improvise a fault during a live order.",
+        "art": "accept-hold"
+      },
+      {
+        "title": "Record settings and results",
+        "text": "Tie observed results to the configuration that produced them. Maintenance and operations can then identify what has been accepted and which assumptions still need review.",
+        "art": "accept-report"
+      }
+    ]
+  }
+]

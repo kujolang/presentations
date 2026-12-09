@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#101f56;--ink:#ecf5ff;--accent:#83e8fa">
+<title>A jointed arm sets a bin down within its bounded sweep</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M126 313h404m-362 0v-48h99v48"/>
+<path d="m212 257 125-116 105 49v42" stroke="var(--accent)" stroke-width="21"/>
+<circle cx="212" cy="257" r="23" fill="var(--ground)"/><circle cx="337" cy="141" r="20" fill="var(--ground)" stroke="var(--accent)"/><circle cx="441" cy="190" r="17" fill="var(--ground)"/>
+<path d="M419 231h45m-42 0v18m38-18v18m-49-1h63v45h-63z"/>
+<path d="M259 145q104-103 240 5" stroke="var(--accent)" stroke-dasharray="7 13" stroke-width="4"/>
+</g>
+</svg>

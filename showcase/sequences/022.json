@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Reveal the layers",
+    "label": "Reveal the packages beneath the load",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with the loading floor",
+        "text": "Follow the level cargo deck, then judge where the battery, wheels and service points can sit without eating into usable space.",
+        "art": "layers-body"
+      },
+      {
+        "title": "Lower the battery beneath it",
+        "text": "The enclosed pack sits under the load floor and behind protective structure. The plate shows typical package separation without dimensions for a real vehicle.",
+        "art": "layers-pack"
+      },
+      {
+        "title": "Follow service zones separately",
+        "text": "The drive unit and cooling route occupy a distinct area. A technician can identify the subsystem from the engineering drawings rather than from the cargo opening.",
+        "art": "layers-drive"
+      }
+    ]
+  },
+  {
+    "slide": "Let braking energy return",
+    "label": "The motor changes jobs while slowing",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Drive the wheels",
+        "text": "The battery supplies the motor while the van is propelling itself. The route animation starts with the ordinary direction of energy transfer.",
+        "art": "regen-drive"
+      },
+      {
+        "title": "Use the motor to decelerate",
+        "text": "In a suitable deceleration, the motor acts as a generator. Available regeneration depends on driving and battery conditions.",
+        "art": "regen-slow"
+      },
+      {
+        "title": "Keep another braking path",
+        "text": "Regeneration cannot substitute for every stopping condition. The braking system can also use friction to meet the requested stop.",
+        "art": "regen-stop"
+      }
+    ]
+  },
+  {
+    "slide": "Roll the van back into the depot",
+    "label": "Return, charge, and reconfigure",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Log the route at return",
+        "text": "At depot arrival, retain which stops were served and the condition of the cargo space. The next dispatcher can see which van is ready to inspect.",
+        "art": "depot-log",
+        "point": [
+          155,
+          254
+        ]
+      },
+      {
+        "title": "Assign an available charge window",
+        "text": "Compare the scheduled departure with available depot power and the time the van can remain parked. Hand off the charging plan with the route log.",
+        "art": "depot-charge",
+        "point": [
+          319,
+          254
+        ]
+      },
+      {
+        "title": "Prepare the next load",
+        "text": "The cargo area can be configured for the next route after the vehicle and required charge are ready. The status belongs to the same record as the route and charge plan.",
+        "art": "depot-ready",
+        "point": [
+          529,
+          220
+        ]
+      }
+    ],
+    "marker": "Motive van"
+  }
+]

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#28282c;--ink:#f9f3dd;--accent:#f6bd6e">
+<title>Three terminals and a return leg trace a crate between docks</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="m130 235 165-92 170 40 53 79" stroke="var(--accent)" stroke-width="10"/>
+<path d="M515 263q-239 110-386-28m167-93 63 98 106-57" stroke="var(--accent)" stroke-dasharray="8 13" opacity=".72"/>
+<rect x="80" y="190" width="89" height="64" fill="var(--ground)"/>
+<rect x="253" y="110" width="84" height="63" fill="var(--ground)"/>
+<rect x="421" y="150" width="87" height="63" fill="var(--ground)"/>
+<path d="M91 211h66m-37 0v43m146-122h56m-28 0v40m140 0h58m-27 0v41" stroke-width="4"/>
+<circle cx="518" cy="265" r="15" fill="var(--accent)" stroke="none"/>
+</g>
+</svg>

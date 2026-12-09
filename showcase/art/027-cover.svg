@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#eef3f6;--ink:#142c42;--accent:#315c8d">
+<title>A crossing section identifies clear space under the bridge and a route above</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M47 147h546l-37 30H84zM95 177v139m440-139v139M52 316h539"/>
+<path d="M170 178q8 119 151 119t152-119M97 214h96m256 0h85" stroke="var(--accent)" stroke-width="7"/>
+<path d="M64 121h510m-360 43v43m214-43v43" stroke="var(--accent)" stroke-dasharray="6 10"/>
+<path d="M119 99h80m267 0h70" stroke-width="8"/>
+</g>
+</svg>

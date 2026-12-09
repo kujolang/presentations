@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#f5efe3;--ink:#262c2b;--accent:#a73936">
+<title>A red stop tile holds an abnormal part next to the reference sample</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M74 258h493m-493 31h493" stroke-width="7"/>
+<path d="M103 206h119v48H103zm311 0h119v48H414z" opacity=".75"/>
+<path d="M246 210h71l24-19 47 20v43H246z" stroke="var(--accent)" stroke-width="9"/>
+<path d="m292 69-26 27v59l26 27h53l29-27V96l-29-27z" fill="var(--accent)" stroke="var(--accent)"/>
+<path d="M287 125h65" stroke="var(--ground)" stroke-width="12"/>
+</g>
+</svg>

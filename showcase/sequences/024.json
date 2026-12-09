@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Define shared clock rules",
+    "label": "Preserve native time and compare events",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Read the source clocks first",
+        "text": "The printer and conveyor can label adjacent events differently. Record which device supplied each timestamp before shifting the view.",
+        "art": "clock-device"
+      },
+      {
+        "title": "Apply an explicit time rule",
+        "text": "Translate both events into the shared time base for comparison. Keep the conversion trace so an operator can check whether the displayed ordering makes sense.",
+        "art": "clock-map"
+      },
+      {
+        "title": "Show ordered events with provenance",
+        "text": "A common timeline lets colleagues discuss a likely sequence. The trace back to the printer and conveyor protects against quietly changing source evidence.",
+        "art": "clock-check"
+      }
+    ]
+  },
+  {
+    "slide": "Make the history local",
+    "label": "Keep local evidence during a link outage",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Normal publish path",
+        "text": "The machine event enters the local buffer and the collection owner can confirm it reached analytics. The equipment control loop remains its own boundary.",
+        "art": "buffer-online"
+      },
+      {
+        "title": "Retain while the link is down",
+        "text": "The line buffer keeps new events and their original order while the collection connection is unavailable. The displayed gap is explicit rather than silently counted as no activity.",
+        "art": "buffer-gap"
+      },
+      {
+        "title": "Publish the backlog in order",
+        "text": "After reconnection the buffer publishes the delayed events with recorded times. Analytics can distinguish late arrivals from new activity.",
+        "art": "buffer-send"
+      }
+    ]
+  },
+  {
+    "slide": "Test an apparent improvement",
+    "label": "Challenge a quieter dashboard",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Notice the change",
+        "text": "Fewer alerts appear in the second period. The lead keeps the question open until output and record completeness can be compared.",
+        "art": "alerts-drop"
+      },
+      {
+        "title": "Cross-check production",
+        "text": "Finished output has not increased in the example. Read floor notes beside the available signals before attributing an operational improvement.",
+        "art": "alerts-check"
+      },
+      {
+        "title": "Investigate missing events",
+        "text": "A hole in the record points to alert loss rather than improved operation. Restore observation and check whether the same result persists.",
+        "art": "alerts-gap"
+      }
+    ]
+  }
+]

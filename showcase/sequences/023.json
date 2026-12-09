@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Make the fixture explain itself",
+    "label": "Explain repeatability in three contacts",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Start with the reference face",
+        "text": "The carrier sits against the agreed reference surface. Removable support and receiving features stay visible in the drawing.",
+        "art": "fixture-face"
+      },
+      {
+        "title": "Identify the location stops",
+        "text": "Locate the blank with visible contact points. The operator can distinguish which faces control placement from surfaces merely along for the ride.",
+        "art": "fixture-locator"
+      },
+      {
+        "title": "Retain without hiding the check",
+        "text": "Clamps hold the blank against its locating surfaces. A clear sightline makes it possible to check seating before production.",
+        "art": "fixture-clamp"
+      }
+    ]
+  },
+  {
+    "slide": "Design inspection around uncertainty",
+    "label": "Read the gauge separately from the part",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Repeat one measurement",
+        "text": "Take several readings of the same feature under a defined method. Their spread describes the readings before it says anything about production variation.",
+        "art": "gauge-repeat"
+      },
+      {
+        "title": "Compare more than one part",
+        "text": "Repeat the method on another identified part. Difference between groups can reflect the parts, but repeated observations are needed before drawing the conclusion.",
+        "art": "gauge-compare"
+      },
+      {
+        "title": "Review the decision margin",
+        "text": "Ask whether repeat spread leaves enough room to support the particular acceptance requirement. If readings disagree too much, investigate the setup and method first.",
+        "art": "gauge-decide"
+      }
+    ]
+  },
+  {
+    "slide": "Preserve the rework boundary",
+    "label": "Keep the original inspection in the file",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Keep the original deviation",
+        "text": "The inspection record retains the reported condition and affected part. Mark the part for review without treating a tentative cause as established.",
+        "art": "rework-hold"
+      },
+      {
+        "title": "Authorize a defined correction",
+        "text": "After engineering review, the plan identifies the allowed correction, the approved record and how the result will be checked. Original and new observations are separate.",
+        "art": "rework-authorize"
+      },
+      {
+        "title": "Link the verification record",
+        "text": "The inspection after rework confirms the documented acceptance measure. The delivery record links that result back to the original deviation and its disposition.",
+        "art": "rework-verify"
+      }
+    ]
+  }
+]

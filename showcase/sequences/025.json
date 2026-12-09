@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Make an aisle map",
+    "label": "Trace the bracket through the floor",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Start at the stock bin",
+        "text": "Walk the real approach with the worker. The map begins with the bracket at stock and the path around the staging rack.",
+        "art": "aisle-stock",
+        "point": [
+          164,
+          165
+        ]
+      },
+      {
+        "title": "Reach the press and inspection bench",
+        "text": "Record each turn and any time spent waiting along the aisle. Follow the clockwise path rather than estimating distance from one bench to the next.",
+        "art": "aisle-press",
+        "point": [
+          455,
+          226
+        ]
+      },
+      {
+        "title": "Finish at assembly",
+        "text": "The route ends at the assembly bin. Review whether the crossing beside the rack interferes with workers or replenishment, then choose one change to trial.",
+        "art": "aisle-finish",
+        "point": [
+          166,
+          284
+        ]
+      }
+    ],
+    "marker": "Bracket position"
+  },
+  {
+    "slide": "Compare two arrangements",
+    "label": "Change the reach before changing the rule",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Record today’s reach",
+        "text": "During a matched order, note when a worker searches or steps away. The starting locations are marked before the team moves anything.",
+        "art": "reach-before"
+      },
+      {
+        "title": "Group what the job uses together",
+        "text": "Put the selected tools in the same reach zone for an authorized trial. Keep access clear and retain a place to replenish stock.",
+        "art": "reach-trial"
+      },
+      {
+        "title": "Check the tradeoff across the shift",
+        "text": "Compare movement and replenishment against the original. If tools are easier to reach but harder to restock, discuss the new bottleneck before adopting the layout.",
+        "art": "reach-compare"
+      }
+    ]
+  },
+  {
+    "slide": "Repeat with a different bracket",
+    "label": "Try the same arrangement under new work",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Use the same check sheet",
+        "text": "Start with output, walking distance and missed replenishment cues. Keeping the observation fields fixed makes comparison meaningful.",
+        "art": "repeat-match"
+      },
+      {
+        "title": "Observe the changeover",
+        "text": "The next bracket may use a different tool or supply route. Record which change caused a new trip or delayed replenishment.",
+        "art": "repeat-change"
+      },
+      {
+        "title": "Make the difference actionable",
+        "text": "Compare the two observations and keep the known exception with the method. Adopt the arrangement only when its use conditions can be shown to the next shift.",
+        "art": "repeat-compare"
+      }
+    ]
+  }
+]

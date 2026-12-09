@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#f9f7ed;--ink:#252938;--accent:#214fa8">
+<title>A bracket follows a shorter route between tools and replenishment bins</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M87 104h144v88H87zM399 104h153v88H399zM87 249h144v63H87zM399 249h153v63H399z" opacity=".8"/>
+<path d="M154 237v-23h321v22" stroke="var(--accent)" stroke-width="12" stroke-dasharray="10 15"/>
+<path d="m292 187 31-31h72v30h-57v47h-46z" fill="var(--accent)" stroke="var(--accent)"/>
+<path d="M105 134h80m-80 27h57m329 118h43m-43-132h42" stroke-width="8"/>
+</g>
+</svg>

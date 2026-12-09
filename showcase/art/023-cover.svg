@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#e9eceb;--ink:#1e2d33;--accent:#9f402e">
+<title>A machined bracket is held between a datum and an inspection indicator</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M101 271h435v57H101zM139 266v-57l67-52h175l92 50v61M206 158v112m174-112v112"/>
+<path d="M90 229h458m-343-102v177m176-177v177" stroke="var(--accent)" stroke-dasharray="7 10"/>
+<circle cx="291" cy="211" r="32" stroke="var(--accent)" stroke-width="9"/>
+<path d="M294 69v106m-67-106h132m-94 24h60" stroke-width="8"/>
+<path d="m141 136 65-40 176 0 84 40" stroke="var(--accent)" stroke-width="3"/>
+</g>
+</svg>

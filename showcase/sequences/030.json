@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Stop before passing the defect onward",
+    "label": "Hold the defect in its context",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Notice the lens does not seat",
+        "text": "The operator finds an offset at the lens edge while the fitting and lens are still together. That concrete observation is what the station reports.",
+        "art": "hold-shift"
+      },
+      {
+        "title": "Show the hold and ask for support",
+        "text": "The example cell holds affected work while alerting the support role. The figure states the condition alongside the signal color.",
+        "art": "hold-signal"
+      },
+      {
+        "title": "Review nearby work before release",
+        "text": "The team identifies nearby units and checks whether they share the condition. Approved records, not the passage of time, decide what may move on.",
+        "art": "hold-check"
+      }
+    ]
+  },
+  {
+    "slide": "Discover why the lens shifted",
+    "label": "Investigate the difference beside a reference",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Compare to the agreed sample",
+        "text": "Put the verified reference and affected unit beside one another. Note the visible seating difference before deciding whether it came from material or equipment.",
+        "art": "cause-reference"
+      },
+      {
+        "title": "Check two plausible explanations",
+        "text": "Review fixture condition and the shape of the component as separate candidates. An observed difference has to be linked to the symptom under controlled comparison.",
+        "art": "cause-candidates"
+      },
+      {
+        "title": "Correct and verify the observed cause",
+        "text": "Address the cause supported by the comparison. Bring a verified first unit back to the same reference before treating the response as complete.",
+        "art": "cause-follow"
+      }
+    ]
+  },
+  {
+    "slide": "Restart against a reference",
+    "label": "Restart against a repeatable reference",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Retain the reason the line paused",
+        "text": "The earlier observation remains part of the restart record. The team can trace why the check exists and which units were involved.",
+        "art": "restart-hold"
+      },
+      {
+        "title": "Compare the first unit with the reference",
+        "text": "Use the agreed method on the first lamp after correction. Confirm the same visible relationship that failed before moving work forward.",
+        "art": "restart-check"
+      },
+      {
+        "title": "Link the new inspection before release",
+        "text": "Tie the new observation to the hold and approved restart. The next shift can inspect the decision without having to reconstruct it from memory.",
+        "art": "restart-log"
+      }
+    ]
+  }
+]

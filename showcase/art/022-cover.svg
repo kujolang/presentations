@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#151a27;--ink:#f1f3fa;--accent:#e8ab79">
+<title>Electric delivery vehicle profile above its flat battery floor</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M73 239l28-93 60-53h267l70 42 65 71v47H73z" stroke="var(--accent)" stroke-width="7"/>
+<path d="M155 105v103h297m-24-103v107m41-60 52 54h-71v-54"/>
+<circle cx="163" cy="249" r="35" fill="var(--ground)" stroke-width="8"/><circle cx="465" cy="249" r="35" fill="var(--ground)" stroke-width="8"/>
+<path d="M129 309h368m-274-55h171v27H223z" stroke="var(--accent)" stroke-width="8"/>
+<path d="M252 254v28m30-28v28m27-28v28m30-28v28m29-28v28" stroke="var(--accent)" stroke-width="3"/>
+</g>
+</svg>
