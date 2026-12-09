@@ -10,7 +10,9 @@ export async function openPage(page, url) {
     [...document.querySelectorAll('link[rel="stylesheet"]')].every(link => link.sheet)
   )).toBe(true);
   if (await page.locator('.p-viewer').count()) {
-    await expect(page.locator('html')).toHaveAttribute('data-viewer-ready', 'true');
+    // The native Firefox preview can deliver the deferred viewer script after
+    // the assertion default. Keep checking initialization within the test budget.
+    await expect(page.locator('html')).toHaveAttribute('data-viewer-ready', 'true', { timeout: 15000 });
     await expect(page.locator('html')).not.toHaveAttribute('data-transitioning', 'true');
   }
   await page.evaluate(async () => {
