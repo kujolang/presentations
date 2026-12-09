@@ -1,6 +1,6 @@
 # Kujo Presentations expansion
 
-The following report records the initial review build. Current scores and publication eligibility are documented in the [signature sequence review](signature-sequence-review.md).
+The following report records the initial review build. The later [signature sequence review](signature-sequence-review.md) and [technology, finance and engineering collection review](collections-01-03-review.md) document current scores and publication eligibility.
 
 ## Release status
 

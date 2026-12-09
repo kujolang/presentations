@@ -20,6 +20,6 @@ A reviewer outside each deck’s authoring work examined the cover, representati
 
 ## Verification
 
-The route checks cover the entire review catalog. The detailed browser runs scope slide captures, each scene’s stage controls and tagged PDF page counts to the 26 reviewed decks. Keyboard interaction, reduced motion and static transcripts supplement the sampled axe checks. Full WCAG conformance and a full screen-reader audit remain unverified. Screenshot contact sheets, reports and browser evidence are retained locally under `.build/mission-evidence/collections-01-03/`.
+The route checks cover the entire review catalog. The detailed browser runs scope slide captures, each scene’s stage controls and tagged PDF page counts to the 26 reviewed decks. Keyboard interaction, reduced motion and static transcripts supplement the sampled axe checks. Twenty-two Node tests passed. The legacy browser suite passed 96 cases with two configured skips. The Firefox investor starter passed on an isolated retry after its first run timed out in axe. Full WCAG conformance and a full screen-reader audit remain unverified. The [verification record](evidence/collections-01-03-verification.json) includes artifact fingerprints, route counts and exact PDF page counts. Contact sheets, raw reports and two motion recordings are retained locally under `.build/mission-evidence/collections-01-03/`.
 
 The [publication gate](../showcase/review.json) records eligibility. The updated public build was staged locally. Production deployment remains pending.

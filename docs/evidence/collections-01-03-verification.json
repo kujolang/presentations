@@ -1,0 +1,218 @@
+{
+  "implementation": "d79022b4789af8bd6bde98552e4a7008721b3055",
+  "previewDecks": 104,
+  "previewRouteAndAssetResponses": 2343,
+  "newSlideRoutes": 1338,
+  "reviewedDecks": {
+    "001": 88,
+    "002": 87,
+    "004": 86,
+    "005": 88,
+    "006": 86,
+    "007": 90,
+    "009": 91,
+    "010": 89,
+    "011": 86,
+    "012": 86,
+    "013": 89,
+    "014": 85,
+    "015": 88,
+    "016": 86,
+    "018": 89,
+    "019": 90,
+    "020": 89,
+    "022": 90,
+    "023": 89,
+    "024": 87,
+    "025": 88,
+    "026": 90,
+    "027": 91,
+    "028": 90,
+    "029": 90,
+    "030": 90
+  },
+  "acceptedAdditions": 37,
+  "pendingAdditions": 63,
+  "public": {
+    "decks": 41,
+    "originals": 4,
+    "eligible": 37,
+    "pendingExcluded": 63,
+    "assets": 448,
+    "indexedRoutes": 128,
+    "httpChecks": 1230,
+    "failures": []
+  },
+  "previewRegisteredAssets": 557,
+  "previewRegisteredAssetBytes": 4050714,
+  "signatureChecks": {
+    "sequences": 79,
+    "stageSelections": 239,
+    "supplementalChecks": [
+      "Motion animates the authored marker",
+      "Replay restarts and advance cancels the previous sequence",
+      "Motion off settles on the completed stage",
+      "Step names present in the Chromium accessibility tree",
+      "No JavaScript preserves the completed art and complete transcript"
+    ],
+    "taggedPrintChecks": [
+      {
+        "id": "001",
+        "pages": 9,
+        "expected": 9
+      },
+      {
+        "id": "002",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "004",
+        "pages": 9,
+        "expected": 9
+      },
+      {
+        "id": "005",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "006",
+        "pages": 15,
+        "expected": 15
+      },
+      {
+        "id": "007",
+        "pages": 16,
+        "expected": 16
+      },
+      {
+        "id": "009",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "010",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "011",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "012",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "013",
+        "pages": 9,
+        "expected": 9
+      },
+      {
+        "id": "014",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "015",
+        "pages": 16,
+        "expected": 16
+      },
+      {
+        "id": "016",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "018",
+        "pages": 15,
+        "expected": 15
+      },
+      {
+        "id": "019",
+        "pages": 16,
+        "expected": 16
+      },
+      {
+        "id": "020",
+        "pages": 9,
+        "expected": 9
+      },
+      {
+        "id": "022",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "023",
+        "pages": 13,
+        "expected": 13
+      },
+      {
+        "id": "024",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "025",
+        "pages": 9,
+        "expected": 9
+      },
+      {
+        "id": "026",
+        "pages": 12,
+        "expected": 12
+      },
+      {
+        "id": "027",
+        "pages": 15,
+        "expected": 15
+      },
+      {
+        "id": "028",
+        "pages": 16,
+        "expected": 16
+      },
+      {
+        "id": "029",
+        "pages": 16,
+        "expected": 16
+      },
+      {
+        "id": "030",
+        "pages": 9,
+        "expected": 9
+      }
+    ]
+  },
+  "interfaceAxeSamples": 25,
+  "signatureAxeSamples": 26,
+  "axeViolations": 0,
+  "artifacts": {
+    "mission-preview": {
+      "files": 2444,
+      "treeSha256": "ef27c9af06565735c661124a56af2ad30f1131ea7b2d5351b54601ac7b19e6d1"
+    },
+    "public-site": {
+      "files": 1366,
+      "treeSha256": "d3ca80fabdf17b3cbd3e98b4e889af058b15de97234aa5676e985d245c75e024"
+    }
+  },
+  "slideCaptures": 324,
+  "nodeTests": {
+    "pass": 22,
+    "fail": 0,
+    "skipped": 0
+  },
+  "legacyBrowser": {
+    "initialPasses": 96,
+    "initialTimeouts": 1,
+    "isolatedRetryPasses": 1,
+    "configuredSkips": 2
+  },
+  "releaseChecks": "passed",
+  "newDeployments": false
+}
