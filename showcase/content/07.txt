@@ -131,17 +131,17 @@ The fictional shoreline section distinguishes places allowed to flood from place
 Align the homes with frequent stops and step-free routes toward them. Test whether a transfer remains reasonable in rain and after dark.
 ## Scenario A clusters height
 The illustrative tower district puts 3,200 homes near one interchange and 1,600 elsewhere. It preserves more contiguous open land, while depending heavily on station capacity and vertical circulation.
-+ bars | Interchange homes:3200 | Other homes:1600
++ bars 3200 | Interchange homes:3200 | Other homes:1600
 ## Put the tower on the ground
 Reserve curb and pavement for the tower's actual service needs. Lobby arrivals, service vehicles and street activity must all fit without claiming the same frontage.
 ## Scenario B shares the line
 The station streets plan places 1,600 homes at each of three stops. Mid-rise parcels support more separate projects, with more interfaces between contractors and street works.
-+ bars | West stop homes:1600 | Central stop homes:1600 | East stop homes:1600
++ bars 3200 | West stop homes:1600 | Central stop homes:1600 | East stop homes:1600
 ## Watch one stop grow
 Establish a temporary path to the station before closing any street frontage. The durable sidewalk, shade and wayfinding should remain useful when the next parcel enters construction.
 ## Scenario C distributes the additions
 Four court neighborhoods each add 1,200 illustrative homes. This spreads construction geographically, but gives the city more service areas to review and monitor.
-+ bars | North court homes:1200 | South court homes:1200 | East court homes:1200 | West court homes:1200
++ bars 3200 | North court homes:1200 | South court homes:1200 | East court homes:1200 | West court homes:1200
 ## Compare what the numbers conceal
 Equal home totals leave location and cost unanswered. Ask who can afford the new homes, which existing homes are affected, and where those households would go during construction.
 ## Set a civic floor for every case
