@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Georgia, serif">
+  <title>Fictional Beyond the Plate menu with squash broth, roasted squash, squash custard and an invitation to ask about substitutions before booking</title>
+  <rect width="640" height="400" fill="#211d18"/>
+  <rect x="76" y="26" width="488" height="349" rx="7" fill="#f5e8cf"/>
+  <rect x="85" y="35" width="470" height="331" rx="5" fill="none" stroke="#896d4c"/>
+  <g fill="#211d18" text-anchor="middle">
+    <text x="320" y="72" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">BEYOND THE PLATE</text>
+    <text x="320" y="112" font-size="31" font-weight="700">One ingredient, three courses</text>
+    <text x="320" y="156" font-size="23">Warm squash broth</text>
+    <text x="320" y="180" font-size="16">Charred onion and a spoonful of olive oil</text>
+    <text x="320" y="218" font-size="23">Roasted squash</text>
+    <text x="320" y="242" font-size="16">Sage, white beans and toasted seeds</text>
+    <text x="320" y="280" font-size="23">Squash custard</text>
+    <text x="320" y="304" font-size="16">Brown sugar and a crisp oat shard</text>
+    <text x="320" y="343" font-family="Arial, sans-serif" font-size="15">Ask about ingredients and substitutions before booking.</text>
+  </g>
+  <path d="M131 128h378m-378 192h378" stroke="#896d4c"/>
+</svg>

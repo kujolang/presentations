@@ -175,8 +175,9 @@ function sequenceGraphic(deck, sequence, index, screen) {
 function slideBody(deck, slide, index, mode) {
   const rendered = mode === 'screen';
   const sequence = deck.sequences?.get(index);
-  const composition = sequence ? 'signature' : layoutFor(deck, slide, index);
   const asset = deck.slideArt.get(index);
+  const bleed = rendered && asset?.extension === 'webp' && deck.direction?.bleedSlides?.includes(index + 1);
+  const composition = sequence ? 'signature' : bleed ? 'bleed' : layoutFor(deck, slide, index);
   const art = asset && !sequence ? originalArt(deck, asset, rendered) : '';
   const graphicMarkup = graphic(slide.visual, {
     staticMode: !rendered, id: 'choices-' + (index + 1),

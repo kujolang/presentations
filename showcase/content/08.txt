@@ -197,7 +197,6 @@ Choose one idea you need to remember next week. Write a recall prompt now and sc
 ! https://origin.oceanexplorer.noaa.gov/ocean-fact/seeps-vents/
 ## How far can a sunbeam go?
 The distance depends on water conditions and light intensity. Start with sunlight near the surface, then follow what changes as the class descends through the water column.
-+ timeline | Near surface | Dim water | Darkness
 ## Follow light as it thins
 In clear water, enough sunlight for much of ocean photosynthesis is generally concentrated near the surface. Suspended material can change how quickly a beam fades.
 ## Meet the drifting producers

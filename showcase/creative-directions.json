@@ -982,5 +982,661 @@
     "motion": "Follow one URL into captures and back to a usable record",
     "signature": "Visitors can see what survived and what test was performed",
     "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "061": {
+    "style": "exhibition",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Use one ordinary weekday to test a room plan",
+    "arc": [
+      "Alder arrival",
+      "Brae shared threshold",
+      "Beacon changes use"
+    ],
+    "voice": "Architectural portfolio",
+    "identity": "Quiet olive rules with pale daylight and inset plans",
+    "imagery": "Show exterior court and interior borrowed light with case-study plans",
+    "icons": "Mark doors, pauses and the same accessible route",
+    "charts": "Compare room arrangements on a consistent footprint",
+    "motion": "Move through the spaces at arrival and at the quiet hour",
+    "signature": "A public porch remains useful after the meeting room closes",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "bleedSlides": [
+      1,
+      3
+    ]
+  },
+  "062": {
+    "style": "route",
+    "cover": "reverse",
+    "objective": "Show which street changes improve ordinary walking",
+    "arc": [
+      "Measure the crossing",
+      "try the corner",
+      "trace shade and access"
+    ],
+    "voice": "Planning atlas",
+    "identity": "Rust annotations on warm street maps",
+    "imagery": "Draw crossings, furniture and planting from the walker’s scale",
+    "icons": "Separate through routes from resting places with named labels",
+    "charts": "Show dimensions and test intervals with units",
+    "motion": "Reveal each street change on the existing map",
+    "signature": "People can compare the same corner before and after a reversible trial",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "063": {
+    "style": "ledger",
+    "cover": "split",
+    "coverArtwork": "primary",
+    "objective": "Choose whether to investigate a fictional income property",
+    "arc": [
+      "Occupied space",
+      "first-year operating bridge",
+      "slow leasing"
+    ],
+    "voice": "Committee paper",
+    "identity": "Ink navy, copper annual-report type and building portrait",
+    "imagery": "Keep the fictional Bell Yard building in view alongside its modeled statements",
+    "icons": "Use leases, vacancy and signed status as named states",
+    "charts": "Reconcile floor area and cash before comparing net operating income",
+    "motion": "Take one step of the operating bridge at a time",
+    "signature": "The same commercial building has different proceeds under a slow leasing case",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "064": {
+    "style": "specimen",
+    "cover": "stack",
+    "coverArtwork": "primary",
+    "objective": "Explain a timber choice through construction details and scheduling",
+    "arc": [
+      "Material sample",
+      "explain one joint",
+      "test exposure and stability"
+    ],
+    "voice": "Builder’s material notebook",
+    "identity": "Amber specimen typography, joint drawings and warm grain",
+    "imagery": "Pair an actual construction-style sample image with schematic section plates",
+    "icons": "Label layers, temporary restraint and transferred loads",
+    "charts": "Use design concepts without certification claims",
+    "motion": "Separate layers and restore them in construction order",
+    "signature": "The idealized timber detail changes as temporary protection is removed",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "066": {
+    "style": "documentary",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Show how resident routines shape a compact apartment",
+    "arc": [
+      "Entry storage",
+      "comparable home plans",
+      "shared approach"
+    ],
+    "voice": "Residential daylight portfolio",
+    "identity": "Pale oak, slate annotations and breathable plans",
+    "imagery": "Use a north-facing dwelling render beside consistent room outlines",
+    "icons": "Name study, storage, windows and shared route points",
+    "charts": "Show comparative plans without implying certified dimensions",
+    "motion": "Walk the same set of priorities through three dwellings",
+    "signature": "A guest can follow the arrival path all the way to the lift",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "067": {
+    "style": "terminal",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Use one phased site drawing to explain owner and crew decisions",
+    "arc": [
+      "Site setup",
+      "sequence disruption",
+      "witness commissioning"
+    ],
+    "voice": "Construction ledger",
+    "identity": "Charcoal grid, amber schedules and site photograph",
+    "imagery": "Pair a fictional construction enclosure photo with site and review diagrams",
+    "icons": "Mark public, inspection and delivery access",
+    "charts": "Distinguish requested time from verified readiness",
+    "motion": "Walk through the safe route and then the linked handoff",
+    "signature": "A review record tells the operator what work remains open",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "068": {
+    "style": "exhibition",
+    "cover": "split",
+    "coverArtwork": "primary",
+    "objective": "Present quiet through the rooms, materials and tasks people use",
+    "arc": [
+      "A hallway pause",
+      "surfaces under the hand",
+      "task light"
+    ],
+    "voice": "Soft interior editorial",
+    "identity": "Warm plaster, low-contrast textures and restrained display type",
+    "imagery": "Show a realistic reading seat between linen and stone, with drawn details",
+    "icons": "Name materials consistently by use and position",
+    "charts": "Favor small comparisons without unsupported acoustic claims",
+    "motion": "Dissolve between task states as light and use change",
+    "signature": "The same room remains legible at the hour someone actually uses it",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "069": {
+    "style": "plate",
+    "cover": "top",
+    "objective": "Identify what adaptive reuse preserves and what must change",
+    "arc": [
+      "Read current shell",
+      "compare interventions",
+      "track future work"
+    ],
+    "voice": "Research case file",
+    "identity": "Archival ink and burgundy intervention marks",
+    "imagery": "Show equivalent views before and after each building use changes",
+    "icons": "Label retained fabric and additions in words",
+    "charts": "Compare within a fixed footprint and stated assumptions",
+    "motion": "Reveal interventions over the existing structure",
+    "signature": "Three different building shells take different kinds of change",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "070": {
+    "style": "instrument",
+    "cover": "reverse",
+    "objective": "Make structural force paths visible to a beginning student",
+    "arc": [
+      "Apply load",
+      "observe deflection",
+      "balance reactions"
+    ],
+    "voice": "Engineering field lesson",
+    "identity": "Charcoal, pale lines and amber vectors",
+    "imagery": "Draw beams, supports and forces as deliberately idealized views",
+    "icons": "Use arrows and written force direction",
+    "charts": "Keep newtons, reaction magnitudes and lever distances explicit",
+    "motion": "Trace reactions without confusing change in display with material behavior",
+    "signature": "The closer support carries the larger reaction in the simple demonstration",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "071": {
+    "style": "poster",
+    "cover": "split",
+    "objective": "Show families how a school vision becomes a repeatable activity",
+    "arc": [
+      "A walk outdoors",
+      "family input",
+      "exhibition revision"
+    ],
+    "voice": "Welcoming illustrated workbook",
+    "identity": "Creative purple and folded field-note shapes",
+    "imagery": "Draw learners’ route and the staged evidence students can share",
+    "icons": "Make field stations and roles visible through simple words and symbols",
+    "charts": "Use completed examples and transparent observation rather than scores",
+    "motion": "Carry one question from the field to the exhibition panel",
+    "signature": "The student can explain one concrete change after meeting a family viewer",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "073": {
+    "style": "interface",
+    "cover": "stack",
+    "objective": "Show how multiple available formats can support one learning objective",
+    "arc": [
+      "One equivalent task",
+      "resumed offline study",
+      "one assessment"
+    ],
+    "voice": "Accessible prototype note",
+    "identity": "Clear white space with teal cards and calm product photography",
+    "imagery": "Use a study context photo and three identified reader interfaces",
+    "icons": "Combine keyboard cues and written control labels",
+    "charts": "Hold the learning objective constant across representations",
+    "motion": "Shift between study formats and reveal saved position",
+    "signature": "A learner pauses and returns without losing the task",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "074": {
+    "style": "documentary",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Give funders a traceable planning budget and maintenance questions",
+    "arc": [
+      "Water route",
+      "$90k allocation",
+      "repair follow-up"
+    ],
+    "voice": "Fundraising field notebook",
+    "identity": "Deep slate, aqua routes and documentary-style detail",
+    "imagery": "Pair the infrastructure image with guarded schematic network and budget",
+    "icons": "Name service points and responsibilities as words",
+    "charts": "Use illustrative amounts proportional to one labeled budget",
+    "motion": "Trace a water service and each budget item to its owner",
+    "signature": "Maintenance is part of the funding request from the first proposal",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "075": {
+    "style": "interface",
+    "cover": "reverse",
+    "objective": "Design a public service residents can finish over more than one channel",
+    "arc": [
+      "Understand the process",
+      "alternate route",
+      "measurable update"
+    ],
+    "voice": "Service redesign brief",
+    "identity": "Clean public wayfinding in blue and slate",
+    "imagery": "Draw the same request through a digital and assisted path",
+    "icons": "Show status and action terms without depending on icons",
+    "charts": "Compare fictional timings with the same event definitions",
+    "motion": "Track one request and keep its state consistent across channels",
+    "signature": "A resident can learn what happened and what comes next",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "076": {
+    "style": "worksheet",
+    "cover": "split",
+    "objective": "Practice a repeatable study technique and retain an example",
+    "arc": [
+      "Attempt recall",
+      "compare an answer",
+      "choose the next repetition"
+    ],
+    "voice": "Tactile learning workshop",
+    "identity": "Lavender cards and amber task counters",
+    "imagery": "Reveal memory prompts, corrections and links in sequence",
+    "icons": "Use clearly labeled answer and repeat controls",
+    "charts": "Show schematic intervals and factual outcomes within the practice",
+    "motion": "Give the reader time to attempt recall before revealing the example",
+    "signature": "The ordinary classroom exercise works with the motion toggle off",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "077": {
+    "style": "specimen",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Show how the ocean changes with depth from a classroom view",
+    "arc": [
+      "Light layers",
+      "relate marine organisms",
+      "compare models"
+    ],
+    "voice": "Undersea field lesson",
+    "identity": "Cyan traces over ink and underwater imagery",
+    "imagery": "Combine an immersive depth image with clear schematic layers",
+    "icons": "Write species and layer names beside their marks",
+    "charts": "Use grouped depths and qualitative visibility with named units",
+    "motion": "Follow light and a relation between marine organisms at increasing depth",
+    "signature": "The same water column is readable from the surface to the dark zone",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "bleedSlides": [
+      1
+    ]
+  },
+  "078": {
+    "style": "terminal",
+    "cover": "reverse",
+    "objective": "Show designers why interaction needs visible and programmatic state",
+    "arc": [
+      "Focus order",
+      "control alternatives",
+      "inclusive completion"
+    ],
+    "voice": "Annotated technical talk",
+    "identity": "High contrast olive and moss with keyboard traces",
+    "imagery": "Draw real interface patterns and logical keyboard paths",
+    "icons": "Use focus rings, roles and action labels in each state",
+    "charts": "Compare states held under the same example task",
+    "motion": "Move the focus instead of implying motion carries meaning",
+    "signature": "A user completes the same task through keyboard and static reading",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "079": {
+    "style": "exhibition",
+    "cover": "top",
+    "objective": "Show trustees how one library supports conflicting activities",
+    "arc": [
+      "See the entrance",
+      "follow ordinary routes",
+      "separate after-hours use"
+    ],
+    "voice": "Civic floor-plan portfolio",
+    "identity": "Parchment with olive zoning and timber daylight",
+    "imagery": "Pair a realistic welcome-room concept with plans for daily use",
+    "icons": "Mark quiet zones, doors and help as visible text",
+    "charts": "Distinguish use periods without invented participation claims",
+    "motion": "Reveal thresholds and operating boundaries on one floor plan",
+    "signature": "A meeting can stay open after the collection has closed",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "080": {
+    "style": "ledger",
+    "cover": "split",
+    "objective": "Let donors see what fictional outcomes measure and omit",
+    "arc": [
+      "Follow a household",
+      "inspect counts",
+      "name the next decision"
+    ],
+    "voice": "Independent impact report",
+    "identity": "Brick ink over rose paper with ordinary human context",
+    "imagery": "Pair fictional support-room imagery with aggregate counts and progress records",
+    "icons": "Separate composite stories and distinct outcome measures",
+    "charts": "Label dates, denominators and uncertain outcomes",
+    "motion": "Advance from a case detail to a qualified cohort measure",
+    "signature": "The headline can be reconciled with the underlying illustrative counts",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "081": {
+    "style": "documentary",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Explain why local demand changes the value of solar output",
+    "arc": [
+      "Sunlit site",
+      "energy path",
+      "compare demand and supply"
+    ],
+    "voice": "Practical field overview",
+    "identity": "Copper light and dark technical diagrams",
+    "imagery": "Use the fictional solar array along with a labeled conversion diagram",
+    "icons": "Distinguish output, demand and excess with words",
+    "charts": "Use named kW and keep given demand and supply distinct",
+    "motion": "Follow generation from panels into useful power",
+    "signature": "One common diagram shows what happens when midday output exceeds load",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "082": {
+    "style": "instrument",
+    "cover": "split",
+    "objective": "Trace the reversal of a tide and the role of one turbine",
+    "arc": [
+      "Show the current",
+      "reverse it",
+      "follow the simplified energy chain"
+    ],
+    "voice": "Nautical technology lesson",
+    "identity": "Deep green-blue with white flow vectors",
+    "imagery": "Draw a tidal channel and one deliberately simplified turbine",
+    "icons": "Use arrows plus written directions and slack state",
+    "charts": "Keep measurements conceptual and explain inspection assumptions",
+    "motion": "Reverse a current while holding the location constant",
+    "signature": "The same site looks different at flood tide and ebb tide",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "083": {
+    "style": "specimen",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Explain how several farm decisions affect an illustrative soil season",
+    "arc": [
+      "See field cover",
+      "follow soil structure",
+      "compare the test"
+    ],
+    "voice": "Farm field folio",
+    "identity": "Ochre contour layers and documentary-style agricultural art",
+    "imagery": "Pair field imagery with roots, surface cover and rainfall studies",
+    "icons": "Distinguish living plants, residue, water and ground",
+    "charts": "Label comparison boundaries and preserve the conditions",
+    "motion": "Reveal layers from top surface down through the soil",
+    "signature": "A crop decision is visible above and below a field’s surface",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "084": {
+    "style": "instrument",
+    "cover": "stack",
+    "objective": "Distinguish carbon stocks, flows and net change",
+    "arc": [
+      "Identify stock",
+      "move carbon",
+      "reconcile a ledger"
+    ],
+    "voice": "Climate classroom reference",
+    "identity": "Navy chalkboard, mint arrows and annotated quantity marks",
+    "imagery": "Use separate reservoirs and simple stock accounting",
+    "icons": "Label each flow direction and value",
+    "charts": "Distinguish stock units from period flow units",
+    "motion": "Move carbon between retained reservoirs and show the balance",
+    "signature": "A stock of 100 units changes to 102 under disclosed flows",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "085": {
+    "style": "terminal",
+    "cover": "reverse",
+    "objective": "Compare what the grid does at different operating times",
+    "arc": [
+      "Route distribution",
+      "size storage",
+      "test one stress case"
+    ],
+    "voice": "Utility operations brief",
+    "identity": "Slate infrastructure map and amber switching marks",
+    "imagery": "Draw power feeds and storage with labeled states",
+    "icons": "Use cable paths, breakers and charge status as named objects",
+    "charts": "Do not confuse rated kW with delivered kWh",
+    "motion": "Switch one state at a time while maintaining the load view",
+    "signature": "The same storage rating still needs a specific duration",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "086": {
+    "style": "documentary",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Demonstrate one measured farming decision without overstating the evidence",
+    "arc": [
+      "Observe blocks",
+      "verify a sensor",
+      "compare field actions"
+    ],
+    "voice": "Agricultural field report",
+    "identity": "Olive-brown field notes with realistic grower image",
+    "imagery": "Pair documentary-style photo with sensor locations and comparative rainfall cards",
+    "icons": "Name calibration, block ID and event interval",
+    "charts": "Label millimeters and keep the simulated inputs visible",
+    "motion": "Follow one observation from position to operational decision",
+    "signature": "A small comparison includes enough context for a grower to question it",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "087": {
+    "style": "specimen",
+    "cover": "split",
+    "objective": "Make an end-of-life design decision tangible through disassembly",
+    "arc": [
+      "Trace a material",
+      "open the assembly",
+      "compare redesigned paths"
+    ],
+    "voice": "Product strategy workshop",
+    "identity": "Cream technical drawing with forest hardware marks",
+    "imagery": "Show intact product, separable parts and reused pathways in miniature",
+    "icons": "Name component, fastener and return condition",
+    "charts": "Show decision steps and qualified illustrative outcomes",
+    "motion": "Explode one object before recombining material paths",
+    "signature": "A repairable fastener changes the path a material can take",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "088": {
+    "style": "documentary",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Explain what a land relationship means in a watershed",
+    "arc": [
+      "Look across the forest",
+      "trace habitat",
+      "choose a field check"
+    ],
+    "voice": "Conservation field dossier",
+    "identity": "Forest greens, cream text and small watershed lines",
+    "imagery": "Pair a wooded stream photo with corridor and measurements maps",
+    "icons": "Label edges, water crossings and held observations",
+    "charts": "Show fictional extents without misusing species or landowner data",
+    "motion": "Walk connected habitat through a single visual footprint",
+    "signature": "The gap between two stands can affect more than acreage",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "090": {
+    "style": "interface",
+    "cover": "stack",
+    "objective": "Plan one practical continuity case for a fictional community",
+    "arc": [
+      "Set essential loads",
+      "isolate a district",
+      "compare a recovery path"
+    ],
+    "voice": "Resilience planning brief",
+    "identity": "Civic teal with pale power-path states",
+    "imagery": "Draw a service hub and bounded critical-load cases",
+    "icons": "Label loads, routes and outage conditions",
+    "charts": "Separate required kW, duration and kWh",
+    "motion": "Show what remains connected when ordinary service changes",
+    "signature": "A four-hour continuity claim includes a clear scope and power budget",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "091": {
+    "style": "poster",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Help athletes decide which part of one fictional lap to study",
+    "arc": [
+      "Watch one interval",
+      "compare measured splits",
+      "choose a cue"
+    ],
+    "voice": "Trackside coaching editorial",
+    "identity": "Compressed lime type over trackside photography and field marks",
+    "imagery": "Show a practice run beside timing gates and fixed-scale splits",
+    "icons": "Use written names and readable clocks for each interval",
+    "charts": "Compare equal 54-second totals with exact segment values",
+    "motion": "Stage one timed sequence and return to the same camera framing",
+    "signature": "One runner’s two lap totals hide different finish intervals",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "092": {
+    "style": "interface",
+    "cover": "split",
+    "objective": "Help a fictional team rehearse a matchday arrival experiment",
+    "arc": [
+      "Send the ticket",
+      "plan the arrival wave",
+      "compare guest routes"
+    ],
+    "voice": "Venue strategy press box",
+    "identity": "Floodlit orange lines and press-box counters",
+    "imagery": "Draw the stadium bowl and the matchday routes as fixed plans",
+    "icons": "Name gates, staff and direction cues instead of relying on icons",
+    "charts": "Show 360 and 540 arrivals as proportions of the same 900",
+    "motion": "Link ticket, approach and final steward decision",
+    "signature": "Design for the weekly supporter and the caregiver before setting a premium route",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "093": {
+    "style": "documentary",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Tell an endurance story through place, weather and pacing",
+    "arc": [
+      "Follow a riverside start",
+      "redraw the detour",
+      "return to water"
+    ],
+    "voice": "Landscape memoir",
+    "identity": "Low warm dawn, steady contours and quiet serif captions",
+    "imagery": "Show a rainy landscape next to two elevation profiles and a paper route",
+    "icons": "Label landmarks and described route decisions in order",
+    "charts": "Use meters for vertical values and schematic horizontal spacing",
+    "motion": "Follow the route as a set of remembered chapters",
+    "signature": "A weather detour changes the runner’s viewpoint and pacing",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "094": {
+    "style": "route",
+    "cover": "stack",
+    "coverArtwork": "primary",
+    "objective": "Show why a four-day visit needs space to slow down",
+    "arc": [
+      "Arrive at a station",
+      "compare two routes",
+      "issue a fallback card"
+    ],
+    "voice": "Destination magazine",
+    "identity": "Paper cream, terracotta route traces and morning market photography",
+    "imagery": "Use a small-town photograph and a readable pair of schematic walks",
+    "icons": "Write seating and return transport options on the map",
+    "charts": "Explain what the illustration omits about actual distances",
+    "motion": "Build an itinerary from shared morning to independent time",
+    "signature": "A printed field card keeps a guest oriented offline",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "095": {
+    "style": "exhibition",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Show operators how one small inn makes arrival and room use easier",
+    "arc": [
+      "Welcome seated",
+      "show the room",
+      "follow the overnight guest"
+    ],
+    "voice": "Quiet hospitality portfolio",
+    "identity": "Warm plaster, a brass accent and intimate bedroom photography",
+    "imagery": "Use a realistic guest room alongside understated arrival and night plans",
+    "icons": "Label thresholds and controls with practical words",
+    "charts": "Compare arrivals without inventing hotel operating data",
+    "motion": "Dissolve through room details and rehearse the night route",
+    "signature": "The same check-in remains usable whether seated or standing",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "097": {
+    "style": "ledger",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Show investors which evidence a modest restaurant pilot can buy",
+    "arc": [
+      "Confirm the supplier",
+      "test seating levels",
+      "compare two pilots"
+    ],
+    "voice": "Culinary investment brief",
+    "identity": "Dark linen, roasted tones and clear numbers beside a kitchen photograph",
+    "imagery": "Pair culinary still life with station sequence and one-capacity comparison",
+    "icons": "Name service positions, costs and trial stages in words",
+    "charts": "Keep the 18, 27 and 36 covers on the same seating scale",
+    "motion": "Reveal how an ingredient and pace affect each launch choice",
+    "signature": "A potential investment buys a measurable learning milestone",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "098": {
+    "style": "route",
+    "cover": "split",
+    "coverArtwork": "primary",
+    "objective": "Help first-time guests decide whether a guided overnight fits",
+    "arc": [
+      "Inspect effort",
+      "pace a first junction",
+      "compare two weather routes"
+    ],
+    "voice": "Outdoor field journal",
+    "identity": "Pine green, golden trail lines and credible outdoor photography",
+    "imagery": "Use a wide hiking image beside contour maps and kit notes",
+    "icons": "Label stop, camp and sheltered return in writing",
+    "charts": "Describe routes schematically and check exact travel conditions separately",
+    "motion": "Follow the fixed route while keeping alternatives visible",
+    "signature": "Guests see a turn-back option before reaching the high route",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+  },
+  "099": {
+    "style": "instrument",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Make the stadium proposal testable across varied visits",
+    "arc": [
+      "Walk the site",
+      "reverse the concourse",
+      "compare three bowl views"
+    ],
+    "voice": "Venue architecture blueprint",
+    "identity": "Bright steel blue, stepped sections and realistic arena imaging",
+    "imagery": "Show a civic sports plaza with measured-looking but labeled concept plans",
+    "icons": "Mark walk paths, entries and seat levels separately",
+    "charts": "Hold the model scale while comparing operating phases",
+    "motion": "Flip one circulation state at a time and keep views connected",
+    "signature": "The accessible visitor route extends from neighborhood to chosen seat",
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
   }
 }

@@ -102,6 +102,8 @@ export function loadShowcase({ requireComplete = false } = {}) {
     const written = value => typeof value === 'string' && Boolean(value.trim());
     if (!deck || !direction || !artDirections.has(direction.style) || !coverDirections.has(direction.cover) ||
         (direction.coverArtwork !== undefined && direction.coverArtwork !== 'primary') ||
+        (direction.bleedSlides !== undefined && (!Array.isArray(direction.bleedSlides) ||
+          !direction.bleedSlides.every(number => Number.isInteger(number) && number >= 1 && number <= deck.slides.length))) ||
         !Array.isArray(direction.arc) || direction.arc.length !== 3 || !direction.arc.every(written) ||
         !directionFields.every(field => written(direction[field]))) throw new Error('Invalid creative direction ' + id);
     deck.direction = direction;

@@ -180,7 +180,7 @@ At the seawall, the atlas goes back in the bag. The travelers trace the route by
 ## Dinner at the edge of the kitchen
 Beyond the Plate proposes a fictional 36-seat restaurant whose menu follows a shared ingredient through several courses. The investment question is whether that idea works within a small kitchen and a modest room.
 ## One menu, several useful limits
-One weekly menu reduces the number of prep paths. At reservation, guests can ask about clearly documented alternatives. The manager confirms which requests the kitchen can deliver consistently.
+One weekly menu reduces the number of prep paths. This fictional card serves the same squash as broth with charred onion, as a roast with sage and white beans, and as custard with an oat shard. At reservation, guests can ask about clearly documented alternatives. The manager confirms which requests the kitchen can deliver consistently.
 ## The supplier sets the first constraint
 A seasonal ingredient changes size and maturity during the week. The buyer records what the supplier can carry, then agrees any substitute and price before making it part of the story.
 ## Turn preparation into a map

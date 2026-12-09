@@ -165,5 +165,81 @@
   "045-still-life": {
     "prompt": "Minimalist true-to-life paired photographic material study. Two identical unbranded flat-handled stainless measuring spoons placed parallel, bowls facing the same direction, centered left and right in the frame, on the same warm grey chemistry-free archival paper. One on the left has a new even brushed finish. The one on the right has faint honest scuffs in the bowl and a smoother polished spot where a thumb repeatedly went. Both have the same design, contours, apparent size, lighting and angle so wear is the only difference. Same clear late-morning window reflection strip crosses both. Generous negative space. Horizontal close-up 16:10. No lettering, logos, watermark, hands or extra props.",
     "alt": "Two matching steel spoons under the same window light, with fine scuffs on the bowl at right"
+  },
+  "061-borrowed-light": {
+    "prompt": "Full-bleed wide horizontal photoreal architectural rendering for the fictional Habitat studio project Alder House. The camera is in a short, modest residential hall facing a translucent high kitchen panel that casts borrowed daylight on the hall wall, with a glimpse of green garden light through the kitchen beyond and oak joinery. Crisp everyday architectural photography, restrained chalk and oak palette, natural cloud daylight, believable sizes, no people, logos, lettering or watermark.",
+    "alt": "Kitchen daylight through a ribbed-glass and oak screen into a hall"
+  },
+  "063": {
+    "prompt": "Wide premium architectural editorial photo of the fictional Bell Yard mixed-tenant commercial property next to a commuter rail station. A handsome but modest five-storey adaptive brick-and-stone office building, ground-floor glazing and regularly spaced upper office windows, quarter-angle street view, nearby commuter canopy in background, overcast morning, muted charcoal navy and copper tones. Visually plausible, no luxury tower, legible signage, logos or watermark.",
+    "alt": "Brick and stone Bell Yard office building beside a commuter station canopy"
+  },
+  "064": {
+    "prompt": "Landscape architectural material studio photograph for a fictional mass timber construction presentation. Show one honest section of an engineered pale wood panel on a muted work table, distinct lamination edges and fine intact grain, beside a dark metal scale rule whose markings are out of focus. Warm raking window light, extremely tactile and calm, cropped as a technical material sample. No claims about real structural certification, no readable text, branding, hands or watermark.",
+    "alt": "Raking light reveals grain and laminations in an engineered wood sample"
+  },
+  "066": {
+    "prompt": "Wide editorial photoreal render for fictional Northlight residential development. Camera starts just past an apartment entry looking toward soft north-facing daylight over a compact workable dining table, view of an ordinary urban courtyard, a full-height entry cupboard and key-drop niche near the foreground. Warm pale oak and subtle slate blue, natural sky, housing at human scale, eye-level architecture photography, no people, visible text, logos or watermark.",
+    "alt": "An apartment entry opens toward a dining table and daylight from the courtyard"
+  },
+  "067": {
+    "prompt": "Wide documentary-style photograph of a fictional occupied public building retrofit named Cedar Hall. Eye-level view of a modest two-story civic building with part of the weather enclosure newly wrapped and temporary hoarding, a clearly separated protected pedestrian entrance at left and contractor delivery area right. Construction site quiet, no unsafe activity, believable real-world exterior and materials, cloudy light, neutral slate and amber accents, no readable branding, people, logos or watermark.",
+    "alt": "Partially enclosed civic retrofit with a protected entrance and a separate work area"
+  },
+  "068": {
+    "prompt": "Wide photoreal refined interior editorial for fictional Quiet Spaces portfolio. A low upholstered reading seat tucked beside a tall window, daylight diffused through heavy natural linen, a smooth cedar handrail and a matte dark stone floor near the entry visible within the frame, no luxury excess, a mug and quiet worn textures, muted plaster and warm timber. Restrained compositions with generous space, no lettering, logos, people or watermark.",
+    "alt": "A softly lit reading seat beside linen curtains and warm timber"
+  },
+  "079-front-room": {
+    "prompt": "Horizontal photoreal architectural rendering of the imagined community library of 2035, a modest neighborhood public institution. Eye-level view from generous street doors with a welcome desk in sight, immediate simple seating, bookshelves ahead and warm restrained daylight, clear wide approach and spaces of varied height. Public and unpretentious, olive, oak and a warm floor. No readable letters, branded goods or watermark.",
+    "alt": "Library entrance with a welcome desk, immediate seating and clear routes to the shelves"
+  },
+  "088": {
+    "prompt": "Horizontal atmospheric documentary-style original forest photograph for a fictional conservation watershed. Mature mixed evergreen and deciduous forest curves around a narrow stream, wide gentle canopy with visibly different ages of growth, soft haze and moss, natural cool-green and silver light. A distant soft ridgeline implies the larger watershed. No location claim, sign, logos, people or watermark.",
+    "alt": "A stream in a mixed forest watershed beneath a layered canopy"
+  },
+  "091": {
+    "prompt": "Horizontal photoreal sports editorial. A fictional collegiate sprinter in charcoal and lime practice kit runs through an outdoor red track bend at dawn, captured candidly in one grounded realistic stride, shallow depth of field and distinct painted timing marks, blue-black stands in distance. No extreme reaction, famous person, team insignia, text, logos or watermark.",
+    "alt": "A runner in lime and charcoal rounds a painted outdoor track bend"
+  },
+  "093": {
+    "prompt": "Horizontal atmospheric cinematic outdoor photograph for a fictional endurance memoir. Wet riverside trail at first light turning gently toward a dark ridge; one runner is a small distant figure, dawn amber just touches a high cloud, reeds and slate rainwater foreground. Low-key natural, melancholy but inviting, nothing extreme or unreal. No text, branding or watermark.",
+    "alt": "A distant runner on a wet riverside trail beneath a low dawn ridge"
+  },
+  "094": {
+    "prompt": "Horizontal magazine-style editorial travel photograph in a fictional small riverside European railway town. Terracotta and stone canopy marks the edge of a modest morning market, low warm light, small unidentifiable people walking between the stalls, railway station architecture readable at one end of the scene, leisurely pace. Respectful and unbranded, no readable storefront names, text, watermarks or logos.",
+    "alt": "Morning market stalls between a railway station and a river"
+  },
+  "095": {
+    "prompt": "Horizontal luxury hospitality editorial photograph of a fictional twelve-room brick-house inn. One modest warmly lit room with long dark blackout curtains partially open to a soft street-facing sash window, small brass bedside lamps, two usable surfaces and clean cream bed linen. Intimate warm plaster, putty and oak, composed at human eye-level, believable maintenance details. No hotel brand, text, people or watermark.",
+    "alt": "A quiet guest room with dark curtains, cream bedding and two bedside surfaces"
+  },
+  "073-library-study": {
+    "prompt": "Horizontal realistic editorial photo for a fictional accessible education platform. An adult learner wearing headphones at an accessible-height library computer station, with clear desk and knee clearance, neutral public-library space, natural daylight. The screen is turned away and no words are legible. Unbranded, no logos, no watermark.",
+    "alt": "A learner uses a wheelchair-accessible library workstation with headphones"
+  },
+  "080-bridge-room": {
+    "prompt": "Horizontal respectful synthetic documentary editorial photo. Two adults work together with an adult volunteer on a public computer in a modest community room. Everyone is at eye level, participating by choice. Soft daylight, ordinary furniture, no readable display or text, no real-client claim, logo or watermark.",
+    "alt": "Two adults work together at a community room computer with a volunteer"
+  },
+  "081": {
+    "prompt": "Horizontal documentary-style photograph of an imagined facility's solar array. Warm midday light on photovoltaics on and near a modest commercial building. Ordinary service yard, intact arrays and credible surroundings. No identifiable real facility, no output claim, signs, text, logo or watermark.",
+    "alt": "Midday sun lights rooftop and ground-mounted solar panels at a commercial building"
+  },
+  "086": {
+    "prompt": "Landscape documentary-style synthetic farm photograph. An anonymous adult grower in an unmarked hat checking a small moisture sensor at the edge of ordinary irrigated crop rows. Natural light, credible equipment scale and neutral workwear. No readable screen, identifying signage, logos or watermark.",
+    "alt": "A grower checks a moisture sensor beside irrigated field rows"
+  },
+  "097": {
+    "prompt": "Horizontal culinary editorial for a fictional small neighborhood restaurant. Roast squash, light squash puree and a restrained garnish on an ivory plate at a working kitchen pass. Soft side-light, neutral linen, ordinary service equipment gently blurred. No staff, words, logo or watermark.",
+    "alt": "Roasted squash on an ivory plate at the edge of a restaurant pass"
+  },
+  "098": {
+    "prompt": "Horizontal documentary-style fictional hiking scene. Three anonymous walkers with overnight packs stop briefly at a broad wooded junction at the edge of a damp boardwalk. Gentle grades, pine green and muted late-day amber, modest beginner route, no extreme situation. No legible words, products, logo or watermark.",
+    "alt": "Three overnight walkers stop at a forest trail junction beside a boardwalk"
+  },
+  "099": {
+    "prompt": "Horizontal photoreal concept render for an imagined mid-sized civic sports venue. Eye-level blue metal and pale concrete stadium with open concourse entries and a broad, step-free civic plaza, a few ordinary visitors for scale, bright overcast daylight. No real franchise, legible text, logo or watermark.",
+    "alt": "A concrete and blue metal stadium opens on a broad step-free plaza"
   }
 }
