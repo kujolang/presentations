@@ -1,0 +1,925 @@
+{
+  "minimum": 85,
+  "rubricMaximum": {
+    "originality": 15,
+    "typography": 15,
+    "composition": 15,
+    "narrative": 15,
+    "imagery": 10,
+    "motion": 10,
+    "accessibility": 10,
+    "technical": 10
+  },
+  "decks": [
+    {
+      "id": "061",
+      "collection": 7,
+      "score": 91,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 14,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "The full-bleed planted courtyard establishes the practice. The second architectural photograph makes borrowed light through ribbed glass and oak concrete. The three plans stage covered arrival, a shared step-free approach and a reconfigurable common room, ending on a practical day-in-the-life brief.",
+      "limitations": "The narrow mobile view needs a short scroll to clear the fixed footer on the supporting image text. The text clears it while remaining readable.",
+      "signatureRoutes": [
+        "/habitat/2/",
+        "/habitat/6/",
+        "/habitat/9/"
+      ],
+      "evidence": [
+        "review-07/061-contact.jpg",
+        "review-07/061-checks.json"
+      ]
+    },
+    {
+      "id": "062",
+      "collection": 7,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "A map versus observed journey supplies the opening tension. The three unobtrusive circulation drawings show crossing delay, a reversible corner pilot and shade that preserves usable sidewalk width. The closing walk turns those measurements into an action.",
+      "limitations": "The schematic maps intentionally abstract the surrounding blocks. Small secondary labels benefit from a full-screen or reading-edition view.",
+      "signatureRoutes": [
+        "/common-ground/3/",
+        "/common-ground/5/",
+        "/common-ground/6/"
+      ],
+      "evidence": [
+        "review-07/062-contact.jpg",
+        "review-07/062-checks.json"
+      ]
+    },
+    {
+      "id": "063",
+      "collection": 7,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The sober dark presentation uses a rendered commercial building as property context. The leased/vacant bar, operating-income waterfall and comparable slower leasing scenario deliver a clear, internally legible fictional underwriting case. The close calls for a decision before exclusivity.",
+      "limitations": "The smaller gold chart labels need more viewing distance than the headline typography permits, particularly in a thumbnail.",
+      "signatureRoutes": [
+        "/meridian-properties/3/",
+        "/meridian-properties/6/",
+        "/meridian-properties/8/"
+      ],
+      "evidence": [
+        "review-07/063-contact.jpg",
+        "review-07/063-checks.json"
+      ]
+    },
+    {
+      "id": "064",
+      "collection": 7,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The opening lamination close-up gives the brown and amber system a material basis. The exploded joint, rain protection and temporary bracing frame stages as practical construction decisions. Handover closes the sequence around evidence rather than a slogan.",
+      "limitations": "Secondary amber annotations are visually much quieter than the engineering forms, making their descriptions in the accompanying captions valuable.",
+      "signatureRoutes": [
+        "/timberline/5/",
+        "/timberline/8/",
+        "/timberline/10/"
+      ],
+      "evidence": [
+        "review-07/064-contact.jpg",
+        "review-07/064-checks.json"
+      ]
+    },
+    {
+      "id": "066",
+      "collection": 7,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "Daylight in the opening interior gives the residential promise tangible form. The entry and storage plan, three unit arrangements and shared sidewalk-to-lift diagram support the daily-routine story. The visit-at-your-own-hour invitation carries the daylight idea through the ending.",
+      "limitations": "The plan callouts are more finely set than the adjacent explanatory prose. Some editorial slides lean on a familiar split layout.",
+      "signatureRoutes": [
+        "/northlight/3/",
+        "/northlight/4/",
+        "/northlight/9/"
+      ],
+      "evidence": [
+        "review-07/066-contact.jpg",
+        "review-07/066-checks.json"
+      ]
+    },
+    {
+      "id": "067",
+      "collection": 7,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 12,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The site photograph connects the graphite technical system to actual construction staging. Staged plans separate delivery and public movement. The schedule makes disruption visible, with the handover testing equipment alongside future operators. Closing on a shared drawing fits the capability pitch.",
+      "limitations": "Long monospace headlines can produce fairly short lines. Several stage labels are compact on the graphite plans.",
+      "signatureRoutes": [
+        "/buildwell/1/",
+        "/buildwell/4/",
+        "/buildwell/10/"
+      ],
+      "evidence": [
+        "review-07/067-contact.jpg",
+        "review-07/067-checks.json"
+      ]
+    },
+    {
+      "id": "068",
+      "collection": 7,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "A warm opening photograph shows a lit reading niche, fabric, stone and a path to the door. Soft serif hierarchy supports the quieter subject. The three drawings develop circulation, material effects and lighting placement. Sampling finishes as an in-room test.",
+      "limitations": "Several schematic material and lighting frames are deliberately subtle and reward inspecting the captions or a larger projection.",
+      "signatureRoutes": [
+        "/quiet-spaces/2/",
+        "/quiet-spaces/4/",
+        "/quiet-spaces/6/"
+      ],
+      "evidence": [
+        "review-07/068-contact.jpg",
+        "review-07/068-checks.json"
+      ]
+    },
+    {
+      "id": "069",
+      "collection": 7,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "Reusing the same shell in each staged drawing makes the distinction between retained fabric and added program legible. Warehouse rehearsal, a repurposed post office and school market support the final reversible test. A restrained survey-sheet palette unifies the research case.",
+      "limitations": "The consistent outline treatment is efficient for comparison, with less visual differentiation between case studies than the typography provides.",
+      "signatureRoutes": [
+        "/rebuild/3/",
+        "/rebuild/6/",
+        "/rebuild/8/"
+      ],
+      "evidence": [
+        "review-07/069-contact.jpg",
+        "review-07/069-checks.json"
+      ]
+    },
+    {
+      "id": "070",
+      "collection": 7,
+      "score": 91,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 14,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "Yellow force diagrams against charcoal support a clear progression from deck-to-ground load to normalized deflection and reactions on a simplified beam. The offset bench model shows 100 N resolved to 75 N and 25 N. The close invites a controlled change in one variable.",
+      "limitations": "Small dimensions and secondary labels work best alongside the visible caption or a larger display.",
+      "signatureRoutes": [
+        "/foundation/1/",
+        "/foundation/5/",
+        "/foundation/8/"
+      ],
+      "evidence": [
+        "review-07/070-contact.jpg",
+        "review-07/070-checks.json"
+      ]
+    },
+    {
+      "id": "071",
+      "collection": 8,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The visual field notes follow a concrete learning sequence from school route observation to alternate student response methods and a public exhibition that explains a revision. Short headline typography and illustrative paths keep the pitch approachable.",
+      "limitations": "Abstract line drawings and small labels make the examples feel like working diagrams. The text carries some of the institutional character.",
+      "signatureRoutes": [
+        "/tomorrow-school/2/",
+        "/tomorrow-school/6/",
+        "/tomorrow-school/7/"
+      ],
+      "evidence": [
+        "review-08/071-contact.jpg",
+        "review-08/071-checks.json"
+      ]
+    },
+    {
+      "id": "073",
+      "collection": 8,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The wheelchair-clear workstation image supports the inclusive framing. Staged examples show reading or listening toward the same goal, offline saved versus queued versus submitted states, and the browser, assistive and print editions. The mint typography keeps the product language legible.",
+      "limitations": "The dense three-column comparison on the closing stage benefits from its adjacent text and transcript.",
+      "signatureRoutes": [
+        "/open-classroom/3/",
+        "/open-classroom/4/",
+        "/open-classroom/12/"
+      ],
+      "evidence": [
+        "review-08/073-contact.jpg",
+        "review-08/073-checks.json"
+      ]
+    },
+    {
+      "id": "074",
+      "collection": 8,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "Documentary-style pump imagery anchors a village route and maintenance discussion. The illustrative $90,000 allocations show four costs that reconcile to the total, with repair responsibility and updates sustaining the ask.",
+      "limitations": "Several narrow budget and route annotations lose prominence at overview scale.",
+      "signatureRoutes": [
+        "/water-for-all/2/",
+        "/water-for-all/5/",
+        "/water-for-all/13/"
+      ],
+      "evidence": [
+        "review-08/074-contact.jpg",
+        "review-08/074-checks.json"
+      ]
+    },
+    {
+      "id": "075",
+      "collection": 8,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "A concrete permit case connects intake, requesting one correction with the original context, and issuing a revision with notice. Framed interface examples keep the service handoffs inspectable and avoid invented improvement percentages.",
+      "limitations": "The wireframes serve as comparisons and are visually restrained. Secondary interface text is compact.",
+      "signatureRoutes": [
+        "/civic-lab/3/",
+        "/civic-lab/8/",
+        "/civic-lab/13/"
+      ],
+      "evidence": [
+        "review-08/075-contact.jpg",
+        "review-08/075-checks.json"
+      ]
+    },
+    {
+      "id": "076",
+      "collection": 8,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "Opening with a hide-and-reveal recall prompt makes the audience practice the method. The later question-writing and spaced retrieval sequences are similarly attached to a decision. Violet stage design gives consistent contrast and the close invites a next-day replay.",
+      "limitations": "Card artwork is schematic and secondary explanatory text is small at overview scale.",
+      "signatureRoutes": [
+        "/learning-how-to-learn/1/",
+        "/learning-how-to-learn/3/",
+        "/learning-how-to-learn/4/"
+      ],
+      "evidence": [
+        "review-08/076-contact.jpg",
+        "review-08/076-checks.json"
+      ]
+    },
+    {
+      "id": "077",
+      "collection": 8,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The underwater photograph fills the opening frame at desktop and mobile, giving the sunbeam question a visible point of reference. Stages track changing light with depth, diel migration and a vent ecosystem. The deep-blue treatment and credited educational sources carry the descent.",
+      "limitations": "A few ecosystem labels are compact. The mobile toolbar wraps into two rows before the full-bleed opening.",
+      "signatureRoutes": [
+        "/the-ocean-classroom/2/",
+        "/the-ocean-classroom/6/",
+        "/the-ocean-classroom/10/"
+      ],
+      "evidence": [
+        "review-08/077-contact.jpg",
+        "review-08/077-checks.json"
+      ]
+    },
+    {
+      "id": "078",
+      "collection": 8,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The presentation stages a screen-reader or keyboard task, a form with a named error target, and Escape restoring focus from a calendar. Those interaction states teach precise behavior and pair with usable sequence controls and transcripts.",
+      "limitations": "The interface illustrations are intentionally compact, so the full-size and text editions are helpful for reading every control label.",
+      "signatureRoutes": [
+        "/equal-access/2/",
+        "/equal-access/6/",
+        "/equal-access/13/"
+      ],
+      "evidence": [
+        "review-08/078-contact.jpg",
+        "review-08/078-checks.json"
+      ]
+    },
+    {
+      "id": "079",
+      "collection": 8,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "An inviting library interior sets the public-space brief. The stage plans trace circulation past a busy lobby, explain sharing rooms after hours and model a reset between programs. The closing floor plan makes a trial concrete.",
+      "limitations": "Mostly additive plan reveals are useful for comparison but use a relatively understated motion vocabulary.",
+      "signatureRoutes": [
+        "/the-community-library-of-2035/3/",
+        "/the-community-library-of-2035/9/",
+        "/the-community-library-of-2035/12/"
+      ],
+      "evidence": [
+        "review-08/079-contact.jpg",
+        "review-08/079-checks.json"
+      ]
+    },
+    {
+      "id": "080",
+      "collection": 8,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The participant image supports a human opening. Stages separate the returning subset from overall attendance, explain completion denominators and show what the team can safely try next with a supervised evening pilot and review date.",
+      "limitations": "The statistical reveals make the comparison clearer while using a relatively understated motion vocabulary.",
+      "signatureRoutes": [
+        "/small-actions-lasting-change/2/",
+        "/small-actions-lasting-change/5/",
+        "/small-actions-lasting-change/11/"
+      ],
+      "evidence": [
+        "review-08/080-contact.jpg",
+        "review-08/080-checks.json"
+      ]
+    },
+    {
+      "id": "081",
+      "collection": 9,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The solar worksite photograph connects the company overview to the audience’s site question. DC conversion, the meter, a shared load/generation timeline and changing shadow direction make the concept sequence observable. The marked midday power shortfall is 45−38=7 kW.",
+      "limitations": "The diagram is a site-study scenario without an installed-array prediction; dense annotated states reward opening the transcript.",
+      "signatureRoutes": [
+        "/solstice/3/",
+        "/solstice/4/",
+        "/solstice/6/"
+      ],
+      "evidence": [
+        "review-09/081-contact.jpg",
+        "review-09/081-checks.json"
+      ]
+    },
+    {
+      "id": "082",
+      "collection": 9,
+      "score": 88,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The rotor, generator and shore sequence establishes the energy path before the flow reversal. The third figure uses a candidate overlay to position the cable relative to traffic and habitat. The nautical drawing style and clear labels do separate explanatory work.",
+      "limitations": "The site mapping intentionally omits navigational scale, and several intervening slides use text-first layouts.",
+      "signatureRoutes": [
+        "/tidal/3/",
+        "/tidal/4/",
+        "/tidal/5/"
+      ],
+      "evidence": [
+        "review-09/082-contact.jpg",
+        "review-09/082-checks.json"
+      ]
+    },
+    {
+      "id": "083",
+      "collection": 9,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "Seasonal crop sections and a preserved root sample bring a genuine object of study into the agricultural presentation. Side-by-side rainfall states share an event and baseline, with qualitative labels that separate what was seen from what could be measured.",
+      "limitations": "The root structures are schematic; visual differences do not imply measured infiltration or yield.",
+      "signatureRoutes": [
+        "/evergreen/3/",
+        "/evergreen/6/",
+        "/evergreen/9/"
+      ],
+      "evidence": [
+        "review-09/083-contact.jpg",
+        "review-09/083-checks.json"
+      ]
+    },
+    {
+      "id": "084",
+      "collection": 9,
+      "score": 89,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "The carbon ledger keeps stock and flow distinct, with 100 initial units and incoming and outgoing changes of 8 and 6 adding to 102. Separate directions for sea exchange and storage across timescales make the scientific story clearer than the counter alone.",
+      "limitations": "The cover and technical illustrations are schematic. The text-heavy opener remains readable after a short scroll at a smaller desktop height.",
+      "signatureRoutes": [
+        "/the-carbon-equation/2/",
+        "/the-carbon-equation/4/",
+        "/the-carbon-equation/5/"
+      ],
+      "evidence": [
+        "review-09/084-contact.jpg",
+        "review-09/084-checks.json"
+      ]
+    },
+    {
+      "id": "085",
+      "collection": 9,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "An identifiable branch connects storage to the feeder, and the support graph correctly distinguishes 200 kW over two hours from 400 kWh delivered. The closing operating comparison ties alternatives to different service needs and durations.",
+      "limitations": "The one-line diagrams simplify reserve and losses; actual procurement and engineering criteria would require further data.",
+      "signatureRoutes": [
+        "/terragrid/3/",
+        "/terragrid/5/",
+        "/terragrid/10/"
+      ],
+      "evidence": [
+        "review-09/085-contact.jpg",
+        "review-09/085-checks.json"
+      ]
+    },
+    {
+      "id": "086",
+      "collection": 9,
+      "score": 91,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "Documentary-style farm art sets a field-report tone. The probe-to-log record has a real workflow and the example’s 48−42=6 mm reduction uses a shared scale. The interrupted chart leaves unverified points visibly absent, and the text separates water application from yield.",
+      "limitations": "The comparison represents fictional trial blocks rather than a general irrigation recommendation.",
+      "signatureRoutes": [
+        "/field-notes/3/",
+        "/field-notes/4/",
+        "/field-notes/5/"
+      ],
+      "evidence": [
+        "review-09/086-contact.jpg",
+        "review-09/086-checks.json"
+      ]
+    },
+    {
+      "id": "087",
+      "collection": 9,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The repair-stage chair gives the circular strategy a concrete object. Disassembly, routes after inspection, and the return-to-user sequence show different outcomes and identify where a return decision occurs.",
+      "limitations": "The lifecycle illustration shows a concept path without treating arrows as measured distance or benefit.",
+      "signatureRoutes": [
+        "/second-life/3/",
+        "/second-life/4/",
+        "/second-life/7/"
+      ],
+      "evidence": [
+        "review-09/087-contact.jpg",
+        "review-09/087-checks.json"
+      ]
+    },
+    {
+      "id": "088",
+      "collection": 9,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "Forest photography establishes the watershed and place. Sequential stand and corridor overlays relate intact cover, water shade and a road break. The final comparison distinguishes natural regeneration from selected planting and proposes separate monitoring.",
+      "limitations": "Individual objects and corridor extents are schematic and accompanied by a text equivalent.",
+      "signatureRoutes": [
+        "/boreal/3/",
+        "/boreal/4/",
+        "/boreal/5/"
+      ],
+      "evidence": [
+        "review-09/088-contact.jpg",
+        "review-09/088-checks.json"
+      ]
+    },
+    {
+      "id": "090",
+      "collection": 9,
+      "score": 87,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "A map of essential services makes the need more legible before the power plot. The load window correctly yields 30 kW × 4 h = 120 kWh. The microgrid depiction shows the ordinary grid and a local boundary with a check on actual service.",
+      "limitations": "At the smaller desktop height, the closing slide needs a scroll. The critical load example is descriptive rather than sizing advice.",
+      "signatureRoutes": [
+        "/beyond-the-grid/2/",
+        "/beyond-the-grid/3/",
+        "/beyond-the-grid/4/"
+      ],
+      "evidence": [
+        "review-09/090-contact.jpg",
+        "review-09/090-checks.json"
+      ]
+    },
+    {
+      "id": "091",
+      "collection": 10,
+      "score": 89,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "The runner photograph and vivid track marks anchor the performance deck. Separate timing gates, a fixed camera study, and equal 54-second totals with different measured splits make the coaching idea easy to follow.",
+      "limitations": "The opening supplement extends beyond the initial viewport at a smaller desktop height and remains reachable by scrolling. The video study uses normalized illustrations, not performance prescription.",
+      "signatureRoutes": [
+        "/velocity/2/",
+        "/velocity/3/",
+        "/velocity/4/"
+      ],
+      "evidence": [
+        "review-10/091-contact.jpg",
+        "review-10/091-checks.json"
+      ]
+    },
+    {
+      "id": "092",
+      "collection": 10,
+      "score": 87,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": "The venue bowl frames two kinds of guest trips, while the attendance sequence converts the illustrated 360/540 split out of 900 into an operational decision. The graphic differentiates both arrival communication and staff placement.",
+      "limitations": "Two staged route comparisons reuse the same bowl geometry, and the late-slide affordance can sit near the footer on shorter desktop viewports.",
+      "signatureRoutes": [
+        "/matchday/2/",
+        "/matchday/3/",
+        "/matchday/4/"
+      ],
+      "evidence": [
+        "review-10/092-contact.jpg",
+        "review-10/092-checks.json"
+      ]
+    },
+    {
+      "id": "093",
+      "collection": 10,
+      "score": 91,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 14,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "Wet landscape photography, a close fictional account and a steady route scale create a quiet endurance narrative. The profiles keep a common vertical elevation reference, with 115→242→580→815 m on ascent and 720→545→265→112 m on return. The relay point and redraw make the diversion intelligible.",
+      "limitations": "Horizontal route spacing is explicitly schematic, and the illustrations do not suggest real navigation.",
+      "signatureRoutes": [
+        "/the-long-run/3/",
+        "/the-long-run/6/",
+        "/the-long-run/9/"
+      ],
+      "evidence": [
+        "review-10/093-contact.jpg",
+        "review-10/093-checks.json"
+      ]
+    },
+    {
+      "id": "094",
+      "collection": 10,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "The market image, restrained poster-like route marks and offline field card frame a slow-travel experience instead of a list of stops. Both routes use the same meeting point and clearly name their different shelter, terrain and return assumptions.",
+      "limitations": "Placeholder story locations are treated as fictional examples, with no accessibility promises for a real destination.",
+      "signatureRoutes": [
+        "/elsewhere/2/",
+        "/elsewhere/6/",
+        "/elsewhere/7/"
+      ],
+      "evidence": [
+        "review-10/094-contact.jpg",
+        "review-10/094-checks.json"
+      ]
+    },
+    {
+      "id": "095",
+      "collection": 10,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "Interior photography supports the quiet pacing. Distinct arrival routes, the curtains/surfaces/controls room stages, and the after-hours landmarks make the hospitality concept concrete without resorting to marketing-only mood boards.",
+      "limitations": "The foyer and room figures portray design intent and do not stand in for an as-built accessibility inspection.",
+      "signatureRoutes": [
+        "/house-no-9/2/",
+        "/house-no-9/4/",
+        "/house-no-9/6/"
+      ],
+      "evidence": [
+        "review-10/095-contact.jpg",
+        "review-10/095-checks.json"
+      ]
+    },
+    {
+      "id": "097",
+      "collection": 10,
+      "score": 91,
+      "rubric": {
+        "originality": 14,
+        "typography": 14,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "The squash image and the designed three-course menu establish a coherent restaurant identity. The service pass sequence, room model with 18/27/36 covers on the same scale, and a paired pilot comparison connect the dining concept to a specific learning decision.",
+      "limitations": "Cover counts are for a fictional room and single seating. The examples do not forecast revenue or claim dietary suitability.",
+      "signatureRoutes": [
+        "/beyond-the-plate/4/",
+        "/beyond-the-plate/6/",
+        "/beyond-the-plate/9/"
+      ],
+      "evidence": [
+        "review-10/097-contact.jpg",
+        "review-10/097-checks.json"
+      ]
+    },
+    {
+      "id": "098",
+      "collection": 10,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "Outdoor photography places beginner visitors in the setting. Shared route checkpoints, a visible sheltered return alternative, and a bring/loan/adapt kit composition make trip expectations explicit. The conceptual map separates readiness from terrain preference.",
+      "limitations": "The map is deliberately unsuitable for navigation. Actual routing and weather decisions remain with the guide.",
+      "signatureRoutes": [
+        "/basecamp/3/",
+        "/basecamp/5/",
+        "/basecamp/6/"
+      ],
+      "evidence": [
+        "review-10/098-contact.jpg",
+        "review-10/098-checks.json"
+      ]
+    },
+    {
+      "id": "099",
+      "collection": 10,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": "The stadium render and contrasting circulation sections carry the architecture brief. Arrival origins, reversal through the concourse and a stepped view-reference diagram make separate operating and seating questions visible. A later route scenario makes the facility experience concrete.",
+      "limitations": "The seating and operating diagrams portray a fictional design study. The local grade and full sightline measurements remain an evaluation requirement in the narrative.",
+      "signatureRoutes": [
+        "/stadium-of-tomorrow/2/",
+        "/stadium-of-tomorrow/4/",
+        "/stadium-of-tomorrow/5/"
+      ],
+      "evidence": [
+        "review-10/099-contact.jpg",
+        "review-10/099-checks.json"
+      ]
+    }
+  ]
+}
