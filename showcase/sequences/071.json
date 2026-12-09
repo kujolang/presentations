@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "The first question is outside",
+    "label": "Walk the block before drawing the water map",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Start where the group can meet",
+        "text": "Leave the school gate with a common question. Mark where the group starts so the resulting map can be followed by somebody who did not join the walk.",
+        "art": "field-gate",
+        "point": [
+          242,
+          233
+        ]
+      },
+      {
+        "title": "Stop and record what is heard",
+        "text": "At the pocket park, write the sound or movement the group noticed. Keep the observation separate from an explanation the class will test later.",
+        "art": "field-park",
+        "point": [
+          470,
+          188
+        ]
+      },
+      {
+        "title": "Compare another place on the same map",
+        "text": "The storm drain gives the group a second place to observe. In the next lesson, compare the two observations and find a way to explain differences.",
+        "art": "field-drain",
+        "point": [
+          508,
+          273
+        ]
+      }
+    ],
+    "marker": "Student field group"
+  },
+  {
+    "slide": "Ask families what the map leaves out",
+    "label": "Invite a family observation without choosing the medium",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Leave room for a written note",
+        "text": "Send the draft with one useful question. A short note about a place someone uses can give the class a view it missed on the walk.",
+        "art": "family-note"
+      },
+      {
+        "title": "Accept a mark on the map",
+        "text": "A family can place a marker rather than writing a description. The class can ask a follow-up question before deciding what to add.",
+        "art": "family-pin"
+      },
+      {
+        "title": "Accept a voice response with consent",
+        "text": "A short voice response records a place in the family’s words. Bring only the shared observation back into the draft and ask before reusing a recording.",
+        "art": "family-voice"
+      }
+    ]
+  },
+  {
+    "slide": "Show the revision",
+    "label": "Make the revision part of the work",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Keep the first draft",
+        "text": "The first map records what the group noticed before it consulted other people. That record gives the class a real comparison.",
+        "art": "revision-first"
+      },
+      {
+        "title": "Show the marked change",
+        "text": "The edited map identifies a waiting point from the family consultation. Leave the new graphic visibly distinct from the original route.",
+        "art": "revision-mark"
+      },
+      {
+        "title": "Say why the map changed",
+        "text": "Name the change and explain whose observation helped make it. The reader can then see why the revision is an improvement for the map’s purpose.",
+        "art": "revision-explain"
+      }
+    ]
+  }
+]

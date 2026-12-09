@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Turn the checklist into a handoff",
+    "label": "Turn preparation into an actionable handoff",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Show the actionable item",
+        "text": "In this fictional example, reviewers need the street and closure hours to compare the request with existing uses. List exactly what is being requested before asking a person to submit.",
+        "art": "check-need"
+      },
+      {
+        "title": "Name who can provide it",
+        "text": "The organizer supplies the intended closure and hours. Staff should explain an unusual boundary rather than asking the organizer to force it into an incorrect preset.",
+        "art": "check-owner"
+      },
+      {
+        "title": "Publish a real path for a missing detail",
+        "text": "If a map boundary or time is unknown, show where to ask before submission. The rest of the checklist remains visible so one gap does not erase completed work.",
+        "art": "check-help"
+      }
+    ]
+  },
+  {
+    "slide": "Simulate an incomplete request",
+    "label": "Revise one part without restarting the packet",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Identify the missing item",
+        "text": "The fictional resident submitted the street and time but omitted the safety contact. The desk must be able to ask for that item directly.",
+        "art": "packet-gap"
+      },
+      {
+        "title": "Explain the request and keep the context",
+        "text": "The revision message names the contact item and where to send it. The applicant can still see the original street and event hours alongside the request.",
+        "art": "packet-correction"
+      },
+      {
+        "title": "Acknowledge the corrected item",
+        "text": "Record that the revised detail was received in the original case. A named next step lets the applicant confirm the first submission was not lost.",
+        "art": "packet-confirm"
+      }
+    ]
+  },
+  {
+    "slide": "Decide who updates a date",
+    "label": "Track a postponement without breaking the record",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Show the permit as originally issued",
+        "text": "Keep the existing event decision, original date and case reference retrievable. An organizer may need those details when requesting a change.",
+        "art": "date-before"
+      },
+      {
+        "title": "Assign responsibility for review",
+        "text": "The organizer submits a proposed new date. Staff check the requested change and verify what other teams or nearby addresses would need notice.",
+        "art": "date-request"
+      },
+      {
+        "title": "Issue the revision and notify affected people",
+        "text": "The revised decision keeps the existing reference and points to its prior version. Staff update the local notice and record which teams received the change.",
+        "art": "date-relink"
+      }
+    ]
+  }
+]

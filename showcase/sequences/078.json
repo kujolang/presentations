@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Follow the screen by keyboard",
+    "label": "Keep the visible focus aligned to the next task",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Enter the room search",
+        "text": "Start from the room search action. A strong visible outline identifies which control will respond if the visitor presses Enter.",
+        "art": "focus-find",
+        "point": [
+          134,
+          169
+        ]
+      },
+      {
+        "title": "Reach the next useful field",
+        "text": "After finding a room, the next relevant control lets the visitor choose a time. Order follows the task rather than the decorative layout.",
+        "art": "focus-time",
+        "point": [
+          321,
+          169
+        ]
+      },
+      {
+        "title": "Arrive at confirmation with context",
+        "text": "The confirmation step follows the choice. Keep the selected room and time available and let the visitor read the policy before acting.",
+        "art": "focus-confirm",
+        "point": [
+          507,
+          169
+        ]
+      }
+    ],
+    "marker": "Focused booking control"
+  },
+  {
+    "slide": "Give error text an address",
+    "label": "Show the error where recovery is possible",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Start with a named input",
+        "text": "The learner can find the required input because it has a descriptive visible label. An accessibility name and the visible label support the same task.",
+        "art": "error-field"
+      },
+      {
+        "title": "Name the problem near the input",
+        "text": "When the address is missing, the message is visibly beside the control and should be programmatically associated with it. Do not make color the only error signal.",
+        "art": "error-associate"
+      },
+      {
+        "title": "Keep the form ready to correct",
+        "text": "Return a meaningful focus target, retain the other booking choices and show what still needs attention. Recheck the message with keyboard and a screen reader.",
+        "art": "error-recover"
+      }
+    ]
+  },
+  {
+    "slide": "Close the calendar without a detour",
+    "label": "Return keyboard focus to a predictable place",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin at the control that opens the dialog",
+        "text": "An accessible calendar control names what it opens. Activate it from the keyboard and identify where focus should land.",
+        "art": "dialog-invoke"
+      },
+      {
+        "title": "Keep the task reachable inside the dialog",
+        "text": "The dialog has a name, meaningful date options and an available close control. Review where focus enters and whether keyboard users can reach the choices.",
+        "art": "dialog-inside"
+      },
+      {
+        "title": "Return focus to the trigger",
+        "text": "With the calendar closed, focus returns to the control that opened it. If a date was chosen, present it in plain text where the user expects.",
+        "art": "dialog-back"
+      }
+    ]
+  }
+]

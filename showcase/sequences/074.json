@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Map the places water is collected",
+    "label": "Show both the network and the walk to it",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Locate the intact source",
+        "text": "The concept starts at a source and marks the places where residents already collect water. Qualified teams verify whether the source and proposed approach are appropriate.",
+        "art": "water-source",
+        "point": [
+          100,
+          196
+        ]
+      },
+      {
+        "title": "Follow the proposed shared route",
+        "text": "The illustrative system moves through a shared tank to three points. Compare access during ordinary collection hours and identify which decisions need local review.",
+        "art": "water-tank",
+        "point": [
+          286,
+          166
+        ]
+      },
+      {
+        "title": "Add residents’ walking routes",
+        "text": "Plot the routes people can use when collecting water and during a closure. A line on a supply map does not automatically mean somebody can reach the tap.",
+        "art": "water-walk",
+        "point": [
+          465,
+          259
+        ]
+      }
+    ],
+    "marker": "Pipe and access check"
+  },
+  {
+    "slide": "Fund the system and its care",
+    "label": "Budget for setup and care after the ribbon",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Put the initial works in a named line",
+        "text": "Installation takes $45,000 of the fictional $90,000. That is half the budget, so the other half can be visibly assigned to work after installation.",
+        "art": "budget-install"
+      },
+      {
+        "title": "Set aside operations and monitoring",
+        "text": "Add $18,000 for operators and training and $12,000 for monitoring. They support different commitments and should remain separately reviewable.",
+        "art": "budget-operate"
+      },
+      {
+        "title": "Keep the contingency purpose visible",
+        "text": "The last $15,000 remains for approved contingencies, completing the $90,000 plan. Publish who can authorize a draw and explain any changed category.",
+        "art": "budget-reserve"
+      }
+    ]
+  },
+  {
+    "slide": "Ask the operators for a trial report",
+    "label": "Follow one issue through local operations",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Keep the first report",
+        "text": "Record which public tap was reported unavailable and when. Do not collect personal information that the operating group does not need.",
+        "art": "trial-issue"
+      },
+      {
+        "title": "Document action and available alternatives",
+        "text": "The named operator records the site check, the immediate action and how neighbors learned about alternate access. A repair is distinct from notice that the tap closed.",
+        "art": "trial-action"
+      },
+      {
+        "title": "Show how the matter closed",
+        "text": "The report ties restoration time and follow-up communication to the original complaint. Review it alongside downtime and operating workload before making any scale decision.",
+        "art": "trial-close"
+      }
+    ]
+  }
+]

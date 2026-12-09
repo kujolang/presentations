@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Start with the repeat visits",
+    "label": "Keep the denominator visible when reporting repeat visits",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with the group who attended",
+        "text": "Eighty fictional households attended at least once. Counting households separately from visits prevents a frequent participant from inflating the number of people served.",
+        "art": "count-attend"
+      },
+      {
+        "title": "Show the returning group as a subset",
+        "text": "Forty-six of the same 80 households returned. The bar keeps the original denominator while highlighting the subset in a separately labeled part.",
+        "art": "count-return"
+      },
+      {
+        "title": "Describe what the count can support",
+        "text": "Returning households may have found another reason to visit. Households with one visit could have completed a one-time task; the count alone does not explain either experience.",
+        "art": "count-context"
+      }
+    ]
+  },
+  {
+    "slide": "Show one outcome with its denominator",
+    "label": "Report task outcomes against the right group",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Report who enrolled first",
+        "text": "Forty-two people enrolled for the fictional course. Use that full count as the starting measure before describing the people who submitted work.",
+        "art": "outcome-enrolled"
+      },
+      {
+        "title": "Separate people who submitted",
+        "text": "Thirty participants submitted the final task. Twelve did not submit, so the task result should not be represented as a judgment about every enrollee.",
+        "art": "outcome-submitted"
+      },
+      {
+        "title": "State the outcome with both comparison groups",
+        "text": "Twenty-four of 30 submissions met the stated criteria, out of 42 enrolled altogether. Keep the denominator visible when discussing completion or task performance.",
+        "art": "outcome-criteria"
+      }
+    ]
+  },
+  {
+    "slide": "Put next year's promise on a calendar",
+    "label": "Give the promise a date and evidence",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Open a supervised evening trial",
+        "text": "Offer one additional session outside weekday working hours. Announce the pilot and the review timing so the service change is understandable to regular visitors.",
+        "art": "trial-start"
+      },
+      {
+        "title": "Record attendance, return and cost",
+        "text": "The team uses the same attendance definitions and collects costs throughout the trial. Note how people learned about the session and whether anyone still could not attend.",
+        "art": "trial-measure"
+      },
+      {
+        "title": "Review after two months",
+        "text": "The board revisits whether to continue, revise or end the trial. Share the evidence, the decision and how attendees can find the new schedule.",
+        "art": "trial-board"
+      }
+    ]
+  }
+]

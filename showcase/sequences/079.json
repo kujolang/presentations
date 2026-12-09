@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Make a quiet route past the busy hour",
+    "label": "Hold two library journeys in the same floor plan",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Arrive at the welcome area",
+        "text": "The welcome desk, seating and route options are visible from the ordinary entrance. A visitor can step aside without blocking the main path.",
+        "art": "quiet-welcome",
+        "point": [
+          133,
+          200
+        ]
+      },
+      {
+        "title": "Leave space for the scheduled program’s arrival",
+        "text": "Children and families use the broad approach toward the busy room. Staff keep the collection route separate from a brief bottleneck at the event door.",
+        "art": "quiet-program",
+        "point": [
+          297,
+          211
+        ]
+      },
+      {
+        "title": "Take the quiet aisle past that arrival",
+        "text": "A separate passage reaches the reading room without threading the event queue. Sightlines and a direct return path keep it usable throughout the day.",
+        "art": "quiet-route",
+        "point": [
+          488,
+          210
+        ]
+      }
+    ],
+    "marker": "Visitor route"
+  },
+  {
+    "slide": "Build the after-hours boundary deliberately",
+    "label": "Close the collections without closing civic space",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Keep the community entrance readable",
+        "text": "The shared room’s after-hours visitors use the planned entrance. The split only works if the route is recognizable while the full library is staffed.",
+        "art": "after-in"
+      },
+      {
+        "title": "Make one clear boundary after hours",
+        "text": "Staff can secure the collection while leaving an entry, shared room and accessible restroom open. The boundary needs a clear label in temporary and permanent signage.",
+        "art": "after-secure"
+      },
+      {
+        "title": "Rehearse leaving when the meeting ends",
+        "text": "Check the route from the room through the restroom and vestibule. Meeting staff can explain the closing procedure without reopening the rest of the library.",
+        "art": "after-leave"
+      }
+    ]
+  },
+  {
+    "slide": "Trial the library before building",
+    "label": "Check a room plan with the people who run it",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Lay out furniture from its storage point",
+        "text": "Use the planned door, storage location and a taped full-size furniture arrangement. Ask the people setting up to check turning room and access.",
+        "art": "mock-setup"
+      },
+      {
+        "title": "Host an ordinary program",
+        "text": "Run a real-scale activity and observe how people arrive, sit, take a break and leave. Compare the usable route against the plan rather than estimating from a drawing.",
+        "art": "mock-program"
+      },
+      {
+        "title": "Restore the room and count the necessary steps",
+        "text": "Check whether staff can return furniture, close the room and leave the entry clear. Carry their observed steps and unresolved access needs to the design review.",
+        "art": "mock-close"
+      }
+    ]
+  }
+]

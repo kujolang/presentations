@@ -172,7 +172,7 @@ Keep a help line and counter option staffed during the pilot. Document service c
 @076 | Workshop | Students practicing independent study | tactile index cards and bold counters | #292647 #fff2da #ffca70 | sans | flashcards and elapsed time
 ! https://ies.ed.gov/ncee/wwc/PracticeGuide/1
 ## Run a small memory experiment
-Read these three words once: lantern, compass, river. Look away and write as many as you can remember. Bring this rough score with you to the end.
+Read the three words in the first step once, then choose the recall step and look away. Write as many as you remember. Bring this rough score with you to the end.
 + feature | Lantern | Compass | River
 ## Let retrieval happen before checking
 Recall requires producing something from memory. Checking afterward keeps a missing word from being mistaken for a remembered one.

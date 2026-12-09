@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "One lesson, several legitimate routes",
+    "label": "Offer a real route through the same lesson",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin with structured text",
+        "text": "The heading names the task, and the reading gives its input and worked example in order. The learner does not need to solve a navigation puzzle before starting.",
+        "art": "routes-read"
+      },
+      {
+        "title": "Offer audio with a reachable transcript",
+        "text": "A learner who chooses audio can switch to the written transcript. Keep spoken instructions, diagram labels and the task in the same sequence as the text edition.",
+        "art": "routes-listen"
+      },
+      {
+        "title": "Return each learner to one practice goal",
+        "text": "The routes converge on the same estimate and written reasoning. A teacher can use the same skill criteria regardless of which route a learner used.",
+        "art": "routes-check"
+      }
+    ]
+  },
+  {
+    "slide": "Limit where a connection is required",
+    "label": "Keep the moment that needs a connection explicit",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Download the reading and practice",
+        "text": "Package the headings, diagram labels and answer spaces together. Test that the lesson opens on an actual student device with the connection turned off.",
+        "art": "offline-bundle"
+      },
+      {
+        "title": "Show which action needs reconnection",
+        "text": "Preparing the response can happen without a connection. Sending it for teacher review requires a working connection, so the interface should name that boundary.",
+        "art": "offline-queued"
+      },
+      {
+        "title": "Distinguish saved from submitted work",
+        "text": "Until a submission receipt arrives, leave the response available and mark that it has not been shared. A learner can confirm the result on the next connection.",
+        "art": "offline-resume"
+      }
+    ]
+  },
+  {
+    "slide": "Show the same lesson three ways",
+    "label": "Ask whether every route produces comparable work",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Complete the browser task",
+        "text": "Find the objective, read the diagram and record the estimate. Confirm that all parts can be reached and submitted in that order.",
+        "art": "editions-browser"
+      },
+      {
+        "title": "Run it with assistive reading",
+        "text": "Use the same task with meaningful headings, diagram text and reading order. The example should produce the same reasoning rather than a shorter alternate assignment.",
+        "art": "editions-assist"
+      },
+      {
+        "title": "Check that print can stand on its own",
+        "text": "The printed page carries labels and a space for the answer. Assess the same math reasoning whichever of the three editions a student chooses.",
+        "art": "editions-print"
+      }
+    ]
+  }
+]

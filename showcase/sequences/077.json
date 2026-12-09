@@ -1,0 +1,94 @@
+[
+  {
+    "slide": "Follow light as it thins",
+    "label": "Follow the usable light, then the trace that is left",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start where photosynthesis can use sunlight",
+        "text": "Near the surface, phytoplankton can use sunlight when conditions provide enough light. Suspended material can reduce how far it reaches.",
+        "art": "layer-top",
+        "point": [
+          218,
+          138
+        ]
+      },
+      {
+        "title": "Continue into limited natural light",
+        "text": "The twilight band keeps some natural light in favorable water, but amounts are too low to support photosynthesis through the layer. Some animals can still detect silhouettes.",
+        "art": "layer-dim",
+        "point": [
+          259,
+          206
+        ]
+      },
+      {
+        "title": "Reach water below useful daylight",
+        "text": "At greater depths, a lamp or a light-producing organism is a separate source. An observation beam shows a small part of a much larger dark scene.",
+        "art": "layer-dark",
+        "point": [
+          321,
+          284
+        ]
+      }
+    ],
+    "marker": "Illustrative point of observation"
+  },
+  {
+    "slide": "Up at night, down by day",
+    "label": "Trace one possible daily movement",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Start during daylight below the surface",
+        "text": "Some marine species spend daylight deeper, where light conditions change their visibility. The exact depth can vary with the species and conditions.",
+        "art": "migration-day",
+        "point": [
+          221,
+          278
+        ]
+      },
+      {
+        "title": "Move closer to the surface after dark",
+        "text": "Some animals move upward after dusk, where feeding conditions can differ. Other species, including prey, may have their own routes.",
+        "art": "migration-up",
+        "point": [
+          321,
+          145
+        ]
+      },
+      {
+        "title": "Return toward deeper water at dawn",
+        "text": "The example draws a return to deeper water as light increases. Compare both legs to see why a single observation at one depth can miss the daily pattern.",
+        "art": "migration-down",
+        "point": [
+          466,
+          281
+        ]
+      }
+    ],
+    "marker": "One migrating animal"
+  },
+  {
+    "slide": "Compare a vent community",
+    "label": "Connect vent chemistry to an ecosystem",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin with a vent mixing zone",
+        "text": "Fluids from some vents mix with surrounding seawater. This creates chemical conditions that can supply energy to certain microbes.",
+        "art": "vent-fluid"
+      },
+      {
+        "title": "Add the microbial producers",
+        "text": "The illustrated microbes use chemical reactions for energy rather than depending on sunlight at that location. They can provide organic matter at the base of a local web.",
+        "art": "vent-microbes"
+      },
+      {
+        "title": "Include organisms connected to those microbes",
+        "text": "Food and symbiotic relationships can connect larger organisms to the microbes. The illustration is a local example; other deep habitats have different energy routes.",
+        "art": "vent-web"
+      }
+    ]
+  }
+]

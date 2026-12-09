@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Run a small memory experiment",
+    "label": "Read, cover, and retrieve",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Read the three words once",
+        "text": "Lantern, compass, river. Read or hear the three words, then choose the recall step when ready.",
+        "art": "recall-show"
+      },
+      {
+        "title": "Look away and retrieve what you can",
+        "text": "Write or say the three words without checking the opening card. Use the step control to keep this frame visible for as long as you need.",
+        "art": "recall-cover"
+      },
+      {
+        "title": "Keep your rough score for later",
+        "text": "Record how many words you remember and whether one was easier to find. Return to your note near the end of the workshop before checking the answer.",
+        "art": "recall-record"
+      }
+    ]
+  },
+  {
+    "slide": "Turn a heading into a question",
+    "label": "Build a card you can answer before turning over",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Start with the heading",
+        "text": "The topic identifies the lesson, but it does not yet tell the learner what to produce from memory.",
+        "art": "prompt-topic"
+      },
+      {
+        "title": "Ask what you want the learner to retrieve",
+        "text": "An answerable question makes the target clear: what process moves water from a surface into air? Try answering before checking the other side.",
+        "art": "prompt-question"
+      },
+      {
+        "title": "Use the other side to check the explanation",
+        "text": "Evaporation changes liquid water near the surface into water vapor. A damp cloth drying in moving air is one ordinary example.",
+        "art": "prompt-back"
+      }
+    ]
+  },
+  {
+    "slide": "Spread the work over more than one day",
+    "label": "Return to the same question after a gap",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Try and check once today",
+        "text": "Attempt the question before reading the notes. Write one correction that would make the next attempt clearer.",
+        "art": "space-today"
+      },
+      {
+        "title": "Put some time between attempts",
+        "text": "In two days, answer the same question before reopening the notes. Keep the card visible in a list of things you plan to practice.",
+        "art": "space-days"
+      },
+      {
+        "title": "Begin the next session with retrieval",
+        "text": "The next week starts with another attempt. Compare the explanation with the earlier version and choose what requires further practice.",
+        "art": "space-week"
+      }
+    ]
+  }
+]
