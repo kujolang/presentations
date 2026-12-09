@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A peg has one good job",
+    "label": "Study the grip, opening and hold",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Read the grip by feel",
+        "text": "A broad tail and softened outer edge are easy to find from either side. The silhouette shows where the fingers go.",
+        "art": "peg-study-1"
+      },
+      {
+        "title": "Open the jaws with one hand",
+        "text": "Squeeze the tail while the other hand supports the towel. The jaws separate around the central spring.",
+        "art": "peg-study-2"
+      },
+      {
+        "title": "Let the grip return around the towel",
+        "text": "Release the pinch once the towel is in the gap. The peg holds it while the other hand moves on.",
+        "art": "peg-study-3"
+      }
+    ]
+  },
+  {
+    "slide": "Show a mark earned through use",
+    "label": "Compare the same spoon under unchanged light",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Show the unused surface",
+        "text": "Set a new spoon against one steady source of side light. The reflected strip gives a reference for the original finish.",
+        "art": "spoon-wear-1"
+      },
+      {
+        "title": "Inspect a well-used surface",
+        "text": "The used spoon has small marks in the bowl and a smoother place on the handle where fingers return. It still sits and measures the same way.",
+        "art": "spoon-wear-2"
+      },
+      {
+        "title": "Hold both together",
+        "text": "Keep the framing and light consistent. That lets shoppers inspect the change without mistaking a brighter photograph for a better surface.",
+        "art": "spoon-wear-3"
+      }
+    ]
+  },
+  {
+    "slide": "Use a system the stockist can repair",
+    "label": "Replace one part without redressing the shelf",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Start from a small product card",
+        "text": "Keep the name, size and care on a card a stockist can print locally. The store does not have to replace the whole panel to update a label.",
+        "art": "fixture-repair-1"
+      },
+      {
+        "title": "Change a damaged hook",
+        "text": "Mount common hooks independently. A damaged hook comes out of its own slot without disturbing nearby positions.",
+        "art": "fixture-repair-2"
+      },
+      {
+        "title": "Put the object back in reach",
+        "text": "With the new hook in place, the product returns to its ordinary position. Check that a shopper can pick it up and put it back.",
+        "art": "fixture-repair-3"
+      }
+    ]
+  }
+]

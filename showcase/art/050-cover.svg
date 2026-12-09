@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320"><title>A modular desk organizer floats apart to show its replaceable tray</title><g color="#281E2D"><path d="m96 213 161-85 206 54-162 88z" fill="#8B3565" fill-opacity=".18" stroke="currentColor" stroke-width="4"/>
+<path d="M96 213v30l205 53 162-87v-27m-162 88v26" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="m173 135 105-55 112 32-104 57z" fill="#8B3565" fill-opacity=".31" stroke="currentColor" stroke-width="4"/>
+<path d="M173 135v24l113 32 104-57v-22m-104 57v22" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M257 113V55m68 95V78" fill="none" stroke="#8B3565" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M55 75h86v36H55z" fill="#8B3565"/><text x="67" y="98" fill="#F5EBF2" font-size="19" font-family="monospace">0.2</text></g></svg>

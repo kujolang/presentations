@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Start with walking space",
+    "label": "Draw a route with a chair in use",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Begin at the entry",
+        "text": "Draw a line from the door toward the window. Keep the path visible before choosing where the work table belongs.",
+        "art": "walking-space-1"
+      },
+      {
+        "title": "Draw a person at the table",
+        "text": "Include a chair pulled out enough for use and check the remaining path. The furniture drawing has to work in its occupied state.",
+        "art": "walking-space-2"
+      },
+      {
+        "title": "Move the table and check again",
+        "text": "Adjust the furniture until the path works while the chair is occupied. Store loose items near the door without placing them in the route.",
+        "art": "walking-space-3"
+      }
+    ]
+  },
+  {
+    "slide": "The underside belongs in the catalog",
+    "label": "Read the frame, legs and service point",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "See the supporting frame",
+        "text": "Use the underside view to show where the tabletop rests. The frame is the reference for the repeated connections.",
+        "art": "joinery-view-1"
+      },
+      {
+        "title": "Bring the legs to the frame",
+        "text": "Line each leg up with the frame connection rather than covering the joint with styling. A buyer can see which pieces meet.",
+        "art": "joinery-view-2"
+      },
+      {
+        "title": "Locate the fastener you can reach",
+        "text": "Mark one fastener from below. That position lets installers check the connection after the piece has been delivered.",
+        "art": "joinery-view-3"
+      }
+    ]
+  },
+  {
+    "slide": "What two layouts cost",
+    "label": "Follow one room through two uses",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Work near the outlet",
+        "text": "Keep the work surface near power and preserve the path to the window. A quiet bench stays out of the main route.",
+        "art": "room-modes-1"
+      },
+      {
+        "title": "Center the dinner table",
+        "text": "Move the table into the middle so more people can sit. The circulation clears the chairs with a longer detour than the workday arrangement.",
+        "art": "room-modes-2"
+      },
+      {
+        "title": "Move the bench deliberately",
+        "text": "Bring the bench from the window side only if the occupied plan stays usable. Leave a clear return route when dinner ends.",
+        "art": "room-modes-3"
+      }
+    ]
+  }
+]

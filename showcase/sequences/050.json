@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Make one change between trials",
+    "label": "Test a molded foot against the original on one desk",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Record what failed first",
+        "text": "Use the printed feet on the same varnished desk. Document which one loses contact and whether the tray moves while a pen is removed.",
+        "art": "contact-test-1"
+      },
+      {
+        "title": "Replace the foot by itself",
+        "text": "Fit the molded candidate without changing the tray angle, load or test surface. The comparison retains the condition that revealed the original squeak.",
+        "art": "contact-test-2"
+      },
+      {
+        "title": "Repeat the same lift",
+        "text": "Remove the same type of object from the tray in both setups. Record whether it slides or squeaks without presuming the replacement has solved it.",
+        "art": "contact-test-3"
+      }
+    ]
+  },
+  {
+    "slide": "Publish a short cost breakdown",
+    "label": "Account for the same $30 unit from cost through margin",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Begin with the tray",
+        "text": "The fictional retail example assigns $12 of the $30 price to the tray itself. The unfilled span is reserved for the other cost and margin lines.",
+        "art": "cost-bridge-1"
+      },
+      {
+        "title": "Add packaging and handling",
+        "text": "Three dollars of packaging and five dollars of local handling bring the illustrated operating cost lines to $20. Their lengths are proportional to the same price.",
+        "art": "cost-bridge-2"
+      },
+      {
+        "title": "Keep the operating margin defined",
+        "text": "The last $10 is the example operating margin before broader overhead. The visual shows the full accounting of this price example without claiming a real profit.",
+        "art": "cost-bridge-3"
+      }
+    ]
+  },
+  {
+    "slide": "The defect path is part of launch",
+    "label": "Tie one reported defect to the part and response",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Let a buyer identify the part",
+        "text": "The order reference and part code belong beside the description of what moved. The support record makes the defect concrete without publishing customer details.",
+        "art": "defect-path-1"
+      },
+      {
+        "title": "Inspect the named component",
+        "text": "Check the affected foot and compare it to the expected revision. Ask for just enough detail to locate the issue before choosing a replacement.",
+        "art": "defect-path-2"
+      },
+      {
+        "title": "Record exactly what shipped",
+        "text": "Mark whether the response uses a spare foot or a full replacement. Keep the action beside the original report so a later reviewer can compare similar defects.",
+        "art": "defect-path-3"
+      }
+    ]
+  }
+]

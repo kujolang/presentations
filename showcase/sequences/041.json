@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A refill that needs little explanation",
+    "label": "Match the vessel, then check the label",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Find the shared leaf",
+        "text": "The original bottle and its refill both have the same leaf mark. A shopper can pair the packages before reading the smaller copy.",
+        "art": "refill-match-1"
+      },
+      {
+        "title": "Check the product name and use",
+        "text": "The pack repeats the name Kitchen and names the compatible bottle. Someone choosing between similar products gets words as a second check.",
+        "art": "refill-match-2"
+      },
+      {
+        "title": "Refill the same vessel",
+        "text": "Keep the durable bottle and follow the refill steps on the matched package. The bottle keeps its identity after the sleeve scuffs.",
+        "art": "refill-match-3"
+      }
+    ]
+  },
+  {
+    "slide": "The case should open into a fixture",
+    "label": "Remove the top and preserve the divider",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Deliver the closed shipper",
+        "text": "During transport the shipping case holds the bottle and refills together. The dotted line marks the intended tear point.",
+        "art": "case-fixture-1"
+      },
+      {
+        "title": "Remove the top only",
+        "text": "The retailer lifts the separated top without removing the internal divider. The lower box will remain as the display tray.",
+        "art": "case-fixture-2"
+      },
+      {
+        "title": "Face bottle and refill together",
+        "text": "The divider holds the pack shapes upright so a shopper can see both labels from the aisle. Stock the replacement trigger beside the refill if available.",
+        "art": "case-fixture-3"
+      }
+    ]
+  },
+  {
+    "slide": "Follow the bottle after checkout",
+    "label": "Count the original kit and each later refill",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Keep the bottle from the kit",
+        "text": "The household buys one starter vessel and later buys its first matching refill. The bottle remains one durable item in the example.",
+        "art": "bottle-use-1"
+      },
+      {
+        "title": "Purchase a second refill",
+        "text": "On the next purchase the household replaces only the consumed contents. Record a second pouch rather than a second bottle.",
+        "art": "bottle-use-2"
+      },
+      {
+        "title": "Account for the full sequence",
+        "text": "After the third refill the example counts one bottle from the kit and three refill pouches. Any environmental comparison would require separate evidence on materials and reuse.",
+        "art": "bottle-use-3"
+      }
+    ]
+  }
+]

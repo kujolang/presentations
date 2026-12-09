@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Make the top work alone",
+    "label": "Read the rim while the cooler hides the front",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Identify lime by a circle",
+        "text": "The first rim pairs the word lime with a circle. Ice can obscure the rest of the can without removing either cue.",
+        "art": "cooler-cue-1"
+      },
+      {
+        "title": "Identify peach by a wedge",
+        "text": "The next can shares the same top arrangement but carries a wedge and the word peach. Both stay visible before the can turns.",
+        "art": "cooler-cue-2"
+      },
+      {
+        "title": "Identify berry by an arch",
+        "text": "The third top repeats berry and an arch. The front repeats the same pairing, so the meaning survives turning the can to face the shelf.",
+        "art": "cooler-cue-3"
+      }
+    ]
+  },
+  {
+    "slide": "Film the actual reveal",
+    "label": "Move from waterline to a readable label",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Begin below the waterline",
+        "text": "Set up the shot so the rim and top symbol appear first. The camera does not need to show a full front label before the pull begins.",
+        "art": "can-reveal-1"
+      },
+      {
+        "title": "Lift the can into the light",
+        "text": "Follow the upward movement while water runs off the can. Keep the surface and outline in focus as the branding turns toward the camera.",
+        "art": "can-reveal-2"
+      },
+      {
+        "title": "Hold the readable end frame",
+        "text": "Once the name can be read, stop the slow move. Condensation remains visible, but the viewer gets time to identify the flavor.",
+        "art": "can-reveal-3"
+      }
+    ]
+  },
+  {
+    "slide": "Give the shelf a clear face",
+    "label": "Make the mixed tray readable without opening it",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Use a fixed visible order",
+        "text": "Set the three cans in a known sequence on the open tray. A shopper can recognize lime, peach and berry from the same position.",
+        "art": "tray-face-1"
+      },
+      {
+        "title": "Repeat the names and shapes outside",
+        "text": "Mark the facing of a closed tray with each flavor name and its symbol. This answers what is inside without opening the box.",
+        "art": "tray-face-2"
+      },
+      {
+        "title": "Confirm the tray and cans agree",
+        "text": "Compare the actual cans and the front of the tray together. The stockist can point shoppers to single flavors without guessing how the signals correspond.",
+        "art": "tray-face-3"
+      }
+    ]
+  }
+]

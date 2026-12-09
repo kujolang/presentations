@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Give each bag one strong cue",
+    "label": "Keep the roast choice visible on the bag",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Find the square first",
+        "text": "The regular-coffee bag carries a square and the word regular near the upper part of the package. Both cues are visible from the ordering position.",
+        "art": "bag-cues-1"
+      },
+      {
+        "title": "Recognize the circle for decaf",
+        "text": "The decaf bag uses a circle on the same label position. It keeps the word decaf visible as a second cue.",
+        "art": "bag-cues-2"
+      },
+      {
+        "title": "Read both from the same shelf",
+        "text": "Set the bags side by side and make sure both words can be read without relying on a difference in bag color.",
+        "art": "bag-cues-3"
+      }
+    ]
+  },
+  {
+    "slide": "Read the purchase backwards",
+    "label": "Follow a cup to a recorded source",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start at the served cup",
+        "text": "A café can use the demonstration order reference to find the roast batch. The names and codes don’t have to fit on the menu.",
+        "art": "trace-cup-1"
+      },
+      {
+        "title": "Use the batch to identify the lot",
+        "text": "The record identifies which lot was used and keeps the roasting date with its batch. This continues the trace across the café and roaster.",
+        "art": "trace-cup-2"
+      },
+      {
+        "title": "Open the producer record",
+        "text": "Look up the producer file rather than guessing which grower supplied a similarly named coffee. The trace returns through the recorded lot.",
+        "art": "trace-cup-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare two fictional counter plans",
+    "label": "Choose the service rhythm before changing the coffee",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Serve a brief weekday menu",
+        "text": "The after-work counter keeps one short ordering path and identifies the decaf quickly. The service is designed so one barista can run it.",
+        "art": "counter-rhythm-1"
+      },
+      {
+        "title": "Set up a guided weekend tasting",
+        "text": "The Saturday counter lets guests compare samples together. More room sits in front of the barista and the flow is deliberately slower.",
+        "art": "counter-rhythm-2"
+      },
+      {
+        "title": "Keep the coffee constant",
+        "text": "Both menu formats feature the same Last Tram coffee. Pace and space differ, so staff can inspect what each counter asks of the crew.",
+        "art": "counter-rhythm-3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Start with the arrangement",
+    "label": "Carry layers that match the route",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin cool at the trailhead",
+        "text": "The base layer and light overshirt cover the start of work. The shell stays available without being needed on this first stretch.",
+        "art": "layer-route-1",
+        "point": [
+          134,
+          254
+        ]
+      },
+      {
+        "title": "Add the shell at the ridge",
+        "text": "Exposure rises as the crew moves into wind. The shell can go on without moving the map into another pocket.",
+        "art": "layer-route-2",
+        "point": [
+          326,
+          119
+        ]
+      },
+      {
+        "title": "Store the shell in the valley",
+        "text": "As the job warms up, the shell can move back into the pack. The path continues with the lighter arrangement available.",
+        "art": "layer-route-3",
+        "point": [
+          506,
+          242
+        ]
+      }
+    ],
+    "marker": "Crew position"
+  },
+  {
+    "slide": "A pocket where the map belongs",
+    "label": "Place the map above the loaded hip belt",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Put the belt in the drawing",
+        "text": "Fit a representative pack on the person wearing the shell. The hip belt covers an area a flat product silhouette can hide.",
+        "art": "map-pocket-1"
+      },
+      {
+        "title": "Keep the map above the obstruction",
+        "text": "Locate the zip and pocket over the belt rather than across its lower edge. The paper still needs room to fit when the pack is loaded.",
+        "art": "map-pocket-2"
+      },
+      {
+        "title": "Test the reach you will ask for",
+        "text": "Have someone open the zip while wearing the pack and holding their gloves. Compare what they do with the expected route to the pull.",
+        "art": "map-pocket-3"
+      }
+    ]
+  },
+  {
+    "slide": "Use a field test with familiar work",
+    "label": "Record where actual tasks change the layers",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Use a normal load at the trailhead",
+        "text": "Ask the crew to lift and carry the packs they normally use. Record whether cuffs or straps need adjustment before leaving.",
+        "art": "field-log-1"
+      },
+      {
+        "title": "Record what changes on the ridge",
+        "text": "On the windy segment, watch what stays reachable while people mark the route. Note whether the shell was added and what prompted it.",
+        "art": "field-log-2"
+      },
+      {
+        "title": "Record when it is removed",
+        "text": "During warmer work, record the exact place where a layer moves into the pack. Keep the specific action and weather next to the clothing change.",
+        "art": "field-log-3"
+      }
+    ]
+  }
+]

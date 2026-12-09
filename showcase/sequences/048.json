@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Give pickup and browsing separate paths",
+    "label": "Separate handoff traffic from time at the table",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Give collection a visible destination",
+        "text": "Someone picking up an order heads from the entrance to a staffed counter. The diagram keeps the collection route short.",
+        "art": "store-paths-1"
+      },
+      {
+        "title": "Leave room to browse",
+        "text": "A person comparing samples can stop at a table. The route avoids sending that slower journey into the collection line.",
+        "art": "store-paths-2"
+      },
+      {
+        "title": "Inspect both routes at once",
+        "text": "View each route from the shared entrance and check where guests cross. Make the destinations understandable before anyone joins a line.",
+        "art": "store-paths-3"
+      }
+    ]
+  },
+  {
+    "slide": "Handle substitutions visibly",
+    "label": "Make one explicit choice before changing an order",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Keep the original line open",
+        "text": "Give the customer a way to wait for the original item and explain what staff can confirm about timing. The order does not change silently.",
+        "art": "substitution-1"
+      },
+      {
+        "title": "Review the exact substitute",
+        "text": "Show which product is available before asking the customer to select it. Record what changed and send the revised confirmation.",
+        "art": "substitution-2"
+      },
+      {
+        "title": "Cancel just the missing item",
+        "text": "The customer can remove the unavailable line without changing other items. Staff confirms the canceled item explicitly.",
+        "art": "substitution-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare fictional service times",
+    "label": "Compare two medians against the same clock",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Record the first layout",
+        "text": "The illustrative initial median is eight minutes from arrival at the counter to a completed handoff. Start both bars at zero.",
+        "art": "service-times-1"
+      },
+      {
+        "title": "Keep the measure after moving orders",
+        "text": "The second illustrative median is five minutes after prepared orders move nearer the desk. The timing definition and horizontal scale stay the same.",
+        "art": "service-times-2"
+      },
+      {
+        "title": "Read the difference with context",
+        "text": "The gap between the two illustrated medians is three minutes. Inspect different rush periods before interpreting the size of a real effect.",
+        "art": "service-times-3"
+      }
+    ]
+  }
+]

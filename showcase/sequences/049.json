@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Give vegetables room of their own",
+    "label": "Show what the tray contains in separate spaces",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Show the meal base",
+        "text": "Start with the grain and lentil base in its own compartment. A buyer can recognize what is included before viewing a serving suggestion.",
+        "art": "meal-components-1"
+      },
+      {
+        "title": "Keep the chopped vegetables visible",
+        "text": "Place the vegetables in the distinct space. The package image should preserve the distinction between the two included components.",
+        "art": "meal-components-2"
+      },
+      {
+        "title": "Label an optional addition",
+        "text": "If the picture shows a finishing garnish, label it as a suggestion. The included base and vegetables stay readable as their own parts of the meal.",
+        "art": "meal-components-3"
+      }
+    ]
+  },
+  {
+    "slide": "Show the three ways to serve it",
+    "label": "Recompose one meal for three real occasions",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Use the whole base for one bowl",
+        "text": "Show the full base in a single bowl, with a clear view of how the included vegetables and grains look when served.",
+        "art": "serve-three-1"
+      },
+      {
+        "title": "Pair the base with a side",
+        "text": "For dinner, keep the base visible and add a side at the table. The extra serving sits separately to avoid implying it comes in the pack.",
+        "art": "serve-three-2"
+      },
+      {
+        "title": "Plan an appropriate leftover serving",
+        "text": "Cool and store the leftover portion according to the product instructions. A packed lunch shows the next use, with no implied shelf-life promise.",
+        "art": "serve-three-3"
+      }
+    ]
+  },
+  {
+    "slide": "Use the freezer door as a test",
+    "label": "Put the freezer aisle into the design review",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Look through the closed door",
+        "text": "Use the actual in-aisle standing position, including lighting and reflections. Check which package parts remain visible without opening the door.",
+        "art": "freezer-test-1"
+      },
+      {
+        "title": "Compare three fronts side by side",
+        "text": "All names need a consistent position so a shopper can scan across the shelf quickly. Different pack colors support that comparison.",
+        "art": "freezer-test-2"
+      },
+      {
+        "title": "Find preparation instructions easily",
+        "text": "Check that a shopper can find the instructions after opening the door and picking up the box. Mark any result that requires turning several boxes.",
+        "art": "freezer-test-3"
+      }
+    ]
+  }
+]
