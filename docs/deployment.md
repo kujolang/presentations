@@ -77,10 +77,10 @@ The mounted-host test targets the fixture and is not part of this command.
 
 ## Public showcase site
 
-Four complete demonstration decks are served from
-<https://presentations.kujolang.ai/> by an assets-only Cloudflare Worker.
-The root is a collection page linking to `/original/`, `/investor/`, `/sales/`,
-and `/live-talk/`. With Kujo, the pinned upstream dependencies, and authorized
+The assets-only Cloudflare Worker for <https://presentations.kujolang.ai/> keeps
+the four established routes `/original/`, `/investor/`, `/sales/`, and
+`/live-talk/`. The production build adds decks that have passed the
+publication gate. With Kujo, the pinned upstream dependencies, and authorized
 Cloudflare Wrangler access installed, run:
 
 ```sh
@@ -89,14 +89,16 @@ npm run deploy:site
 
 This builds every public deck with its production canonical route, stages only
 the generated decks and collection assets in `.build/public-site/`, and deploys
-through pinned Wrangler 4.129.0. `wrangler.jsonc` binds the custom domain. Source
+through pinned Wrangler 4.151.3. `wrangler.jsonc` binds the custom domain. Source
 files, repository history, briefs, private notes, and audit receipts remain
 outside the published directory. Use `npm run build:site` to prepare the same
 artifact without deploying.
 
 The builder supplies canonical links, social text metadata, WebPage JSON-LD,
-robots.txt, and a sitemap. The sitemap includes the overview, numbered slides,
-and reading edition. Print, presenter, and error pages use `noindex,follow`.
+robots.txt, and a sitemap. The sitemap includes collection pages and accepted
+overview and reading routes. The original decks retain their established
+numbered-slide entries. Individual slides for additions and utility pages use
+`noindex,follow`.
 Set `--site-url` to the full deployment base, including a subdirectory when
 needed; the default example.com URL is for local development only.
 
@@ -107,6 +109,17 @@ Verify each deployment with:
 ```sh
 npm run verify:site -- https://presentations.kujolang.ai/
 ```
+
+For the 104-deck release, record the currently deployed Worker version before
+publishing. After the authorized deployment, verify the four established routes,
+then confirm that the public registry contains 104 entries and that all ten
+collection links open from the gallery. Spot-check a new overview, numbered
+slide, reading page and print page through the custom domain. Confirm that the
+new numbered slide carries `noindex,follow`.
+
+If the acceptance checks fail, restore the recorded Worker version through
+Cloudflare’s dashboard or Wrangler, then rerun the established-route smoke
+check. [Cloudflare rollback procedure](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/)
 
 See the [2026-10-01 audit](../seo-audit/2026-10-01/executive-summary.md) for crawl
 evidence and measurement limits. Search indexing and AI citations require
