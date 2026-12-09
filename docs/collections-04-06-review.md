@@ -1,6 +1,6 @@
 # Healthcare, consumer and creative collection review
 
-This checkpoint adds the independently reviewed healthcare, consumer, and creative decks to the [preceding collection checkpoint](collections-01-03-review.md). The preview contains 104 decks and 1,338 new slide routes. The public build keeps the original four presentations and includes the additions that have cleared the publication gate. Production deployment remains pending.
+This checkpoint adds 28 independently reviewed presentations in healthcare, consumer brands and creative industries. The preview contains 104 decks and 1,338 new slide routes. The local public build contains 69 presentations, including the four originals and 65 accepted additions. The remaining 35 additions still require independent acceptance. Production deployment remains pending. [Preceding collection checkpoint](collections-01-03-review.md)
 
 ## Creative direction
 
@@ -18,4 +18,4 @@ Reviewers outside each assigned deck’s authoring work inspected covers, early,
 
 ## Verification
 
-The [verification record](evidence/collections-04-06-verification.json) identifies the staged artifact fingerprints, route checks and scope of accessibility and print coverage. Full WCAG conformance and a system-wide screen-reader audit remain unverified. Contact sheets, browser reports and reviewer evidence are retained in `.build/mission-evidence/collections-04-06/`.
+The route checks cover the entire preview and the public candidate. Detailed captures, stage selection, reading and print checks cover the 28 reviewed decks. The exact tagged PDF page counts were verified through Chromium’s direct print response after stream reads failed on this host. Full WCAG conformance and a system-wide screen-reader audit remain unverified. Contact sheets, browser reports, reviewer evidence and representative motion recordings are retained in `.build/mission-evidence/collections-04-06/`. [Verification record](evidence/collections-04-06-verification.json)

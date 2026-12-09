@@ -1,0 +1,221 @@
+{
+  "implementation": "2a011e7",
+  "public": {
+    "publicDecks": 69,
+    "originalDecks": 4,
+    "previewDecks": 104,
+    "eligible": 65,
+    "pendingExcluded": 35,
+    "indexedRoutes": 185,
+    "assets": 776,
+    "httpChecks": 1971,
+    "fingerprints": {
+      "mission-preview": {
+        "files": 2705,
+        "treeSha256": "a6b99b32254b915206ed6bbb8cf7dc50e66d5a9249861a3023ad202811db9d88"
+      },
+      "public-site": {
+        "files": 2136,
+        "treeSha256": "76a1147a17efaa660050d9212f403a594348c42e58169f874d59f9ecdd4e7027"
+      }
+    }
+  },
+  "previewRouteAndAssetResponses": 2604,
+  "newSlideRoutes": 1338,
+  "reviewedDecks": {
+    "031": 88,
+    "032": 88,
+    "033": 89,
+    "034": 89,
+    "035": 86,
+    "036": 89,
+    "037": 88,
+    "038": 89,
+    "039": 87,
+    "040": 92,
+    "041": 89,
+    "042": 90,
+    "043": 91,
+    "044": 90,
+    "045": 90,
+    "046": 90,
+    "048": 87,
+    "049": 90,
+    "050": 90,
+    "051": 88,
+    "052": 90,
+    "053": 89,
+    "054": 87,
+    "055": 89,
+    "056": 88,
+    "058": 87,
+    "059": 89,
+    "060": 89
+  },
+  "registeredPreviewAssets": 818,
+  "registeredPreviewAssetBytes": 6012009,
+  "slideCaptures": 357,
+  "signatureSequences": 84,
+  "signatureStageSelections": 252,
+  "signatureControls": [
+    "Motion animates the authored marker",
+    "Replay restarts and advance cancels the previous sequence",
+    "Motion off settles on the completed stage",
+    "Step names present in the Chromium accessibility tree",
+    "No JavaScript preserves the completed art and complete transcript"
+  ],
+  "interfaceAxeSamples": 25,
+  "sequenceAxeSamples": 28,
+  "axeViolations": 0,
+  "taggedPrintChecks": [
+    {
+      "id": "031",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "032",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "033",
+      "pages": 11,
+      "expected": 11
+    },
+    {
+      "id": "034",
+      "pages": 9,
+      "expected": 9
+    },
+    {
+      "id": "035",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "036",
+      "pages": 16,
+      "expected": 16
+    },
+    {
+      "id": "037",
+      "pages": 16,
+      "expected": 16
+    },
+    {
+      "id": "038",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "039",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "040",
+      "pages": 20,
+      "expected": 20
+    },
+    {
+      "id": "041",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "042",
+      "pages": 16,
+      "expected": 16
+    },
+    {
+      "id": "043",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "044",
+      "pages": 9,
+      "expected": 9
+    },
+    {
+      "id": "045",
+      "pages": 9,
+      "expected": 9
+    },
+    {
+      "id": "046",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "048",
+      "pages": 16,
+      "expected": 16
+    },
+    {
+      "id": "049",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "050",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "051",
+      "pages": 15,
+      "expected": 15
+    },
+    {
+      "id": "052",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "053",
+      "pages": 16,
+      "expected": 16
+    },
+    {
+      "id": "054",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "055",
+      "pages": 9,
+      "expected": 9
+    },
+    {
+      "id": "056",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "058",
+      "pages": 15,
+      "expected": 15
+    },
+    {
+      "id": "059",
+      "pages": 12,
+      "expected": 12
+    },
+    {
+      "id": "060",
+      "pages": 12,
+      "expected": 12
+    }
+  ],
+  "printTransport": "Chromium Page.printToPDF returned tagged PDF bytes for page-count verification after the earlier stream reads failed under disk pressure.",
+  "nodeTests": {
+    "pass": 22,
+    "fail": 0,
+    "skipped": 0
+  },
+  "nativeStaticContracts": "passed",
+  "releaseChecks": "passed",
+  "newDeployments": false
+}
