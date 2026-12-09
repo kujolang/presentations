@@ -208,6 +208,8 @@ local AI-generated WebP artwork with recorded prompts and hashes; see [asset sou
 
 ## Documentation
 
+[Showcase authoring and local review](docs/showcase-authoring.md)
+
 - [Getting started](docs/getting-started.md)
 - [Agent workflow](CREATE_A_DECK.md)
 - [Content, themes, and layouts](docs/authoring.md)

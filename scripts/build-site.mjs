@@ -1,6 +1,9 @@
 import { cpSync, lstatSync, mkdirSync, mkdtempSync, renameSync, rmdirSync, rmSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { transformSync } from 'esbuild';
 import { spawnSync } from 'node:child_process';
+import { buildCatalog } from './build-showcase-catalog.mjs';
+
+const preview = process.argv.includes('--mission-preview');
 
 const origin = 'https://presentations.kujolang.ai';
 const decks = [
@@ -60,13 +63,15 @@ function buildShowcase(target) {
     );
   }
 
+  const catalog = buildCatalog(target, { preview });
+
   for (const path of readdirSync(target, { recursive: true }).filter(path => path.endsWith('.css'))) {
     const file = `${target}/${path}`;
     writeFileSync(file, transformSync(readFileSync(file, 'utf8'), { loader: 'css', minify: true, legalComments: 'inline' }).code);
   }
 
   const redirects = ['/index.html / 301'];
-  const urls = [origin + '/'];
+  const urls = [origin + '/', ...catalog.indexed];
   for (const deck of decks) {
     const deckBase = '/' + deck.route;
     const slides = readdirSync('output/' + deck.id, { withFileTypes: true })
@@ -88,11 +93,15 @@ function buildShowcase(target) {
     `${target}/sitemap.xml`,
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(url => `  <url><loc>${url}</loc></url>`).join('\n')}\n</urlset>\n`,
   );
-  writeFileSync(`${target}/robots.txt`, `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
-  return urls.length;
+  writeFileSync(`${target}/robots.txt`, preview ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
+  if (preview) {
+    const headers = readFileSync(target + '/_headers', 'utf8');
+    writeFileSync(target + '/_headers', headers.replace('/*\n', '/*\n  X-Robots-Tag: noindex, nofollow\n'));
+  }
+  return { decks: catalog.count, urls: preview ? 0 : urls.length };
 }
 
-const target = '.build/public-site';
+const target = preview ? '.build/mission-preview' : '.build/public-site';
 const backup = target + '.previous';
 const lock = '.build/.public-site.lock';
 if (!directory('.build')) mkdirSync('.build');
@@ -121,7 +130,7 @@ try {
     throw error;
   }
   if (hasPrevious) rmSync(backup, { recursive: true });
-  console.log('Public showcase built: ' + target + ' (' + decks.length + ' decks, ' + count + ' indexed routes)');
+  console.log('Public showcase built: ' + target + ' (' + count.decks + ' decks, ' + count.urls + ' indexed routes)');
 } finally {
   if (stage) rmSync(stage, { recursive: true, force: true });
   rmdirSync(lock);

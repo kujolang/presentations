@@ -20,11 +20,15 @@
     "test:native": "npm run prepare:browser && PRESENTATION_TEST_HOST=kujo playwright test decks.spec.js motion.spec.js extended.spec.js --project=firefox --output .build/native-browser-results",
     "prepare:browser": "node scripts/prepare-firefox.mjs",
     "build:site": "node scripts/build-site.mjs",
-    "deploy:site": "npm run build:site && npx --yes wrangler@4.151.3 deploy"
+    "deploy:site": "npm run build:site && npx --yes wrangler@4.151.3 deploy",
+    "build:mission": "node scripts/build-site.mjs --mission-preview",
+    "preview:mission": "node scripts/serve-showcase.mjs",
+    "verify:mission": "node scripts/verify-showcase-catalog.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",
     "@playwright/test": "1.62.1",
+    "ajv": "8.20.0",
     "esbuild": "0.25.12",
     "motion": "13.4.6"
   },

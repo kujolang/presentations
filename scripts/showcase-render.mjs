@@ -1,0 +1,203 @@
+import { escape as h, fontFamily } from './showcase-art.mjs';
+import { origin } from './showcase-model.mjs';
+
+const icon = id => `<svg aria-hidden="true" width="18" height="18"><use href="/assets/catalog/tabler.svg#${id}"/></svg>`;
+const link = (path, text, cls = '') => `<a ${cls} href="${h(path)}">${h(text)}</a>`;
+const disclosure = 'Named organizations, scenarios and datasets are illustrative where indicated. Source notes accompany factual material.';
+const indexPath = '/#collection';
+
+function shell({ title, description, route, image, body, script, preview, utility, className, theme, css = '/assets/catalog/catalog.css' }) {
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${h(title)} | Kujo Presentations</title><meta name="description" content="${h(description)}">
+<link rel="canonical" href="${origin}${h(route)}">
+${preview || utility ? '<meta name="robots" content="noindex,follow">' : ''}
+<meta property="og:type" content="website"><meta property="og:site_name" content="Kujo Presentations">
+<meta property="og:title" content="${h(title)}"><meta property="og:description" content="${h(description)}">
+<meta property="og:url" content="${origin}${h(route)}">${image ? `<meta property="og:image" content="${origin}${h(image)}"><meta name="twitter:card" content="summary_large_image">` : ''}
+<link rel="icon" href="/assets/kujo-logomark.svg" type="image/svg+xml"><link rel="stylesheet" href="${css}">${script ? `<script type="module" src="/assets/catalog/${script}.js"></script>` : ''}
+</head><body class="${className || ''}"${theme ? ` style="${h(theme)}"` : ''}><a class="skip" href="#main">Skip to content</a>
+${body}
+</body></html>`;
+}
+
+function masthead(preview) {
+  return `<header class="mast"><a href="/" class="brand"><img src="/assets/kujo-logomark.svg" alt="" width="28" height="28">Kujo Presentations</a>
+${preview ? '<span class="edition">Review preview</span>' : ''}</header>`;
+}
+
+function footer() {
+  return '<footer class="site-footer"><a href="/">Kujo Presentations</a><a href="/presentation-registry.json">Presentation registry</a></footer>';
+}
+
+function card(entry, { filter = false, eager = false } = {}) {
+  return `<li class="card"${filter ? ` data-card="${h(JSON.stringify({
+    search: [entry.title, entry.description, entry.industry, entry.format, entry.visualStyle, ...entry.tags].join(' ').toLowerCase(),
+    industry: entry.industry, format: entry.format, style: entry.visualStyle, length: entry.length,
+    motion: entry.motionIntensity, data: entry.dataVisualization, interactive: entry.interactive, featured: entry.featured,
+  }))}"` : ''}><a href="${entry.route}">
+    <img src="${entry.cover}" width="800" height="450" alt="" loading="${eager ? 'eager' : 'lazy'}" decoding="async">
+    <div><p class="eyebrow">${h(entry.format)} <span>· ${entry.slideCount} slides</span></p>
+    <h3>${h(entry.title)}</h3>${icon('arrow-up-right')}</div></a></li>`;
+}
+
+function select(label, name, values) {
+  return `<label>${label}<select name="${name}"><option value="">All</option>${[...new Set(values)].sort().map(value => `<option>${h(value)}</option>`).join('')}</select></label>`;
+}
+
+export function gallery(entries, preview, collection) {
+  const filtered = collection ? entries.filter(entry => entry.collection === collection) : entries;
+  const groups = [...new Map(entries.map(entry => [entry.collection, entry.industry]))].filter(([id]) => id);
+  const industry = filtered[0]?.industry;
+  const featured = entries.filter(entry => entry.featured).slice(0, 8);
+  const title = collection ? industry : 'A collection of presentations authored for the web';
+  const count = entries.reduce((sum, entry) => sum + entry.slideCount, 0);
+  const description = collection ? `Explore ${filtered.length} browser-native presentations in ${industry.toLowerCase()}.`
+    : `Explore ${entries.length} browser-native presentations with ${count} slides to present, share, read or print.`;
+  const intro = collection ? `<h1>${h(industry)}</h1><p class="lede">${h(description)}</p>` :
+    `<div class="intro-copy"><p class="eyebrow">The presentation collection</p><h1>One design layer.<br><em>Infinite ways to tell the story.</em></h1>
+    <p class="lede">Presentations built for the browser. Explore ${entries.length} decks and ${count.toLocaleString('en-US')} slides across ${groups.length} industries.</p>
+    <div class="actions">${link('#collection', 'Explore the collection', 'class="action primary"')}${featured[0] ? link(featured[0].route, 'Open a featured deck', 'class="action"') : ''}</div></div>
+    ${featured[0] ? `<figure class="spotlight"><a href="${featured[0].route}"><img src="${featured[0].cover}" alt="" width="800" height="450" fetchpriority="high"><span class="spotlight-caption">${h(featured[0].title)} ${icon('arrow-up-right')}</span></a></figure>` : ''}`;
+  return shell({ title, description, route: collection ? `/collections/${collection}/` : '/', preview, className: 'catalog', script: 'gallery',
+    image: '/assets/social/kujo-presentations.png',
+    body: `${masthead(preview)}<main id="main" class="wrap">
+    <section class="intro${collection ? ' collection-intro' : ''}">${intro}</section>
+    ${!collection && featured.length ? `<section class="feature-section"><h2>Featured presentations</h2><ul class="card-grid featured">${featured.slice(0, 6).map(entry => card(entry)).join('')}</ul></section>` : ''}
+    ${!collection && groups.length ? `<nav class="collections" aria-label="Browse by industry"><h2>Browse by industry</h2><ul>${groups.map(([id, name]) => `<li>${link(`/collections/${id}/`, name)}</li>`).join('')}</ul></nav>` : ''}
+    <section id="collection" class="library"><div class="library-heading"><h2>${collection ? 'Presentations' : 'All presentations'}</h2><p data-count role="status">${filtered.length} presentations</p></div>
+    <form class="filters" hidden><label class="search-label">Search presentations
+    <span class="search-box">${icon('search')}<input type="search" name="q" placeholder="Search by title, topic or style"></span></label>
+    <details class="filter-details"><summary>Filters</summary><div class="filter-grid">
+    ${collection ? '' : select('Industry', 'industry', filtered.map(entry => entry.industry))}
+    ${select('Format', 'format', filtered.map(entry => entry.format))}
+    ${select('Visual style', 'style', filtered.map(entry => entry.visualStyle))}
+    ${select('Length', 'length', filtered.map(entry => entry.length))}
+    ${select('Motion', 'motion', filtered.map(entry => entry.motionIntensity))}
+    <fieldset><legend>Features</legend><label><input type="checkbox" name="data">Data visualization</label>
+    <label><input type="checkbox" name="interactive">Interactive</label><label><input type="checkbox" name="featured">Featured</label></fieldset>
+    </div></details><button type="reset">Clear filters</button></form>
+    <p class="empty" data-empty hidden>No presentations match your filters.</p>
+    <ul class="card-grid" data-results>${filtered.map(entry => card(entry, { filter: true })).join('')}</ul></section>
+    </main>${footer()}` });
+}
+
+function theme(deck) {
+  const [bg, fg, accent] = deck.palette;
+  return `--paper:${bg};--ink:${fg};--ink-accent:${accent};--display:${fontFamily[deck.font]}`;
+}
+
+const squareStage = `<div class="study-stage" aria-hidden="true"><span class="study-axis"></span>
+  <span class="study-from"></span><span class="study-to"></span><span class="study-square"></span></div>`;
+
+function graphic(visual, { staticMode = false, id = 'choices', timing = false } = {}) {
+  if (!visual) return '';
+  const { kind, labels, values, scale } = visual;
+  const itemList = (tag = 'ol') => `<${tag} class="figure-list">${labels.map(label => `<li data-mark>${h(label)}</li>`).join('')}</${tag}>`;
+  if (kind === 'motion') {
+    if (staticMode) return `<figure class="figure figure-motion">${itemList()}</figure>`;
+    return `<figure class="figure figure-motion" data-study="${h(labels[0])}">
+      ${squareStage}
+      <figcaption>${h(labels.slice(1).join(' · '))}</figcaption></figure>`;
+  }
+  if (kind === 'bars' || kind === 'line') {
+    const max = scale ?? Math.max(1, ...values.map(point => point.value));
+    const caption = scale ? 'Illustrative data · shared scale 0–' + scale.toLocaleString('en-US') : 'Illustrative data';
+    if (staticMode) return `<table><caption>${h(caption)}</caption><thead><tr><th scope="col">Category</th><th scope="col">Value</th></tr></thead><tbody>${values.map(({label,value}) => `<tr><th scope="row">${h(label)}</th><td>${value}</td></tr>`).join('')}</tbody></table>`;
+    const plot = kind === 'line' && values.length > 1 ? `<svg class="line-plot" viewBox="0 0 320 140" aria-hidden="true"><path data-draw pathLength="1" d="${values.map(({value}, index) => `${index ? 'L' : 'M'}${(index * 300 / (values.length - 1) + 10).toFixed(2)} ${(130 - value / max * 118).toFixed(2)}`).join(' ')}"/></svg>` : '';
+    return `<figure class="figure figure-${kind}">${plot}<ul>${values.map(({label,value}) => `<li><span>${h(label)}</span><strong>${value}</strong>${kind === 'bars' ? `<span class="bar-track" aria-hidden="true"><i data-bar style="--value:${100 * value / max}%"></i></span>` : ''}</li>`).join('')}</ul><figcaption>${h(caption)}</figcaption></figure>`;
+  }
+  if (kind === 'scenario' && !staticMode) {
+    return `<fieldset class="figure scenario"${timing ? ' data-study="timing"' : ''}><legend>${timing ? 'Compare timing' : 'Explore the options'}</legend>${labels.map((label, index) => {
+      const [title, ...rest] = label.split(': ');
+      const option = id + '-' + index;
+      return `<div class="choice" data-mark><input type="radio" name="${id}" id="${option}"${index === 0 ? ' checked' : ''}><label for="${option}">${h(rest.length ? title : 'Option ' + (index + 1))}</label><p>${h(rest.length ? rest.join(': ') : title)}</p></div>`;
+    }).join('')}${timing ? squareStage : ''}</fieldset>`;
+  }
+  if (kind === 'quote') return `<blockquote class="figure quotation" data-mark>${labels.map(label => `<p>${h(label)}</p>`).join('')}</blockquote>`;
+  const sequence = ['flow','map','timeline','journey','steps','sequence','network'].includes(kind);
+  return `<figure class="figure figure-${kind}">${!staticMode && sequence ? '<svg class="track" viewBox="0 0 360 100" preserveAspectRatio="none" aria-hidden="true"><path data-draw pathLength="1" d="M5 78 C77 15 100 85 170 48 S256 37 355 12"/></svg>' : ''}${itemList(sequence ? 'ol' : 'ul')}</figure>`;
+}
+
+function originalArt(deck, art, eager) {
+  return `<img class="story-art" src="/assets/catalog/${deck.slug}-${art.suffix}.${art.extension}" alt="${h(art.alt || deck.motif)}" width="${art.width}" height="${art.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
+}
+
+const effects = ['clip', 'stagger', 'rise', 'scale', 'trace', 'sweep'];
+const visualLayouts = {
+  bars:'panel', line:'spread', flow:'feature', map:'spread', timeline:'margin',
+  compare:'spread', quote:'wide', feature:'panel', scenario:'feature', matrix:'wide',
+  network:'spread', gallery:'wide', stack:'margin', steps:'feature', layers:'spread',
+  table:'panel', journey:'wide', sequence:'margin', motion:'lab',
+};
+function profile(deck) {
+  if (['005','021','022','023','027','065','070','099'].includes(deck.id)) return 'technical';
+  if (['011','014','017','047','061','068','095','097'].includes(deck.id)) return 'refined';
+  if (['004','053','057','072','078','091'].includes(deck.id)) return 'type-intense';
+  if (['040','051','054','058','077','089','093','096','100'].includes(deck.id)) return 'cinematic';
+  return 'editorial';
+}
+function layoutFor(deck, slide, index) {
+  if (index === 0) return deck.art ? 'hero-art' : 'hero-type';
+  if (index === deck.slides.length - 1) return 'close';
+  if (slide.visual) return visualLayouts[slide.visual.kind];
+  return ['column','margin','center','wide'][(+deck.id + index) % 4];
+}
+
+function slideBody(deck, slide, index, mode) {
+  const rendered = mode === 'screen';
+  const composition = layoutFor(deck, slide, index);
+  const asset = deck.slideArt.get(index);
+  const art = asset ? originalArt(deck, asset, rendered) : '';
+  return `<article class="slide-frame layout-${composition}${art ? ' with-art' : ''}${art && slide.visual ? ' with-art-and-figure' : ''}"${rendered ? ` data-frame data-effect="${effects[(+deck.id + index) % effects.length]}"` : ''}>
+    <div class="slide-copy">${mode === 'reading' ? `<p class="eyebrow">Slide ${index + 1}</p>` : ''}
+    <${rendered ? 'h1' : 'h2'}${rendered ? ' tabindex="-1" data-slide-title' : ''}>${h(slide.title)}</${rendered ? 'h1' : 'h2'}>
+    <p>${h(slide.body)}</p></div>${graphic(slide.visual, { staticMode: !rendered, id: 'choices-' + (index + 1), timing: deck.id === '057' && slide.visual?.kind === 'scenario' })}${art}</article>`;
+}
+
+function sources(deck) {
+  return `<aside class="notes"><h2>Content and sources</h2><p>${disclosure}</p>${deck.sources.length
+    ? `<ul>${deck.sources.map(url => `<li>${link(url, new URL(url).hostname + new URL(url).pathname)}</li>`).join('')}</ul>` : ''}</aside>`;
+}
+
+export function deckPage(deck, entry, mode, { preview, related = [], index = 0 } = {}) {
+  const build = (title, route, body, options = {}) => shell({
+    title, route, description: mode === 'slide' ? deck.slides[index].body : entry.description, body,
+    image: entry.cover, preview, ...options,
+  });
+  const crumbs = `<nav aria-label="Breadcrumb"><ol class="crumbs"><li>${link(indexPath, 'Collection')}</li>
+    <li>${link(`/collections/${deck.collection}/`, deck.industry)}</li></ol></nav>`;
+  const navigation = `<nav class="actions" aria-label="Presentation editions">
+    ${link(entry.route + '1/', 'Start presentation', 'class="action primary"')}
+    ${link(entry.reading, 'Read text edition', 'class="action"')}${link(entry.print, 'Print edition', 'class="action"')}</nav>`;
+  if (mode === 'overview') {
+    return build(deck.title, entry.route, `${masthead(preview)}<main class="wrap deck-overview" id="main">${crumbs}
+      <header class="deck-intro"><div><p class="eyebrow">${h(deck.format)} · ${entry.slideCount} slides</p>
+      <h1>${h(deck.title)}</h1><p class="lede">${h(entry.description)}</p>${navigation}</div>
+      <img src="${entry.cover}" width="800" height="450" alt="" fetchpriority="high"></header>
+      <section class="deck-outline"><header><h2>Slide outline</h2><p>Use the left and right arrow keys to advance. Use Escape to exit fullscreen.</p></header>
+      <ol>${deck.slides.map((slide, i) => `<li>${link(entry.route + (i + 1) + '/', slide.title)}${icon('arrow-up-right')}</li>`).join('')}</ol></section>
+      ${sources(deck)}${related.length ? `<section class="feature-section"><h2>Related presentations</h2><ul class="card-grid">${related.map(item => card(item)).join('')}</ul></section>` : ''}
+      </main>${footer()}`);
+  }
+  if (mode === 'reading' || mode === 'print') {
+    const label = mode === 'reading' ? 'Text edition' : 'Print edition';
+    return build(deck.title + ' · ' + label, entry.route + mode + '/', `${masthead(preview)}
+      <main class="wrap edition-body" id="main"><header class="edition-header">${crumbs}
+      <p class="eyebrow">${label}</p><h1>${h(deck.title)}</h1>${navigation}${mode === 'print' ? '<button hidden type="button" data-print>Print presentation</button>' : ''}</header>
+      ${deck.slides.map((slide, i) => slideBody(deck, slide, i, mode)).join('')}${sources(deck)}</main>${footer()}`,
+      { utility: mode === 'print', script: mode === 'print' ? 'player' : undefined, className: 'edition-page ' + mode + '-edition', theme: theme(deck) });
+  }
+  const current = deck.slides[index];
+  const route = entry.route + (index + 1) + '/';
+  return build(current.title + ' · ' + deck.title, route, `<main id="main" class="player" data-player="${entry.slug}">
+    <header class="player-head">${link(entry.route, deck.title, 'class="deck-link"')}
+    <div><button type="button" hidden data-replay title="Replay slide animation">${icon('rotate-clockwise')}<span>Replay</span></button>
+    <button type="button" hidden data-motion>Motion</button><button type="button" hidden data-fullscreen>Fullscreen</button></div></header>
+    ${slideBody(deck, current, index, 'screen')}
+    <nav class="player-nav" aria-label="Slide navigation">
+    ${index > 0 ? link(entry.route + index + '/', '← Previous', 'data-prev') : link(entry.route, '← Overview', 'data-prev')}
+    <span class="progress" aria-label="Slide ${index + 1} of ${entry.slideCount}">${index + 1} / ${entry.slideCount}</span>
+    ${index + 1 < entry.slideCount ? link(entry.route + (index + 2) + '/', 'Next →', 'data-next') : link(entry.reading, 'Read the deck →', 'data-next')}</nav>
+    </main>`, { utility: true, script: 'player', theme: theme(deck), className: 'viewer-page design-' + profile(deck) });
+}

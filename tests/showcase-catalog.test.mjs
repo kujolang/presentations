@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { cover, readArt } from '../scripts/showcase-art.mjs';
+import { loadShowcase, registryEntry } from '../scripts/showcase-model.mjs';
+import { deckPage } from '../scripts/showcase-render.mjs';
+
+test('the mission has 100 complete authored decks with unique routes and planned lengths', () => {
+  const { decks } = loadShowcase({ requireComplete: true });
+  const mission = decks.filter(deck => Number(deck.id) <= 100);
+  assert.equal(mission.length, 100);
+  const sizes = Object.groupBy(mission, deck => deck.length);
+  assert.deepEqual(Object.fromEntries(Object.entries(sizes).map(([length, group]) => [length, group.length])), {
+    Short: 20, Standard: 45, Extended: 25, Flagship: 10,
+  });
+  assert(mission.reduce((count, deck) => count + deck.slides.length, 0) >= 1200);
+  assert(mission.filter(deck => deck.interactive).length >= 20);
+  assert(mission.every(deck => deck.slides.every(slide => slide.title && slide.body)));
+});
+
+test('preview routes and utilities are excluded from indexing and static editions carry scenario choices', () => {
+  const { decks } = loadShowcase();
+  const deck = decks.find(deck => deck.id === '096');
+  const entry = registryEntry(deck);
+  const { slides } = deck;
+  const scenario = slides.findIndex(slide => slide.visual?.kind === 'scenario');
+  deck.slideArt = new Map();
+  assert(deckPage(deck, entry, 'overview', { preview: true }).includes('noindex,follow'));
+  assert(deckPage(deck, entry, 'slide', { index: scenario }).includes('type="radio"'));
+  assert(deckPage(deck, entry, 'slide', { index: scenario }).includes('noindex,follow'));
+  for (const mode of ['reading','print']) {
+    const html = deckPage(deck, entry, mode);
+    assert.equal((html.match(/class="slide-frame/g) || []).length, slides.length);
+    assert(!html.includes('type="radio"'));
+    for (const label of slides[scenario].visual.labels) assert(html.includes(label));
+  }
+  assert(!deckPage(deck, entry, 'reading').includes('noindex,follow'));
+});
+
+test('authored covers use bounded dimensions and preserve raster provenance', () => {
+  const { decks } = loadShowcase();
+  const prompts = JSON.parse(readFileSync('showcase/art/prompts.json', 'utf8'));
+  const deck = decks.find(deck => deck.id === '047');
+  const art = readArt(deck.id, prompts);
+  assert(art.prompt && art.alt && art.width > 0 && art.height > 0);
+  assert(cover({...deck,art}).includes('viewBox="0 0 800 450"'));
+  assert(cover({...deck,art}).includes('data:image/webp;base64,'));
+});

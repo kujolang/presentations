@@ -5,10 +5,12 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
 
-test('public showcase stages four complete decks behind a collection landing page', () => {
+test('public showcase preserves four complete original decks and indexes eligible additions', () => {
   const root = '.build/public-site';
   const landing = readFileSync(`${root}/index.html`, 'utf8');
   const sitemap = readFileSync(`${root}/sitemap.xml`, 'utf8');
+  const registry = JSON.parse(readFileSync(`${root}/presentation-registry.json`, 'utf8'));
+  const additions = registry.decks.filter(deck => deck.publication === 'eligible');
   for (const deck of ['original', 'investor', 'sales', 'live-talk']) {
     assert(landing.includes(`href="/${deck}/"`));
     assert(existsSync(`${root}/${deck}/index.html`));
@@ -26,7 +28,7 @@ test('public showcase stages four complete decks behind a collection landing pag
   assert(!landing.includes('Night Shift'));
   assert(!landing.includes('View demo'));
   assert(landing.indexOf('href="/original/"') < landing.indexOf('href="/investor/"'));
-  assert(landing.includes('class="page-title"'));
+  if (!additions.length) assert(landing.includes('class="page-title"'));
   assert(landing.includes('One design layer.'));
   assert(!landing.includes('One presentation layer.'));
   assert(landing.includes('Infinite ways to tell the story.'));
@@ -34,7 +36,15 @@ test('public showcase stages four complete decks behind a collection landing pag
   assert(!landing.includes('Signal Foundry'));
   assert(landing.includes('property="og:image" content="https://presentations.kujolang.ai/assets/social/kujo-presentations.png"'));
   assert(readFileSync(`${root}/assets/site.css`, 'utf8').includes('font-size:3.5rem'));
-  assert.equal((sitemap.match(/<loc>/g) || []).length, 45);
+  const collectionCount = new Set(additions.map(deck => deck.collection)).size;
+  assert.equal((sitemap.match(/<loc>/g) || []).length, 45 + 2 * additions.length + collectionCount);
+  assert(!registry.decks.some(deck => deck.publication === 'preview'));
+  for (const deck of additions) {
+    assert(sitemap.includes('<loc>https://presentations.kujolang.ai' + deck.route + '</loc>'));
+    assert(sitemap.includes('<loc>https://presentations.kujolang.ai' + deck.reading + '</loc>'));
+    assert(!sitemap.includes(deck.route + '1/'));
+    assert(readFileSync(root + deck.route + '1/index.html', 'utf8').includes('noindex,follow'));
+  }
   assert(readFileSync(`${root}/404.html`, 'utf8').includes('noindex,follow'));
 });
 

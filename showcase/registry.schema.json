@@ -1,0 +1,199 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kujo Presentations showcase registry",
+  "type": "object",
+  "required": [
+    "version",
+    "decks"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "decks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "shortTitle",
+          "description",
+          "industry",
+          "collection",
+          "format",
+          "audience",
+          "visualStyle",
+          "themeId",
+          "tags",
+          "length",
+          "slideCount",
+          "durationMinutes",
+          "cover",
+          "coverAlt",
+          "route",
+          "reading",
+          "print",
+          "motionIntensity",
+          "interactive",
+          "dataVisualization",
+          "featured",
+          "fictional",
+          "sources",
+          "assets",
+          "review",
+          "publication"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(?:[0-9]{3}|legacy-[a-z-]+)$"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "shortTitle": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "industry": {
+            "type": "string",
+            "minLength": 1
+          },
+          "collection": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "format": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audience": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visualStyle": {
+            "type": "string",
+            "minLength": 1
+          },
+          "themeId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "length": {
+            "enum": [
+              "Short",
+              "Standard",
+              "Extended",
+              "Flagship"
+            ]
+          },
+          "slideCount": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          },
+          "durationMinutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "cover": {
+            "type": "string",
+            "pattern": "^/assets/"
+          },
+          "coverAlt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "route": {
+            "type": "string",
+            "pattern": "^/[a-z0-9-]+/$"
+          },
+          "reading": {
+            "type": "string",
+            "pattern": "^/[a-z0-9-]+/reading/$"
+          },
+          "print": {
+            "type": "string",
+            "pattern": "^/[a-z0-9-]+/print/$"
+          },
+          "motionIntensity": {
+            "enum": [
+              "Moderate",
+              "High"
+            ]
+          },
+          "interactive": {
+            "type": "boolean"
+          },
+          "dataVisualization": {
+            "type": "boolean"
+          },
+          "featured": {
+            "type": "boolean"
+          },
+          "fictional": {
+            "type": "boolean"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          },
+          "assets": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "review": {
+            "type": "object",
+            "required": [
+              "status"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "legacy",
+                  "pending",
+                  "accepted",
+                  "revise"
+                ]
+              }
+            }
+          },
+          "publication": {
+            "enum": [
+              "established",
+              "preview",
+              "eligible"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
