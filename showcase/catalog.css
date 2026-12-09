@@ -1074,3 +1074,9 @@ main h2 {
   z-index: 1;
   background: var(--paper);
 }
+
+.notes li a {
+  display: inline-block;
+  padding-block: .3rem;
+  line-height: 1.35;
+}

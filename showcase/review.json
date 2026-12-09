@@ -1,0 +1,79 @@
+{
+  "003": {
+    "status": "revise",
+    "score": 84,
+    "reviewer": "Technology, finance and industry reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "008": {
+    "status": "revise",
+    "score": 77,
+    "reviewer": "Technology, finance and industry reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "017": {
+    "status": "revise",
+    "score": 81,
+    "reviewer": "Technology, finance and industry reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "021": {
+    "status": "revise",
+    "score": 85,
+    "reviewer": "Technology, finance and industry reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "047": {
+    "status": "revise",
+    "score": 82,
+    "reviewer": "Healthcare, consumer and creative reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "057": {
+    "status": "revise",
+    "score": 84,
+    "reviewer": "Healthcare, consumer and creative reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "065": {
+    "status": "revise",
+    "score": 82,
+    "reviewer": "Architecture, education and environment reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "072": {
+    "status": "revise",
+    "score": 82,
+    "reviewer": "Architecture, education and environment reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "089": {
+    "status": "revise",
+    "score": 84,
+    "reviewer": "Architecture, education and environment reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Integrated illustration review"
+  },
+  "096": {
+    "status": "revise",
+    "score": 85,
+    "reviewer": "Healthcare, consumer and creative reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Refined preview"
+  },
+  "100": {
+    "status": "revise",
+    "score": 87,
+    "reviewer": "Healthcare, consumer and creative reviewer",
+    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
+    "revision": "Refined preview"
+  }
+}
