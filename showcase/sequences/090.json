@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Draw the places that deliver those services",
+    "label": "Locate the services people need first",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Mark a notice point",
+        "text": "Start at the library, where an in-person notice can confirm what is open. Communications are a service in their own right.",
+        "art": "service-map-1"
+      },
+      {
+        "title": "Name the habitable room",
+        "text": "Map the separate cooling center. The community rehearsal should check how people reach the room, what it provides and whether the door is staffed.",
+        "art": "service-map-2"
+      },
+      {
+        "title": "Add cold storage",
+        "text": "Map the food storage building and conceptual routes. Transport and staffed access need to be checked independently from electrical availability.",
+        "art": "service-map-3"
+      }
+    ]
+  },
+  {
+    "slide": "Separate momentary and sustained demand",
+    "label": "One service window on a power scale",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Define the four-hour window",
+        "text": "The classroom example is limited to four hours. Durations outside this window require their own demand profile.",
+        "art": "hub-energy-1"
+      },
+      {
+        "title": "Use a constant critical load",
+        "text": "For this example only, assume 30 kW for the entire window. Peaks and any changes to which services are open need separate records.",
+        "art": "hub-energy-2"
+      },
+      {
+        "title": "Calculate delivered energy",
+        "text": "Thirty kilowatts times four hours gives 120 kWh delivered. The figure does not include losses, reserve or later hours.",
+        "art": "hub-energy-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare ways to maintain the service",
+    "label": "What a local boundary can support",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Place the local boundary",
+        "text": "In the conceptual connected state, public buildings rely on the serving utility and local energy resources. Agree what the essential services are before a design study.",
+        "art": "microgrid-1"
+      },
+      {
+        "title": "Show the changed relationship",
+        "text": "In a properly designed islanded state, the local system may serve connected essential loads apart from the grid. This is a conceptual state, not a switching procedure.",
+        "art": "microgrid-2"
+      },
+      {
+        "title": "Check actual public service",
+        "text": "Treat maintained equipment power and public service as separate observations. Compare local supply with reducing critical load or using a staffed shared hub.",
+        "art": "microgrid-3"
+      }
+    ]
+  }
+]

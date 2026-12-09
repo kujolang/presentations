@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Follow a unit of power to its load",
+    "label": "Place storage on a named feeder branch",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with the feeder",
+        "text": "The concept connects a substation and feeder to local services and loads. The nodes show roles in the example, without wiring or controls detail.",
+        "art": "circuit-1"
+      },
+      {
+        "title": "Place the storage link",
+        "text": "The storage device connects at one defined point. Its ability to support a service depends on that position and on network limits.",
+        "art": "circuit-2"
+      },
+      {
+        "title": "Show the service side",
+        "text": "The arrow indicates conceptual support to loads along the feeder. Confirm voltage and equipment limits in a separate study.",
+        "art": "circuit-3"
+      }
+    ]
+  },
+  {
+    "slide": "Schedule around the evening peak",
+    "label": "Power over time gives delivered energy",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Set the window",
+        "text": "The example needs support from 17:00 to 19:00. The horizontal axis makes the two-hour window explicit.",
+        "art": "window-1"
+      },
+      {
+        "title": "Set the constant support",
+        "text": "The teaching case assumes 200 kW for the full window. The rectangular shape stands for constant power during those two hours.",
+        "art": "window-2"
+      },
+      {
+        "title": "Calculate delivered energy",
+        "text": "Multiplying 200 kW by two hours gives 400 kWh delivered. Losses, reserves and operational constraints would affect a real storage design.",
+        "art": "window-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare a different investment",
+    "label": "Compare alternatives on service terms",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Reinforce physical capacity",
+        "text": "Feeder reinforcement may address continuing growth. Test the need and consider the installation, adjustment and failure-recovery implications.",
+        "art": "portfolio-1"
+      },
+      {
+        "title": "Support one window",
+        "text": "Storage is a time-limited way to support a known schedule. Account for recharging and required service during a loss of supply.",
+        "art": "portfolio-2"
+      },
+      {
+        "title": "Move flexible demand",
+        "text": "Managed demand can shift work where deadlines still hold. Show how much demand can move without compromising readiness.",
+        "art": "portfolio-3"
+      }
+    ]
+  }
+]

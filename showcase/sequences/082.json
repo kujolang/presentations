@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Follow the rotor's work",
+    "label": "Current, rotor, generator and shore",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Meet moving water",
+        "text": "The moving water turns a simplified in-stream rotor. The pictured device represents a technology class, not a design for construction.",
+        "art": "rotor-1"
+      },
+      {
+        "title": "Turn motion into electricity",
+        "text": "A generator converts rotation into electrical energy. The rotor takes some energy from the flow.",
+        "art": "rotor-2"
+      },
+      {
+        "title": "Trace the route to shore",
+        "text": "The concept routes the output through subsea cabling to shore equipment. A real landfall would need its own engineering review.",
+        "art": "rotor-3"
+      }
+    ]
+  },
+  {
+    "slide": "Observe the quiet interval",
+    "label": "One passage through a reversal",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Incoming flow",
+        "text": "Water moves through the same narrow passage toward the right. Arrow direction represents current, not changing water height.",
+        "art": "slack-1"
+      },
+      {
+        "title": "Weaker flow",
+        "text": "The shorter arrows show an illustrative near-slack interval while the flow weakens. A real site requires measurements of when and how long this happens.",
+        "art": "slack-2"
+      },
+      {
+        "title": "Outgoing flow",
+        "text": "Flow reverses through the same passage. The signs and magnitudes of current, rather than the tide table alone, matter to the pilot.",
+        "art": "slack-3"
+      }
+    ]
+  },
+  {
+    "slide": "Make a seabed case for installation",
+    "label": "Add constraints to the same seabed plan",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Locate a candidate",
+        "text": "Place the illustrative candidate within the passage and identify the shoreline relative to it. The contours are drawn for explanation, without depth values.",
+        "art": "siting-1"
+      },
+      {
+        "title": "Overlay traffic and habitat",
+        "text": "An active shipping channel and a habitat area are distinct needs. Site review must include their actual extent and relevant restrictions.",
+        "art": "siting-2"
+      },
+      {
+        "title": "Add a cable concept",
+        "text": "The dashed path shows a possible cable landfall, not a recommended route. Seabed conditions, permissions and local coordination remain necessary.",
+        "art": "siting-3"
+      }
+    ]
+  }
+]

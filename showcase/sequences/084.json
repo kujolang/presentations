@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Make the ledger explicit",
+    "label": "A carbon stock changes by its net flow",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Record the stock",
+        "text": "The reservoir starts with 100 units of carbon. The stock is an amount at the beginning of the example period.",
+        "art": "ledger-1"
+      },
+      {
+        "title": "Name both flows",
+        "text": "Eight units enter and six leave during the same accounting period. The two arrows distinguish additions from withdrawals.",
+        "art": "ledger-2"
+      },
+      {
+        "title": "Close the ledger",
+        "text": "The net change is two units. The end stock is 102 units, after adding eight and subtracting six.",
+        "art": "ledger-3"
+      }
+    ]
+  },
+  {
+    "slide": "Follow another bit into the ocean",
+    "label": "Exchange across the sea surface",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "A downward transfer",
+        "text": "Some atmospheric carbon dioxide enters seawater. The diagram starts by showing that one direction.",
+        "art": "exchange-1"
+      },
+      {
+        "title": "An upward transfer",
+        "text": "Carbon dioxide can also leave the ocean across the same boundary. The presence of an incoming arrow alone does not establish the net direction.",
+        "art": "exchange-2"
+      },
+      {
+        "title": "Compare exchange rates",
+        "text": "The net outcome depends on the balance of uptake and release under the prevailing conditions. Both flows belong in a carbon account.",
+        "art": "exchange-3"
+      }
+    ]
+  },
+  {
+    "slide": "Read a fast exchange and a slow transfer",
+    "label": "Follow transfers across different timescales",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with plant uptake",
+        "text": "Carbon dioxide taken up by plants enters the fast cycle. Some of that carbon also enters soils.",
+        "art": "time-1"
+      },
+      {
+        "title": "Show returns to the air",
+        "text": "Respiration and decomposition can return carbon to the air. These changes can be visible over seasons or years.",
+        "art": "time-2"
+      },
+      {
+        "title": "Add long-term storage",
+        "text": "Some carbon moves into sediments and rocks through processes operating over longer timescales. Rate and amount need separate observations.",
+        "art": "time-3"
+      }
+    ]
+  }
+]

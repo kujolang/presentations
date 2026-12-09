@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Follow sunlight to the meter",
+    "label": "From sunlight to the facility meter",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Generate direct current",
+        "text": "Sunlight reaches the modules. The cells produce direct current through the photovoltaic effect.",
+        "art": "conversion-1"
+      },
+      {
+        "title": "Convert at the inverter",
+        "text": "The array sends DC to an inverter, which turns it into alternating current.",
+        "art": "conversion-2"
+      },
+      {
+        "title": "See the facility connection",
+        "text": "The conceptual AC path reaches the facility meter. The installed arrangement would depend on equipment and interconnection requirements.",
+        "art": "conversion-3"
+      }
+    ]
+  },
+  {
+    "slide": "Read the production curve beside the workday",
+    "label": "The plant and array share the same clock",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Put demand on the clock",
+        "text": "In the example, demand rises from 13 kW at 06:00 to 45 kW at noon. The plot uses the same clock at every stage.",
+        "art": "workday-1"
+      },
+      {
+        "title": "Lay generation over demand",
+        "text": "Expected PV output is zero at 06:00, peaks at 38 kW at noon and falls to 4 kW at 18:00 in this teaching example.",
+        "art": "workday-2"
+      },
+      {
+        "title": "Identify the shortfall",
+        "text": "At noon, 45 kW of load and 38 kW of generation leave a 7 kW instantaneous gap. The lines are power readings, so the gap is not an amount of energy.",
+        "art": "workday-3"
+      }
+    ]
+  },
+  {
+    "slide": "Give shade hours their own drawing",
+    "label": "One stack casts three different shadows",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Map morning shade",
+        "text": "The morning example sends a longer shadow across the right-hand array zones. The same roof and access lane are retained across the three views.",
+        "art": "roof-1"
+      },
+      {
+        "title": "Locate the noon shadow",
+        "text": "In the concept noon view the shadow is shorter and falls close to the stack. Compare the hours rather than relying on one site visit.",
+        "art": "roof-2"
+      },
+      {
+        "title": "Follow the evening reversal",
+        "text": "The evening example sends the shadow toward the opposite array zone. A real assessment needs season, latitude and site geometry.",
+        "art": "roof-3"
+      }
+    ]
+  }
+]

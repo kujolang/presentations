@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Draw the assembly in reverse",
+    "label": "A chair stays in service through one part",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Expose the repair point",
+        "text": "The seat has an accessible connection. A service team should be able to find it on a used chair without damaging another assembly.",
+        "art": "chair-1"
+      },
+      {
+        "title": "Remove the failed piece",
+        "text": "The seat separates from the stable base in the repair concept. Document the tools and access required, and test that sequence on a returned chair.",
+        "art": "chair-2"
+      },
+      {
+        "title": "Fit the compatible spare",
+        "text": "Replace the seat with a compatible part and verify the work. Keeping the base in service is the design goal of the example.",
+        "art": "chair-3"
+      }
+    ]
+  },
+  {
+    "slide": "Allow for imperfect returns",
+    "label": "Returned chairs do not all take the same route",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Confirm a ready chair",
+        "text": "Send a chair directly to reuse only when it meets the agreed inspection criteria. Record the condition.",
+        "art": "pathway-1"
+      },
+      {
+        "title": "Route a known repair",
+        "text": "A chair with a verified problem and a compatible available part goes to repair. A compatible part is part of the reuse plan.",
+        "art": "pathway-2"
+      },
+      {
+        "title": "Recover selected material",
+        "text": "When reuse and repair cannot proceed, separate only material the recovery partner will accept. Record unresolved cases instead of assigning them automatically.",
+        "art": "pathway-3"
+      }
+    ]
+  },
+  {
+    "slide": "Design the return as part of delivery",
+    "label": "A return loop has actual stops",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Collect during the operation",
+        "text": "The fictional customer site dispatches a returned chair to a sorting hub. A real trial should record the route and quantity moved.",
+        "art": "return-1"
+      },
+      {
+        "title": "Send a verified repair onward",
+        "text": "A chair that needs service moves to the repair location. Record its condition and the handling required to keep it usable.",
+        "art": "return-2"
+      },
+      {
+        "title": "Close with the next user",
+        "text": "The repaired chair reaches a new user after the service record is closed. A loop depends on successful transport, repair and reuse.",
+        "art": "return-3"
+      }
+    ]
+  }
+]

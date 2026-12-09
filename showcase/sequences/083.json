@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Put the rotation on a seasonal strip",
+    "label": "Follow roots across the rotation",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "See the main crop",
+        "text": "The illustrative crop establishes in spring and fills the summer window. The same four seasons remain visible as the management choices change.",
+        "art": "rotation-1"
+      },
+      {
+        "title": "Mark harvest and the gap",
+        "text": "After harvest, the case may have fewer living roots. The marks on the surface indicate residue, distinct from the rooted plants.",
+        "art": "rotation-2"
+      },
+      {
+        "title": "Place cover in winter",
+        "text": "An illustrative winter cover occupies the gap. In practice, planting and termination need to fit crop selection, weather, labor and other field conditions.",
+        "art": "rotation-3"
+      }
+    ]
+  },
+  {
+    "slide": "Read water movement after a rain",
+    "label": "Record what one rainfall shows",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Share a common baseline",
+        "text": "The reference and covered strips are drawn with the same dimensions. The comparison isolates the observed treatment rather than selecting two visibly different fields.",
+        "art": "storm-1"
+      },
+      {
+        "title": "Mark the same event",
+        "text": "Both strips receive the same illustrative rainfall event. Record how recently it rained and what remained on both surfaces.",
+        "art": "storm-2"
+      },
+      {
+        "title": "Separate the observations",
+        "text": "The sketch contrasts visible surface runoff and pathways into soil. These are observations to record in a trial, not universal outcomes or estimated rates.",
+        "art": "storm-3"
+      }
+    ]
+  },
+  {
+    "slide": "Take roots out with the soil around them",
+    "label": "What an intact soil sample can show",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Keep roots and soil together",
+        "text": "An intact spade sample keeps the visible soil layers beside the root pattern. Record the place where the sample was lifted.",
+        "art": "roots-1"
+      },
+      {
+        "title": "Draw where a root turns",
+        "text": "In this schematic, longer roots change direction near a denser layer. Record the root shape before considering its causes.",
+        "art": "roots-2"
+      },
+      {
+        "title": "Record what makes it comparable",
+        "text": "Use a comparable depth and record crop age and soil moisture. Those conditions help interpret whether another sample offers a fair comparison.",
+        "art": "roots-3"
+      }
+    ]
+  }
+]

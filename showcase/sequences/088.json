@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Protect intact forest where feasible",
+    "label": "Protect a stand in its wider watershed",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Find intact cover",
+        "text": "Mark the example mature stand as a starting area for verification. A map of cover alone does not establish the condition of every parcel.",
+        "art": "parcel-1"
+      },
+      {
+        "title": "Find the connecting stream",
+        "text": "Follow the riparian strip that crosses the example watershed. Landholders should verify where stream crossings and shade matter locally.",
+        "art": "parcel-2"
+      },
+      {
+        "title": "Include adjacent work",
+        "text": "The neighboring working forest uses a different management arrangement. Talk with the people responsible before designing a coordinated monitoring or access plan.",
+        "art": "parcel-3"
+      }
+    ]
+  },
+  {
+    "slide": "Read the corridor below the canopy",
+    "label": "One corridor has different jobs along it",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Trace shaded water",
+        "text": "The first view follows a stream beside cover. This local relationship is different from a boundary that appears wooded at map scale.",
+        "art": "riparian-1"
+      },
+      {
+        "title": "Locate a narrow break",
+        "text": "A road crosses the riparian route. Check cover, width and the crossing at that location, without assuming all wildlife uses it the same way.",
+        "art": "riparian-2"
+      },
+      {
+        "title": "Visit the two conditions",
+        "text": "Observe the shaded stream and crossing separately. Corridor function depends on the location, species and disturbance over time.",
+        "art": "riparian-3"
+      }
+    ]
+  },
+  {
+    "slide": "Ask what can regenerate",
+    "label": "Compare regeneration and targeted planting",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Look for seed and site conditions",
+        "text": "Nearby seed can support natural regeneration where the site permits it. Observe what grows and identify the barriers before assuming a result.",
+        "art": "regrowth-1"
+      },
+      {
+        "title": "Consider targeted planting",
+        "text": "Where natural establishment needs support, a program might plant a selected area. Specify why that support fits the location.",
+        "art": "regrowth-2"
+      },
+      {
+        "title": "Track both paths",
+        "text": "Monitor the establishment of desired plants and survival where planting took place. Keep the methods and conditions visible in the record.",
+        "art": "regrowth-3"
+      }
+    ]
+  }
+]

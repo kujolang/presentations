@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Measure a zone before making a map",
+    "label": "One trial zone from probe to log",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Choose a bounded place",
+        "text": "Start with one defined trial block and an identified sensor position. The green dashed line is a field boundary for the example.",
+        "art": "sample-1"
+      },
+      {
+        "title": "Check alongside the reading",
+        "text": "Check the sampled point and inspect the crop in the same block. Record what agrees and differs between the observation and the probe.",
+        "art": "sample-2"
+      },
+      {
+        "title": "Make the decision traceable",
+        "text": "Record time, location, units and the field note alongside the decision. A whole-farm map needs evidence from additional places.",
+        "art": "sample-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare decisions rather than screen time",
+    "label": "Compare two irrigation decision routines",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Record the calendar block",
+        "text": "The example calendar routine applied 48 mm during the trial period. Preserve the time window and unit for the comparison.",
+        "art": "water-1"
+      },
+      {
+        "title": "Record the observed block",
+        "text": "The block checked by readings and field observations applied 42 mm in this example. The bars share a zero baseline and scale.",
+        "art": "water-2"
+      },
+      {
+        "title": "Report what changed",
+        "text": "The example difference is 6 mm of water applied; the comparison alone does not show a yield benefit or typical savings.",
+        "art": "water-3"
+      }
+    ]
+  },
+  {
+    "slide": "Make the cost of missing data visible",
+    "label": "Leave unavailable readings visibly absent",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Notice the interruption",
+        "text": "Wednesday and Thursday have no valid samples. The chart leaves a visible gap rather than dropping the trace to zero.",
+        "art": "gaps-1"
+      },
+      {
+        "title": "Retain the last verified date",
+        "text": "Show when the last reliable measurement was taken without carrying that value forward as new data. Check the device or an independent field observation.",
+        "art": "gaps-2"
+      },
+      {
+        "title": "Reconnect at a verified sample",
+        "text": "The trace resumes on Friday with a verified sample. Leave the gap open and attach an operational note so an analyst can reconstruct the trial later.",
+        "art": "gaps-3"
+      }
+    ]
+  }
+]
