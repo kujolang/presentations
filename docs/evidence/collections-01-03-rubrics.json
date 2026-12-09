@@ -1,0 +1,662 @@
+{
+  "minimum": 85,
+  "rubricMaximum": {
+    "originality": 15,
+    "typography": 15,
+    "composition": 15,
+    "narrative": 15,
+    "imagery": 10,
+    "motion": 10,
+    "accessibility": 10,
+    "technical": 10
+  },
+  "decks": [
+    {
+      "id": "001",
+      "collection": 1,
+      "score": 88,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 12
+      },
+      "observations": [
+        "The three-store rollout turns a missing approval into a credible operational story. A dispatch-rail cover, consistent blue graphic language, and readable headline hierarchy frame the release branch and exception queue. Branching transitions change two independent paths with an affected third site clearly held."
+      ],
+      "limitations": "Some late checklist controls require a short scroll at 1024 × 640. Several non-figure beats retain the common headline-dominant layout.",
+      "signatureRoutes": [
+        "/relay/2/",
+        "/relay/5/",
+        "/relay/7/"
+      ],
+      "contactSheet": "review-01/001-contact.jpg"
+    },
+    {
+      "id": "002",
+      "collection": 1,
+      "score": 87,
+      "rubric": {
+        "originality": 12,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 12
+      },
+      "observations": [
+        "The layered cover and monochrome technical scene support desired, reconciled and observed state. Regional ingress changes with endpoint health and the planned removal includes restoration, so the deck gives reliability teams a complete tradeoff to discuss. The mono display type remains legible."
+      ],
+      "limitations": "The opening and closing use plain text layouts. Small route labels benefit from the accompanying step descriptions.",
+      "signatureRoutes": [
+        "/atlas-compute/2/",
+        "/atlas-compute/4/",
+        "/atlas-compute/9/"
+      ],
+      "contactSheet": "review-01/002-contact.jpg"
+    },
+    {
+      "id": "004",
+      "collection": 1,
+      "score": 86,
+      "rubric": {
+        "originality": 12,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 12
+      },
+      "observations": [
+        "Amber terminal presentation fits application engineering. The deck carries a task from checkout through hosted runner, distinguishes setup and assertion failures, then ends with an artifact and a verification record. The closing proof sequence makes the claim inspectable."
+      ],
+      "limitations": "A small result annotation crosses its SVG card boundary at the close but stays intact. The restrained panel reveals are effective without showing a fuller step-by-step artifact inspection.",
+      "signatureRoutes": [
+        "/forge/4/",
+        "/forge/6/",
+        "/forge/9/"
+      ],
+      "contactSheet": "review-01/004-contact.jpg"
+    },
+    {
+      "id": "005",
+      "collection": 1,
+      "score": 88,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "The grid and readiness cover make observation, decision-making and follow-up recognizable at a glance. Its warehouse exercise stays defensive: service ownership, a representative restore, clear updates, manual processing and an evidence-backed retest. All restoration examples are marked illustrative."
+      ],
+      "limitations": "Role and retest diagrams rely mainly on staged emphasis rather than movement. No offensive procedure, live target or exploit stimulus appears.",
+      "signatureRoutes": [
+        "/sentinel/3/",
+        "/sentinel/9/",
+        "/sentinel/11/"
+      ],
+      "contactSheet": "review-01/005-contact.jpg"
+    },
+    {
+      "id": "006",
+      "collection": 1,
+      "score": 86,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 7,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 12
+      },
+      "observations": [
+        "A transit timetable gives the public-web argument a practical object. Paper and live views preserve the same route, late sequences distinguish service and publication timestamps, and the temporary-stop card communicates how to get back. The palette and visual labels are consistent."
+      ],
+      "limitations": "Several stages reuse one card setting with differences limited to textual emphasis. Covers and example labels are clear, but imagery breadth is modest.",
+      "signatureRoutes": [
+        "/common-thread/2/",
+        "/common-thread/12/",
+        "/common-thread/13/"
+      ],
+      "contactSheet": "review-01/006-contact.jpg"
+    },
+    {
+      "id": "007",
+      "collection": 1,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 15,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "One missing shelf item carries the case from release to readout and specific store actions. Plum hierarchy ties the warehouse handoff, put-away decision and progressive 0–100% availability figure together. The 72%, 78%, 87% example labels its denominator and avoids a causal claim."
+      ],
+      "limitations": "The chart’s smaller text is easier to read on desktop, with descriptive copy available below. Non-sequence interiors rely on text in several spots.",
+      "signatureRoutes": [
+        "/meridian-data/2/",
+        "/meridian-data/8/",
+        "/meridian-data/11/"
+      ],
+      "contactSheet": "review-01/007-contact.jpg"
+    },
+    {
+      "id": "009",
+      "collection": 1,
+      "score": 91,
+      "rubric": {
+        "originality": 14,
+        "typography": 14,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "The open notebook cover, warm printed pages and packing illustration turn offline durability into a recognizable everyday experience. The three sequences demonstrate editing while disconnected, restoring an independent archive and checking that separate edits survive reconciliation."
+      ],
+      "limitations": "The final collaboration graphic verifies the two edits side by side without rendering a merged document. Stage motion mostly emphasizes these states.",
+      "signatureRoutes": [
+        "/local-first/1/",
+        "/local-first/6/",
+        "/local-first/11/"
+      ],
+      "contactSheet": "review-01/009-contact.jpg"
+    },
+    {
+      "id": "010",
+      "collection": 1,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 14,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "The accessible calendar correction connects issue intake, supported responsibility, signing boundaries and a newcomer retest to one governance story. The green pamphlet style and route art distinguish the deck, and the closing checklist demonstrates its own success criterion."
+      ],
+      "limitations": "The final contribution checklist favors discrete emphasis over a more spatial progression. Several mid-deck ideas use text-only layouts.",
+      "signatureRoutes": [
+        "/the-open-source-operating-model/3/",
+        "/the-open-source-operating-model/8/",
+        "/the-open-source-operating-model/12/"
+      ],
+      "contactSheet": "review-01/010-contact.jpg"
+    },
+    {
+      "id": "011",
+      "collection": 2,
+      "score": 86,
+      "rubric": {
+        "originality": 12,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 13,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Ivory prospectus hierarchy and a distinct capital ledger cover. The staged 61/19/20 opening allocation, directional gross-profit bridge and three renewal positions support a fictional investor letter. Static cover and slide rhythms are spare but legible."
+      ],
+      "signatureRoutes": [
+        "/northmark-capital/3/",
+        "/northmark-capital/7/",
+        "/northmark-capital/10/"
+      ],
+      "contactSheet": "review-02/011-contact.jpg"
+    },
+    {
+      "id": "012",
+      "collection": 2,
+      "score": 86,
+      "rubric": {
+        "originality": 12,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Consistent bank interface and harbor mark. Resuming identity verification, shifting rent reserve and distinguishing pending authorizations are concrete customer decisions. Some signature headings need ordinary dictionary hyphenation."
+      ],
+      "signatureRoutes": [
+        "/harbor/3/",
+        "/harbor/7/",
+        "/harbor/9/"
+      ],
+      "contactSheet": "review-02/012-contact.jpg"
+    },
+    {
+      "id": "013",
+      "collection": 2,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Ledger cover, opening art and a correct staged $3,600 + $2,400 − $4,500 = $1,500 waterfall. Invoice timing gives the workshop a clear practical distinction, with controlled comparison of later receipt."
+      ],
+      "signatureRoutes": [
+        "/union-ledger/3/",
+        "/union-ledger/5/",
+        "/union-ledger/7/"
+      ],
+      "contactSheet": "review-02/013-contact.jpg"
+    },
+    {
+      "id": "014",
+      "collection": 2,
+      "score": 85,
+      "rubric": {
+        "originality": 12,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 13,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Clay ledger palette and purchase-order cover tie to physical operations. Illustrative 48/37/15 commitments, customer overlap by maintenance buyer and a reopening trigger carry the fund case. The early act is text-heavy."
+      ],
+      "signatureRoutes": [
+        "/foundry-ventures/6/",
+        "/foundry-ventures/9/",
+        "/foundry-ventures/10/"
+      ],
+      "contactSheet": "review-02/014-contact.jpg"
+    },
+    {
+      "id": "015",
+      "collection": 2,
+      "score": 88,
+      "rubric": {
+        "originality": 12,
+        "typography": 12,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "previousScore": 84,
+      "observations": [
+        "Deep green board-paper identity and paced qualitative scenario, investment-gate and supplier-qualification diagrams work. The 2030 deck does not animate an illustrative forecast or quantify a comparable outlook, leaving the assigned forecasting demonstration missing.",
+        "All four annual series are labeled illustrative and share 2027 = 100 and one 90–130 scale. Verified chart geometry and transcript values agree.",
+        "Reference 109, faster demand 124, input squeeze 103 and consolidation 113 at 2030. The forecast measures completed requests, and the body distinguishes staffing and margin.",
+        "The forecast resolves the prior catalog coverage failure. The browser loaded and timed all four stages, and reduced motion, keyboard selection, no-JavaScript fallback and reading transcripts passed. No scoped blocker remains."
+      ],
+      "signatureRoutes": [
+        "/sterling-advisory/4/",
+        "/sterling-advisory/7/",
+        "/sterling-advisory/9/",
+        "/sterling-advisory/13/"
+      ],
+      "contactSheet": "review-02/015-contact.jpg",
+      "followUp": "review-02/015-forecast-follow-up.jpg"
+    },
+    {
+      "id": "016",
+      "collection": 2,
+      "score": 86,
+      "rubric": {
+        "originality": 12,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Mint claim-record system makes policy types, case continuity and failed file recovery distinct visible states. It preserves the difference between coverage review and claims decisions. Some narrow signature titles need ordinary dictionary hyphenation."
+      ],
+      "signatureRoutes": [
+        "/clearline/3/",
+        "/clearline/6/",
+        "/clearline/10/"
+      ],
+      "contactSheet": "review-02/016-contact.jpg"
+    },
+    {
+      "id": "018",
+      "collection": 2,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Brick workshop art and concrete motor example. Four hands-on hours versus 96 hours waiting, paired intake and inspection medians on a common scale, and serial-based evidence on return make the consultation proposal credible."
+      ],
+      "signatureRoutes": [
+        "/fieldwork-consulting/3/",
+        "/fieldwork-consulting/9/",
+        "/fieldwork-consulting/14/"
+      ],
+      "contactSheet": "review-02/018-contact.jpg"
+    },
+    {
+      "id": "019",
+      "collection": 2,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Calendar cover and original tabletop motif fit a diary-driven editorial narrative. Eight-hour work grid, milestone versus final invoice timing and consent-aware follow-up are distinguishable uses of the sequence system."
+      ],
+      "signatureRoutes": [
+        "/the-independent-economy/7/",
+        "/the-independent-economy/8/",
+        "/the-independent-economy/16/"
+      ],
+      "contactSheet": "review-02/019-contact.jpg"
+    },
+    {
+      "id": "020",
+      "collection": 2,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Violet workshop and counter-stack cover carry into $100/$121 counter demonstration, shared-axis simple and compound curves, and $200/$220/$242 prediction. Arithmetic and illustrative framing align."
+      ],
+      "signatureRoutes": [
+        "/compound/3/",
+        "/compound/4/",
+        "/compound/9/"
+      ],
+      "contactSheet": "review-02/020-contact.jpg"
+    },
+    {
+      "id": "022",
+      "collection": 3,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "The last delivery anchors vehicle decisions and avoids speculative range promises. Copper line cover and detailed van portrait express the concept distinctly. Section layers, direction of energy flow, and the marked depot turn give three different motion jobs."
+      ],
+      "limitations": "The drive phase appears under a general slowing-maneuver heading. Its stage name and explanation clearly establish the baseline propulsion direction.",
+      "signatureRoutes": [
+        "/motive/4/",
+        "/motive/8/",
+        "/motive/12/"
+      ],
+      "contactSheet": "review-03-fresh/022-contact.jpg"
+    },
+    {
+      "id": "023",
+      "collection": 3,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "Sourcing starts with a specific valve carrier and ends with two sample parts and a reproducible record. The silver drafting style pairs well with an exploded fixture, a qualitative gauge-spread versus shift comparison, and an observed/authorized/verified rework record."
+      ],
+      "limitations": "The first article and closure remain primarily typographic. Drawings responsibly omit production dimensions.",
+      "signatureRoutes": [
+        "/ironline/5/",
+        "/ironline/8/",
+        "/ironline/11/"
+      ],
+      "contactSheet": "review-03-fresh/023-contact.jpg"
+    },
+    {
+      "id": "024",
+      "collection": 3,
+      "score": 87,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 12
+      },
+      "observations": [
+        "Time capture, buffering and event completeness form a useful causal test around one fictional shift. The turquoise styling and line-and-clock cover fit the subject. The two timestamp samples, event buffer and misleading-alert readout emphasize different operational judgments.",
+        "Corrected the clock heading to identify the two device rows and a common event timeline."
+      ],
+      "signatureRoutes": [
+        "/shift-systems/3/",
+        "/shift-systems/5/",
+        "/shift-systems/9/"
+      ],
+      "contactSheet": "review-03-fresh/024-contact.jpg"
+    },
+    {
+      "id": "025",
+      "collection": 3,
+      "score": 88,
+      "rubric": {
+        "originality": 12,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "One bracket makes the lean workshop actionable. The bright workboard cover and diagrams trace actual travel, compare reach with supply movement, then vary the bracket against the same measures. Motion tracks the object without suggesting that the schematic measures real distances."
+      ],
+      "limitations": "The work-position arrow slightly overlaps the label frame, with the label still readable. The intentionally blank second measurement cells serve as a workshop prompt rather than a claimed result.",
+      "signatureRoutes": [
+        "/assembly/3/",
+        "/assembly/6/",
+        "/assembly/9/"
+      ],
+      "contactSheet": "review-03-fresh/025-contact.jpg"
+    },
+    {
+      "id": "026",
+      "collection": 3,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "The ultramarine arm illustration distinguishes the product, and the narrative leads with skewed totes and full racks. Joint-position art, a reviewed hold, and normal/fault/recorded commissioning states connect control behavior and acceptance."
+      ],
+      "limitations": "The action plate is conceptual and offers no site settings. The closing capacity decision remains text-only.",
+      "signatureRoutes": [
+        "/northstar-robotics/4/",
+        "/northstar-robotics/5/",
+        "/northstar-robotics/10/"
+      ],
+      "contactSheet": "review-03-fresh/026-contact.jpg"
+    },
+    {
+      "id": "027",
+      "collection": 3,
+      "score": 91,
+      "rubric": {
+        "originality": 13,
+        "typography": 14,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "A pedestrian bridge over a live service yard unifies conflicting stakeholder requirements. The light blueprint design houses cross-section, drainage and alternate access views at different scales. Staged geometry clarifies what a new bridge or temporary closure changes for users and trucks."
+      ],
+      "limitations": "The inspection-access and handover slides describe useful diagrams that are not drawn there. Section callouts are compact at phone size and have adjacent descriptive text.",
+      "signatureRoutes": [
+        "/gridform/3/",
+        "/gridform/7/",
+        "/gridform/13/"
+      ],
+      "contactSheet": "review-03-fresh/027-contact.jpg"
+    },
+    {
+      "id": "028",
+      "collection": 3,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "Equal coupons avoid the vague “stronger” framing. The tensile illustration links a specimen to the curve, the laminate rotates load relative to fiber direction, and the final test swaps material and section separately. Graphic names and caption qualifications keep the tests conceptual."
+      ],
+      "limitations": "The opening and close give the reader the two-coupon problem in prose. The scientific examples omit actual material-grade measurements and do not imply selection approval.",
+      "signatureRoutes": [
+        "/apex-materials/3/",
+        "/apex-materials/8/",
+        "/apex-materials/15/"
+      ],
+      "contactSheet": "review-03-fresh/028-contact.jpg"
+    },
+    {
+      "id": "029",
+      "collection": 3,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "The crate story makes waiting and transfers more consequential than a route line’s apparent length. Amber routes connect terminal progression, an alternate handoff and return capacity. The visual evidence distinguishes a re-route from a changed promise."
+      ],
+      "limitations": "Terminal positions are explicitly schematic. The closing checklist uses type rather than showing a separate confirmation screen.",
+      "signatureRoutes": [
+        "/freightline/3/",
+        "/freightline/7/",
+        "/freightline/15/"
+      ],
+      "contactSheet": "review-03-fresh/029-contact.jpg"
+    },
+    {
+      "id": "030",
+      "collection": 3,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 14,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10,
+        "composition": 13
+      },
+      "observations": [
+        "Linen, ink and the stop mark make the lens misalignment and worker response immediately recognizable. The three plates move from containment to cause evidence to verification against an agreed reference. A plain status and reference complement the red cue."
+      ],
+      "limitations": "The pause-and-restart explanation is a fictional workplace example, with no operating settings. Some intermediate beats favor clean type for pace.",
+      "signatureRoutes": [
+        "/jidoka/4/",
+        "/jidoka/6/",
+        "/jidoka/7/"
+      ],
+      "contactSheet": "review-03-fresh/030-contact.jpg"
+    }
+  ]
+}
