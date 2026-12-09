@@ -1,6 +1,10 @@
-# Kujo Presentations 100-deck release candidate
+# Kujo Presentations 100-deck release
 
-The candidate preserves the four established demos and adds 100 independently approved presentations. The gallery contains 104 decks and 1,374 slides. All 1,338 new slides have individual routes and rendered verification captures. Cloudflare publication awaits release authorization. The [production domain](https://presentations.kujolang.ai/) still serves the prior deployment.
+The revised pack went live on December 9, 2026, from commit `4eeb6c0`. The public gallery contains 104 decks and 1,374 slides, including the four established demos. The inventory and verification sections below record the original 100-deck release candidate. [Public gallery](https://presentations.kujolang.ai/) · [Layout revision](showcase-diversity-audit.md#layout-revision-after-the-100-slide-reel)
+
+## Production verification
+
+After the Cloudflare release, 1,701 live responses matched the staged files byte-for-byte. These checks covered all 1,374 slide URLs, the three deck editions, ten collection pages, the registry, sitemap and revised stylesheet. Browser rendering showed the photograph above the title in The Modern Museum and the map beside the title in The Great American Road Trip. Keyboard stage selection passed on a 390 px viewport. [Museum slide](https://presentations.kujolang.ai/the-modern-museum/1/) · [Road Trip slide](https://presentations.kujolang.ai/the-great-american-road-trip/22/)
 
 ## Collection inventory
 
@@ -68,10 +72,10 @@ The candidate stages to `.build/public-site/` and the review build to `.build/mi
 | Release and prior deployment | `public-build-final.log`, `public-http-final.json`, `link-closure.json`, `release-pins.log`, `live-baseline.log` |
 | Baseline and original-deck comparisons | `../baseline/`, `legacy-capture-comparison.json` |
 
-After release authorization, run `npm run deploy:site` using the existing pinned Wrangler workflow. Verify the production host with `npm run verify:site -- https://presentations.kujolang.ai/` and check the expanded registry, sitemap and example routes. The deployment guide records how to restore the preceding Worker deployment. [Deployment and rollback](deployment.md#public-showcase-site)
+For future releases, run `npm run deploy:site` with the existing pinned Wrangler workflow after release authorization. Verify the production host with `npm run verify:site -- https://presentations.kujolang.ai/` and check the expanded registry, sitemap and example routes. The deployment guide records how to restore the preceding Worker deployment. [Deployment and rollback](deployment.md#public-showcase-site)
 
 ## Examples and future work
 
-For the first public tour, highlight Vector Intelligence (`/vector-intelligence/6/`) for the decision sequence, Detroit Works (`/detroit-works/`) for assembly, Maison Vale (`/maison-vale/`) for art direction, Motion Matters (`/motion-matters/`) for easing, The History of Computing (`/the-history-of-computing/`) for layered instruction, City in Layers (`/city-in-layers/11/`) for photographic pacing, and Stadium of Tomorrow (`/stadium-of-tomorrow/5/`) for animated sightlines. These are candidate paths under the production domain.
+For the first public tour, highlight Vector Intelligence (`/vector-intelligence/6/`) for the decision sequence, Detroit Works (`/detroit-works/`) for assembly, Maison Vale (`/maison-vale/`) for art direction, Motion Matters (`/motion-matters/`) for easing, The History of Computing (`/the-history-of-computing/`) for layered instruction, City in Layers (`/city-in-layers/11/`) for photographic pacing, and Stadium of Tomorrow (`/stadium-of-tomorrow/5/`) for animated sightlines. These paths are available under the production domain.
 
-After publication, field performance measurement and an assistive-technology review would extend the local evidence. High-traffic entry routes would provide starting points for both.
+Field performance measurement and an assistive-technology review would extend the existing evidence. High-traffic entry routes would provide starting points for both.
