@@ -20,10 +20,21 @@
 .viewer-page .slide-frame[data-layout] .slide-copy {
   align-self: center;
   min-width: 0;
+  max-width: none;
   margin: 0;
   padding: 0;
   border: 0;
   background: transparent;
+}
+
+.viewer-page .slide-frame[data-layout].layout-hero-art::before {
+  content: none;
+}
+
+.viewer-page .slide-frame[data-layout].layout-hero-art > .story-art {
+  position: static;
+  inset: auto;
+  z-index: auto;
 }
 
 .viewer-page .slide-frame[data-layout] .slide-copy > p:last-child {
