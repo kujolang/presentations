@@ -1,6 +1,6 @@
 # Kujo Presentations expansion
 
-The following report records the initial review build. See the latest [healthcare, consumer and creative collection review](collections-04-06-review.md) for current publication eligibility. Earlier scores and evidence are in the [signature sequence review](signature-sequence-review.md) and the [technology, finance and engineering collection review](collections-01-03-review.md).
+This report records the initial review build. See the [final 100-deck release report](showcase-release-report.md) for current publication eligibility and verification.
 
 ## Release status
 

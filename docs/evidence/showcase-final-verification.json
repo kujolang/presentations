@@ -1,0 +1,340 @@
+{
+  "recorded": "2026-12-09",
+  "repository": "kujolang/presentations",
+  "renderSourceCommit": "c77e1bb237dcef2dede28ae7b64a9950f1a50286",
+  "deployment": {
+    "state": "verified candidate awaiting Cloudflare publication authorization",
+    "production": "https://presentations.kujolang.ai/",
+    "priorDeploymentHttpChecks": 19,
+    "instructions": "docs/deployment.md#public-showcase-site"
+  },
+  "inventory": {
+    "publishedCandidateDecks": 104,
+    "newDecks": 100,
+    "originals": [
+      {
+        "slug": "original",
+        "files": 56
+      },
+      {
+        "slug": "investor",
+        "files": 51
+      },
+      {
+        "slug": "sales",
+        "files": 51
+      },
+      {
+        "slug": "live-talk",
+        "files": 50
+      }
+    ],
+    "newSlides": 1338,
+    "allSlides": 1374,
+    "uniqueNewThemes": 100,
+    "byIndustry": {
+      "Technology, software and AI": 10,
+      "Finance, business and professional services": 10,
+      "Manufacturing, automotive and engineering": 10,
+      "Healthcare, science and research": 10,
+      "Consumer brands, retail and ecommerce": 10,
+      "Creative industries, media and culture": 10,
+      "Architecture, real estate and construction": 10,
+      "Education, nonprofit and public service": 10,
+      "Energy, environment and agriculture": 10,
+      "Sports, travel, hospitality and experiences": 10
+    },
+    "byFormat": {
+      "Product launch": 1,
+      "Infrastructure overview": 1,
+      "Transformation keynote": 1,
+      "Developer tooling launch": 1,
+      "Defensive research report": 1,
+      "Conference keynote": 1,
+      "Analytics sales deck": 1,
+      "Engineering leadership presentation": 1,
+      "Technology manifesto": 1,
+      "Community strategy": 1,
+      "Annual investor letter": 1,
+      "Digital banking launch": 1,
+      "Financial education": 1,
+      "Venture fund overview": 1,
+      "Management consulting outlook": 1,
+      "Insurance product overview": 1,
+      "Acquisition memorandum": 1,
+      "Professional services capability deck": 1,
+      "Research presentation": 2,
+      "Financial literacy workshop": 1,
+      "Manufacturing keynote": 1,
+      "Vehicle product reveal": 1,
+      "Manufacturing capability deck": 1,
+      "Industrial automation proposal": 1,
+      "Lean training workshop": 1,
+      "Robotics product launch": 1,
+      "Engineering consultancy overview": 1,
+      "Materials science presentation": 1,
+      "Logistics network presentation": 1,
+      "Manufacturing philosophy keynote": 1,
+      "Organization overview": 1,
+      "Science lesson": 2,
+      "Public education": 1,
+      "Technology proposal": 1,
+      "Science exhibit": 1,
+      "Public health plan": 1,
+      "Illustrated lesson": 1,
+      "Research overview": 1,
+      "Science keynote": 1,
+      "Brand launch": 2,
+      "Collection launch": 2,
+      "Brand presentation": 1,
+      "Launch campaign": 1,
+      "Brand manifesto": 1,
+      "Flagship luxury launch": 1,
+      "Retail strategy": 1,
+      "Consumer brand overview": 1,
+      "Startup launch": 1,
+      "Studio portfolio": 1,
+      "Audio culture keynote": 1,
+      "Design history lesson": 1,
+      "Exhibition concept": 1,
+      "Publisher media kit": 1,
+      "Agency portfolio": 1,
+      "Flagship motion demonstration": 1,
+      "Photographic essay": 1,
+      "Illustrative research report": 1,
+      "Preservation concept": 1,
+      "Portfolio": 2,
+      "Planning proposal": 1,
+      "Investment overview": 1,
+      "Construction keynote": 1,
+      "Development scenario keynote": 1,
+      "Development presentation": 1,
+      "Capability presentation": 1,
+      "Engineering lesson": 1,
+      "School vision": 1,
+      "Museum keynote": 1,
+      "Platform proposal": 1,
+      "Fundraising presentation": 1,
+      "Public service proposal": 1,
+      "Workshop": 1,
+      "Classroom lesson": 1,
+      "Accessibility keynote": 1,
+      "Civic institution vision": 1,
+      "Annual impact report": 1,
+      "Company overview": 2,
+      "Technology explainer": 1,
+      "Farm practice keynote": 1,
+      "Climate education keynote": 1,
+      "Infrastructure proposal": 1,
+      "Technology field report": 1,
+      "Design strategy": 1,
+      "Conservation presentation": 1,
+      "Environmental science keynote": 1,
+      "Community resilience proposal": 1,
+      "Educational workshop": 1,
+      "Business strategy": 1,
+      "Narrative essay": 1,
+      "Brand concept": 1,
+      "Travel essay": 1,
+      "Investor presentation": 1,
+      "Design proposal": 1,
+      "Showcase keynote": 1
+    },
+    "byLength": {
+      "Short": 20,
+      "Standard": 45,
+      "Extended": 25,
+      "Flagship": 10
+    },
+    "interactive": 100,
+    "structuredData": 29,
+    "indexedRoutes": 255,
+    "httpChecks": 2853,
+    "reviewedSlidesAndAssetsMatchingFinal": 2532,
+    "screenStylesMatchReviewed": true,
+    "registeredAssets": 1153,
+    "assetBytes": 9574712,
+    "assetTools": {
+      "Authored SVG composition": 100,
+      "Authored SVG": 1005,
+      "OpenAI built-in ImageGen": 48
+    },
+    "publicTree": {
+      "files": 3039,
+      "sha256": "41035da33543b2c1a27f6f780dc0f69ade646c62a66e4227194bbf225ce13e99"
+    },
+    "previewTree": {
+      "files": 3040,
+      "sha256": "4778dadc1ad544cd14bc93be0bbe205c939cb791f8bb04328b761ef8fc3fa065"
+    },
+    "proof": ".build/mission-evidence/final-release"
+  },
+  "missionManifest": {
+    "privateArtifact": ".build/mission-preview/mission-manifest.json",
+    "accepted": 100
+  },
+  "reviews": {
+    "accepted": 100,
+    "min": 85,
+    "max": 93,
+    "mean": 89.32,
+    "byScore": {
+      "85": 1,
+      "86": 6,
+      "87": 8,
+      "88": 11,
+      "89": 27,
+      "90": 28,
+      "91": 8,
+      "92": 7,
+      "93": 4
+    },
+    "reference": "showcase/review.json",
+    "flagships": {
+      "008": 92,
+      "017": 92,
+      "021": 92,
+      "047": 93,
+      "057": 93,
+      "065": 93,
+      "072": 92,
+      "089": 92,
+      "096": 93,
+      "100": 92
+    }
+  },
+  "browser": {
+    "catalogResponses": 2939,
+    "newSlideCaptures": 1338,
+    "covers": 104,
+    "contactSheets": 102,
+    "captureRetryCompleted": "060-04.jpg",
+    "catalogAxeSamples": 25,
+    "sequenceAxeSamples": 100,
+    "axeViolations": 0,
+    "scenarios": 31,
+    "catalogInteractionChecks": {
+      "keyboardNavigation": true,
+      "motionToggle": true,
+      "reducedMotion": true,
+      "replay": true,
+      "fullscreen": true,
+      "scenarios": [
+        "/relay/6/",
+        "/atlas-compute/4/",
+        "/vector-intelligence/6/",
+        "/meridian-data/8/",
+        "/union-ledger/7/",
+        "/sterling-advisory/7/",
+        "/compound/7/",
+        "/gridform/5/",
+        "/freightline/7/",
+        "/stillwater/9/",
+        "/pulse/9/",
+        "/beyond-earth/10/",
+        "/form-function/11/",
+        "/after-hours/10/",
+        "/maison-vale/15/",
+        "/market-house/8/",
+        "/motion-matters/4/",
+        "/new-wave/11/",
+        "/habitat/8/",
+        "/skyline-2040/1/",
+        "/solstice/8/",
+        "/terragrid/10/",
+        "/beyond-the-grid/4/",
+        "/velocity/7/",
+        "/matchday/10/",
+        "/elsewhere/6/",
+        "/the-great-american-road-trip/9/",
+        "/beyond-the-plate/9/",
+        "/basecamp/6/",
+        "/stadium-of-tomorrow/8/",
+        "/the-human-experience/11/"
+      ],
+      "staticNavigation": true
+    },
+    "galleryAndMotion": {
+      "gallery": {
+        "matchingCombinedFilters": 4,
+        "preservedAfterReload": true,
+        "emptyAndReset": true,
+        "crawlableDecksWithoutJavaScript": 104
+      },
+      "motion": [
+        {
+          "route": "/city-in-layers/11/",
+          "sequenceSteps": 3,
+          "video": "city-in-layers-rain.webm"
+        },
+        {
+          "route": "/stadium-of-tomorrow/5/",
+          "sequenceSteps": 3,
+          "video": "stadium-sightlines.webm"
+        }
+      ]
+    },
+    "chromiumSignatureDecks": 100,
+    "signatureSequences": 308,
+    "signatureStages": 930,
+    "signatureControlChecks": [
+      "Motion animates the authored marker",
+      "Replay restarts and advance cancels the previous sequence",
+      "Motion off settles on the completed stage",
+      "Step names present in the Chromium accessibility tree",
+      "No JavaScript preserves the completed art and complete transcript"
+    ],
+    "taggedPrintDecks": 100,
+    "taggedPrintPages": 1338,
+    "flagshipPdfGeometryChecks": 10
+  },
+  "localLinks": {
+    "htmlDocuments": 1706,
+    "sameSiteReferences": 20496,
+    "missing": []
+  },
+  "externalCitations": {
+    "distinct": 57,
+    "refreshedDecks": [
+      "037",
+      "088"
+    ],
+    "firstPartyReviewOfCrawler403s": [
+      "Library of Congress research page and FAQ",
+      "MoMA New Typography",
+      "USDA NRCS small-scale soil health"
+    ]
+  },
+  "regression": {
+    "originalCaptures": 16,
+    "meanDifferenceMinPercent": 0.171,
+    "meanDifferenceMaxPercent": 5.962,
+    "nodePassed": 22,
+    "browserPassed": 97,
+    "browserConfiguredSkips": 2,
+    "nativeStartupSmoke": "passed",
+    "candidateNodePassed": 7,
+    "testFailures": 0
+  },
+  "dependencyReleaseChecks": {
+    "pins": 2,
+    "reproducibleBundles": 2,
+    "packageLicenses": 44,
+    "reportedNpmAdvisories": 0
+  },
+  "performance": {
+    "receipt": "docs/evidence/showcase-performance-final.json",
+    "build": {
+      "wallSeconds": 6.35,
+      "maxResidentSetBytes": 118964224
+    },
+    "bundleBytes": {
+      "assets/site.css": 3617,
+      "assets/catalog/catalog.css": 22987,
+      "assets/catalog/gallery.js": 1893,
+      "assets/catalog/player.js": 10637,
+      "assets/catalog/motion-mini.js": 9811
+    }
+  },
+  "localRawEvidence": ".build/mission-evidence/final-release"
+}
