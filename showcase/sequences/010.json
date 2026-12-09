@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Offer a short route into the work",
+    "label": "Turn a small accessibility issue into a contribution",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Make the observation legible",
+        "text": "A calendar user writes what they saw and where it interrupted normal work.",
+        "art": "contribute-1"
+      },
+      {
+        "title": "Find the smallest path to review",
+        "text": "A contributor reproduces the problem, proposes a change and identifies a focused verification step.",
+        "art": "contribute-2"
+      },
+      {
+        "title": "Close the release loop",
+        "text": "Maintain a public link from the issue to the decision, verification and release note so contributors can see what happened.",
+        "art": "contribute-3"
+      }
+    ]
+  },
+  {
+    "slide": "Match permission to responsibility",
+    "label": "Earn authority by doing visible work",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin with an agreed support role",
+        "text": "Give triage contributors enough access to label issues and organize missing information.",
+        "art": "roles-1",
+        "point": [
+          134,
+          188
+        ]
+      },
+      {
+        "title": "Pair on the next responsibility",
+        "text": "Practice release review and clarify the boundaries with an established maintainer.",
+        "art": "roles-2",
+        "point": [
+          316,
+          188
+        ]
+      },
+      {
+        "title": "Match access to documented authority",
+        "text": "Grant publishing responsibility after the agreed steps are complete and keep recovery ownership current.",
+        "art": "roles-3",
+        "point": [
+          498,
+          188
+        ]
+      }
+    ],
+    "marker": "Current responsibility"
+  },
+  {
+    "slide": "A welcome that can be tested",
+    "label": "Watch one new contributor cross the project boundary",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Invite a new contributor",
+        "text": "Choose a self-contained change with an owner who can answer questions.",
+        "art": "welcome-1"
+      },
+      {
+        "title": "Observe a first attempt",
+        "text": "See whether the participant can find the issue, reproduce it and request a useful review.",
+        "art": "welcome-2"
+      },
+      {
+        "title": "Fix one barrier and retest",
+        "text": "Improve the specific step where the participant needed help, then repeat the path with another new contributor.",
+        "art": "welcome-3"
+      }
+    ]
+  }
+]

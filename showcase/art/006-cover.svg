@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#f8f3e9;--ink:#151a23;--accent:#2249b6">
+<title>Independent web windows joined by one continuous route</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<rect x="73" y="196" width="195" height="111" fill="var(--ground)"/>
+<rect x="180" y="72" width="183" height="123" fill="var(--ground)"/>
+<rect x="379" y="121" width="187" height="170" fill="var(--accent)" stroke="var(--accent)"/>
+<path d="M76 222h189m-83-118h178m19 47h187" opacity=".7"/>
+<path d="M111 270h100l63-118h74l68 84h103" stroke="var(--accent)" stroke-width="13"/>
+<path d="M416 236h103" stroke="var(--ground)" stroke-width="13"/>
+<circle cx="112" cy="270" r="13" fill="var(--ink)"/><circle cx="518" cy="236" r="15" fill="var(--ground)" stroke="var(--ground)"/>
+</g>
+</svg>

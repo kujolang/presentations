@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#f2f5eb;--ink:#23352a;--accent:#306d43">
+<title>A contributor follows visible handoffs to decisions and maintenance</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M94 264h68l90-141h83l92 141h113m-286-141v142m82-142v142m-82-65h85" stroke="var(--accent)" stroke-width="11"/>
+<path d="M78 291h477m-244-216v251" stroke-dasharray="6 13" opacity=".4"/>
+<circle cx="94" cy="264" r="15" fill="var(--ink)"/><circle cx="252" cy="123" r="18" fill="var(--accent)"/><circle cx="337" cy="123" r="18" fill="var(--ground)"/><circle cx="538" cy="264" r="16" fill="var(--ink)"/>
+<path d="m361 197 15 10-15 10" stroke="var(--accent)" stroke-width="9"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#151717;--ink:#f5f5ed;--accent:#c4d4c6">
+<title>Three infrastructure planes with distinct traffic routes and isolated regions</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="m57 132 263-79 263 79-263 78zM57 203l263-79 263 79-263 78zM57 274l263-79 263 79-263 78z" opacity=".55"/>
+<path d="M320 53v299M57 132v142m526-142v142" stroke-dasharray="5 15" opacity=".55"/>
+<path d="m124 183 117-35 79 23 96-28 96 29-118 35" stroke="var(--accent)" stroke-width="9"/>
+<circle cx="124" cy="183" r="12" fill="var(--accent)"/><circle cx="320" cy="171" r="9" fill="var(--ink)"/><circle cx="512" cy="172" r="14" fill="var(--accent)"/>
+</g>
+</svg>

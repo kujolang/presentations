@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#212320;--ink:#f4f4dd;--accent:#fac679">
+<title>Amber terminal window with a checked build and a generated artifact</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<rect x="79" y="56" width="482" height="287" rx="15" fill="var(--ground)" stroke="var(--accent)"/>
+<path d="M80 105h480"/>
+<path d="M101 82h14m17 0h14m17 0h14" stroke="var(--accent)" stroke-width="8"/>
+<path d="m132 164 29 24-29 24m47 0h69" stroke="var(--accent)" stroke-width="11"/>
+<path d="M133 247h163m-163 27h88" opacity=".5"/>
+<path d="m369 225 54 26 79-44v79l-79 45-54-28z" stroke="var(--accent)"/>
+<path d="m393 274 17 16 40-38" stroke="var(--accent)" stroke-width="9"/>
+</g>
+</svg>

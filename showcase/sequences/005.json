@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Name a decision owner before the drill",
+    "label": "Route exercise decisions to accountable roles",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Assign an observation owner",
+        "text": "The exercise begins with the responder recording what is known about warehouse dispatch and what still needs a check.",
+        "art": "exercise-1",
+        "point": [
+          134,
+          188
+        ]
+      },
+      {
+        "title": "Hand the service decision to its owner",
+        "text": "The service owner chooses the recovery priority and records when to revisit it during the tabletop.",
+        "art": "exercise-2",
+        "point": [
+          316,
+          188
+        ]
+      },
+      {
+        "title": "Give updates a named publisher",
+        "text": "The communications lead issues the customer update using only verified conditions and an agreed review time.",
+        "art": "exercise-3",
+        "point": [
+          498,
+          188
+        ]
+      }
+    ],
+    "marker": "Current exercise responsibility"
+  },
+  {
+    "slide": "Rehearse a manual fallback",
+    "label": "Keep dispatch moving during a service exercise",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Check the last reliable snapshot",
+        "text": "During a defensive rehearsal, use the last validated queue and preserve its timestamp.",
+        "art": "fallback-1"
+      },
+      {
+        "title": "Test the work under interruption",
+        "text": "The shift follows agreed manual procedures, records outcomes and hands work to the next named person.",
+        "art": "fallback-2"
+      },
+      {
+        "title": "Reconcile when service returns",
+        "text": "The dispatch owner compares completed items and unresolved requests with the restored queue before resuming ordinary operation.",
+        "art": "fallback-3"
+      }
+    ]
+  },
+  {
+    "slide": "Follow through after the exercise",
+    "label": "From observed gap to a verified retest",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Record the exact observation",
+        "text": "The tabletop exposes a gap in how dispatch operators find the next owner when the shift changes.",
+        "art": "retest-1"
+      },
+      {
+        "title": "Assign a correction and a retest",
+        "text": "Give the observed gap a named owner and a date, and keep the reason in the exercise record.",
+        "art": "retest-2"
+      },
+      {
+        "title": "Confirm the change with evidence",
+        "text": "Use the same handoff in a later rehearsal and document whether another operator could take over using the new procedure.",
+        "art": "retest-3"
+      }
+    ]
+  }
+]

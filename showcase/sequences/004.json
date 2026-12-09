@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Carry the same task into CI",
+    "label": "One task contract from laptop to runner",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start at an engineer’s checkout",
+        "text": "Run the ordinary task after checking the tool version and declared dependencies.",
+        "art": "build-1"
+      },
+      {
+        "title": "Resolve the shared task file",
+        "text": "Read its versioned input list, expected output path and verification command.",
+        "art": "build-2"
+      },
+      {
+        "title": "Run on the hosted runner",
+        "text": "Apply the same task in CI with isolation and artifact retention configured by the runner.",
+        "art": "build-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare two failed builds",
+    "label": "A setup failure and a test failure need different owners",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Stop at the failed setup check",
+        "text": "This sample never reaches compilation. The next action belongs to the environment setup.",
+        "art": "failures-1"
+      },
+      {
+        "title": "Read the failed assertion",
+        "text": "The other sample compiles and then fails inside a test. The report points to the recorded assertion.",
+        "art": "failures-2"
+      },
+      {
+        "title": "Keep the two receipts distinct",
+        "text": "Separate failed setup from failed verification so the next engineer can inspect the right evidence.",
+        "art": "failures-3"
+      }
+    ]
+  },
+  {
+    "slide": "A clean checkout is the demo",
+    "label": "Leave a package and a verification receipt",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Open an empty workspace",
+        "text": "Start from a clean checkout so the demonstration proves its setup instructions.",
+        "art": "clean-1"
+      },
+      {
+        "title": "Produce the declared output",
+        "text": "The build task packages the application and records the output in the expected location.",
+        "art": "clean-2"
+      },
+      {
+        "title": "Hand over the proof",
+        "text": "Retain the package and verification receipt so another engineer can repeat or inspect the run.",
+        "art": "clean-3"
+      }
+    ]
+  }
+]

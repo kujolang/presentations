@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#161e21;--ink:#edf5f4;--accent:#f3d88a">
+<title>Control room watch point connected to a tested restoration record</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<circle cx="239" cy="197" r="108" stroke="var(--accent)" stroke-opacity=".38"/>
+<circle cx="239" cy="197" r="63" stroke="var(--accent)" stroke-dasharray="8 12"/>
+<circle cx="239" cy="197" r="19" fill="var(--accent)" stroke="none"/>
+<path d="M239 78v33m0 173v32M120 197h34m170 0h90"/>
+<path d="M277 182 353 123h65" stroke="var(--accent)" stroke-width="8"/>
+<rect x="406" y="93" width="121" height="197" rx="14" fill="var(--ground)"/>
+<path d="m430 153 14 14 29-35m-43 81h65m-65 26h49" stroke="var(--accent)" stroke-width="8"/>
+</g>
+</svg>

@@ -1,0 +1,94 @@
+[
+  {
+    "slide": "Follow a single unit",
+    "label": "The gap between shipment and shelf",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Record the release",
+        "text": "A warehouse scan confirms the item and size that left the distribution center.",
+        "art": "unit-1",
+        "point": [
+          138,
+          205
+        ]
+      },
+      {
+        "title": "Make arrival an expectation",
+        "text": "The store receives an expected delivery record. A missing arrival scan remains visible as a gap.",
+        "art": "unit-2",
+        "point": [
+          336,
+          205
+        ]
+      },
+      {
+        "title": "Count stock that can sell",
+        "text": "A shelf observation distinguishes store arrival from whether customers can actually find and buy the unit.",
+        "art": "unit-3",
+        "point": [
+          523,
+          205
+        ]
+      }
+    ],
+    "marker": "Observed item location"
+  },
+  {
+    "slide": "Compare two store decisions",
+    "label": "Use the same observation to choose the right work",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Check whether units are on site",
+        "text": "An empty shelf triggers a review of the stockroom and the last warehouse arrival.",
+        "art": "work-1"
+      },
+      {
+        "title": "Turn existing inventory into action",
+        "text": "When units are already in the stockroom, route the task to the floor team and capture the completion time.",
+        "art": "work-2"
+      },
+      {
+        "title": "Show a different path for missing stock",
+        "text": "When there are no units at the store, the supervisor asks the warehouse for a transfer and tracks that commitment instead.",
+        "art": "work-3"
+      }
+    ]
+  },
+  {
+    "slide": "Illustrative availability",
+    "label": "Use a measured change to plan the next test",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Record the opening measurement",
+        "text": "In the fictional opening week, 72% of shelf checks found the item present.",
+        "art": "availability-1",
+        "point": [
+          172,
+          180
+        ]
+      },
+      {
+        "title": "Check what else changed",
+        "text": "The next illustrative value is 78%. Verify scanning practices and promotion dates before explaining the increase.",
+        "art": "availability-2",
+        "point": [
+          330,
+          170
+        ]
+      },
+      {
+        "title": "Use the result to plan a comparison",
+        "text": "The third illustrative value is 87%. A comparable store or a cleaner measurement would help test an explanation.",
+        "art": "availability-3",
+        "point": [
+          488,
+          155
+        ]
+      }
+    ],
+    "marker": "Newest observation"
+  }
+]

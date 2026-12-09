@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "The seam between teams",
+    "label": "Give an approved task a destination",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "See the seam",
+        "text": "The catalog team approves packaging. Installation still waits on notice because the two teams use separate systems.",
+        "art": "handoff-1"
+      },
+      {
+        "title": "Make the handoff explicit",
+        "text": "Route the approval to the installation team with an expected response time and a link to the original event.",
+        "art": "handoff-2"
+      },
+      {
+        "title": "Check the next action",
+        "text": "The installation lead accepts the item. The catalog owner can see that the commitment has reached its intended recipient.",
+        "art": "handoff-3"
+      }
+    ]
+  },
+  {
+    "slide": "Branch without guessing",
+    "label": "Keep independent store launches moving",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Release the unaffected sites",
+        "text": "Stores A and B can accept installation without waiting for the revised packaging required by Store C.",
+        "art": "stores-1",
+        "point": [
+          379,
+          149
+        ]
+      },
+      {
+        "title": "Keep the dependent work waiting",
+        "text": "The Store C card names the specific dependency and which team must clear it.",
+        "art": "stores-2",
+        "point": [
+          379,
+          275
+        ]
+      },
+      {
+        "title": "Retain the decision tree",
+        "text": "The release board shows both kinds of outcome instead of reporting one status for all three stores.",
+        "art": "stores-3",
+        "point": [
+          316,
+          211
+        ]
+      }
+    ],
+    "marker": "Current routing decision"
+  },
+  {
+    "slide": "What the coordinator sees",
+    "label": "Repair the exception queue before morning dispatch",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Separate commitments by status",
+        "text": "Review accepted work and unclaimed work in the same morning view.",
+        "art": "dispatch-1"
+      },
+      {
+        "title": "Assign the exception",
+        "text": "Use one owner and one response window for the outstanding handoff, without altering the original approval.",
+        "art": "dispatch-2"
+      },
+      {
+        "title": "Return to triage",
+        "text": "The exception remains visible with a now-named owner and useful context for the next coordinator.",
+        "art": "dispatch-3"
+      }
+    ]
+  }
+]

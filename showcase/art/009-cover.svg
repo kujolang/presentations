@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#f6eddc;--ink:#292319;--accent:#a23f25">
+<title>An open notebook retains two versions of the same edit</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M320 112c-63-49-153-52-229-36v214c88-13 153-3 229 34 76-37 141-47 229-34V76c-76-16-166-13-229 36z" stroke-width="7"/>
+<path d="M320 113v195m-178-159q69-12 130 20m-130 25q69-12 130 20m-130 25q69-12 130 20m223-110q-69-12-130 20m130 25q-69-12-130 20" opacity=".6"/>
+<path d="m360 249 130-16 30 16-25 26-130 16-37-13z" fill="var(--accent)" stroke="var(--accent)"/>
+<path d="m337 277 28-26v41z" fill="var(--ground)" stroke="var(--ground)"/>
+</g>
+</svg>

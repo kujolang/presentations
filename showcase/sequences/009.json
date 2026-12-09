@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Open the notebook on a train",
+    "label": "Make an edit before the connection returns",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Open the local copy",
+        "text": "The traveler reads the notebook before entering the tunnel and sees the latest local copy.",
+        "art": "tunnel-1"
+      },
+      {
+        "title": "Keep writing through the tunnel",
+        "text": "The same notebook records a new line while communication is unavailable.",
+        "art": "tunnel-2"
+      },
+      {
+        "title": "Sync after the connection returns",
+        "text": "Other devices can receive the update. A visible indicator tells the traveler when the remote copy caught up.",
+        "art": "tunnel-3"
+      }
+    ]
+  },
+  {
+    "slide": "Export enough to move",
+    "label": "Pack an independent copy",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Choose what needs to move",
+        "text": "Identify the pages and media that should survive a change in device or service.",
+        "art": "export-1"
+      },
+      {
+        "title": "Retain names and relationships",
+        "text": "A useful export includes the supporting media and how it belongs to the surrounding notebook.",
+        "art": "export-2"
+      },
+      {
+        "title": "Read it elsewhere",
+        "text": "Use the documented format to open a representative page and attachment outside the original application.",
+        "art": "export-3"
+      }
+    ]
+  },
+  {
+    "slide": "Put collaboration under a routine test",
+    "label": "Check two edits during a network gap",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Edit a different part of the page",
+        "text": "Let two editors work on separate parts of a notebook while their devices are disconnected.",
+        "art": "parallel-1"
+      },
+      {
+        "title": "Restore connections in a different order",
+        "text": "Reconnect the devices after both changes are durable, and observe how each copy receives the other edit.",
+        "art": "parallel-2"
+      },
+      {
+        "title": "Inspect the combined result",
+        "text": "Verify that the resulting text reflects both changes. Document a confusing merge or conflict rather than hiding it.",
+        "art": "parallel-3"
+      }
+    ]
+  }
+]

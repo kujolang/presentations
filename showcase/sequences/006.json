@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A screen may be the second view",
+    "label": "Publish one timetable in several usable forms",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Publish the route record",
+        "text": "The source identifies the stop, scheduled times and the effective date before it becomes a specific interface.",
+        "art": "editions-1"
+      },
+      {
+        "title": "Open the same information in another form",
+        "text": "A timetable can be scanned visually, spoken in order or printed without a new interpretation of the schedule.",
+        "art": "editions-2"
+      },
+      {
+        "title": "Separate live progress from the timetable",
+        "text": "Hold the scheduled times in view and mark the missing live update separately when the live service slows down.",
+        "art": "editions-3"
+      }
+    ]
+  },
+  {
+    "slide": "Distinguish service time from update time",
+    "label": "Help readers see two different clocks",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Locate the departure time",
+        "text": "The rider chooses a trip using the scheduled departure, which belongs to the service itself.",
+        "art": "clocks-1"
+      },
+      {
+        "title": "Locate the revision date",
+        "text": "The neighborhood group needs publication timing so it can identify exactly which timetable answered the question.",
+        "art": "clocks-2"
+      },
+      {
+        "title": "Keep both clocks visible",
+        "text": "A revision can change a timetable page without changing every route’s departures. Display each date with its own label.",
+        "art": "clocks-3"
+      }
+    ]
+  },
+  {
+    "slide": "Explain a temporary stop clearly",
+    "label": "Show a temporary detour from the original route",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Confirm the affected stop",
+        "text": "Start from the existing route page, where a returning rider expects to find the familiar stop.",
+        "art": "detour-1"
+      },
+      {
+        "title": "Explain the replacement",
+        "text": "Name the temporary stop, explain the path and provide its operating dates on both the page and the public feed.",
+        "art": "detour-2"
+      },
+      {
+        "title": "Return to the original stop",
+        "text": "Publish the end of the detour through the same route URL and preserve the earlier notice for context.",
+        "art": "detour-3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "slide": "Separate control from execution",
+    "label": "From desired state to observed state",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Submit a change",
+        "text": "The operator submits a desired release to the control plane. Its representation can be reviewed separately from the executing workers.",
+        "art": "planes-1",
+        "point": [
+          325,
+          161
+        ]
+      },
+      {
+        "title": "Reconcile in the region",
+        "text": "Each worker applies its assignment using the region’s resources and keeps failures local where possible.",
+        "art": "planes-2",
+        "point": [
+          325,
+          216
+        ]
+      },
+      {
+        "title": "Read the observation",
+        "text": "The region reports what actually ran, including cases where the requested state could not be reached.",
+        "art": "planes-3",
+        "point": [
+          325,
+          271
+        ]
+      }
+    ],
+    "marker": "Active responsibility plane"
+  },
+  {
+    "slide": "A request chooses a nearby entry",
+    "label": "Direct requests through viable regional entrances",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Use the nearest healthy route",
+        "text": "Start with proximity while confirming that the requested endpoint can accept traffic.",
+        "art": "ingress-1",
+        "point": [
+          383,
+          149
+        ]
+      },
+      {
+        "title": "Remove the unhealthy endpoint",
+        "text": "An unhealthy endpoint leaves routing, and other healthy workloads in its region can keep serving.",
+        "art": "ingress-2",
+        "point": [
+          383,
+          275
+        ]
+      },
+      {
+        "title": "Verify an alternative destination",
+        "text": "Confirm compatible configuration and available capacity before shifting the affected caller or service.",
+        "art": "ingress-3",
+        "point": [
+          316,
+          211
+        ]
+      }
+    ],
+    "marker": "Current ingress choice"
+  },
+  {
+    "slide": "Remove a region in rehearsal",
+    "label": "Show the operator where traffic moves",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Observe steady state",
+        "text": "Start synthetic requests and check where they arrive before announcing a drain.",
+        "art": "drain-1"
+      },
+      {
+        "title": "Watch the handoff",
+        "text": "Remove the chosen region from eligible placement. Measure how much traffic moved and when results stabilized.",
+        "art": "drain-2"
+      },
+      {
+        "title": "Restore the route intentionally",
+        "text": "Only restore ordinary placement after the service owner confirms application health and destination capacity.",
+        "art": "drain-3"
+      }
+    ]
+  }
+]
