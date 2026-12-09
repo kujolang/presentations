@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <title>Search and billing have distinct operational responsibilities and share a confirmed-booking event</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0h20" stroke="#6cc8dd" stroke-opacity=".18"/></pattern>
+  </defs>
+  <path d="M20 21h600v358H20z" fill="#102c36"/>
+  <path d="M20 21h600v358H20z" fill="url(#grid)"/>
+  <rect x="41" y="65" width="238" height="270" rx="11" fill="#163b4c" stroke="#65deeb" stroke-width="2"/>
+  <rect x="361" y="65" width="238" height="270" rx="11" fill="#1f424d" stroke="#becfd7" stroke-width="2"/>
+  <path d="M41 122h238m82 0h238" stroke="#7baab8" stroke-opacity=".8"/>
+  <g fill="#e7f9fd" font-family="sans-serif" font-size="24" font-weight="bold"><text x="65" y="103">Search</text><text x="385" y="103">Billing</text></g>
+  <g fill="#14313d" stroke="#6cb4c4"><rect x="66" y="138" width="188" height="48" rx="4"/><rect x="66" y="215" width="188" height="48" rx="4"/><rect x="386" y="138" width="188" height="48" rx="4"/><rect x="386" y="215" width="188" height="48" rx="4"/></g>
+  <path d="M279 200h82m-9-7 9 7-9 7" stroke="#65deeb" stroke-width="2"/>
+  <rect x="182" y="286" width="276" height="34" rx="17" fill="#234854" stroke="#8ee4ef" stroke-dasharray="3 4"/>
+  <g fill="#e7f9fd" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="160" y="166">Browse ranking</text><text x="160" y="243">Query performance</text><text x="480" y="166">Invoices and payments</text><text x="480" y="243">Audit history</text><text x="320" y="308">Confirmed booking event</text></g>
+</svg>

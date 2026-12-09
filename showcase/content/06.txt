@@ -1,0 +1,332 @@
+@051 | Studio portfolio | Commissioning editors and production partners | Contact-sheet cinema | #211C24 #F6EEE8 #ED9AA1 | sans | Letterboxed storyboard frames join on a shared match cut
+## A cut begins before the camera arrives
+Frame is a fictional production studio. Three short commissions show how the studio finds an organizing decision early enough to shape production.
+## The bridge film starts with a sound
+In The First Crossing, a commuter hears footsteps echo above the river as the sky lightens. Record that sound on location and use it to carry the opening wide shot.
+## A storyboard can keep a crew small
+Three panels show the empty deck, the shoe detail and the walker disappearing across the span. A single camera position can capture the wide shots at two times.
++ timeline | Empty deck | Shoe detail | Far bank
+## Allow weather to change the order
+If morning fog hides the far bank, the opening can hold the nearby rail and delay the wide view. Mark the intended reveal so an alternate shot still carries it.
+## The bridge supplies its own transition
+The rail crosses diagonally through frame. Cut along that shape into the same diagonal formed by a window, bringing the subject indoors.
+## A workshop film lets hands explain
+In Grain Direction, a maker holds a rough surface to the light and turns it. The camera stays with the gesture so the explanation arrives in the shot itself.
+## Work backward from the match
+For the edit, film each tool entering from the same side and keep the key movement within a shared rectangle. The workshop sequence can cut on action.
+## Let one action play in full
+The tool meeting the surface has its own rhythm. Keep one unbroken strip of that action so viewers can see the cause of a cutaway detail.
+## A product film serves a decision
+In The Reading Lamp, a narrow beam moves from the page to the back of the chair. Each shot shows where light falls and where a reader might see spill.
+## Keep the practical light stable
+The crew records a reference frame and lighting settings before the first setup changes. The final product image should read consistently across edits.
+## Editing transfers the audience's attention
+A hard cut suits a deliberate transfer from movement to consequence. Let a sustained sound introduce a place before its picture when the relationship benefits from a pause.
++ compare | Cut on movement | Carry sound across the cut
+## Plan captions before picture lock
+Reserve a region away from small on-screen details. Captions carry dialogue and meaningful sound cues, and the pacing gives viewers time to read.
+## Keep a version history the client can read
+Name every cut by delivery format and revision. A one-page change note points out where a caption, claim or product view differs from the last approved version.
+## Deliver the frame in three windows
+Compose the master so the subject remains legible in the requested tall and square crops. Review each cut with its actual typography and captions.
+## Commission the decision
+Bring the audience, release context and one proof point to the first meeting. Frame can test how a moment would play before anyone builds a set.
+
+@052 | Audio culture keynote | Sound-curious audiences and interaction designers | Oscilloscope poster | #171C2E #F9F6E4 #B9F073 | mono | Pressure traces expand and split into listening cues
+! https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period
+! https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength
+## A trace before a name
+Frequency opens with three motionless waveforms. Read what the lines describe, then consider why a recording of a room carries more information than any one trace.
+## Pressure changes travel
+A vibrating source can send variations in pressure through air. The waveform here plots pressure variation at a point against time.
+## Count a recurring cycle
+Frequency measures how often the pattern repeats per second, in hertz. Trace the same time window for two tones and count which one repeats more often.
++ compare | Fewer cycles | More cycles
+## Measure above and below a centerline
+Amplitude describes the size of the variation. Use a fixed scale to see how changing amplitude affects the trace while the number of cycles stays constant.
+## Listen for the room
+A clap reaches the ear by a direct path and by reflections. A trace showing later arrivals can help make sense of how a room extends a short sound.
+## Compare a tone and a composite
+A simple periodic tone has a regular pattern. Combine several components and the trace can take a more complex shape even as it repeats.
+## Separate a view in time from one in frequency
+A waveform shows how a signal changes across time. A spectrum shows how much of the signal lies at different frequencies over the chosen interval.
++ compare | Waveform: change over time | Spectrum: frequency content
+## Sound gives a space boundaries
+Record the same performance at the stage and in the hall. The recording position changes the balance of the direct performance and its surroundings.
+## Movement can become a waveform
+Reveal the trace left to right to match its time axis. A moving illustration helps explain sequencing when its end state remains readable.
+## A visual can mislead by scale
+Two plots drawn with different vertical scales can make unequal changes look identical. Keep axes visible and state whether plotted values are normalized.
+## Participation has several channels
+A venue can combine comfortable playback, captioned listening notes and a visual trace. Each channel should carry the observation the audience needs.
+## Return to the unfamiliar trace
+Choose what you would need next to identify the source: a second recording position, a frequency view or a better account of the room.
+
+@053 | Design history lesson | Design students and letterform enthusiasts | Letterpress specimen atlas | #EEE2C9 #242322 #A43F36 | serif | Glyph blocks rearrange into asymmetrical title pages
+! https://www.loc.gov/exhibits/world/world-record.html
+! https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html
+! https://www.moma.org/calendar/exhibitions/1013
+## Letters make an arrangement
+Put the same short announcement on several pages. Different tools and ordering decisions change what a reader sees first without changing the words.
+## Imagine a full carved page
+A block can carry a complete composition of text and image. Changing a part of the layout requires changing the surface that carries it.
+## Metal letters move between pages
+Examples from early Korean printing show movable metal type in use well before Gutenberg's Bible. The reusable unit makes a different kind of composition possible.
+## Typography in fifteenth-century Mainz
+The Gutenberg Bible uses print to produce a large Latin work in Western Europe. Its dark texture and proportions reward a view of the whole page.
+## Separate printing from the finishing work
+Some early printed books left room for decorative elements added by hand. The page can register both repeated production and individual intervention.
+## Draw the letter and the space
+The black shape and the white around it work together. Look at the counters of the letters before you judge the width or color of the line.
++ compare | Inked shape | Counter | Space between letters
+## Measure a paragraph by its texture
+A specimen shows the same line length with different spacing. Squint at the blocks and notice where uneven gaps interrupt the texture.
+## A metal type system organizes labor
+A compositor selects pieces and sets them in sequence. The design must support both a stored inventory and the later work of laying out each page.
+## A headline asks for a different distance
+A poster must carry meaning from farther away than a book page. Contrast in size and careful spacing can give one short message enough presence at that distance.
+## Put the type off center
+In the 1920s and 1930s, designers associated with the New Typography explored asymmetrical arrangement. Tschichold articulated those approaches in a 1928 book.
++ timeline | Composed blocks | Modernist asymmetry | Screen layouts
+## Make alignment visible
+Compare a centered notice with one anchored to a strong left edge. Trace the points where the date and place align with the title.
+## The screen can recompose the line
+When a text column narrows, words can move to new lines. A hierarchy needs to survive that reflow even when the precise page image changes.
+## Letters can respond to context
+A variable font can expose continuous changes such as weight when its designer provides that axis. Show the same word changing while line length and surrounding color remain fixed.
+## Start with one announcement
+Set the same event in a centered block and an asymmetrical arrangement. Keep the words identical so you can discuss what changed in scanning and emphasis.
+## Test it in its original setting
+Read from across a room or on a narrow phone. A composition earns its distinctions where its audience actually encounters it.
+## Keep the decisions legible
+A typeface contributes a voice, and size, spacing and placement let that voice organize a page. Show the evidence by letting a reader find the next line.
+
+@054 | Exhibition concept | Museum teams and exhibition funders | Gallery wall typography | #DDD9EE #242033 #634D80 | serif | An overhead gallery path maps the changing height of artworks
+## How one room changes the next
+The Modern Museum is a fictional exhibition about how scale changes attention. The visit starts with a tiny drawing and ends beside a piece taller than a door.
+## The first object needs a short approach
+A finger-sized graphite drawing sits at a height accessible from several sightlines. Leave space to come close without cutting across another visitor's view.
+## A label gives the eye somewhere to begin
+Point to one faint line near the page edge. The short label invites observation before giving context about the imagined artist's repeated forms.
+## Break the wall with a bench
+A bench faces the transition to the next gallery. The pause lets a visitor compare the first drawing in memory with the field of prints ahead.
+## Repeat a shape at several scales
+Three new prints use the same arch at increasing sizes. A visitor can compare where the edge becomes a subject rather than a boundary.
++ compare | Hand-size | Window-size | Door-size
+## A room can supply a frame
+The last work stands away from the wall and has a path around it. The reverse face rewards a visitor who can approach from the far side.
+## Guide without prescribing a single route
+Use a floor line, high-contrast room numbers and a clear measure of walking distance. Leave an accessible route around every viewing cluster.
+## Invite a quiet reading
+Offer labels as text outside the gallery as well as near each object. Descriptions can follow the same order for a person using an audio screen reader.
+## Protect attention at the entrance
+Give groups a short place to gather before they meet the small work. Keep the opening sightline free of queue signage and equipment.
+## Let the mock-up expose problems
+Tape work outlines and labels onto real walls. Test a crowded walk with staff who will manage the floor and visitors with different access needs.
+## Put the public discussion within reach
+A workshop asks visitors to draw the same object on different papers and compare impressions. Provide a quiet place to look without making a piece.
+## Return to the drawing
+A reproduction of the first work appears in the exit text. Visitors can look again after seeing the same questions of size carried into a whole room.
+
+@055 | Publisher media kit | Partner brands and commissioning editors | Newsprint columns and punchy folios | #E8EBE2 #1C2925 #236452 | serif | Columns assemble into a folded issue
+## One subject covers the table
+Echo is a fictional independent publisher. Each edition opens a subject from several sides so readers can keep an issue after the news cycle moves on.
+## Open with a place
+The first issue starts on a residential street where an old shop closes. The following sections explore leases, repair trades and what neighbors remember about the counter.
+## Use the print form deliberately
+A long photo sequence can sit across a spread. The digital version arranges the same sequence with alternative text and preserves each caption with its image.
+## Who opens the second spread?
+Echo's fictional reader is a place-curious person who may lend a copy or leave it on a shared table. Circulation and declared readership remain separate measures.
+## Read a sample distribution honestly
+In a simulated run of 1,000 copies, subscribers receive 600 copies, bookshops receive 300 and event partners receive 100.
++ bars | Subscribers:600 | Bookshops:300 | Events:100
+## Put partner support on a clear label
+A sponsor can support an event, insert or themed dispatch. Echo labels paid placements and keeps editorial decisions with its editor.
+## A useful event starts with the issue
+Host a repair demonstration beside related photography. Give attendees a program, an accessible way to register and a copy locator for after the event.
+## Count what each placement delivers
+A print insertion reports shipped copies, while a newsletter can report delivered messages and link activity under defined terms. Keep the units visible in any media summary.
+## Make the next issue easy to commission
+Share a production calendar, creative dimensions and review dates with each partner. Reserve a page for corrections when an issue has already gone to print.
+
+@056 | Agency portfolio | Cultural organizations and public-space clients | Experimental identity case files | #08B5B0 #102524 #263283 | sans | Three posters reuse a square as route, window, and stage
+## Make the brief visible
+Studio North presents three fictional campaigns. Each case begins with a place where an intended audience had to figure out one concrete action.
+## River Room has two entrances
+The riverside venue wanted a program poster that showed step-free access. The campaign turns a square window into a simple entrance map.
+## Draw the decision at the right size
+A tall poster puts the gate name and route in the upper third, legible across the pavement. A matching pocket card adds the last turn.
++ map | Main gate | Ramp | Hall
+## Test the route before choosing the image
+A participant walks from the bus stop with a mock-up taped at the intended height. If the route is hard to find, revise the entrance language before changing the palette.
+## Library After Five uses a quiet grid
+A window graphic uses three panels for place, day and activity. A person passing after work should be able to read one useful program without stopping.
+## Let the system accept exceptions
+One panel allows room for a canceled event or changed opening time. Staff replace that unit while leaving the reading order of the remaining panels intact.
+## Make the handoff include a printer
+The design kit supplies trim, scale and high-contrast text rules. A local library employee can update programs with the department's existing office printer.
+## Little Stage names the next sound
+A small theater festival puts the performance title above the venue and start time. Fixed placement makes it easy to compare posters across the street.
+## Use motion to transfer attention
+In a short announcement, a square follows the program order from afternoon to evening. The final frame holds all times at once for reading and capture.
++ timeline | Afternoon reading | Early performance | Late conversation
+## Make a set one can use in pieces
+A large square works as a social image, an entry decal or the backing for a program. In each use, preserve the title and visit details at a legible scale.
+## Compare the work at its destination
+One test takes place on the pavement, one in a window and one at a small screen. The relevant decision tells us where to look for failure.
+## Bring a place into the brief
+A photo of the sightline and the audience's first question are enough to start. The first working test should happen where the material will live.
+
+@057 | Flagship motion demonstration | Designers, accessibility leads and creative developers | Kinetic modernist stage | #262032 #FFF2DE #FDA26F | sans | One square carries attention between a timed series of anchors
+## Watch the second beat
+The same square can announce an arrival, connect two ideas or force the audience to wait. Time determines which meaning survives.
++ motion | anchor | One square at the marked destination
+## Hold a frame in silence
+An unchanging shape tells the audience where to start. The first hold becomes a baseline against which a later movement is easy to see.
++ motion | hold | The square holds its final anchor
+## Motion gives a destination
+Send the square from the margin to a named position. Its path creates a relationship between those two positions that a dissolve makes harder to read.
++ motion | cross | From the left anchor to the right anchor
+## The entry changes the expectation
+Compare a steady entry with one that arrives quickly and settles. Both take the same amount of time and suggest different kinds of urgency.
++ scenario | Linear: steady throughout | Ease out: fast arrival and settle
+## A stop deserves intention
+A deliberate stop gives the audience a location to remember. A shape that drifts after it arrives keeps demanding attention.
++ motion | settle | A fast entry with a firm stop
+## Split a phrase at the decision
+Reveal a question at once and delay the answer. The pause creates time to think rather than simply stretching a line of copy across several seconds.
+## Let the object stay the same
+When a marker changes panels, preserve size or shape long enough to keep its identity recognizable. A continuous path can connect two states without a separate explanatory slide.
++ motion | cross | One intact square moves between two panels
+## Stagger by reading order
+Bring in three labels from top to bottom. The sequence follows their reading order and ends with all labels visible together.
++ timeline | Premise | Evidence | Decision
+## A chart needs the full frame
+Reveal values one group at a time when the groups represent a useful comparison. Keep the axes present and stop with the complete comparison in view.
++ bars | First pass · premise:3 | First pass · evidence:6 | Second pass · premise:5 | Second pass · evidence:8
+## Draw a path that means something
+A route animation follows the route's order. For a supply chain, use the path to show when one stage can begin and where it waits.
++ flow | Received at dock | Checked before release | Loaded at handoff
+## Carry an accent across a cut
+Match the square's location between adjacent scenes so viewers retain orientation. Reposition any text that would crowd the match.
++ motion | hold | The square holds the right anchor from the preceding stage
+## An opposite movement can divide the field
+Two panels move apart to express divergence. Hold the divergence in the static comparison with headings and a clear gap.
++ compare | Shared starting point | Two distinct outcomes
+## Give the environment a stable part
+In a layered image, let the foreground move while the horizon stays still. A stable element can keep the motion grounded without asking viewers to scan the whole frame.
++ motion | cross | The square moves while the baseline stays fixed
+## Timing affects what people can read
+A useful hold accommodates the longest label on the canvas. Inspect projected or narrow versions where labels wrap and reading time changes.
+## Suppress continuous motion
+The element comes to rest when it has shown its relationship. A repeating cycle needs an explicit purpose and a way to stop.
+## Replay begins from the same state
+A replay should restore the sober first frame before starting. A canceled run should leave a clean end state instead of a label caught halfway through entry.
++ motion | settle | Each replay starts at the left anchor and finishes at the right
+## Navigation does not wait
+A viewer may advance during a reveal. Stop outgoing work and leave the next slide at the right frame for its own entrance.
+## Render the story without timing
+Use clear order and alignment in the final state. A reader using reduced motion can trace the same intent in assembled form.
++ compare | Animated sequence | Static end state
+## Print the result that explains the sequence
+Include the beginning and end when change is the subject. Use labels or numbered steps so a reader can reverse the progression at their own pace.
+## Direct the comparison with two passes
+Run one pass for meaning and a second for the movement itself. Adjust timing only after the audience can name the comparison.
+## Audit transitions from the audience seat
+Inspect the deck with motion enabled, reduced and unavailable. Check whether diagram labels, visitor controls and the next step remain visible in all three states.
+## Return to the first square
+It comes to rest at the same anchor. The final sequence showed how one shape can stay recognizable while a change in timing changes the story.
++ motion | anchor | The square returns to its marked anchor
+
+@058 | Photographic essay | Gallery visitors and urban observers | Blue-hour documentary sequence | #202F3A #E8F2EF #E7AB84 | serif | Three frames follow a street through changing light
+## Before the first bus
+In this fictional city, the reflected sky is the lightest patch on the pavement. The shelter is empty and the corner shop still has its shutter down.
+## Someone sweeps the curb
+A small figure crosses the middle distance carrying a broom. A street that looked empty a moment ago now has a first task.
+## Catch yesterday behind glass
+The bakery window still carries a card for yesterday's special. Photograph it obliquely so a reader can see the empty tray reflected behind the card.
+## The bus redraws the frame
+A white vehicle fills the lower half and hides the far sidewalk. Its windows briefly reflect the building that the body of the vehicle blocks.
+## A small sign signals a larger change
+The temporary stop notice faces the bus lane, partly hidden from people on foot. Include the empty post a few steps away to show why riders keep walking past.
+## The lane belongs to deliveries
+A crate stops inside the door and another waits at the curb. The photo leaves the route between both objects visible.
+## Keep a view at hand height
+Now crouch beside the stack of crates. A narrow gap gives one view of the loading door and another of the colored tape left from an earlier delivery.
+## Noon belongs in the reflection
+The sidewalk is brightest in a tall pane across the street. The lens follows the reflection into a room the viewer cannot enter.
+## A shadow crosses the queue
+People wait for takeout along the shop wall. The oblique shade line separates the start of the queue from the end without revealing anyone's face.
+## The corner changes at the school bell
+At three the crosswalk briefly becomes the busiest part of the image. Frame the pair of bags at knee height and let the building stay out of focus.
+## Rain relocates the evening
+Someone moves a chair under the projecting roof. The street glows below it, and the reflection holds distinct colors the shop fronts no longer show.
+## Notices begin to peel
+Water softens an old event flyer and exposes a blue rectangle beneath it. The close frame records two uses of the same patch of wall.
+## The lights go on at different times
+One shop lights its counter and one lights its sign. Exposure holds both while the rest of the street becomes a single dark field.
+## An open door becomes a light meter
+Hold the camera still when a late customer leaves. The opening sends a bright strip across wet paving and closes it again before the next figure enters.
+## Leave the frame where it began
+The shelter comes back into view, now with a bicycle leaning against it. A small change is enough to prove the day passed.
+
+@059 | Illustrative research report | DIY artists and independent venue operators | Screenprint poster graphics | #161E1B #F5F1E1 #F7A2D6 | mono | Stacked gig posters become a release cash ledger
+## Start with one fictional release
+New Wave follows a band that funds a record by combining preorders, a hometown show and a small physical run. All figures in this deck are illustrative.
+## A listener is several things over time
+An acquaintance hears one song, a repeat listener shares it and a customer buys a ticket or a record. Name which relationship each measure describes.
+## A release date drives the sequence
+Schedule the master and artwork before announcing the show. Leave enough time to fulfill orders before adding a new commitment.
++ timeline | Master ready | Tickets open | Release show | Fulfillment
+## List direct costs in one unit
+In the simulated budget, the physical run and recording use 1,200 and 950 dollars. Art and local promotion cost another 450 and 400 dollars.
++ bars | Physical run:1200 | Recording:950 | Art:450 | Promotion:400
+## Separate units moved from money earned
+A digital play, a ticket and a vinyl order have different revenue and costs. The volume of activity can rise even if cash available for the next show falls.
+## Stage receipts can help fund the run
+In the example, net ticket revenue contributes 1,100 dollars and preorders contribute 1,400. The band still needs 500 dollars to cover the 3,000 dollars of direct release costs.
++ bars | Net tickets:1100 | Preorders:1400 | Funding gap:500
+## Deposits matter before release day
+If pressing requires a deposit before tickets pay out, the release can have a cash shortfall even if final revenue covers the budget.
+## Use recorded demand to size inventory
+Take the fulfilled preorder count and estimate what each show can actually sell. Order a larger batch when the cost of unsold stock fits the budget.
+## Let the venue explain its part
+A room earns from ticket share and concessions while paying staff and production. Write the split in the show plan so both parties can check the same assumptions.
+## Plan the record's second month
+One listening session and a repeat local booking give a release another occasion. Check whether the audience that returned is larger than the last event at the same room.
+## Try the alternate release plan
+Without a physical run, the budget loses a large upfront cost and a direct product to sell. Compare that plan with a smaller run attached to paid preorders.
++ scenario | Digital first: lower upfront cost | Preorder run: physical offer
+## Ask what the next project can afford
+Show the amount still owed, the stock still held and the cash left after agreed payments. Those measures decide which release can follow this one.
+
+@060 | Preservation concept | Archivists, web authors and public librarians | Retro-futurist catalog | #D8E5ED #172A3F #315E99 | mono | A URL branches into dated captures and playback gaps
+! https://www.loc.gov/programs/web-archiving/for-researchers/
+! https://www.loc.gov/programs/web-archiving/frequently-asked-questions/
+! https://www.loc.gov/preservation/resources/rfs/webarchives.html
+## The page is gone after the festival
+A fictional neighborhood festival closes its website and leaves its map on scattered phones. This archive proposal asks what future readers would need to understand the event.
+## Choose the public material first
+Include the program, venue pages and downloadable route map. Avoid collecting registration information, private volunteer notes or pages that require a participant's account.
+## A capture has a date
+The site changes when a stage moves on Friday. Save a record of scheduled captures so a researcher can choose a version with its context intact.
++ timeline | First program | Stage relocation | Final program
+## A page depends on other files
+The saved HTML names images, fonts and documents. Inspect whether the capture resolves those assets locally when a future reader opens the record.
+## Replay the common visitor journey
+An archived page may look complete until a visitor follows a route link or opens a filter. Test what actually works and describe the gaps alongside the record.
+## Capture methods leave different evidence
+A screenshot holds a visual state. A crawl can preserve pages and related files. A site export can preserve structured material that a crawl misses.
++ compare | Screenshot | Crawl | Site export
+## Keep a readable view of the schedule
+Export public schedule data and preserve an ordinary text edition. Users can recover the date, venue and event even if a replay script stops working.
+## Use a preservation container where appropriate
+The Web ARChive format stores records of captured web resources. A separate catalog describes the selection, known exclusions and any access restrictions.
+## Establish what the checksum can tell you
+A checksum can help detect changes to a stored file. Preserve it with the capture and document deliberate format migrations so a changed value has an explanation.
+## Revisit what access is permitted
+Record which material is authorized for replay and which needs restrictions. Keep a contact path for questions about how an item can be displayed.
+## Search by the person who arrives later
+A patron may remember the name of a stage but not the original URL. Index the saved schedule alongside titles, dates and archived URLs.
+## Look for the missing turn
+Read the festival map, play the March capture and find where the parade changed direction. An archive succeeds when the next reader can retrace both the event and the record.

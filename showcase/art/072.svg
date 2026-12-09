@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Punched card, desk computer and network documents</title>
+  <defs>
+    <linearGradient id="screen" x2="1" y2="1">
+      <stop stop-color="#3f3476"/>
+      <stop offset="1" stop-color="#19132e"/>
+    </linearGradient>
+    <pattern id="holes" width="14" height="11" patternUnits="userSpaceOnUse">
+      <rect x="5" y="3" width="4" height="2.5" fill="#52333e"/>
+    </pattern>
+    <pattern id="keys" width="16" height="11" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="12" height="8" rx="1.5" fill="#b5a19b"/>
+      <path d="M3 7h8" stroke="#fff3db" opacity=".4"/>
+    </pattern>
+  </defs>
+  <g transform="rotate(-14 186 193)">
+    <path d="M30 116h250l24 20v115H30z" fill="#76515f" stroke="#b39499" stroke-width="1.5"/>
+    <path d="M37 104h250l24 20v115H37z" fill="#b77f83" stroke="#eabbab" stroke-width="1.5"/>
+    <path d="M45 91h250l24 20v115H45z" fill="#e3a589" stroke="#ffe3af" stroke-width="1.5"/>
+    <path d="M54 109h243v100H54z" fill="url(#holes)"/>
+    <g fill="#312033">
+      <path d="M67 124h8v8h-8zm28 23h8v8h-8zm14-33h8v8h-8zm14 44h8v8h-8zm14-11h8v8h-8zm14-22h8v8h-8zm14 55h8v8h-8zm14-44h8v8h-8zm14 11h8v8h-8zm14-33h8v8h-8zm14 55h8v8h-8zm14-33h8v8h-8zm28-11h8v8h-8zm14 55h8v8h-8z"/>
+    </g>
+  </g>
+  <path d="M210 206h76l40-59h97l23-34h65m-100 89h116l26-29h66m-183 93h83l37-37h63" stroke="#9c80ba" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <g stroke="#e9b275" stroke-width="2">
+    <circle cx="425" cy="147" r="5" fill="#211a32"/>
+    <circle cx="525" cy="202" r="5" fill="#211a32"/>
+    <circle cx="556" cy="229" r="5" fill="#211a32"/>
+  </g>
+  <path d="M218 95h177l22 15v164l-22 19H218z" fill="#8d7f84" stroke="#f1d7be" stroke-width="2"/>
+  <rect x="204" y="89" width="184" height="190" rx="15" fill="#eddbc3" stroke="#fff0d7" stroke-width="2"/>
+  <rect x="219" y="104" width="154" height="124" rx="15" fill="#a48c86"/>
+  <rect x="227" y="112" width="138" height="108" rx="14" fill="url(#screen)" stroke="#846c98"/>
+  <path d="M239 129h58m-58 9h36m-36 9h63" stroke="#a2dcca" stroke-width="2"/>
+  <rect x="240" y="167" width="43" height="35" rx="2" fill="#e8b58a"/>
+  <path d="M246 174h28m-28 6h18m-18 7h23" stroke="#674969"/>
+  <path d="M303 191h39m-29-15h29m-14-14h14" stroke="#92cfc9" stroke-width="2"/>
+  <path d="M322 245h44v7h-44z" fill="#756477"/>
+  <circle cx="231" cy="248" r="4" fill="#90ba9d"/>
+  <path d="M185 291h200l31 29v19H166v-18z" fill="#ead1bb" stroke="#faf0cf" stroke-width="2"/>
+  <path d="M184 298h195l23 24H175z" fill="url(#keys)"/>
+  <path d="M167 324h248m-142 3h58" stroke="#a28990" stroke-width="1.5"/>
+  <g stroke="#ebbd93" stroke-width="2">
+    <path d="M473 56h61l17 16v58h-78z" fill="#53456e"/>
+    <path d="M534 56v17h17m-63 14h47m-47 12h32m-32 12h39"/>
+    <path d="M541 119h57l16 14v60h-73z" fill="#453861"/>
+    <path d="M598 119v15h16m-58 16h44m-44 11h30m-30 11h38"/>
+    <path d="M495 280h61l17 16v56h-78z" fill="#695471"/>
+    <path d="M556 280v17h17m-63 12h45m-45 11h32m-32 12h39"/>
+  </g>
+</svg>

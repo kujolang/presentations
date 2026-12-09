@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#221B24"/></pattern></defs>
+  <path d="M71 56h224v271H71Z" fill="#F5A4D3" transform="rotate(-12 183 191)"/>
+  <path d="M86 100h204v173H86Z" fill="url(#dots)" transform="rotate(-12 183 191)"/>
+  <path d="M71 129h212v35H71Z" fill="#161E1B" transform="rotate(-12 183 191)"/>
+  <path d="M129 78h230v262H129Z" fill="#E2DF8E" transform="rotate(9 244 209)"/>
+  <path d="M167 134h145v120H167Z" fill="#6E89A5" transform="rotate(9 244 209)"/>
+  <path d="M169 139h145v30H169Z" fill="#161E1B" transform="rotate(9 244 209)"/>
+  <path d="M277 98h282v231H277Z" fill="#EDE8CD" stroke="#4F574A" stroke-width="3"/>
+  <path d="M301 126h234m-234 43h234m-234 43h234m-234 43h234m-234 43h234" fill="none" stroke="#8C937E" stroke-width="2"/>
+  <path d="M315 253h165v-23H315Zm0-43h135v-23H315Zm0-43h112v-23H315Z" fill="#89617C"/>
+  <path d="M315 296h59v-23H315Z" fill="#F09CCD"/>
+</svg>

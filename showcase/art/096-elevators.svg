@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Grain silos on a flat plain with a service road angling in from the foreground</title>
+<rect width="640" height="400" fill="#e9ae7a"/>
+<circle cx="92" cy="110" r="59" fill="#f6e3a7"/>
+<path d="M0 235q182-13 315 0t325-2v167H0Z" fill="#997749"/>
+<path d="M0 262q190-17 386-3l18 16-404 18Zm0 57q180-28 408-31l20 15L0 357Z" fill="#be9663"/>
+<path fill="#f2d195" d="M457 400 375 268 386 263 570 400Z"/>
+<path fill="#392b42" d="M285 229v-76q19-33 42 0v76Zm51 0v-70q20-31 42 0v70Zm50 0v-81q15-27 35 0v81Zm43-1v-86l28-23 25 24v85Z"/>
+<path fill="#533849" d="M431 140h-28l-10 9h38Zm48 60 51-8 32 15v21h-87Z"/>
+<path d="M299 159v63m51-59v59m46-69v69" fill="none" stroke="#af7863" stroke-width="3"/>
+<path d="M0 227h279m284 0h77" stroke="#392b42" stroke-width="2"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <title>Cross-section of a cast drive housing showing a mounting face, concentric bearing seats and cooling passages</title>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce1cc"/><stop offset=".45" stop-color="#929c8d"/><stop offset="1" stop-color="#4d5b53"/></linearGradient>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v8" stroke="#f1eee2" stroke-opacity=".55"/></pattern>
+  </defs>
+  <rect x="20" y="21" width="600" height="358" rx="3" fill="#282d29" stroke="#57645a"/>
+  <path d="M49 198h540M320 45v307" stroke="#6e786e" stroke-dasharray="4 6"/>
+  <ellipse cx="326" cy="320" rx="235" ry="27" fill="#171a18"/>
+  <path d="m159 127 91-51h187l62 73 1 107-105 61H210l-51-65z" fill="url(#steel)" stroke="#cfcbba" stroke-width="2"/>
+  <path d="m159 127 50 41v149l-50-65zm50 41 190-50 38-42 62 73-102 56-80-33z" fill="#7b877a" stroke="#c3c9b5" stroke-width="2"/>
+  <path d="m210 168 188-50 55 65-4 102-54 32H210z" fill="#667466" stroke="#cbd0bd" stroke-width="2"/>
+  <path d="m210 168 188-50 55 65-4 102-54 32H210z" fill="url(#hatch)"/>
+  <ellipse cx="333" cy="230" rx="75" ry="65" transform="rotate(-10 333 230)" fill="#303831" stroke="#d7d9bf" stroke-width="3"/>
+  <ellipse cx="333" cy="230" rx="60" ry="52" transform="rotate(-10 333 230)" fill="#465348" stroke="#a0ac9a" stroke-width="4"/>
+  <ellipse cx="333" cy="230" rx="50" ry="41" transform="rotate(-10 333 230)" fill="#222b24" stroke="#acb29e" stroke-width="2"/>
+  <path d="m238 189 34-11 23-25 44-12m40 111 44-12 20-12" stroke="#ffac5d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#333d35" stroke="#d3d8bd" stroke-width="2"><circle cx="233" cy="188" r="8"/><circle cx="241" cy="287" r="8"/><circle cx="407" cy="287" r="8"/><circle cx="420" cy="175" r="8"/></g>
+  <path d="M220 192h-78l-37-47H50m341 68h95l33-30h66M390 288h84l26 42h85" stroke="#ffad69" stroke-width="2"/>
+  <g fill="#ffbe71"><circle cx="220" cy="192" r="4"/><circle cx="391" cy="213" r="4"/><circle cx="390" cy="288" r="4"/></g>
+  <g fill="#f1eee2" font-family="monospace" font-size="13"><text x="50" y="133">Mounting face</text><text x="478" y="172">Bearing seats</text><text x="466" y="351">Cooling passage</text></g>
+</svg>

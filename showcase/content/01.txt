@@ -1,0 +1,304 @@
+@001 | Product launch | Operations and delivery leaders | Electric blueprint with dispatch-board typography | #101825 #f3f7ff #70abff | sans | Handoff signal
+## Monday starts on Thursday
+When a customer launch slips, the delay rarely begins in the launch meeting. Follow an illustrative retail rollout in which the packaging approval landed on Thursday, while the people booking installation heard about it on Monday.
+## The seam between teams
+The retailer’s catalog team works in its product system. The installer works from a schedule. The delay begins when one team’s finished task has no named recipient in the other team’s system.
++ flow | Catalog approved | Installation owns next step | Store confirms date
+## Relay shows what changed
+The dispatch view puts the triggering event, next owner and due time in one card. The original approval stays linked so the next team can answer questions without copying records into a second database.
+## Accept the work
+Accepting a handoff sets a visible owner and starts the response clock. If the recipient needs a different due date, they can propose it with a reason before the original commitment silently expires.
+## Branch without guessing
+The rollout includes three stores. Their installation dates can advance independently, while a missing packaging approval holds the one store that depends on it.
++ flow | Packaging revision | Two sites proceed | One site waits
+## Keep the exception visible
+A missed acknowledgment becomes a named exception on the shared dispatch board. The floor lead can see which commitment needs attention, when the escalation began and whom to ask.
++ scenario | Acknowledged: The installation team owns the original commitment. | Unclaimed: The floor lead assigns an available coordinator. | Schedule changed: The parties review the proposed date with the store.
+## What the coordinator sees
+The morning view separates work someone accepted from work still waiting for acknowledgment. A coordinator can spend the first fifteen minutes on unclaimed exceptions instead of assembling a status report.
+## Try one real seam
+Start with the approval-to-installation transition and agree on one event, one receiving role and one response window. Leave each team’s working tools in place and compare the handoff log over two launch cycles.
+## The next move has a name
+When the packaging approval lands again, it reaches the installation lead with its history and expected response. That is the smallest rollout worth trying.
+@002 | Infrastructure overview | Platform engineering and reliability teams | Monochrome elevation drawing with structural annotations | #151717 #f5f5ed #c4d4c6 | mono | Layered compute planes
+## A service is a promise
+Atlas Compute is a fictional platform for teams that ship the same service through several environments. The promise is that someone can trace where a release will run, which resources it depends on and how to stop a rollout.
+## Separate control from execution
+An operator submits desired state to the control plane. Region-level workers reconcile their own assignments and return a versioned observation, so an unavailable worker remains identifiable.
++ flow | Desired state | Region reconciler | Observed state
+## Draw the failure boundary
+A region owns its queues, temporary state and endpoint health. Consumers can move elsewhere only when the destination has compatible service configuration and capacity.
+## A request chooses a nearby entry
+An ingress decision uses proximity, capacity and health. An unhealthy application endpoint can leave routing while the region continues serving other workloads.
++ scenario | Healthy region: Keep traffic close to the caller. | Unhealthy endpoint: Withdraw its route and retain other healthy services. | Region drained: Send traffic to a rehearsed alternative with capacity.
+## Pin the release artifact
+A content digest identifies the exact executable promoted through staging and production. An environment overlay declares regional settings separately, making a rollback to the previous digest explicit.
+## State has its own geography
+Orders and invoices keep regional ownership in this design. Aggregate reports can follow afterward, while any move of primary data requires a distinct operational decision.
++ compare | Regional write authority | Asynchronous aggregate reporting
+## Compute follows the work
+Queued image processing can move between eligible workers when the queue grows. The job carries its expected input digest and publishes a result only once the output is durable.
+## Read the shape of the load
+A short surge can spend reserved headroom. Persistent growth calls for a capacity decision based on request rate, queue age and memory use together.
+## Remove a region in rehearsal
+The team sends synthetic traffic while one region drains. Review the fraction of requests routed away, the time to settle and how the operator restores normal placement.
+## Give alerts an owner
+A regional alert points to an owning team and a quality measure that customers experience. The accompanying runbook includes where to inspect traffic and how to communicate a pause.
+## A migration with a return path
+Move an internal read-only consumer first, compare outcomes and write down how to restore its old route. Move write workloads only after rehearsing ownership transfer.
+## Read the drawing together
+A platform launch begins with reviewing the control plane, the state boundaries and the return path with the team that will carry the pager.
+@003 | Transformation keynote | Chief operating officers and risk owners | Dark systems editorial with lime evidence marks | #111521 #f1f3ff #b9ed72 | sans | Approval checkpoints
+## The freight invoice that reached three desks
+A fictional distributor receives a freight adjustment on a shipment already closed. The disputed fee crosses accounts payable, logistics and purchasing because each group can see a different piece of the record.
+## An agent can assemble the case
+Vector Intelligence uses the invoice, delivery receipt and contract entry to create a draft case. The case records which documents informed each claim and identifies the terms that still require a supervisor’s interpretation.
++ flow | Invoice arrives | Records are linked | Discrepancy is drafted
+## Give the case a boundary
+The first workflow covers one invoice type, one carrier contract and one region. Anything outside those limits goes to the staff queue with the original documents attached.
+## Create a read-only source list
+The workflow reads approved invoice and receipt fields through a scoped service identity. Payment details and contract drafts sit outside the accessible sources for this pilot.
+## A finding needs a reason
+The draft says the receipt shows delivery on Tuesday and the rate sheet permits the requested surcharge under a separate condition. A reviewer can open both passages without hunting through PDF attachments.
+## Uncertainty is a route
+If the invoice references an unknown contract version, the workflow marks the case as unresolved. Procurement then supplies the source or decides which version governs.
++ scenario | Version confirmed: Send the dossier to a payment supervisor. | Unknown version: Hold the draft and request the governing document from procurement. | Disputed term: Route the interpretation to the contract owner.
+## A decision lives with a person
+An accounts payable lead can confirm the disposition, send the case back or request a credit. The agent records that choice with timestamp and reason while payment remains under the existing approval process.
+## Put the policy next to the action
+A visible rule explains why the user sees an approval button and which role is authorized. When the policy changes, future cases show the new rule and older decisions retain their original reference.
+## Test the quiet errors
+A correct-looking memo can cite the wrong shipment. The evaluation set includes reused purchase-order numbers, a scanned receipt with a smudged date and a surcharge that applies only to a different territory.
+## Observe in shadow
+For a first batch, compare drafts to the staff disposition without taking an action from the workflow. Measure missing evidence, unnecessary escalations and reviewer corrections before moving to supervised use.
++ compare | Draft disposition in shadow | Staff disposition remains authoritative
+## Watch the second queue
+A faster draft can create a longer approval queue. Track time to an approved case alongside the time to first draft and watch whether the workload shifts into procurement.
+## Make pause a daily tool
+When the contract source returns incomplete data, the case owner can pause new drafts while staff continue their usual workflow. Existing cases keep their evidence and review history.
+## Give operators a recovery drill
+Rehearse turning off automatic intake and opening the original invoice from a queued case. Ask a reviewer who did not build the flow to complete the drill using the operating notes.
+## Three teams share the result
+Purchasing sees recurring contract ambiguity. Logistics sees the missing delivery fields. Accounts payable sees which cases need human attention. Each group receives a decision and can trace its basis.
+## One question for the executive sponsor
+Can a second reviewer understand the disposition from the case record alone? If they cannot, fund the missing evidence connection or simplify the workflow before expanding it.
+## Begin with one reversible decision
+Approve a shadow trial of freight invoice triage with an accountable business owner, a bounded source list and a review date. Use the first trial to decide whether the next workflow deserves the same design.
+@004 | Developer tooling launch | Application engineers and developer experience leads | Amber terminal with printed operator notes | #212320 #f4f4dd #fac679 | mono | Build pipeline
+## The build problem is a missing sentence
+An engineer opens an unfamiliar repository and discovers eight setup steps scattered across a README, a chat thread and a terminal recording. Forge puts the environment requirements and failed step in the same view.
+## One task read from top to bottom
+A Forge task describes inputs, tool version, output and follow-up check. A reviewer can see whether the job modifies source files or writes to the normal build directory before running it.
+## Turn setup into a check
+The doctor task checks the configured compiler, package lock and expected directories. It prints the first actionable mismatch with the setup document that corrects it.
+## Carry the same task into CI
+A local run and a CI runner resolve the same task definition. The runner can add isolation and artifact retention while the task continues reporting its familiar outputs.
++ flow | Local task | Shared task definition | Hosted runner
+## Cache the declared inputs
+The illustrative client build derives its cache key from source, lockfile and toolchain version. Updating the compiler naturally selects a new result rather than accidentally serving output compiled by an older one.
+## Compare two failed builds
+One job fails before compiling because the required runtime is missing. The other reaches the tests and records a failing assertion. Forge gives each category its own exit summary.
++ compare | Toolchain missing | Assertion failed
+## Reuse the evidence
+The log and build receipt have stable paths so another engineer can inspect the failed step without rerunning the job. The reporter keeps ordinary terminal output available for deeper investigation.
+## Adopt Forge in one repository
+Translate the test and package commands before changing deployment. Ask a new teammate to run setup from a clean checkout and record the first confusing instruction.
+## A clean checkout is the demo
+The release demonstration starts in an empty workspace and ends with a test receipt and a build artifact. The path between them is the product.
+@005 | Defensive research report | Resilience leaders and incident coordinators | Low-light control room with yellow annotation leaders | #161e21 #edf5f4 #f3d88a | mono | Defensive readiness rings
+! https://www.nist.gov/cyberframework
+## Resilience appears in the handoff
+Sentinel compares the decisions a fictional organization can make during a service disruption with the evidence available at the time. Its scenarios are exercises and its observations are illustrative.
+## Define the service that matters
+The exercise follows warehouse dispatch. Participants agree which order visibility, packing and carrier functions need to work for the next shift to operate.
+## Name a decision owner before the drill
+The exercise controller routes decisions to a responder, business owner or communications lead. Every decision records an owner and a time for review.
+## Restore a representative sample
+A rehearsal restores a small dataset in an isolated recovery environment. The service owner verifies record counts, integrity and the usability of the resulting dispatch view.
+## Inventory external dependencies
+Dispatch depends on a carrier label provider and a remote notification service. The team identifies which functions can continue locally and which need a provider status update.
++ flow | Dispatch | Label provider | Customer notification
+## Keep detection evidence readable
+A useful alert identifies the service, what changed and when it began. Responders record why an event needs escalation in the same case where they attach evidence.
+## Separate observation from inference
+The dashboard reports that several users lost access. A separate note records a tentative explanation and the next check, so the exercise does not treat early speculation as fact.
+## Communicate a reliable update
+A customer-facing notice gives the affected activity, a practical workaround and the time of the next update. The exercise scores clarity and timing as service outcomes.
+## Rehearse a manual fallback
+Print a known-good queue snapshot and identify who can reconcile work when the service returns. A representative shift tests whether the fallback can survive interruptions and handoffs.
+## Illustrative restoration times
+The tabletop clock starts when dispatch becomes unavailable and stops when the service owner validates the queue. The three figures compare fictional rehearsals in minutes.
++ bars | First tabletop:105 | Backup rehearsal:76 | Verified fallback:51
+## Follow through after the exercise
+Each observed gap gets an owner and a date to rerun the relevant test. The coordinator preserves the evidence with a clear record of what changed since the first rehearsal.
+## Brief the board on capability
+For the next review, show which business activities were restored, who validated each one and which dependencies still require a rehearsal.
+@006 | Conference keynote | Designers and builders of public digital services | Swiss grid with electric blue cutouts | #f8f3e9 #151a23 #2249b6 | sans | Interlocking web paths
+## The link is the first interface
+Imagine a city resident sharing an evening bus schedule. The link should open the schedule they saw and tell the next person where it came from, even on a basic phone.
+## A screen may be the second view
+The same schedule can become a search result, a voice announcement or a printout at the library. Good source content makes each of those views recognizable.
+## Open by default takes work
+A permanent address requires someone to maintain it through redesigns. The transit team treats stable route links as part of the product specification.
+## Invitation needs a doorway
+A resident can suggest the addition of late-shift stops if the feedback path explains who reviews submissions and where decisions are published.
+## The smallest independent tool
+A civic group can compare walking distances using a documented export of stop locations. That tiny application illustrates how a public service can support uses its designers never considered.
++ flow | Public schedule | Community comparison | Better stop proposal
+## Design for the cheap connection
+A bus timetable should open during the time it takes to walk to the corner. A compact document with local styling can carry the essential information even when live arrival data is delayed.
+## Keep a graceful failure
+When arrival updates stop, leave the scheduled times visible and say when the live information last refreshed. Residents can choose whether to wait or use another route.
+## A shared web has maintenance
+Archive old schedules with their dates, retire dead links carefully and give key pages clear owners. Treat the weekly maintenance check as part of the public service.
+## Let people control the detail
+A rider who uses a screen reader may want departure times as a plain sequence. A trip planner can offer the ordered list and the geographical view from the same source.
+## Tell the next city how the system works
+Publish the route data contract and the conditions under which it will change. A city with different schedules can reuse the interface without importing the first city’s assumptions.
+## Hand off with a maintenance budget
+A pilot earns a longer life when residents know the contact point and the city can fund time to correct inaccurate schedules. Put a maintenance line beside the launch line in the proposal.
+## Distinguish service time from update time
+The timetable tells riders when a bus is expected to run. A separate revision date tells the community group how recently the agency published the schedule it is quoting.
+## Explain a temporary stop clearly
+A construction detour sends one bus to a nearby corner for three weeks. Put the replacement stop, walking directions and end date on the existing route page and in the same public feed.
+## Keep the local translation close
+A rider sees the alert in their chosen language with the route number and stop name intact. Translators can return to a versioned source and flag a changed detour before the next bulletin.
+## One link that lasts
+At the next review, follow a schedule link from an old announcement and see whether the current reader can still reach the right route.
+@007 | Analytics sales deck | Retail and distribution analytics teams | Plum editorial with precise lilac plotting marks | #251b35 #f8efff #d9abff | serif | Signal to decision
+## A missing shelf is a decision problem
+A fictional grocer counts stocked units at its distribution center and still loses weekend sales at two neighborhood stores. Meridian Data follows the unit from the warehouse record to a local replenishment decision.
+## Follow a single unit
+A delivery scan makes two updates possible: a warehouse release and an expected store arrival. If the arrival scan fails, the system preserves the gap as an observation worth investigating.
++ flow | Released | Expected locally | Counted on shelf
+## Define the signal with the operator
+The store manager distinguishes a physically empty shelf from a product hidden in the stockroom. Those cases need different actions and might otherwise look identical in a sales report.
+## Give the metric a version
+Shelf-ready units count only packages that the store can sell. A versioned definition records how display items and damaged boxes contribute to the metric.
+## Draw a baseline with a calendar
+A leafy greens comparison needs the same days of week, promotion status and store format. The time axis aligns equivalent periods before the first manager sees a change.
+## Tell the analyst which records arrived
+A regional tracker shows which stores submitted scans by noon. It includes a timestamp and a completeness total to prevent a late upload from looking like low demand.
+## Catch a change at the right grain
+The regional average is stable while the two stores are short on the same package size. Looking by location and item size makes the replenishment gap visible.
+## Compare two store decisions
+One store asks the warehouse for more cases. The other moves cartons already in the stockroom and sends a task to reset its shelf. Both resolve the observed absence in different ways.
++ scenario | Transfer: Order more cases when the store has no units on site. | Put-away: Restock from backroom inventory and log the completed move.
+## Make the decision travel
+A stockroom task carries the store, item, shelf location and timestamp of the last scan. The receiving supervisor can finish the task and record why it was earlier missed.
+## Keep the feedback legible
+A completed action includes when the clerk replenished the shelf. The next morning’s availability report can distinguish a finished task from an unresolved feed mismatch.
+## Illustrative availability
+These fictional figures show the percent of shelf checks with the item present. The comparison is a pilot example and does not establish the cause of a change.
++ bars | Opening week:72 | Second week:78 | Third week:87
+## Give the pilot a control
+Choose a comparable store that keeps its existing procedure, document differences in promotions and inspect whether scan completeness shifted. Use the comparison to plan the next test.
+## Handle a seasonal assortment
+A small test assortment runs for a known date range. When the last expected replenishment passes, the product owner ends its monitoring window to keep obsolete gaps from becoming urgent tasks.
+## Publish the model’s assumptions
+One site uses a handheld scanner and the other checks the shelf on paper. Expose those capture differences alongside the metric and label any combined total accordingly.
+## Agree on the monthly review
+A short audit of unusual items checks whether alerts helped the store or became noise. Set the next threshold with the manager who handles the work during a Saturday rush.
+## A record with a decision attached
+The grocer ends the pilot with a visible route from shelf observation to replenishment. The analyst and floor manager can agree which parts of the record to improve next.
+@008 | Engineering leadership presentation | Software directors and platform principals | Whiteboard sequencing with cyan topology grids | #0c2630 #e7f9fd #65deeb | sans | Independent release routes
+## Two products share a release train
+A fictional booking suite sends updates to search and billing in the same weekly window. The calendar once simplified rollout, but a delayed visual fix can now queue behind an unrelated reconciliation change.
+## Place a boundary on ownership
+Search owns browse ranking and query performance. Billing owns invoices, money movement and the audit history. Each team can describe what it provides and where its on-call responsibility ends.
+## Keep a contract during the transition
+A shared endpoint receives requests from older clients while a versioned interface supports the new release pattern. Consumers get a migration window with observed usage.
+## Prefer a measured split
+A separate build artifact allows search to ship without rebuilding billing. First measure dependency usage and build failures so the team can tell whether its split reduced release coordination.
++ compare | Shared artifact | Separate deployment units
+## Treat a queue as a deliberate trade
+Billing accepts confirmed bookings through an asynchronous event. The design handles delay, replays and duplicate delivery, while operations can inspect how far the queue trails current activity.
+## Schedule a backward-compatibility test
+A billing release reads samples from recent search-emitted events. A search release can publish against the same versioned contract test before reaching production.
+## Track a new rollout policy
+Deploy to internal users first, then send a small share of regular traffic once checks pass. A release owner records the thresholds for expanding traffic or using the earlier version.
++ flow | Internal traffic | Small cohort | General rollout
+## Separate migration from deployment
+A schema change begins with a compatible addition. Backfill in a controlled window, switch readers after verification and remove the old field after dependencies have moved.
+## Show customer-visible measures
+The booking journey includes time to render useful search results and time to receive a valid invoice. Each deployment appears alongside the measure that could change.
+## Reduce operational load through design
+Inspect which alerts repeat without useful action. Give teams a route to reduce alert burden through fewer ambiguous signals, clearer ownership or a change in the service.
+## Make an on-call pairing practical
+A team member unfamiliar with billing watches an operator inspect a queued event and replay it in rehearsal. Improve the runbook when the instructions depend on unspoken knowledge.
+## Watch change data with context
+Deployment lead time and restoration time can show a local improvement when team boundaries shift. Track the kinds of changes shipping and their customer effect alongside any counts.
+## Run an incident across the seam
+A simulated billing delay asks search and billing to continue supporting customers together. The review checks if the owners knew where to look and when to hand over.
+## Document the reason for any exception
+A shared partner rollout can still need one calendar. Record which constraint required coordination and when the team can revisit it.
+## Expand from visible results
+Compare release schedules, outcomes and recovery exercises before applying the split to other product areas. Stop at the point where simplifying the boundary adds operational complexity elsewhere.
+## Assign the platform contract
+One platform group owns the deployment interface and its compatibility period. Product teams can propose changes through a shared review with an accountable maintainer.
+## Make common controls self-service
+A team requests a staged rollout using the normal deployment configuration. The platform verifies the required health policy and exposes a receipt with what it used.
+## Trace risk through dependencies
+A small library change may affect search and billing even when their artifacts ship separately. List known consumers and verify their contracts during the library release.
+## Protect the busiest hour
+Publish change windows as a local reliability decision. A customer event may justify extra monitoring or delaying a change with unclear reversal steps.
+## Treat review load as a capacity signal
+An owner with too many independent changes waiting on review becomes a new shared bottleneck. Compare queue time and throughput before creating another outside approval.
+## Schedule removal of the old path
+The migration ends after older consumers stop using the shared release configuration. Publish the retirement date and monitor the old path before removing it.
+## Pick the next safe change
+Start with a low-risk search feature that can ship independently. Rehearse a return to the previous artifact and invite billing to verify that its week stays quiet.
+@009 | Technology manifesto | Product designers and software maintainers | Warm independent press with hand-folded diagrams | #f6eddc #292319 #a23f25 | serif | Portable notebook
+! https://www.inkandswitch.com/local-first/
+## Open the notebook on a train
+A traveler writes through a long tunnel and sees the words arrive immediately. The nearby copy is useful before any connection becomes available.
+## A copy needs authority
+Decide where a user’s edit becomes durable. Saving locally lets the user keep writing, while a visible sync indicator says which remote devices have received the edit.
+## Think in edits
+A shared notebook can record that a line was inserted or renamed. Two people changing separate lines can resume without comparing complete snapshots.
+## Conflict deserves a design
+If two people rename the same section, preserve enough history to let them reconcile the names. Show the result and the prior alternatives in familiar editing language.
++ compare | One section edited offline | Two names require review
+## Share on purpose
+A private note travels only to the user’s other devices unless explicitly invited into a shared space. A collaboration link describes the proposed participant and permissions.
+## Export enough to move
+A backup includes text, media, filenames and relationships. Give people a documented way to open essential records after the original service becomes unavailable.
+## Build a missing-device drill
+A test user loses access to the primary laptop. The product demonstrates how to open a recent backup and how to tell when the backup was created.
+## Measure the wait people feel
+Time-to-type and time-to-find are local moments. Sync age and time-to-reconcile show what happens between devices and across unreliable networks.
+## State what a shared device can read
+A family tablet needs separate workspaces with distinct sharing state. The notebook makes the active identity visible before it opens a private copy.
+## Ask how a deletion travels
+Deleting a page on one device creates an operation other devices can learn about. A recovery window gives the owner a clear point at which older versions become unavailable.
+## Put collaboration under a routine test
+Disconnect two devices and let two editors change adjacent paragraphs. Reconnect them in a different order and inspect whether the shared text makes the outcome clear.
+## Put the pencil back in the hand
+Try rewriting a paragraph with Wi-Fi off, opening it on another device after sync and exporting the finished page. Each step tests a promise the notebook makes.
+@010 | Community strategy | Maintainers and adopting organizations | Letterpress civic pamphlet with green route lines | #f2f5eb #23352a #306d43 | serif | Contributor paths
+! https://opensource.guide/
+## The first useful contribution
+A local organizer uses a fictional open-source events calendar and submits an accessibility correction. The question for the project is whether that small contribution can move from discovery to release without a personal introduction.
+## Explain who decides
+A public maintainer roster identifies who can merge, who may approve releases and how to appeal a decision. New contributors can see how authority moves as the project grows.
+## Offer a short route into the work
+Contribution notes begin with reproduction, the smallest relevant test and how to request review. Longer governance documents remain available as paths deepen.
++ flow | Open issue | Reproduce behavior | Submit and review
+## Use issues as shared observations
+An issue describes who encountered a problem, the conditions and the expected behavior. A maintainer can redirect a question with a link to prior discussion and enough context to continue.
+## Leave a record of the technical decision
+When maintainers decline a proposal, the decision notes the requirement or boundary that matters. Future contributors can revisit it when those circumstances change.
+## Make release labor visible
+A release includes checking licenses, reviewing translations, publishing artifacts and updating examples. Recognition follows this work as well as the code changes.
+## Pay for reliability transparently
+A sponsoring organization can fund release engineering or accessibility review. The project records funded commitments publicly and uses its governance process for technical decisions.
+## Match permission to responsibility
+A contributor who triages issues can edit labels and ask for missing context. Additional publishing access follows agreed training and a pair review.
+## Teach restoration before a departure
+Two maintainers rehearse a handoff that includes release credentials, signing ownership and communication channels. Document recovery procedures without placing secrets in the repository.
+## Ask who stopped contributing
+Review the time to first useful response and examine where new contributors leave. Ask for feedback in a channel that gives people time to compose a reply.
+## Choose the project’s pace
+Maintain a supported release line at a pace the team can sustain. Help adopters see support windows so they can make their own upgrade plans.
+## A welcome that can be tested
+Invite someone outside the project to follow a small issue into a reviewed contribution. Observe where they need help, then fix one barrier before opening more positions.

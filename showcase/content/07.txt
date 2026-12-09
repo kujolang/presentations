@@ -1,0 +1,318 @@
+@061 | Portfolio | Architecture clients and collaborators | quiet architectural folio | #f4f0e7 #202b28 #37645c | sans | inset courtyard plans
+## A plan begins where people pause
+Habitat is a fictional architecture studio. Three commissions follow the same question at different scales: where can a person pause without being in somebody else's way?
++ map | House | Housing court | Neighborhood room
+## Alder House starts at the boot bench
+The most-used entrance opens beside a covered bench and a high window. Wet boots stay by the door and the person arriving home can see through to the garden.
+## Put borrowed light to work
+At the end of the hall, a translucent panel admits light from the kitchen. The passage can stay bright when the kitchen door is closed and conversations remain private.
++ flow | Garden light | Kitchen panel | Hall
+## A room with two fronts
+In the living room, a low window faces the garden and a higher one catches sky from the lane. The owner can sit beside either opening without feeling on display.
+## Brae Court makes the path part of the address
+Twelve fictional homes share an outdoor path that widens into a small court. Front doors face the shared route, while bedrooms take their outlook from quieter gardens behind.
++ map | Lane | Shared court | Private gardens
+## Access from the same door
+A shallow change in grade is absorbed along the common approach. Residents using wheels and residents pushing prams arrive at the same entrances as their neighbors.
+## The small edge does the social work
+A low wall provides a place to sit beside the communal planting. Two wider intervals in the wall let wheelchair users join the gathering and give gardeners room to work.
+## The Beacon Room has an off-hours plan
+A neighborhood meeting room shares its threshold with a covered public porch. Closing the main room still leaves a sheltered place for people waiting for the bus.
++ scenario | Market morning: The porch holds an overflow table while the main room opens to vendors. | Night meeting: A lit path leads visitors directly to the public room. | Closed room: The covered porch still shelters a person waiting for the bus.
+## One building fits three tempos
+Stackable chairs serve meetings, a long counter serves workshops, and a shallow window bay gives a single visitor somewhere to read between events.
+## Draw the room in use
+A plan review shows a person arriving with groceries, a meeting in progress, and someone making tea. If these paths cross awkwardly, we adjust walls or storage before the furniture schedule is set.
+## Make care possible at handover
+We label the panels a maintenance crew will actually remove, specify replaceable wear surfaces, and show owners where rainwater goes during the first walk-through.
+## Begin with a day in the life
+Bring one ordinary weekday to the first briefing. Sketch the arrivals, pauses, chores, noise, and closing time so the design has something specific to make easier.
+@062 | Planning proposal | Municipal staff and neighborhood associations | tactile street atlas | #f1ead8 #202b23 #7b3915 | mono | crossing and curb map overlays
+## The grocery store is five minutes away on paper
+In fictional Eastbank, a shop near the library serves several streets. An awkward crossing and a long stretch of blank street frontage make a simple errand feel longer than a map suggests.
++ map | Homes | Library corner | Grocery entrance
+## Walk with different clocks
+A person walking to a shift counts missed signal cycles. A parent counts the distance between resting points. A child notices where drivers can see them at eye level.
+## Map delay at the crossing
+The project team logs the wait time at ordinary school and work hours. Record the direction, whether someone started crossing late in the signal, and any place where a parked vehicle blocked sightlines.
++ flow | Approach | Wait | Cross | Clear curb
+## Trace the delivery route as well
+The grocer needs a short unloading path to the stockroom. Put loading windows on the same diagram as school arrival so a street plan can accommodate both.
+## Pilot one corner
+Paint and movable barriers can test a shorter crossing before concrete is poured. Keep the curb ramp clear and ask emergency services and sanitation crews to test turn movements.
++ compare | Existing wide turn | Shorter pilot crossing
+## Give shade a route
+Street trees need adequate soil volume and long-term watering. Start with the least sheltered stretch of the walk and leave enough clear width for passing and meeting.
+## Make the signal testable
+Interview those who depend on a full crossing interval. Evaluate clearance time alongside driver queue length and account for both bus turning and pedestrian waiting.
+## Publish a weekly record
+Put observations, incidents and adjustments in one public log. Include the conditions under which the team will remove a treatment, revise it, or convert it to a permanent detail.
++ timeline | Baseline walk | Trial week | Neighbors review | Build decision
+## Take the short walk together
+The decision meeting starts at the grocery doors. Walk back to the library with a person who uses the route daily, and carry the final cross-section with you.
+@063 | Investment overview | Commercial property investment committee | annual-report precision | #17262d #f2ebdc #e2b575 | serif | vertical office elevations
+## The case for a working building
+Meridian is a fictional investment proposal for Bell Yard, a modest mixed-tenant building beside a commuter station. The investment thesis depends on renewing the occupied space and leasing the empty floor in stages.
+## Read the block in business hours
+The ground floor is best suited to services with repeat visits. The upper floors serve small teams who prize a steady address and predictable common costs.
+## See who already pays rent
+The example uses 60,000 rentable square feet and 48,000 leased square feet. Rent from vacant suites is excluded from the opening-period assumptions.
++ bars | Leased sq ft:48000 | Vacant sq ft:12000
+## Ease the next lease decision
+Tenants with leases approaching expiry receive a scope that separates base building work from optional suite improvements. Negotiation dates follow notice provisions and fit-out lead times.
+## Cap the capital work before buying
+The illustrative $1.2 million capital plan reserves $480,000 for building systems, $420,000 for common space and $300,000 for leasing work. A diligence inspection could change those priorities.
++ bars | Systems $k:480 | Commons $k:420 | Leasing $k:300
+## Bridge the first year's operations
+Illustrative effective income of $1.44 million, less $600,000 in operating expenses, yields $840,000 in net operating income before financing and capital work.
++ bars | Effective income $k:1440 | Operating expenses $k:600 | Net operating income $k:840
+## Watch the difference between signed and cash-paying
+A suite can count as leased before cash rent starts. Model build-out and abatement months explicitly to avoid overstating the money available for distribution.
+## Model a slow leasing case
+If effective income drops by an illustrative $180,000 and operating expenses stay flat, the operating income estimate falls to $660,000. The financing and reserves need to carry this case as well as the base case.
++ compare | Base NOI $840k | Slow NOI $660k
+## Keep time and price separate
+A buyer can lower the offer to reflect identified costs. Get written contractor timing and access assumptions too, because late work can push revenue into a different year.
+## Require three closing checks
+Reconcile rent rolls to receipts, review every near-term lease option with counsel, and obtain a scoped estimate of the system work.
++ flow | Receipts | Lease options | Scoped estimates
+## Plan the first 100 days
+Meet current tenants before announcing upgrades. Confirm their operating hours, match disruptive work to quiet periods, and issue a named contact for every phase.
+## Decision before exclusivity
+Approve targeted diligence if the committee supports the slow-case assumptions and agrees on the walk-away conditions. All property, dollars, and tenancy figures in this deck are illustrative.
+@064 | Construction keynote | Design teams and owners studying timber | warm technical specimen book | #412e24 #fff0d8 #f4c278 | serif | exploded laminated assembly
+## Start at the bearing line
+A fictional library annex lets us follow a wood structural system from architectural concept to operations. Start by locating the load-bearing lines and the service runs that must cross them.
+## A panel can have a direction
+Cross-laminated panel layers run in alternating directions. Lay out the deck according to project-specific engineering and preserve the orientation on shipping and installation drawings.
++ flow | Lamination | Panel | Supported bay
+## Test the clear opening before setting the grid
+Make a full bay section with ceiling services, sprinklers, acoustic layers and lights. Validate the clear height people will experience after every layer is included.
+## Bring the fire discussion forward
+Review the intended system, exposed surfaces and protection strategy with the design team and responsible authorities early. The chosen assembly dictates what can stay visible.
+## Show how one joint fits together
+At the column head, the wood beam, connector and floor panel have separate tolerances. A mock-up gives the team space to find clashes before pieces arrive on trucks.
++ feature | Column | Beam seat | Deck edge
+## Draw openings once with everyone present
+Mark every permitted penetration on a coordinated model and track changes through a formal review. Shop drawings capture the openings before cutting begins.
+## Ask how the truck reaches the hook
+The lifting plan covers street access, crews, staging and wind limits. Sequence panel deliveries so that the next panel is accessible without moving half the load.
++ timeline | Stage truck | Hoist in order | Brace bay | Release hook
+## Protect the working deck through rain
+Specify a temporary protection approach and a way to remove standing water. Keep records of wetting and inspect relevant areas before adding layers that conceal the wood.
+## Make quiet visible in section
+An exposed wood ceiling can be part of the room identity. Design the layers above it for the project acoustic brief and inspect junctions where sound can bypass them.
+## Keep the building stable between lifts
+The finished system and a partly installed bay can carry loads differently. Confirm how the erection team maintains stability as work proceeds and where temporary bracing may be removed.
+## Sequence the work the ceiling will hide
+List the fixings, seals and service checks due before acoustic or fire-protection layers go on. Photograph accepted concealed work with the bay reference visible.
+## Open a margin around equipment
+Mark routine inspection envelopes in the room section. A connection located just above a removable panel still needs clear space for a worker to reach and operate it.
+## Make one material sample do two jobs
+Use a mock-up to review visible grain, finish and exposed fasteners. Keep enough of the build-up behind the surface to test construction tolerances and installation sequence.
+## Detail the interfaces first
+Wood, steel, glass and concrete can all move differently. Test connections and enclosure details where different materials meet, especially at edges people will see.
+## Keep sourcing claims bounded
+Record product and supplier information, quantities and available environmental declarations. Compare systems using matching boundaries, including replacement assumptions where they matter.
+## Make the handover explain itself
+Highlight water-sensitive areas, safe inspection points and approved procedures for future changes. Store these alongside the record drawings so alterations start from reliable information.
+@065 | Development scenario keynote | Housing, infrastructure and planning leaders | midnight planning atlas | #11211f #ecf3df #9be1a8 | mono | nested transit catchments
+## Density is what fits into a day
+Skyline 2040 follows fictional Rook Harbor. Three growth scenarios add the same number of homes, then ask how daily routines play out in each pattern.
++ scenario | Tower district: 3,200 homes cluster near one interchange. | Station streets: Three transit stops each gain 1,600 homes. | Distributed courts: Four neighborhoods each gain 1,200 homes.
+## Hold the program constant
+Each scenario provides 4,800 illustrative new homes. Keep that total, the district boundary and the scenario horizon fixed before comparing land use or access.
+## Trace one delivery
+A parcel drops at a loading point, crosses private-managed space and reaches a resident. Draw that route alongside school trips and maintenance access so their intersections show up early.
+## Draw the floodable edge first
+The fictional shoreline section distinguishes places allowed to flood from places containing essential services. Locate dry routes to higher ground before drawing waterfront addresses.
++ map | Floodable promenade | Dry service strip | Inland assembly point
+## The blue line is a bus route
+Align the homes with frequent stops and step-free routes toward them. Test whether a transfer remains reasonable in rain and after dark.
+## Scenario A clusters height
+The illustrative tower district puts 3,200 homes near one interchange and 1,600 elsewhere. It preserves more contiguous open land, while depending heavily on station capacity and vertical circulation.
++ bars | Interchange homes:3200 | Other homes:1600
+## Put the tower on the ground
+Reserve curb and pavement for the tower's actual service needs. Lobby arrivals, service vehicles and street activity must all fit without claiming the same frontage.
+## Scenario B shares the line
+The station streets plan places 1,600 homes at each of three stops. Mid-rise parcels support more separate projects, with more interfaces between contractors and street works.
++ bars | West stop homes:1600 | Central stop homes:1600 | East stop homes:1600
+## Watch one stop grow
+Establish a temporary path to the station before closing any street frontage. The durable sidewalk, shade and wayfinding should remain useful when the next parcel enters construction.
+## Scenario C distributes the additions
+Four court neighborhoods each add 1,200 illustrative homes. This spreads construction geographically, but gives the city more service areas to review and monitor.
++ bars | North court homes:1200 | South court homes:1200 | East court homes:1200 | West court homes:1200
+## Compare what the numbers conceal
+Equal home totals leave location and cost unanswered. Ask who can afford the new homes, which existing homes are affected, and where those households would go during construction.
+## Set a civic floor for every case
+Each plan carries the same brief for a neighborhood health room, childcare space and a library room. Put those doors on the routes likely to see everyday traffic.
+## Show the sun at sitting height
+Study how street furniture, trees and building mass combine at the places where people wait. Seasonal diagrams should mark where someone can choose either sun or shade.
+## Preserve a useful industrial address
+Rook Harbor's repair workshops rely on reliable yard access. Separate future residential entries from heavy deliveries and phase changes around existing businesses.
+## Write the affordability promise down
+Describe income targeting, duration, allocation and enforcement in project terms. Publish the same details for each scenario so apparent bargains can be checked on equal footing.
+## Limit the uncertainty taxpayers carry
+Link each new infrastructure commitment to a defined delivery trigger. If residential permits slip, document the facilities that move with them and those the existing neighborhood already needs.
++ flow | Permit threshold | Funding decision | Service date
+## Skip the grand opening calendar
+Open projects in useful pieces. A covered path through the first block and a serviced public room can work while adjacent sites are still fenced.
+## Keep alternate routes in the plan
+Every scenario needs a way to reroute buses, deliveries and accessible pedestrians during a street closure. Exercise all three routes on a map before construction begins.
+## Build one public decision table
+Compare access, affordability, infrastructure exposure and delivery complexity in plain terms. Where the planning team lacks evidence, the table records an open question.
++ compare | Access reach | Public cost exposure | Construction disruption
+## Prefer the station streets for the pilot
+In this fictional proposal, the middle plan offers several construction starts and multiple routes to transit. Test those benefits with a single station block before making the citywide choice.
+## Specify what would change the decision
+If a stop cannot gain capacity or if affordability terms cannot be secured, revisit the chosen geography. Define the alternative parcel sequence before issuing a development agreement.
+## What does 2040 feel like at 5:40?
+Run the closing test from the bus door to the home kitchen. Somebody needs to stop for milk, someone needs a bench and someone is collecting a child. If the new place can hold those trips, the plan is doing its job.
+@066 | Development presentation | Prospective residents and neighborhood stakeholders | north-facing daylight folio | #f4eee4 #293338 #475f96 | sans | window planes and furniture outlines
+## The light belongs to the plan
+Northlight is a fictional residential development at the head of a narrow urban block. The apartments are organized around the changes residents notice during a day.
+## Enter beneath a useful canopy
+A recessed entrance leaves room for a delivery cart and two neighbors to pass under shelter. Building numbers can be read from either direction of approach.
+## Give the entry a place to land
+Inside an apartment, a full-height cupboard hides the vacuum and a low shelf gives keys a stable place. The view continues to daylight so the entry feels part of the home.
+## Three plans share the same priorities
+A compact home, a corner home and an adaptable two-bedroom design each have storage by the entrance, a work or study surface and a dining spot near daylight.
++ compare | Compact | Corner | Adaptable two-bedroom
+## Keep the sleeping room useful in summer
+Show the intended shade, window operation and ventilation in the drawings. A furniture plan must keep the controls accessible when the bed and side tables are placed.
+## Let the laundry tell you about storage
+A niche for a basket, hanging rail and cleaning tools is more useful than a depth dimension alone. The plan shows these items at the sizes a resident might bring.
+## Arrange neighbors around shared repairs
+A common workbench and small pump sit beside bicycle storage. Locate them clear of the access path so a repair can proceed without a blocked door.
+## Share the courtyard at different hours
+The illustrative landscape reserves hard surfaces near the kitchen room, quieter seating at the far edge and planting where it can be reached for maintenance.
++ map | Shared kitchen | Respite seat | Garden and tool door
+## Trace a trip home without steps
+The route from the sidewalk through the lobby and lift to each floor stays within the common arrival sequence. Show door swings, resting places and the access intercom on that route.
+## Read the street beyond the front door
+The fictional neighborhood plan shows the bus stop, school, park and shops. Present route measurements when developed and use the map to invite residents' questions about crossings.
+## Find the building’s ordinary noise
+Use the layout and a site visit to identify likely sound sources at morning and evening hours. Review service routes and acoustic separation where an apartment shares a boundary with a common room.
+## Draw the day the lift is unavailable
+The operating plan needs a way to notify residents and support agreed access needs during maintenance. Test how a resident would request that support and how building staff would respond.
+## Give the basement a useful map
+A resident should be able to find a labeled storage space, a route back to the lift and the designated place for larger deliveries. Test the map with a person who has never been below the lobby.
+## Keep buyer decisions in sequence
+Start with the plan and its orientation, then look at storage and finishes, then confirm the operating responsibilities. A handsome material swatch cannot settle a room arrangement.
+## Visit at the hour you will live here
+Use the next design appointment to follow a weekday arrival through a model plan. Bring the furniture dimensions and household routines that will shape the home.
+@067 | Capability presentation | Owners choosing a general contractor | construction ledger and material swatches | #292c30 #f5efe0 #ffd37b | mono | phased site axon
+## Draw the site before pricing the work
+Buildwell is a fictional general contractor. For the imagined Cedar Hall retrofit, the site plan starts with the entrances that must keep working while construction proceeds.
+## Give every handoff a physical place
+Site deliveries use one agreed gate. Worker induction, protected pedestrian routes and inspection points have addresses on the same plan.
++ map | Delivery gate | Crew check-in | Public entrance
+## Verify what the old drawings show
+A survey of accessible existing areas identifies discrepancies before demolition. The report distinguishes measured conditions from assumptions that need exploratory work.
+## Sequence the noisy work
+Set windows for shutdowns, dust-generating tasks and deliveries with the building operator. Put the affected occupants and notice periods beside each operation.
+## Build the review into the drawing
+Each major work package identifies the people who need to review concealed work and the point when it will remain visible. The crew can see inspection status from the current plan.
++ flow | Install | Inspect | Cover | Record
+## Price the remaining uncertainty
+Separate identified allowances from scoped work in the estimate. Give the owner a record of what moves an allowance into a firm package and when that decision is needed.
+## Test one room before repeating a detail
+The example uses a service-room mock-up to validate access panels, equipment clearances and labels before the rest of the wing is built.
+## Keep the next fortnight visible
+Weekly planning shows which crews are ready and which are waiting on materials, decisions or inspection. Record who can remove each constraint and when.
++ timeline | Ready | Waiting | Recheck | Release
+## Treat the enclosed phase as a milestone
+The envelope readiness check records incomplete details and temporary protection. The planned interior start depends on a verified dry location.
+## Commission alongside the future operators
+Walk building staff through normal operation, service access and a simulated fault. Capture unresolved issues before tagging a system complete.
+## Transfer the records people can use
+Issue a searchable package organized by room and system. Include equipment tags, contact details and current documentation for routine and emergency decisions.
+## Begin the project with one shared drawing
+Bring the owner's access constraints and earliest funding decisions to the kickoff. Buildwell will draw the first phased site plan around those facts.
+@068 | Portfolio | Residential and hospitality design clients | soft material editorial | #f0e7dc #352b2a #764c43 | serif | muted layers of curtain and stone
+## Calm begins with the route through a room
+Quiet Spaces is a fictional interior studio. Its work begins by tracing the things people want to do quietly: return home, read beside someone, or leave without waking a guest.
+## Lin House gives the hallway a pause
+A shallow recess in the hall holds a bench and a small wall lamp. Doors can open freely while someone sits to change shoes.
+## Frame the room's lowest sound
+An upholstered seat and heavy curtain soften a window corner in the fictional scheme. The room also keeps mechanical equipment and circulation away from the reading spot.
+## A warm material under the hand
+The Cedar Room concept puts wood at the handrail and stone where wet umbrellas land. A restrained palette makes each material change legible through touch.
++ feature | Wood at hand | Stone at ground | Linen at light
+## A pair of seats can hold two kinds of attention
+A guest can face the garden or turn toward another seat. The table is near enough for a mug and clear of the approach.
+## Light the task and leave the ceiling quiet
+Small reading and counter lights put illumination where a visitor uses it. The route to the door remains legible when the room is set for evening.
+## A room can be easy to restore
+Draw where a vacuum reaches, where the cloths dry and where a spare lamp is stored. The work of care needs a place in the design.
+## Ask what happens at changeover
+A mock-up for a fictional guest room gets reviewed from both sides: the guest arriving at night and the attendant cleaning it between bookings.
+## Take the samples into the room
+Meet at the site with two finish samples and one object the client already uses. Look at them in daylight and at the hour the room is likely to be used.
+@069 | Research presentation | Preservation designers and civic property owners | archival plans with intervention marks | #e9dfcc #282a23 #6c3329 | mono | before-and-after cutaway sections
+## The working life left in a building
+Rebuild compares three fictional reuse concepts, each with a good reason to keep its original structure and one serious obstacle to making the next use work.
+## Begin with what can be verified
+Record occupancy history, structural observations, access constraints and wet areas. Separate observations from any conclusion that requires destructive testing or specialist review.
+## Warehouse to rehearsal hall
+The fictional Bower warehouse gains a rehearsal room inside its longest bay. A separated inner room supports noisy uses while the original outer wall remains visible from the street.
++ compare | Open storage bay | Acoustically separated rehearsal bay
+## Make clear how a load changes
+Converting storage to performance changes the relevant live loads, service requirements and crowd paths. The reuse team checks which assumptions carry over and where new design is required.
+## Keep the shell readable
+New work can be clearly detailed against existing fabric. Where material must be removed, use a photographic record to keep a trace of what changed and why.
+## Post office to advice center
+The old counter hall becomes an informal waiting space and private interview rooms occupy an added enclosure. A clear route through the existing main entrance is central to the concept.
++ map | Main entry | Counter hall | Private rooms
+## Route services where they can be maintained
+The proposal consolidates equipment in an existing service hall and makes isolation points visible. Maintenance workers can identify and access services without opening a client interview room.
+## School to market
+The fictional Larch school gains shops in former classrooms and a produce hall in the assembly room. Street windows become a wayfinding system people can read before entering.
+## Make the operating plan robust
+A school courtyard could only become a market loading court if vendors have a reliable turning schedule and the pedestrian entrance remains clear.
+## Pencil in a lease before cutting the room
+An attractive reuse can fail when smaller tenancies leave no serving corridor or shared care budget. Model a typical rent line, utility allocation and maintenance responsibility before drawing every partition.
+## Check how a public use exits
+Movement and emergency planning change when rooms shift from classes to a busy marketplace. Have specialists verify the routes and clarify how much of the original fabric can stay part of them.
+## Read the old assembly for moisture
+A wall that used to accept seasonal condensation may perform differently behind new interior finishes. Investigate how the wall drains and dries before choosing an insulation or finish system.
+## Budget for the things people already do there
+Where existing users still rely on the building, stage access and relocation before bidding construction. Add the costs and time of that transition to the comparison.
+## Compare material claims on equal terms
+Estimate what stays, what is replaced and how often the new additions are expected to need renewal. Compare reuse and replacement against the same functional brief and stated lifespan.
++ flow | Retained fabric | New work | Maintenance boundary
+## Choose safeguards for the unknowns
+Make test openings before finalizing price, keep contingency visible and revisit the decision if a critical system cannot be retained. Decide who can approve an irreversible removal.
+## Start with a reversible test
+Run a temporary program in one suitable area where authorized. Learn how people arrive, where services are weak and which existing features support the use.
+@070 | Engineering lesson | Students learning structural mechanics | chalkboard diagrams and force vectors | #1f2229 #f8f0da #ffcf69 | mono | exaggerated load paths
+## Give gravity a route to the ground
+A free-body diagram begins by isolating an object and labeling forces that act across its boundary. Follow a toy bridge from the deck through the beams and onto the supports.
++ flow | Deck load | Beam | Bearing | Ground
+## Label the arrows before solving
+Each arrow has a direction, point of application and unit. Estimate a magnitude only when the model gives enough information, and annotate any unknown you will solve for.
+## Compression can pass through a stack
+Press on a stack of cards resting on a table. The cards transfer force through their contact surfaces and the table supplies the upward reaction.
+## Tension keeps a line straight
+Suspend a light load from a cord. The cord pulls on the load and the support along its direction. A slack cord cannot provide that same action.
++ compare | Pressed stack | Stretched cord
+## A beam bends under a transverse load
+A ruler spanning between books deflects when pressed down near the middle. Its shape helps us see displacement while the force diagram keeps track of the applied load and reactions.
+## Distance creates leverage
+Try pressing against a light demonstration lever near and far from its pivot. At a right angle, the turning effect equals force multiplied by the perpendicular moment arm.
+## Start symmetry with its conditions
+If a simply supported beam has one centered load and its own weight is ignored in the teaching model, each vertical support reaction is half that load.
++ compare | Midspan load 100 N | Left reaction 50 N | Right reaction 50 N
+## Check an offset point load
+Move the same 100 N load to one quarter of the span from the left support in that model. Taking moments about the left support gives 25 N at the right, leaving 75 N at the left.
++ bars | Left reaction N:75 | Right reaction N:25
+## See the brace change the shape
+Push a rectangular classroom frame gently sideways, then repeat with a diagonal brace. Which members are pushed or pulled depends on the direction of the applied force and brace design.
+## Track where the arrows go at a connection
+At the end of a beam, the bearing surface transfers force into the support. The connection and materials around it need enough capacity to carry their share.
+## Ask the diagram a different question
+A frame that remains in equilibrium may still deflect more than its finishes or occupants can tolerate. Introduce stiffness after the equilibrium exercise has been checked.
+## Separate movement from failure
+A teaching model can illustrate load paths using harmless small forces. Evaluate real structures with appropriate material data, design requirements and qualified engineering review.
+## Test the system with one change
+Choose a load position, sketch the reactions and predict which direction the support load shifts. Compare the prediction with a measured classroom demonstrator.

@@ -1,0 +1,330 @@
+@031 | Organization overview | Clinic leaders and patient advisors | Warm clinical editorial | #F7EDE4 #2E2423 #934531 | sans | One care journey as a continuous terracotta line
+! https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
+## The appointment starts at home
+Wellward is a fictional clinic network. Follow a working parent named Jo through the six decisions our team makes possible before, during and after a visit.
++ flow | Request | Arrive | Talk | Return
+## Which door do I use?
+Jo receives one message with the street entrance, a photo of the ramp and a telephone number staffed during the hours people actually arrive.
+## A route people can plan
+The scheduler asks whether Jo needs an interpreter, a quieter wait or extra time. These answers travel with the visit so the front desk can prepare.
+## One name to say out loud
+Jo meets a named coordinator who can explain a delay and find a private place to ask questions. The welcome screen gives that worker a visible badge.
+## A room with two sightlines
+A monitor on a movable arm lets the clinician face Jo and share the record. A chair beside Jo leaves room for the support person she brings.
+## Spend the first minute listening
+Jo brings two worries and has time to name both. The clinician summarizes them aloud before deciding together what fits in this visit.
++ quote | What would make this visit worth the trip?
+## A plan the patient can carry
+The visit summary opens with the agreed action, the person responsible and a date. The diagnosis and supporting details stay below that first decision.
+## Find the missing step
+Jo explains when she expects to hear back. The clinician clarifies the ambiguous instruction and checks the revised explanation using teach-back.
++ flow | Explain | Ask | Clarify | Check
+## The handoff has a destination
+A referral stays visible to the coordinator until the receiving service confirms an appointment, or Jo chooses a documented alternative.
+## Call when the phone will be answered
+Jo picks a callback window. Staff agree on what can go into voicemail before anyone discusses information she wants kept private.
+## Test it with real journeys
+Run a walkthrough with visitors who use different entrances, communication methods and mobility aids. Record the first place each person needs an unplanned assist.
+## Jo knows what happens Tuesday
+Our pilot earns a second site when patients can find their next step, tell who owns it and change plans through the channel they already use.
+
+@032 | Science lesson | Secondary and introductory college learners | Jewel-toned scientific atlas | #111A2E #F1F2FF #81DFD6 | mono | Parallel ladders resolve into overlapping sequence reads
+! https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation
+! https://www.genome.gov/genetics-glossary/Human-Genome-Reference-Sequence
+## From a cell to a sequence
+The human genome is the full set of genetic material. Its scale becomes easier to grasp when we zoom from a cell to a chromosome to one base.
++ flow | Cell | Chromosome | DNA | Bases
+## A chromosome is packed DNA
+The long DNA molecules in a cell nucleus associate with proteins. Chromosomes organize this material and help pass it on when cells divide.
+## The letters have partners
+Adenine pairs with thymine in double-stranded DNA, and guanine pairs with cytosine. The paired strands let us describe the same region from either side.
++ compare | A with T | G with C
+## One sequence, different jobs
+Some DNA regions encode proteins, and others influence when genes are used. Many sequences have roles that cannot be inferred confidently from their letters alone.
+## Two copies can differ
+At many positions one person carries two versions. A single symbol on a diagram may stand for one of those versions, so ask which one is shown.
+## Sequencing produces reads
+A sequencer records the order of bases in fragments. Imagine photographing overlapping pieces of an enormous mural and using the repeated edges to restore their positions.
++ flow | Fragment | Read | Overlap | Align
+## Ambiguity looks like repetition
+If a short read matches several places, one match may not be enough. A read spanning a repeated stretch and its distinctive boundary gives better context.
+## A reference supplies coordinates
+A reference helps researchers point to the same location in different studies. It is a common coordinate system assembled for comparison across many samples.
+## The spelling differences vary in size
+One version might carry a substituted base. Others include extra or missing stretches or a change in the arrangement of a larger segment.
++ compare | Substitution | Insertion | Deletion | Rearrangement
+## Why many paths matter
+Pangenome references aim to include a broader range of genomic variation. A single route through a region can miss a version common in some populations.
+## A readout needs an interpreter
+Finding a difference is distinct from learning what the difference does. Interpretation uses multiple lines of evidence and can change as more knowledge becomes available.
+## Read the diagram backwards
+Start at a reported difference. Name the reference, identify the location and ask which observations support it. Each answer takes you nearer the original measurement.
+
+@033 | Science lesson | Public science audiences | Midnight field guide | #111B38 #F5F0F4 #BDB8FF | serif | A stitched night trace moves from dusk through dawn
+! https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle
+! https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep
+## An ordinary night in cross section
+From the outside sleep can look like eight hours of stillness. A sleep study separates a night into recognizable stages using patterns in several recorded signals.
+## The pressure builds
+The longer a person has been awake, the stronger the pressure to sleep generally becomes. Sleep reduces that pressure before the next stretch of wakefulness.
+## The clock keeps a separate schedule
+The central circadian clock is coordinated by environmental cues including light. It helps explain why the same length of time awake can feel different at different hours.
++ compare | Time since waking | Time of day
+## Falling asleep
+The first non-REM stage marks the transition into sleep. In the next stage sleep is established, but its measured activity still looks unlike the deepest stage.
+## Slow waves early
+Deep non-REM sleep is often more prominent early in the night. Its name comes from the slow pattern visible in measurements of brain activity.
+## The observer uses several signals
+A sleep study can measure brain activity, eye movement and muscle activity. Read these together because a moving eye alone gives an incomplete account of a stage.
+## A different kind of activity
+During REM sleep the eyes can move quickly while much of the body's voluntary muscle activity is suppressed. REM periods are often longer late in the night.
++ timeline | Early night | Deep non-REM | Later REM
+## A cycle repeats with variation
+An illustration of stages lets us see the broad architecture of one night. Real nights vary across people, across ages and often from one night to the next.
+## Move one night by three hours
+Compare two imagined nights of equal length, one starting three hours later. Total time stays fixed, while each night's timing relative to light and the body's clock changes.
++ scenario | Earlier night: same duration | Later night: shifted timing
+## One number cannot draw the whole night
+Total sleep time answers how long a person slept. Timing, interruptions and stage patterns address separate questions about when and how that sleep unfolded.
+## The night has a shape
+Look at the hypothetical trace again. Find where the observer is measuring deeper sleep and where time of day might matter even without a change in sleep pressure.
+
+@034 | Public education | Community organizers and general audiences | Quiet annotated notebook | #F4EADD #272F2B #366451 | serif | Hand-drawn speech forms and open margins
+! https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health
+## What makes a difficult week harder?
+A lost shift, a crowded room and a friend who moved away can change how a week feels. This talk uses everyday situations to make support concrete.
+## Notice what has changed
+Changes in interest, sleep or concentration can help someone find words for a concern. The experience of sitting with those changes is personal and deserves attention.
+## Ask without assigning a label
+Invite someone to describe their week in their own words. An open question leaves room for experiences you did not know to ask about.
++ quote | What has been taking the most out of you?
+## A useful offer has a time
+Offer to walk together after Tuesday's shift or look up a local service on Saturday. A small, specific invitation makes it easier for someone to decide.
+## Make privacy part of the offer
+Ask whom the person wants involved and where a conversation would feel comfortable. Keep workplace check-ins out of shared calendars and group threads.
+## Support takes several forms
+A person might value company, help with groceries or time with a qualified professional. Ask what would ease the next day and respect the answer.
++ compare | Practical help | Social connection | Professional support
+## Know where a conversation can lead
+Persistent or distressing difficulties warrant a conversation with a qualified professional. Organizers can prepare a short list of trusted local entry points and the hours they answer.
+## Remove one administrative hurdle
+Publish whether a service takes walk-ins, offers interpreters or has someone available after work. Call the service before listing it so the details are dependable.
+## Leave the door open
+End a check-in with an agreed next contact. An invitation to talk again gives someone a way to return when their circumstances change.
+
+@035 | Technology proposal | Hospital operations and integration leads | Technical blueprint | #10283C #F0F6FA #67DAEE | mono | Floor plan with event traces through doors
+## One order, several rooms
+Pulse is a fictional integration proposal. Track a bed cleaning request from the patient unit to environmental services and back to bed management.
++ flow | Unit | Dispatch | Cleaning team | Bed management
+## The trigger is a confirmed departure
+A discharge order can precede the actual departure. The unit confirms the room is vacant before the workflow requests a clean.
+## Express the job as an event
+A message carries a room identifier, vacancy time and cleaning category. The recipient sees exactly what action was requested and can correlate any update to that request.
+## Keep details with the system that owns them
+The dispatcher needs a room and a job type. Clinical details remain in their source systems, with access governed by the hospital's existing rules.
+## Acknowledged does not mean complete
+Acceptance means someone has picked up the request. Completion means cleaning ended and any local room-release check is satisfied. The board labels both separately.
++ timeline | Vacant | Accepted | In progress | Released
+## When a cart has priority
+An isolation turnover can require a specialized local process. Dispatchers can reprioritize jobs under agreed local policy and record the operational reason.
+## Avoid two tickets for one room
+Updates share the original request identifier. If a message is retried, the receiving application can apply it to the same job.
+## Show time where it matters
+Place an elapsed time beside pending work and the last update beside each status. Staff can distinguish a quiet queue from a stale feed.
+## Design the paper fallback first
+If the feed stops, turn the status board into a timestamped snapshot and route new requests to a staffed number. Reconcile the queue with both teams before restoring automation.
++ scenario | Feed healthy | Feed delayed | Feed unavailable
+## Rehearse the responsibility handoff
+Have each team act out a simulated shift where a room request changes, a message is duplicated and the person who accepted it signs off.
+## Compare transitions, not just a mean
+Measure median time at each step and inspect long waits individually. Compare similar room types and shifts so a change in case mix remains visible.
+## Commission a small footprint
+Start with one unit, one environmental services team and one bed manager. Expand only when staff can explain what the board means during a normal shift and an outage.
+
+@036 | Science exhibit | Museum families and nature educators | Saturated microscope collage | #2B1836 #F9EEF5 #F6B875 | serif | Translucent droplet and plankton layers
+! https://oceanservice.noaa.gov/facts/phyto.html
+! https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-life/microbial-life/
+## A teaspoon of blue
+A spoonful of seawater can look empty to the naked eye. Magnification reveals miniature life that makes up the base of much larger relationships.
+## Start where the light reaches
+Photosynthetic plankton use sunlight to make organic matter. Their work helps feed animals that remain small and animals that grow large enough to see from a boat.
++ flow | Sunlight | Phytoplankton | Grazers
+## Shape helps make a living
+A diatom can wear a patterned shell made with silica. A flagellated cell may move using whip-like structures. Compare these forms in silhouette before looking at detail.
+## One word hides many organisms
+Microbe describes scale across very different organisms. In our droplet exhibit, visitors compare photosynthesizers and decomposers by their roles in the same web.
+## A grazer changes the scale
+A small animal that eats cells turns microscopic material into a meal for a larger animal. This relay connects the droplet to the rest of the marine food web.
+## Follow the scraps
+When organisms leave organic matter behind, bacteria and other microbes can process it. Some of the resulting material comes back into circulation as nutrients.
++ flow | Organic matter | Microbial processing | Recycled nutrients
+## Builders and recyclers overlap
+A spotlight on one species makes for a clean label. A marine web is harder to label because many exchanges take place together and change over time.
+## Nutrients travel
+Mixing can move nutrients toward sunlit surface waters. The places with the most available light and the most available nutrients can be at different depths.
+## Read a patch of color carefully
+Many concentrated cells can tint the water. The color alone does not tell an observer which species is present or whether the situation is hazardous.
+## The timescale changes with the lens
+A single image catches the shape of a cell. A series taken at the same site shows how the community responds as conditions change.
+## Small things can sink
+Some organic particles sink below the surface. Along the descent, organisms can eat or transform that material before a fraction travels farther down.
+## A sample has a place and time
+The description accompanying a water sample records where and when it was collected. Those details turn the same-looking droplet into evidence about one part of an ocean.
+## Can two samples tell one story?
+A surface sample and a deeper one can show different communities. Compare them with their light and nutrient conditions in view.
++ compare | Surface sample | Deeper sample
+## A microscope has blind spots
+Some organisms are difficult to distinguish by shape alone. Different instruments and methods reveal different aspects of the community.
+## Draw the routes from memory
+Connect light to a photosynthesizer, connect that cell to a grazer, then add a path from leftovers back to nutrients. A network carries the story better than a straight chain.
+## The blue returns
+Look at a whole patch of water again. Beneath the color are builders, grazers and recyclers shifting the form and location of matter you cannot see.
+
+@037 | Public health plan | Neighborhood coalitions and program directors | Community atlas | #EFF4DF #1D332D #275F4A | sans | Fold-out neighborhood map anchored at transit stops
+! https://www.cdc.gov/public-health-gateway/php/public-health-strategy/public-health-strategies-for-community-health-assessment-health-improvement-planning.html
+## Draw the missed trip
+Horizon is a fictional county coalition. A canceled bus leaves a resident halfway to a screening appointment and gives the coalition a journey it can measure.
+## Map the route people take
+Plot bus changes and walkable entrances alongside sites. Distances on the map become more useful when they show trips made with service schedules and opening hours.
++ map | North Loop | East Market | Quarry Road
+## Pair the map with listening
+Invite residents who tried to reach care and those who stopped trying. Offer compensation, interpreters and options for speaking privately.
+## Start with an assessment
+Combine travel observations with community strengths, local service hours and feedback. Identify which barriers the coalition can influence with the partners in the room.
+## Put appointment supply on the same page
+A clinic can be close with a closed schedule. Compare the days a destination accepts new bookings with the days a bus actually takes a rider there.
++ compare | Route availability | Booking availability
+## Count trips in the same unit
+This simulated weekday example compares one-way minutes from each neighborhood hub to the same clinic, including scheduled transfers.
++ bars | North Loop:22 | East Market:38 | Quarry Road:55
+## Watch the return journey
+Some routes run frequently in the morning and thin out later. Audit how a late appointment affects the return trip, including waits at unstaffed stops.
+## Build alongside trusted places
+The library and market already greet residents without asking for a medical history. A booking navigator could work from a space the neighborhood knows.
+## Give partners named duties
+The clinic reserves slots, the bus operator supplies a current schedule and the navigator confirms bookings. Residents receive a phone number for changes.
++ flow | Reserved slots | Route details | Booking confirmation
+## Treat interpretation as part of the route
+Record which languages the network can support and where someone can choose an interpreter. Test the full journey in those languages, including the reminder.
+## Offer two small pilots
+Test a monthly appointment block near a long bus route and an evening navigator shift at the market. Track each offer against the barrier it was designed to remove.
+## Publish the rules of the measure
+Count completed appointments among people who accept pilot referrals. Report the period, the count of referrals and the count of outcomes still pending.
+## An illustrative starting point
+In a simulated group of 40 accepted referrals, 26 residents completed the appointment, eight canceled and six still await an outcome.
++ bars | Completed:26 | Canceled:8 | Pending:6
+## Keep small groups protected
+Share aggregate results. If reporting a small combination of location and language could identify someone, combine or suppress that figure in the public report.
+## Convene an adjustment meeting
+Show residents where the journey still broke. Ask clinic and transport partners to bring one change they can deliver within the next reporting period.
+## The next trip should be easier to explain
+Judge the work by how many people can book a realistic time, travel both ways and reschedule from a phone number they trust.
+
+@038 | Illustrated lesson | Anatomy students and movement educators | Anatomical field plates | #EFF1F5 #293044 #815056 | serif | Frosted layers expose axes and tendons
+! https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints
+! https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements
+## A cup leaves the table
+Follow the arm as it reaches for a cup, turns the palm and brings the rim up. Several joints contribute before the object has moved a foot.
+## Start in anatomical position
+An upright body with palms facing forward provides a shared reference. The same vocabulary works even when the person in a movement demonstration turns around.
+## Look for a changing angle
+At the elbow, flexion brings the forearm closer to the upper arm. Extension increases that angle again as the cup moves back toward the table.
++ compare | Flexion | Extension
+## Find the axis
+An axis runs through the imagined center of rotation. Draw it into the elbow sketch and the arc of the hand becomes easier to predict.
+## Turn the palm
+Pronation and supination involve rotation at joints between the radius and ulna. Hold the elbow position in mind as the palm turns between down and up.
+## A ball can move several ways
+The shoulder lets the arm travel forward, out to the side and around its long axis. The socket and surrounding tissues give that motion its constraints.
+## The wrist sets an orientation
+Even with the upper arm still, the wrist can flex and extend. Observe what that changes about the cup rim and which muscles must compensate elsewhere.
+## Tendons carry the muscle pull
+A skeletal muscle can produce tension that acts across a joint through its tendon. The resulting movement depends in part on which side of the joint the pull acts on.
++ flow | Muscle tension | Tendon force | Joint motion
+## A longer reach changes the leverage
+Hold the same cup close and then farther from the body in a thought experiment. A longer perpendicular distance from a joint increases the turning effect from the cup's weight.
+## Blended motion is normal
+Movement diagrams isolate single joints for teaching. In an actual reach the shoulder, elbow, forearm and wrist adjust together as the cup moves.
+## Separate the person from the sketch
+The simplified diagram uses generic arcs. A reader's actual range of motion can differ with anatomy and circumstance, and the drawing supplies no target range.
+## Return the cup
+Reverse the action one joint at a time in the diagram. Say which angles open, which rotation changes the palm and where the shoulder moves the hand back toward the table.
+
+@039 | Research overview | Patient council and early-career research staff | Restrained research dossier | #EEEAF5 #241A3B #664898 | sans | Evidence tree branches at review decisions
+! https://www.fda.gov/patients/learn-about-drug-and-device-approvals/drug-development-process
+! https://www.fda.gov/patients/drug-development-process/step-3-clinical-research
+## A finding has a long way to go
+Aster is a fictional research organization. It uses one anonymous candidate to show what evidence is needed between an early observation and a possible treatment.
++ flow | Discovery | Preclinical | Clinical | Review | Safety monitoring
+## Name the question under study
+An early signal might justify more investigation. Write down the intended effect and the observation that would contradict the original hypothesis.
+## Narrow the uncertainty before clinical research
+Preclinical studies investigate questions such as safety and how a candidate acts. Reviewers need both useful results and a clear account of what remains uncertain.
+## Separate permission to study from approval to sell
+Research teams work under the applicable investigational and ethics processes before enrolling people. Review of a proposed study is a distinct decision from any later marketing approval.
+## Participation depends on understanding
+Participants need a clear explanation of procedures, known risks, possible benefits and alternatives. Allow time to discuss the decision and return with questions.
+## Endpoints answer a specific question
+An endpoint turns a research question into something that can be measured. The choice and timing of the measure affect what the findings can support.
+## Comparison clarifies the result
+Trials can use a comparison group to help isolate an effect. Document what that group receives and why the comparison makes sense for the population studied.
++ compare | Candidate group | Comparison group
+## A result has boundaries
+Interpretation depends on the population, study design, uncertainty and the observed benefits and harms. The size and relevance of a difference matter alongside whether it was detected.
+## Record the decision to stop
+Stopping can be the responsible result of a research stage. Retain a clear record so a promising-sounding signal cannot survive after its supporting idea fails.
+## Review includes the entire record
+For a US marketing application, the FDA evaluates submitted evidence and the intended use. Aster's fictional example ends before any real product or decision.
+## Study continues after approval
+Safety monitoring looks for information that emerges as more people use an approved product. Updating the evidence can change communication and how risks are managed.
+## Follow the evidence, including the gaps
+Ask which question was answered at each stage and what remains unknown. This is a way to read a development story without mistaking a headline for a treatment.
+
+@040 | Science keynote | Planetarium audiences and astronomy clubs | Deep-space plate photography | #091226 #F5F5F0 #8DD8FC | sans | Transit silhouettes give way to a striped spectrum
+! https://science.nasa.gov/exoplanets/can-we-find-life/
+! https://science.nasa.gov/exoplanets/big-questions/
+## Light reaches the instrument
+An exoplanet can be beyond reach for any spacecraft and still leave a measurable trace. The search for a habitable world starts by sorting traces of light.
+## The star is the brightest object
+The planet's signal is often a tiny part of the system's light. Instruments and observing strategies must distinguish that small signal from the much brighter star.
+## Wait for another crossing
+A planet can cross its star's visible face and block some light. A second such dip strengthens the interpretation and gives a first clue about the orbit period.
++ timeline | Full light | Transit | Return to full light
+## Read the size carefully
+A larger planet generally blocks a larger share of the same star. Estimating planet radius from a transit requires information about the host star as well.
+## Look for a stellar wobble
+The planet and star tug on each other. Changes in the star's spectrum can reveal motion toward and away from us and contribute evidence about the planet.
+## What mass adds to radius
+Mass and size together help constrain bulk density. Different compositions can still produce similar averages, leaving more than one plausible interior.
++ compare | Radius | Mass | Bulk density
+## The neighborhood matters
+Ask where the planet orbits and what kind of star supplies the light. Each answer helps constrain the energy arriving at the planet.
+## Mark the habitable zone
+At these distances a rocky world could support liquid water on its surface, given suitable conditions. Astronomers use the zone to prioritize measurements of those conditions.
+## Day and night can work differently
+Imagine a world that always faces its star on the same side. How its atmosphere and any oceans transport energy would shape conditions between the light and dark regions.
+## Compare two invented candidates
+Cinder crosses an active small star. Rill crosses a quieter star less often. The first gives us more opportunities to observe a transit, while the second offers a cleaner light source.
++ scenario | Cinder: more transit opportunities | Rill: quieter star
+## Let starlight skim the atmosphere
+During some transits, a fraction of starlight passes through the planet's atmosphere. Absorption at different wavelengths can leave clues about its ingredients.
++ flow | Starlight | Atmosphere | Spectrograph
+## The fingerprint becomes a question
+A feature in a spectrum suggests candidates for what absorbed the light. Several molecules or observing effects can produce similarities, especially when the measured signal is faint.
+## Compare light in and out of transit
+The out-of-transit star provides a baseline. Comparing both states wavelength by wavelength can reveal which parts of the transmitted signal changed.
+## The star can add its own signature
+Surface activity changes the spectrum we measure. Observing and modeling the star are part of checking an apparent planetary signal.
+## Clouds can flatten the story
+High clouds or hazes may obscure spectral features. A flat spectrum can mean several things, so report the limits of what the measurement constrains.
+## Chemistry needs context
+A molecule can have several origins. Consider combinations of signals and check whether a nonbiological process could explain the suite before interpreting a possible biosignature.
+## Rill earns another look
+With scarce telescope time, prioritize the observation that will distinguish the most plausible remaining explanations for Rill's spectrum.
+## Make a record that others can inspect
+Publish the observing setup, analysis choices and alternatives considered. An independent team should be able to ask which conclusions survive a different interpretation.
+## Keep three bins open
+What was observed, what is inferred and what remains unknown can appear together on one slide. Re-sort each statement when a new observation arrives.
++ compare | Observed | Inferred | Unknown
+## Return to the small dip
+A promising planet remains a subject for inquiry. Each reliable measurement turns a remote point of light into a better question about another world.

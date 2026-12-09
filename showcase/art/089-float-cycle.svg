@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Four-stage float cycle: descend, drift, profile on ascent, and report from the surface</title>
+  <defs>
+    <linearGradient id="layer" x2="0" y2="1">
+      <stop stop-color="#1f6e9b" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#132d55" stop-opacity=".85"/>
+    </linearGradient>
+    <marker id="step" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0 0 6 3.5 0 7z" fill="#efd096"/>
+    </marker>
+  </defs>
+  <path d="M10 78h621v270H10z" fill="url(#layer)" stroke="#4d95af" stroke-opacity=".5"/>
+  <path d="M10 78h621m-621 126h621m-621 109h621" stroke="#a7e3ee" stroke-opacity=".6" stroke-width="1.5"/>
+  <path d="M103 94q4 30 26 67 14 26 46 43m20 0h194m18 9q-7 50 19 74 19 18 35 7 58-41 78-196" stroke="#f5d29b" stroke-width="3.5" stroke-dasharray="6 5" marker-end="url(#step)"/>
+  <path d="M452 274l31-14m-19-8 30-14m-17-10 28-14m-18-10 30-15m-22-10 29-12m-22-11 28-11m-22-10 26-11" stroke="#95e6f0" stroke-width="2"/>
+  <g fill="#edba76" stroke="#fff1bc" stroke-width="1.4">
+    <rect x="97" y="67" width="11" height="28" rx="5"/>
+    <rect x="268" y="186" width="11" height="30" rx="5"/>
+    <rect x="461" y="259" width="11" height="31" rx="5" transform="rotate(27 461 259)"/>
+    <rect x="540" y="58" width="11" height="27" rx="5"/>
+  </g>
+  <g stroke="#fff1d4" stroke-width="1.5">
+    <path d="M102 59v10m171 107v11m272-140v12"/>
+    <path d="M535 50q10-11 21 1m-26-7q14-17 31 0m-37-6q20-24 43 0"/>
+  </g>
+  <g fill="#eefcff" font-family="system-ui,sans-serif" font-size="17" font-weight="650">
+    <text x="21" y="41">1. Descend</text>
+    <text x="194" y="186">2. Drift at parking depth</text>
+    <text x="332" y="335">3. Profile on ascent</text>
+    <text x="449" y="34">4. Report at surface</text>
+  </g>
+  <text x="20" y="376" fill="#bde9f1" font-family="system-ui,sans-serif" font-size="15">Standard profiles record temperature, conductivity and pressure</text>
+</svg>

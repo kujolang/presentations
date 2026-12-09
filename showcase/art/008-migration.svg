@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <title>The new field appears alongside the old one, gets backfilled, receives readers, and replaces the old field</title>
+  <rect x="22" y="21" width="596" height="357" rx="4" fill="#11323c"/>
+  <path d="M58 115h523m-523 98h523M58 311h523" stroke="#507784" stroke-dasharray="3 5"/>
+  <path d="M161 69v267m139-267v267m139-267v267m139-267v267" stroke="#507784" stroke-dasharray="3 5"/>
+  <g fill="#e7f9fd" font-family="monospace" font-size="14"><text x="62" y="90">01 ADD</text><text x="205" y="90">02 BACKFILL</text><text x="344" y="90">03 SWITCH</text><text x="483" y="90">04 REMOVE</text></g>
+  <path d="M66 152h375v38H66z" fill="#b3c4c8" fill-opacity=".17" stroke="#b3c4c8"/>
+  <path d="M66 232h512v38H66z" fill="#65deeb" fill-opacity=".20" stroke="#65deeb"/>
+  <path d="M174 232h118v38H174z" fill="#65deeb" fill-opacity=".28"/>
+  <path d="M315 232h263v38H315z" fill="#65deeb" fill-opacity=".37"/>
+  <g fill="#e7f9fd" font-family="sans-serif" font-size="16"><text x="80" y="176">Old column remains readable</text><text x="80" y="257">New field</text><text x="190" y="257">Existing rows</text><text x="334" y="257">Readers use new field</text></g>
+  <path d="M362 196v29m-5-5 5 5 5-5" stroke="#65deeb" stroke-width="2"/>
+  <path d="m461 157 24 24m0-24-24 24" stroke="#c4d1d2" stroke-width="2"/>
+  <path d="M58 319h520m-8-6 8 6-8 6" stroke="#8ed9e5" stroke-width="2"/>
+</svg>

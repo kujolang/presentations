@@ -1,0 +1,311 @@
+@091 | Educational workshop | Coaches and collegiate athletes | Trackside editorial with compressed field-test notation | #15151e #f8f8f2 #dcf556 | sans | Starting blocks and split marks
+## One lap, three different races
+A first 400-meter practice rep can feel like a contest with the clock. This session asks a different question. Which segment would an athlete train differently once they could see where rhythm changed?
++ flow | Drive | Settle | Recommit
+## Put the clock in the right place
+Set one timing point after the opening acceleration and another after the bend. A single finishing time can hide a fast opening paired with a late fade, so record the segments separately.
+## Start with the video at normal speed
+Watch one rep without pausing. Ask where the athlete looks least settled. Then view the relevant interval again, keeping the camera angle and distance consistent across comparisons.
+## Read the splits as a conversation
+Two fictional reps both total 54 seconds over three measured sections. The first spends its time early. The second reaches the last section with more pace in reserve.
++ bars | Rep A · opening seconds:15 | Rep A · middle seconds:19 | Rep A · finish seconds:20 | Rep B · opening seconds:17 | Rep B · middle seconds:19 | Rep B · finish seconds:18
+## Trade the checklist for a cue
+Choose one instruction the athlete can remember at speed. For this practice the cue is “eyes up at the exit.” Use the film to discuss what changed around that point.
++ quote | Eyes up at the exit.
+## The track changes the practice
+A wet track, a headwind or a different recovery interval makes comparison harder. Put conditions next to the split time before using the rep to adjust the training plan.
+## Pick tomorrow’s objective
+Both of these are valid practices. They investigate different parts of the same lap. Decide which question your team can answer with the time and space available.
++ scenario | Repeat the opening: Hold the finish interval constant and compare the first timing marker. | Study the exit: Keep the start familiar and film the last third from a stable camera position.
+## Use the athlete’s account
+Ask the athlete to describe the rep before showing the clock. If their perceived turning point differs from the timing data, look at the next rep together with that discrepancy in mind.
+## Let one rep inform the next
+Close with a single observable objective for next practice. Save the date, conditions and cue with the video so a later comparison has enough context to mean something.
+
+@092 | Business strategy | Sports team operators and venue partners | Floodlit scoreboards with press-box columns | #0d2536 #f8f3e7 #efa046 | sans | Turnstiles and seating bowls
+## Start the season outside the gate
+The fictional Port City Breakers are redesigning eight home matchdays. The first measure of success is whether a first-time guest can arrive and reach a seat without asking three people for directions.
+## A ticket starts a chain of decisions
+From purchase to departure, people decide what to bring, where to enter, who to ask and how long they can stay. Give every message an owner and a time when it must reach the guest.
++ journey | Buy and plan | Approach the venue | Get to the seat | Leave safely
+## Build around the half-hour wave
+In the scenario, 540 of 900 guests approach in the final 30 minutes. Move the ticket scan rehearsal to that window and staff the junction that feeds the busiest gate.
++ bars | Early guests:360 | Final half-hour guests:540
+## Design for two different regulars
+A weekly supporter values a familiar standing place. A caregiver values an obvious quiet route and a reliable reentry policy. Plan both paths before deciding where premium space should go.
+## Put the stewards in the design review
+Stewards know where a queue curls around a corner and where sound swallows a question. Give them temporary signage to move during rehearsal and ask them to log each move.
++ flow | Observe a decision | Move a sign | Retest the route
+## Give the replay its own moment
+After the whistle, use a compact highlights package for context. Save longer player interviews for later, when fans can listen without choosing between the story and their train.
+## Give local partners something specific
+Offer a precise role for a youth club, a nearby café or a transit operator. A youth club can invite players into a pre-match drill. A transit partner can update a late-service message.
+## Account for the empty nights
+The venue should prove value when the first team is away. Budget community sessions separately and track when they displace other bookings, so the calendar reveals the trade-off.
+## Put the membership promise on one page
+Explain ticket priority, transfer rules and how limited events are allocated. Longtime fans should be able to anticipate changes and first-time buyers should be able to compare offers.
+## Choose a next match experiment
+Keep one lane stable as a comparison. Document the weather and kickoff time, then collect questions that guests still ask after entering.
++ scenario | Change the arrival message: Send gate and transport details with the ticket reminder the day before. | Change the final junction: Place a steward and contrasting direction sign where the two approaches meet.
+## Decide who sees the data
+The operations desk needs queues and incidents quickly. Sponsors can see aggregate attendance and local participation. Define retention and access before collecting any new guest information.
+## Report back before renewing
+Share what improved at the gate, what confused visitors and what will change before next season. Link each requested investment to a recorded matchday problem.
+
+@093 | Narrative essay | Readers interested in endurance and place | Quiet landscape memoir with topographic lines | #242322 #f3ead9 #dfad79 | serif | Elevation contour and seam of dawn
+## The road was wet at four
+Mara set out from the trailhead before the sun. The story opens there because she knew almost everything about the course except what the rain had done to it.
+## An easy first kilometer
+At the junction she followed the river toward the first ridge. The route rose little here. Taking a breath to look across the water felt like an extravagance she could still afford.
+## The first rise was honest
+The grade announced itself plainly, lifting out of the reeds in one long slope. Mara shortened her steps each time she noticed herself reaching for the next uphill foothold.
++ line | River:115 | Bench:242 | Saddle:580 | Ridge:815
+## The temperature changed under the trees
+She pulled the sleeves over her hands. A mile earlier the same fabric had felt too warm. This was the first adjustment that came from paying attention to how she felt in the moment.
+## The paper map softened
+A crease split on the ridge. She folded the broken corner into the map pocket, then counted streams out loud to keep her place.
+## The volunteer kept a chair by the stove
+The checkpoint was a converted shelter. A volunteer slid the chair toward her and said the next meadow was flooded. Mara drew the revised line in pencil before taking a second drink.
++ map | Shelter | Fence line | High pasture | Crossroads
+## Leaving the stove was a chapter break
+Warmth had changed her sense of the day. She held the handle for a moment, stepped into the rain again and pulled the door shut with both hands.
+## The detour held the best view
+The usual route passed below the pasture. Up high, cleared of trees, she could see the entire watershed and the slate roof of the shelter.
+## The route returned to the river
+The elevation fell and flattened. Mara’s pace eventually steadied, after a mile in which she kept catching herself leaning forward to search for the end.
++ line | Pasture:720 | Old road:545 | Bridge:265 | Trailhead:112
+## Someone had chalked a line
+A chalk stripe stood in for an arch across the trail. By the time she reached it, the rain had left a line of grit where the white had been.
+## The shoes stayed by the door
+She reheated soup and left the shoes unlaced. The watch was charging in the hall. Before opening the timing app she wrote down what she could still remember.
+## Another runner would tell it differently
+The person behind her saw sun on the detour. A volunteer heard the rain halt all at once. Mara’s account belongs to the day her route gave her.
+
+@094 | Brand launch | Travelers with time for a four-day stay | Travel magazine with ticket-like chapter edges | #fff2dc #322c37 #c0543b | serif | Platform canopy and folded route
+## Go somewhere slowly
+Elsewhere is a fictional travel studio designing four-day stays around one place. We start with a guest’s available time, then choose the distance the itinerary can carry comfortably.
+## Book a first morning
+For the pilot, day one begins with a market walk. A local host sets the pace and chooses where to linger. Guests receive the walking conditions and accessible alternatives before booking.
++ journey | Meet outside the station | Market walk | Independent afternoon
+## Staff for the afternoon handoff
+The host provides a number for late changes and confirms what hours it is staffed. The operator keeps track of when guests use it so the service can remain small and dependable.
+## Leave room on the page
+Every itinerary has usable blank time. We explain where food, shelter and local transport are available, so people can fill the gap or take it as a genuine rest.
+## Pay for the hours in between
+A guide’s planning time and preparation belong in the contract. Agree how a cancellation is handled before launching the trip so the cost of a failed departure is shared explicitly.
+## Pick a route that fits the day
+Two sample routes start at the same meeting point. Share distance, elevation, seating and available transport so guests can choose between them on their own terms.
++ scenario | River route: Walk a mostly level path with two scheduled benches and a return bus. | Hill route: Take the ridge steps with a longer return, no fixed benches and a sheltered midway stop.
+## Print the essentials
+A low-bandwidth page and a printable card carry the meeting address, fallback contact, timing and closure instructions. A guest can find the group even if a roaming plan stops working.
+## Start at the scale of the host
+The first two departures are capped at six guests. The company tracks whether a small group can use the same route without interrupting the market or making hosts stretch past the agreed hours.
+## Close with a welcome back
+The host ends the stay with a list of independent places the guest can revisit. Ask what they would do on a free fifth day. That answer informs the next itinerary.
+
+@095 | Brand concept | Hospitality operators and design partners | Intimate luxury editorial with warm plaster tones | #31271e #f5eade #c79a67 | serif | Brass key, transom and window seat
+## The room remembers the street
+House No. 9 proposes a twelve-room fictional inn in a narrow brick house. The design borrows the scale of the front stoop and the soft light from the street-facing floor.
+## A check-in with a chair
+The reception point is a shallow cabinet beside two seats. A guest can complete the same arrival seated, standing, or on a prearranged assisted path.
+## Let the common room set the pace
+A kettle, reading lamps and a real coat hook give guests a reason to pass through after check-in. Hosts keep the front window seat free for anyone waiting.
++ feature | A place to sit | A place to hang a coat | A place to wait
+## An unhurried room
+Blackout curtains meet the wall past the frame. Two bedside surfaces leave room for a book and glasses. Switches are reachable from the bed and clearly labeled.
+## The floor tells you where you are
+Lighting at turns and a tactile landmark outside each landing help guests find their room. Number plates use clear contrast and legible type.
+## Ask the overnight host to draw the route
+Draw a late arrival with a bag, then mark the calls that can be avoided by better instructions. Rehearse it while the daytime desk is closed.
++ flow | Find the entrance | Meet the host | Reach the room
+## Serve the hour you promise
+Offer an early breakfast box and a seated breakfast window. Guests can select before arrival. Publish choices before charging for them and handle dietary requests during confirmation.
+## The design needs a maintenance rhythm
+The room register identifies cabinet hardware, upholstery and lamp parts that can be serviced on site. Keep spares in a labeled cabinet so maintenance can complete a small fix between stays.
+## Open one wing first
+A soft opening in six rooms tests arrival, night staffing and breakfast timing. Invite hosts to suggest changes while the design team can still adjust the details.
+
+@096 | Travel essay | Readers planning an unhurried road trip | Midcentury travel print with editorial map traces | #f8efd5 #332342 #ad402f | serif | Roadside wayfinding and parallel highway lines
+## A line drawn across the United States
+This fictional drive goes from the Great Lakes through the plains and desert to the Pacific. Its stops are assigned by the texture of a day on the road, from the sound of grain machinery to a city bus at the coast.
+## The route starts on a workday
+At the edge of the lake, bicycles lean against a fish market. A driver waits for the drawbridge to close. The first mile belongs to the people who will still be here when the travelers move on.
++ map | Lakefront | Canal bridge | County road
+## Watch the last brick buildings fall away
+The industrial district gives way to lots wide enough for the view to open. Leave through the ordinary working edge of town and write down the names on the warehouses.
+## The borrowed atlas
+A passenger brings an atlas with handwritten mileages from a previous owner. They use new road notices for decisions and keep the old marks to compare which places still invite a stop.
+## The first full tank
+Check fuel and water where options are plentiful. The drive can follow the small highway as long as it has enough margin to handle a closed station or a town with shorter hours.
+## How the plains make room
+Fields stretch past the glass until a cluster of grain elevators interrupts the horizon. For the first time, one object marks distance for nearly a whole hour.
++ timeline | Elevator appears | Service road branches | Town occupies the horizon
+## Give the café a longer stop
+The fictional café has one server and a lunch rush. Take the open seat, read the noticeboard while you wait, and leave time to ask when the kitchen closes.
+## A motel lit at both ends
+The motel balcony looks across a car wash. At dawn, a maintenance worker waters plants in a chipped ceramic pot. The traveler draws the shape of the light on a receipt.
+## Choose the next morning while rested
+A direct highway and a two-lane route both reach the next overnight town. Write down what each leaves time for, then verify current conditions before departing.
++ scenario | Stay on the direct highway: Arrive earlier and spend the afternoon on foot in the next town. | Follow the two-lane road: Make fewer stops and save an hour of daylight for the last segment.
+## Crosswind
+In the open country, loose grass moves sideways even when the sky looks still. The passenger photographs a fence post and the grass from a safe, legal stop.
+## The first mountain reads as a cloud
+On the horizon, the outline stays fixed while cloud shadows move across it. Mark the place where the mountains become the largest objects in the windshield.
++ map | Open plains | First foothills | High basin
+## At the basin, leave the car
+A short public walking loop crosses pale dried mineral ground. The road is still visible in two directions, but the sound of traffic rarely reaches the far curve.
+## What gets carried forward
+By now the car holds a paper bag of peaches, a borrowed atlas and three receipts with handwritten directions. Lay them on the next motel table and put each object back into the day it came from.
+## Let closure be part of the story
+The road past one usual overlook is closed in the fictional itinerary. The group takes a legal diversion and changes the evening plan. Only the atlas records where they had meant to turn.
+## Enter the desert in the morning
+The driver stops early to look at the map and decide the next planned services. The light on the basin is already clear enough to draw the road as a single dark stripe.
+## A highway can pass beside history
+One viewpoint identifies a community whose history predates the highway. Read the posted context and turn to sources maintained by that community when available.
+## Spend the last inland night under a fan
+The window opens onto a laundromat sign. The group washes what they have worn most often and packs lightly for the last segment.
+## Follow the river toward heavier air
+The inland river curves between terraces before it reaches the built-up coast. It becomes easier to notice the bridges once there are enough to compare.
++ map | River terraces | Crossing town | Coastal plain
+## Listen for the port
+The first sound is a crossing signal. Then trucks, working cranes and a foghorn move at different tempos. A red pedestrian light gives the traveler time to hear all three.
+## The last mile happens on a bus
+The travelers leave the car by the inn and take a bus to the seawall. From the side window, they watch the shops that supply the drive they have just finished.
+## Keep one thing from each day
+A good road book can fit on one folded sheet. Keep an observation, location and date for each day and leave a blank page for the stories people told along the way.
+## Carry the line home
+At the seawall, the atlas goes back in the bag. The travelers trace the route by memory, starting with the drawbridge near the lake.
+
+@097 | Investor presentation | Independent restaurant investors and operators | Culinary still life with ledger captions | #211d18 #f5e8cf #e9a764 | serif | Plate rim, linen fold and kitchen pass
+## Dinner at the edge of the kitchen
+Beyond the Plate proposes a fictional 36-seat restaurant whose menu follows a shared ingredient through several courses. The investment question is whether that idea works within a small kitchen and a modest room.
+## One menu, several useful limits
+One weekly menu reduces the number of prep paths. At reservation, guests can ask about clearly documented alternatives. The manager confirms which requests the kitchen can deliver consistently.
+## The supplier sets the first constraint
+A seasonal ingredient changes size and maturity during the week. The buyer records what the supplier can carry, then agrees any substitute and price before making it part of the story.
+## Turn preparation into a map
+The team tracks components by station and equipment window. Two apparently simple courses can compete for the same oven at the same point in service.
++ flow | Supplier confirms yield | Prep lead assigns station | Service lead checks pacing
+## Give the dining room one rhythm
+Bookings are staggered into small groups across the evening. Guests can choose a faster seating in a short window with a published number of courses.
+## Test the table math
+The model uses fictional examples at different occupancy levels for a single seating. These are planning counts for the room, excluding revenue from drinks or private bookings.
++ bars | Quiet · covers:18 | Base · covers:27 | Full · covers:36
+## Price the work before the build-out
+Use actual bids for the kitchen and accessible routes through the room. The concept can be piloted in a licensed shared venue before signing a long lease.
+## A slower prep day is diagnostic
+If a batch often takes longer than the menu plan allows, revisit the menu. Add prep capacity only after showing that the item earns a place in the guest experience.
+## Draft two launch sequences
+Each path teaches something different. Show investors which cost the next round of testing buys.
++ scenario | Hosted residency: Run three dinner services in an existing licensed kitchen and validate pacing. | Limited opening: Lease the space only after bids and approvals, then open fewer nights while calibrating labor.
+## Put cancellations in the model
+Cancellations change purchasing and table economics. Set a clear policy with guests, offer room for real emergencies and measure the covers recovered from a wait list.
+## Choose the first standard worth protecting
+Every dish describes its primary ingredient and its producer where the relationship is documented. The service team learns the pronunciation and verifies substitutions before describing the dish.
+## Fund a learning milestone
+The proposed first tranche pays for pilot services and a build-out estimate. The investor receives a report with ticket time, guest feedback, waste and verified contractor numbers.
+
+@098 | Company overview | Outdoor program coordinators and first-time guests | Field journal with rugged route markings | #17312b #f2eee0 #edb05e | mono | Switchbacks, trail blazes and guide cards
+## The trail should be worth reaching
+Basecamp is a fictional guided travel operator. Its pilot is an introductory overnight trip with enough time for instruction and a voluntary turn-back before the high point.
+## We publish the effort profile
+The trip page describes the hiking surface, pack demands, available seating and grade in plain words. Guests can speak with the lead guide before a deposit.
+## Make the kit list concrete
+Show what is offered for loan, what guests bring and what changes when cold, rain or heat is forecast. A sample loaded pack is available at the orientation.
+## Guides rehearse with the calendar
+Seasonal route conditions change the course more than a brochure can show. Guide briefings document staffing, commercial access permission, route conditions and check-in arrangements.
+## Walk to the first junction together
+Use the first few minutes to agree a pace and ask how people are feeling. When spread increases, the lead and sweep can adjust the group at a safe stopping point.
++ journey | Orientation | First junction | Rest point | Camp
+## Let weather choose the route
+Route changes are discussed before leaving. The exact decision is taken on current conditions and guide judgment within the operator’s plan.
++ scenario | Clear and settled: Take the upper loop after the guide checks time and group readiness. | Deteriorating weather: Stay on the sheltered route and use the earlier return junction.
+## Give instruction a real purpose
+Practice a skill where it matters that day, such as pacing a sustained incline or adjusting gear before rain. Make room for guests to ask the guide to demonstrate.
+## Return with enough daylight
+The group uses the same assembly instructions on return that guests received on arrival. The guide records route deviations and what the team would change before running again.
+## Guests leave with a route to learn more
+The follow-up names a local organization offering beginner sessions. Ask whether the trip logistics and physical effort matched the description guests received before booking.
+
+@099 | Design proposal | Venue owners, designers and community groups | Blueprint editorial with bold sectional typography | #172d55 #edf6ff #81cfeb | mono | Radial seating geometry and concourse levels
+## The stadium belongs to the hour around the match
+A fictional venue redesign starts where fans, staff and neighbors share the street. The project treats crossing and returning home as part of the guest experience.
+## Draw approaches at walking speed
+Map transit stops, accessible drop-off points and street crossings as walking routes. Record grade changes and the places where two streams cross.
++ map | Transit stop | Civic square | Gate plaza | Neighborhood path
+## Give each gate one job
+The proposed gate plan separates ticket questions from ticket checks. A visible help location keeps guests with account or accessibility questions near the queue they need.
+## The concourse works in two directions
+During arrivals, the inner path points toward seats. At halftime, concession queues have designated space away from the through path. Test both states with the same scaled model.
++ compare | Arrival · seats visible | Interval · queues set back | Departure · crossings managed
+## Wheelchair locations serve a range of budgets
+Distribute spaces, sightlines and companion seating through the bowl. Include service paths and usable restrooms in the same drawing that shows the views.
+## Keep main information audible and visible
+A clear route announcement appears on displays as well as over the speaker system. Test legibility from the edge of the crowd while the room is noisy.
+## Build a quiet place close to the action
+A quiet room sits just off the major route. Guests can find it by following simple signage, leave with a clear path back to their section and choose what to share with staff.
+## Test what a crowd sees during a change
+Two fictional cases use the same staffing plan and identify what signs and alerts must change. Run the exercise with stewards and observers seated across the bowl.
++ scenario | Gate reassignment: Update the approaching queue, ticket instructions and steward position together. | Short transit disruption: Give two accessible onward routes at the stadium exit and online.
+## Make local delivery fit the week
+Truck windows, waste pickup and community use need a calendar owners can actually staff. Design the service entrance and public street edge together.
+## Plan for a room that opens twice
+An all-seated match and a small community event use different parts of the venue. Draw the smaller configuration so it can operate without staffing empty floors.
+## Raise the prototype to full scale
+Build one gate, one ticket queue and one seat route at full size. Ask test participants to navigate by the signs, then observe where people still stop.
+## Approve the design in increments
+Keep the venue decision tied to verified access, queue management and maintenance costs. Record failures alongside successful trial runs so each revision has a reason.
+
+@100 | Showcase keynote | Editors, developers and presentation designers | Cinematic editorial with index cards and quiet portraits | #222129 #f8eddd #e88d6d | serif | Human-scale paths converging across a table
+## We can start with one person
+The fictional account begins with Jules, who is trying to get home after a late shift. One bus stop, a short repair decision and a pilot program will make a small difference to the last hour of their day.
+## The light is behind the timetable
+At the stop, light from the storefront falls across the back of the timetable case. Jules reads its reflection in the shelter and memorizes the times while the shop is open.
+## Ask the people who wait
+A transit team observes the stop with a neighborhood host and listens to people using it. The observations become specific questions about legibility, distance and where people can sit.
++ flow | Observe | Ask | Map the retry
+## Follow one failed connection
+Jules misses the bus at the end of a shift. The extra wait is more than a number. It determines whether they arrive before the neighborhood store closes.
+## Three people describe the location differently
+A rider thinks in stops. A driver thinks in approaches and turns. A maintainer thinks in work orders and fittings. A useful presentation makes room for these separate descriptions.
++ compare | Rider · find the right departure | Driver · approach the stop | Maintainer · find the fitting
+## The diagram marks a place to act
+At this point in a shared page, the view moves from the neighborhood to the stop. It circles the exact case that needs to be legible from the walking route.
++ map | Street crossing | Shelter | Timetable | Bus approach
+## The maintainer brings a spare fitting
+The existing case can be turned to face the lit side if the fitting holds. The pilot tests a reversible adjustment before anyone orders permanent equipment.
+## A chart needs a small question
+In an illustrative rehearsal, the team records seconds for three actors to locate the next evening departure. Each person tries an alternate position in a second rehearsal.
++ bars | Actor A · existing position seconds:36 | Actor A · trial position seconds:12 | Actor B · existing position seconds:52 | Actor B · trial position seconds:19 | Actor C · existing position seconds:43 | Actor C · trial position seconds:16
+## Keep the field notes beside the chart
+The rehearsal took place with the store open and without rain. Those conditions belong next to the chart because the team will decide what to test on a darker evening.
+## One person still cannot reach the sheet
+An observer notes that someone waiting lower down has a glare problem. The group adds the problem to its record, including the approach angle and time.
+## A choice changes the next observation
+The audience can select the issue they would study first. The choice changes what evidence would be collected, so both options should remain visible in the text edition.
++ scenario | Study the approach: Ask the person to locate the stop without help and record the decision points. | Study the sign height: Use a movable mock-up and collect readings from several heights under the same light.
+## Build a safe trial
+Move the paper display in a fixed test mount and verify the position with staff on site. The current timetable stays available during the trial.
+## Give the room a beat to read
+One slide isolates the route from curb to timetable. The path reveals in the order a rider encounters decisions and finishes as a static diagram.
++ journey | Leave the crossing | Locate the shelter | Read the timetable | Pick a waiting place
+## The question travels together with the evidence
+The team shares the slide with a city colleague who could not attend. The colleague reads the slide and its source notes without needing a voiceover or access to a recording.
+## Let the place keep talking
+Now the audience sees how the change looks from the corner, the storefront and the bus approach. The three views should each answer a different stakeholder’s question.
++ gallery | Corner · first sightline | Storefront · available light | Bus approach · street position
+## Hand the paper to the installer
+A print page carries the agreed location, trial date and verification steps into the field. Keep labels close to the elements they describe and leave space for a handwritten update.
+## Keep access in the same decision
+The team walks the path at two times of evening and through different approaches. They ask participants to use the stop with the aids and technologies they ordinarily use.
+## A tiny number can mean a large change
+The timing trial gives the team a first signal. Use it to design the next observation and ask riders for advice on other sources of delay.
+## Sequence the follow-up carefully
+Start with the reversible change. Confirm it under less favorable conditions. Decide which additional stops share the same installation issue before making a broader commitment.
++ timeline | Move one display | Observe evening approaches | Confirm access | Evaluate other stops
+## Leave an honest record
+The pilot report separates the filmed rehearsal, the illustrative measurements and the questions that remain. It lets the next person see where decisions came from.
+## Another late shift
+Jules comes back to the same stop with a bag of groceries. The light falls across the face of the timetable, and this time the person beside them can read it too.
+## Finish where the work can continue
+Choose a piece of work you can represent as a specific decision in a specific place. Give the audience enough context to inspect that decision and carry the evidence forward.

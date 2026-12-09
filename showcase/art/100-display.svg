@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Two silhouettes compare a timetable lit from behind and one lit on the printed face</title>
+<rect width="640" height="400" fill="#211f29"/>
+<path fill="#322f3d" d="M16 18h294v363H16z"/>
+<path fill="#3e3540" d="M330 18h294v363H330z"/>
+<path fill="#e58c71" opacity=".32" d="M56 87h56l155 169v53H154Z"/>
+<path fill="#e58c71" opacity=".7" d="M592 84h-61L419 230v64h102Z"/>
+<path d="M25 314h273m45 0h269" stroke="#d6b49a" stroke-width="3"/>
+<g stroke="#e3bdab" stroke-width="5">
+<path d="M187 160h54v94h-54z" fill="#5b535b"/>
+<path d="M422 160h54v94h-54z" fill="#f8e2b0"/>
+<path d="M214 254v59m235-59v59" fill="none"/>
+</g>
+<g stroke="#543d3c" stroke-width="3"><path d="M432 179h34m-34 11h34m-34 11h23m-23 11h34m-34 11h34m-34 11h27"/></g>
+<g fill="#e7d1c4"><circle cx="117" cy="213" r="13"/><path d="M104 230h25l9 47h-41Z"/><circle cx="518" cy="214" r="13"/><path d="M506 231h25l10 46h-42Z"/></g>
+</svg>

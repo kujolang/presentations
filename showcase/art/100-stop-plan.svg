@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Street section with a crossing, sidewalk, bus shelter, timetable case and sightline from the shop</title>
+<rect width="640" height="400" fill="#292633"/>
+<path fill="#e0cab0" d="M0 224h640v26H0z"/>
+<path fill="#736b81" d="M0 250h640v105H0z"/>
+<path fill="none" stroke="#f4ecdf" stroke-width="2" stroke-dasharray="27 13" d="M0 321h640"/>
+<path fill="none" stroke="#f4ecdf" stroke-width="11" d="M92 254v96m20-96v96m20-96v96m20-96v96"/>
+<path fill="#483f50" stroke="#e0cab0" stroke-width="4" d="M71 223V91h128v132m206 0V137q63-31 142 0v86"/>
+<path fill="#eea681" d="M94 115h74v70H94z"/>
+<path fill="#926b64" opacity=".58" d="M168 132 498 184l-3 33L168 185z"/>
+<path fill="none" stroke="#eea681" stroke-width="2" stroke-dasharray="5 4" d="M168 155 495 202"/>
+<path fill="#e0cab0" d="M491 177h26v43h-26z"/>
+<path fill="#eea681" d="M491 175h26v6h-26z"/>
+<path fill="#e0cab0" d="M447 217v-14h35v14zm-1 0h40v5h-40z"/>
+<g fill="none" stroke="#eea681" stroke-width="3"><circle cx="506" cy="198" r="24"/><circle cx="506" cy="198" r="35" opacity=".42"/></g>
+</svg>

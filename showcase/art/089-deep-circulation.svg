@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Branched ocean circulation showing surface water, sinking dense water, deep flow and two return pathways</title>
+  <defs>
+    <linearGradient id="basin" x2="0" y2="1">
+      <stop stop-color="#236a9a"/>
+      <stop offset="1" stop-color="#102742"/>
+    </linearGradient>
+    <marker id="warm" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto-start-reverse">
+      <path d="M0 0 6 3.5 0 7z" fill="#f5c68a"/>
+    </marker>
+    <marker id="cold" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto-start-reverse">
+      <path d="M0 0 6 3.5 0 7z" fill="#8ddff0"/>
+    </marker>
+  </defs>
+  <path d="M4 68h632v308H4z" fill="url(#basin)"/>
+  <path d="M4 68h632" stroke="#8eddf0" stroke-width="2"/>
+  <path d="M0 43l46 18 29 52 14 65 25 65 48 59 43 17 65 27 72-22 42 18 100-13 42-34 45-93 18-62 34-47 21-17v309H0z" fill="#163447" stroke="#5693a9" stroke-width="2"/>
+  <path d="M98 260l55 62 54 21 58 22 76-24 45 16 102-11 53-37 48-91m-508 67 71 72 102 41m126-15 97-15 74-44 45-74" stroke="#6f9cad" opacity=".45"/>
+  <path d="M143 113Q285 85 420 106T564 93" stroke="#f5c68a" stroke-width="4.5" marker-end="url(#warm)"/>
+  <path d="M559 115q19 63-37 126t-196 51q-116-7-171-38" stroke="#8ddff0" stroke-width="4.5" marker-end="url(#cold)"/>
+  <path d="M449 278q-87-36-99-137" stroke="#8ddff0" stroke-width="3" stroke-dasharray="5 5" marker-end="url(#cold)"/>
+  <path d="M252 284Q194 238 190 155" stroke="#8ddff0" stroke-width="3.5" marker-end="url(#cold)"/>
+  <text x="291" y="81" fill="#fff2ce" font-family="system-ui,sans-serif" font-size="18" font-weight="700">Surface transport</text>
+  <g fill="#c8f4fb" font-family="system-ui,sans-serif" font-size="17" font-weight="650">
+    <text x="464" y="147">Denser water</text>
+    <text x="493" y="170">sinks</text>
+    <text x="299" y="257">Mixing</text>
+    <text x="106" y="204">Upwelling</text>
+    <text x="270" y="322">Deep pathways</text>
+  </g>
+  <text x="19" y="385" fill="#b1d9e3" font-family="system-ui,sans-serif" font-size="15">Conceptual basin section · currents branch and mix across depths</text>
+</svg>

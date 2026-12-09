@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Low-angle street illustration of two school bags passing through a striped crosswalk</title>
+  <defs><linearGradient id="street" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#B8B1A2"/><stop offset="1" stop-color="#495D69"/></linearGradient><linearGradient id="blue"><stop stop-color="#293E5B"/><stop offset="1" stop-color="#4A6F83"/></linearGradient><linearGradient id="brown"><stop stop-color="#6D3F42"/><stop offset="1" stop-color="#AB6256"/></linearGradient></defs>
+  <path d="M34 38h572v325H34Z" fill="#ABAAA0"/>
+  <path d="M34 46h144v144H34zm183 0h118v144H217zm201 0h188v144H418z" fill="#627A7E"/>
+  <path d="M48 70h106v62H48Zm182 13h82v53h-82Zm214-12h144v70H444Z" fill="#A7B4AE"/>
+  <path d="M34 188h572v175H34Z" fill="url(#street)"/>
+  <path d="M34 276l572-26v113H34Z" fill="#405261"/>
+  <path d="M55 286 10 362h123l43-84Zm163-7-33 83h111l27-88Zm153-8-22 91h116l12-97Zm148-7-1 98h80l8-102Z" fill="#E0DDC9"/>
+  <path d="M29 187h577v13H34Zm5 15 572-8v11l-572 12Z" fill="#C4AE91"/>
+  <path d="M218 56v144m117-144v144m82-144v144" stroke="#4C666C" stroke-width="4" opacity=".48"/>
+  <path d="M169 337q85-45 145-40l75 25q-84 47-134 39Z" fill="#283C4A" opacity=".53"/>
+  <path d="M188 176q44-56 99-20l44 91-34 60-99-4-31-66Z" fill="#403C41"/>
+  <path d="M194 193q11-41 41-48t50 32l22 59-19 41-108-10 1-56Z" fill="url(#blue)" stroke="#193443" stroke-width="4"/>
+  <path d="M189 225q72-2 108 11m-99 6 74 6v29l-78-7Z" fill="#70929D" stroke="#234352" stroke-width="3"/>
+  <path d="M364 166q53-39 84 8l31 70-1 47-106 5-33-44Z" fill="#54434B"/>
+  <path d="M366 186q12-33 42-33t42 30l21 46-17 31-95 6-14-40Z" fill="url(#brown)" stroke="#5B3A3D" stroke-width="4"/>
+  <path d="M353 223q50-19 99-4m-81 20 54-7 4 24-60 4Z" fill="#C7876E" stroke="#653F40" stroke-width="3"/>
+  <path d="M238 274l-8 40-24 3m231-54 12 30 22 4" stroke="#333740" stroke-width="13" stroke-linecap="round" fill="none"/>
+</svg>

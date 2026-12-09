@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs><radialGradient id="field"><stop stop-color="#6F456E"/><stop offset=".8" stop-color="#356274" stop-opacity=".65"/><stop offset="1" stop-color="#2B1836" stop-opacity="0"/></radialGradient><pattern id="valve" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.6" fill="#FAD59C"/></pattern></defs>
+  <ellipse cx="320" cy="200" rx="292" ry="192" fill="url(#field)"/>
+  <ellipse cx="320" cy="200" rx="247" ry="177" fill="none" stroke="#F8BD9B" opacity=".52"/>
+  <g transform="rotate(-30 330 172)">
+    <ellipse cx="330" cy="172" rx="112" ry="49" fill="#CF764D" stroke="#F7D899" stroke-width="3"/>
+    <ellipse cx="330" cy="172" rx="102" ry="41" fill="url(#valve)" stroke="#DFA175" stroke-width="2"/>
+    <path d="M235 172h190m-140-25q45 47 90 0m-90 50q45-47 90 0" fill="none" stroke="#F8C687" stroke-width="3" opacity=".8"/>
+  </g>
+  <path d="M427 236q13-21 40-10t34 35q-5 22-36 16t-38-41Zm71 27q47-6 63 40t41-13" fill="#5997A0" stroke="#ACDAD2" stroke-width="3"/>
+  <path d="M446 244q24-22 38 14-27 17-38-14Z" fill="#D8FCBD" opacity=".59"/>
+  <g transform="rotate(17 214 269)" fill="#A0AF79" stroke="#D6E1A8" stroke-width="2">
+    <path d="M147 269c15-44 119-44 134 0-15 44-119 44-134 0Z"/>
+    <path d="M155 269h117m-100-14v28m16-34v41m18-44v46m20-47v47m19-43v42m16-35v30" fill="none"/>
+  </g>
+  <g fill="#F6B875" opacity=".8"><circle cx="115" cy="149" r="9"/><circle cx="146" cy="118" r="6"/><circle cx="212" cy="176" r="12"/><circle cx="485" cy="114" r="11"/><circle cx="497" cy="149" r="5"/><circle cx="353" cy="309" r="5"/><circle cx="319" cy="280" r="7"/><circle cx="377" cy="277" r="4"/></g>
+</svg>

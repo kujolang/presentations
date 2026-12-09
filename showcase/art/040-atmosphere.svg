@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Starlight skims the thin atmosphere around a planet before reaching a spectrograph</title>
+  <defs><radialGradient id="light" cx=".65" cy=".5" r=".58"><stop stop-color="#FFD48B"/><stop offset=".73" stop-color="#F4A961"/><stop offset="1" stop-color="#E78454" stop-opacity=".3"/></radialGradient><radialGradient id="limb" cx=".22" cy=".28" r=".75"><stop stop-color="#9DCAE7"/><stop offset=".82" stop-color="#51789E"/><stop offset="1" stop-color="#162C48"/></radialGradient></defs>
+  <path d="M10 46a155 155 0 0 1 0 309Z" fill="url(#light)"/>
+  <circle cx="313" cy="200" r="102" fill="#244467" stroke="#AEDAF0" stroke-width="3"/>
+  <circle cx="313" cy="200" r="87" fill="url(#limb)"/>
+  <path d="M88 104h381m-381 16h358m-353 161h355m-360 15h381" fill="none" stroke="#FFDE9E" stroke-width="3"/>
+  <path d="M445 120l72 43m-69 118 69-44m-48-133 66 59m-66 133 66-59" fill="none" stroke="#FCD990" stroke-width="2"/>
+  <path d="M547 151h19v100h-19zm19 16h42v68h-42z" fill="#7F9BBB" stroke="#D2E6F1" stroke-width="3"/>
+  <path d="M579 179v44m6-44v44m6-44v44m7-44v44" stroke="#12263F" stroke-width="2"/>
+  <path d="M96 151h113m-108 27h107m-103 45h102m-109 26h111" stroke="#EABF8A" stroke-opacity=".45" stroke-dasharray="3 7" stroke-width="2"/>
+  <path d="M244 253q-19-22-15-49m139-65q29 22 33 56" fill="none" stroke="#B7DFEB" stroke-width="3" opacity=".46"/>
+</svg>

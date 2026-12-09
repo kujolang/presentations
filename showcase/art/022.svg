@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ced5e2"/><stop offset=".47" stop-color="#6b788f"/><stop offset=".54" stop-color="#3c4962"/><stop offset="1" stop-color="#1b2436"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#607484"/><stop offset=".52" stop-color="#202c42"/><stop offset="1" stop-color="#101523"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#b88a5e" stop-opacity=".6"/><stop offset="1" stop-color="#b88a5e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="321" cy="295" rx="307" ry="79" fill="url(#glow)"/>
+  <path d="M37 305h570m-522 20h488m-400 18h288" stroke="#b88a5e" stroke-opacity=".4"/>
+  <ellipse cx="326" cy="298" rx="249" ry="16" fill="#111723"/>
+  <path d="M68 264v-29q2-17 29-25l52-12 38-65q11-19 32-19h270q36 2 48 23 30 53 30 103l-4 31-22 9H78z" fill="url(#paint)" stroke="#9aa7bd" stroke-width="2"/>
+  <path d="M77 230q19-21 79-28l36-63q11-16 29-16h264q32 0 43 16" stroke="#e8ab79" stroke-width="2"/>
+  <path d="m166 195 33-51q7-10 18-10h52l-3 60z" fill="url(#glass)" stroke="#828da1"/>
+  <path d="M276 134h56q14 0 16 12v47h-74z" fill="url(#glass)" stroke="#828da1"/>
+  <path d="M356 132h131q17 0 25 12l16 36H356z" fill="#bfc9d7" fill-opacity=".26"/>
+  <path d="M268 196v63m87-128v132m156-124v124m-158-51h164" stroke="#222c40" stroke-width="2"/>
+  <path d="M78 248h469m-344 25h220" stroke="#d7a688" stroke-opacity=".65" stroke-width="2"/>
+  <path d="m69 231 37-4-7 8-30 6z" fill="#ecf5fb"/><path d="m558 216 6 2v18l-8-2z" fill="#ff8b62"/>
+  <path d="M118 274c0-30 18-48 43-48s44 18 44 48m222 0c0-30 19-48 44-48s44 18 44 48" stroke="#263348" stroke-width="5"/>
+  <g fill="#141b29" stroke="#5e6a80" stroke-width="2"><circle cx="161" cy="273" r="34"/><circle cx="471" cy="273" r="34"/></g>
+  <g fill="#2e3b50" stroke="#afb6c7" stroke-width="2"><circle cx="161" cy="273" r="21"/><circle cx="471" cy="273" r="21"/></g>
+  <g stroke="#7e8ca5" stroke-width="2"><path d="M161 255v36m-15-27 30 18m0-18-30 18m325-27v36m-15-27 30 18m0-18-30 18"/></g>
+  <path d="M280 204h26m65 0h26" stroke="#d3dce7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M114 328h423" stroke="#babcb8" stroke-dasharray="2 6" stroke-opacity=".45"/>
+</svg>

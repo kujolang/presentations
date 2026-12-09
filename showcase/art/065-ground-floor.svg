@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Plan of a tower block with separate lobby, service yard and street activity routes</title>
+  <rect x="53" y="42" width="534" height="316" fill="#192c23" stroke="#689381" stroke-width="2"/>
+  <path d="M53 289h534v69H53zm451-247h83v245h-83z" fill="#264239"/>
+  <path d="M80 63h356v205H80z" fill="#365e4a" stroke="#b4d2ad" stroke-width="3"/>
+  <path d="M95 77h196v111H95z" fill="#516c42" stroke="#779d72" stroke-width="2"/>
+  <path d="M95 191h199v62H95z" fill="#294754" stroke="#9cd8ec" stroke-width="2"/>
+  <path d="M311 77h110v176H311z" fill="#534637" stroke="#d6b286" stroke-width="2"/>
+  <path d="M349 135h52v74h-52z" stroke="#ba9773" stroke-width="2"/>
+  <path d="M184 289h27v-33h-27z" fill="#294754"/>
+  <path d="M437 139h61v50h-61z" fill="#594c39"/>
+  <path d="M201 348v-92m-7 10 7-10 7 10" stroke="#9be4f6" stroke-width="4"/>
+  <path d="M560 111v53H422m12-7-12 7 12 7" stroke="#f3c391" stroke-width="4" stroke-dasharray="6 4"/>
+  <path d="M81 310h390m-13-7 13 7-13 7" stroke="#c1e397" stroke-width="4"/>
+  <path d="M76 329h397" stroke="#7aba9a" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="203" cy="224" r="18" fill="#42758a"/>
+  <path d="M190 223h26m-13-13v26" stroke="#c1e9f3" stroke-width="2"/>
+  <g fill="#e7efd8" font-family="system-ui,sans-serif" font-size="16" font-weight="600">
+    <text x="108" y="105">Tower core</text>
+    <text x="107" y="233">Lobby</text>
+    <text x="328" y="110">Service yard</text>
+    <text x="86" y="349">Pedestrian street</text>
+  </g>
+</svg>

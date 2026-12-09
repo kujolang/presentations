@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Illustrative patch panel with three cables routing a computation among physical sockets</title>
+  <defs>
+    <pattern id="sockets" width="23" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="13" r="5" fill="#241928" stroke="#aa8582" stroke-width="1.5"/>
+      <circle cx="11" cy="13" r="1.4" fill="#ece0ba"/>
+    </pattern>
+  </defs>
+  <path d="M27 56h586v264l-21 23H43l-16-23z" fill="#302638" stroke="#bd9a91" stroke-width="2"/>
+  <path d="M43 70h554v22H43zm0 201h554v55H43z" fill="#403043"/>
+  <path d="M58 104h130v157H58zm145 0h142v157H203zm159 0h113v157H362zm130 0h90v157h-90z" fill="url(#sockets)" stroke="#7f6a72"/>
+  <path d="M69 155C80 315 236 376 260 155" stroke="#1d1728" stroke-width="11"/>
+  <path d="M69 155C80 315 236 376 260 155" stroke="#ecb978" stroke-width="6"/>
+  <path d="M260 181C289 332 396 340 419 129" stroke="#1d1728" stroke-width="11"/>
+  <path d="M260 181C289 332 396 340 419 129" stroke="#84cfc3" stroke-width="6"/>
+  <path d="M419 156C459 291 543 270 549 129" stroke="#1d1728" stroke-width="11"/>
+  <path d="M419 156C459 291 543 270 549 129" stroke="#d6a8dc" stroke-width="6"/>
+  <g fill="#f4dfb5" stroke="#362637" stroke-width="2">
+    <circle cx="69" cy="155" r="8"/><circle cx="260" cy="155" r="8"/><circle cx="260" cy="181" r="8"/>
+    <circle cx="419" cy="129" r="8"/><circle cx="419" cy="156" r="8"/><circle cx="549" cy="129" r="8"/>
+  </g>
+  <g fill="#fff0d4" font-family="system-ui,sans-serif" font-size="15" font-weight="650">
+    <text x="58" y="85">Input</text>
+    <text x="205" y="85">Route and repeat</text>
+    <text x="363" y="85">Accumulator</text>
+    <text x="495" y="85">Output</text>
+  </g>
+  <text x="320" y="377" fill="#ecc387" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">Conceptual patch panel, not a hardware reconstruction</text>
+</svg>

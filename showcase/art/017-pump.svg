@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <title>An exploded circulation pump drawing aligns the replacement impeller with the existing casing</title>
+  <defs>
+    <linearGradient id="brass" x2="1" y2=".8"><stop stop-color="#af7f59"/><stop offset=".46" stop-color="#e3ba83"/><stop offset="1" stop-color="#875245"/></linearGradient>
+    <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" stroke="#ac7f70" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect x="30" y="33" width="580" height="334" fill="#f3e5d7" stroke="#9a6b63"/>
+  <path d="M30 33h580v334H30z" fill="url(#paper)"/>
+  <path d="M181 135V65h74v118M284 231h171m-30-75v161M114 156v161" stroke="#714553" stroke-width="2" stroke-dasharray="4 6"/>
+  <path d="M211 180v-59h92v-49h67v61q0 15-15 24l-58 32v43h-86z" fill="#7e4c57" stroke="#402832" stroke-width="3"/>
+  <path d="M56 213h114v45H56zM293 211h99v49h-99z" fill="#9d5863" stroke="#402832" stroke-width="3"/>
+  <circle cx="222" cy="233" r="88" fill="#954d60" stroke="#402832" stroke-width="4"/>
+  <circle cx="222" cy="233" r="71" fill="#b57578" stroke="#402832" stroke-width="2"/>
+  <circle cx="222" cy="233" r="56" fill="#694351" stroke="#402832" stroke-width="3"/>
+  <circle cx="222" cy="233" r="19" fill="#352930"/>
+  <g fill="#ecd5c3" stroke="#402832" stroke-width="2">
+    <circle cx="222" cy="155" r="6"/><circle cx="277" cy="178" r="6"/><circle cx="300" cy="233" r="6"/><circle cx="277" cy="289" r="6"/><circle cx="222" cy="311" r="6"/><circle cx="167" cy="289" r="6"/><circle cx="144" cy="233" r="6"/><circle cx="167" cy="178" r="6"/>
+  </g>
+  <path d="M400 233h-92m10-7-10 7 10 7" stroke="#8d304c" stroke-width="3"/>
+  <circle cx="482" cy="233" r="72" fill="url(#brass)" stroke="#57352f" stroke-width="3"/>
+  <circle cx="482" cy="233" r="64" stroke="#f0c99a" stroke-width="2"/>
+  <g fill="#865745" stroke="#57352f">
+    <path d="M484 221c23-19 22-40 6-48 30 10 29 36 9 59z"/>
+    <path d="M484 221c23-19 22-40 6-48 30 10 29 36 9 59z" transform="rotate(60 482 233)"/><path d="M484 221c23-19 22-40 6-48 30 10 29 36 9 59z" transform="rotate(120 482 233)"/><path d="M484 221c23-19 22-40 6-48 30 10 29 36 9 59z" transform="rotate(180 482 233)"/><path d="M484 221c23-19 22-40 6-48 30 10 29 36 9 59z" transform="rotate(240 482 233)"/><path d="M484 221c23-19 22-40 6-48 30 10 29 36 9 59z" transform="rotate(300 482 233)"/>
+  </g>
+  <circle cx="482" cy="233" r="17" fill="#d7a574" stroke="#57352f" stroke-width="2"/>
+  <circle cx="482" cy="233" r="9" fill="#513440"/>
+  <path d="M128 334h187m93 0h146" stroke="#714553" stroke-width="2"/>
+  <g fill="#493040" font-family="Georgia,serif" font-size="16" text-anchor="middle"><text x="222" y="353">Casing remains in place</text><text x="482" y="353">Replacement impeller</text></g>
+</svg>

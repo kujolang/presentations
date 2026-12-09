@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Station streets concept map with 1,600 homes around each of three transit stops</title>
+  <defs>
+    <pattern id="city" width="29" height="27" patternUnits="userSpaceOnUse">
+      <path d="M4 5h18v15H4z" fill="#3a6954" stroke="#76a589" stroke-opacity=".5"/>
+    </pattern>
+  </defs>
+  <path d="M22 84h149l76-42 89 31 90-14 177 46v207l-105 28-134-12-114 25-120-43H22z" fill="url(#city)"/>
+  <g stroke="#8cb79b" stroke-opacity=".34">
+    <path d="M23 122h544M23 152h593M41 275h570M33 303h579M115 63v271M198 54v291M278 48v304M369 62v296M449 66v280M533 81v239"/>
+    <path d="m23 102 101 33 74 95 97 112M616 116l-77 24-88 88-107 120"/>
+  </g>
+  <g fill="#517a50" fill-opacity=".38" stroke="#a5d4a8" stroke-width="2" stroke-dasharray="5 5">
+    <circle cx="129" cy="212" r="82"/><circle cx="320" cy="191" r="82"/><circle cx="511" cy="218" r="82"/>
+  </g>
+  <path d="M6 243l123-31 191-21 191 27 123-40" stroke="#100e19" stroke-width="14"/>
+  <path d="M6 243l123-31 191-21 191 27 123-40" stroke="#89dcef" stroke-width="5"/>
+  <g fill="#ecf3df" stroke="#1d4953" stroke-width="4">
+    <circle cx="129" cy="212" r="11"/><circle cx="320" cy="191" r="11"/><circle cx="511" cy="218" r="11"/>
+  </g>
+  <g fill="#eff7de" font-family="system-ui,sans-serif" text-anchor="middle">
+    <text x="129" y="186" font-size="21" font-weight="750">West</text>
+    <text x="320" y="165" font-size="21" font-weight="750">Central</text>
+    <text x="511" y="190" font-size="21" font-weight="750">East</text>
+    <text x="129" y="264" font-size="16">1,600 homes</text>
+    <text x="320" y="248" font-size="16">1,600 homes</text>
+    <text x="511" y="268" font-size="16">1,600 homes</text>
+  </g>
+  <path d="M37 371h45" stroke="#89dcef" stroke-width="5"/>
+  <text x="93" y="377" fill="#e1f2da" font-family="system-ui,sans-serif" font-size="16">Transit alignment</text>
+  <circle cx="361" cy="371" r="10" stroke="#a5d4a8" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="381" y="377" fill="#e1f2da" font-family="system-ui,sans-serif" font-size="16">Illustrative stop area</text>
+</svg>

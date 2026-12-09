@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs><linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#1F2541"/><stop offset="1" stop-color="#BF7D85"/></linearGradient></defs>
+  <path d="M17 115h606v177H17Z" fill="#0D0E14" stroke="#B594A9"/>
+  <path d="M25 126h590m-590 153h590" stroke="#51485A" stroke-width="8" stroke-dasharray="12 7"/>
+  <path d="M35 141h183v126H35zm194 0h183v126H229zm194 0h183v126H423z" fill="url(#dawn)"/>
+  <path d="m35 226 183-53v94H35Zm194 20 183-64v85H229Zm194 14 183-89v96H423Z" fill="#302133"/>
+  <path d="M35 214l183-58m11 79 183-75m11 87 183-93" stroke="#E0ABAB" stroke-width="4"/>
+  <path d="m44 213 29 49m16-64 38 64m18-79 47 79m45-30 19 32m29-50 37 49m18-71 45 71m44-22 15 24m32-46 25 45m21-68 35 68" stroke="#584352" stroke-width="5"/>
+  <path d="M339 186v35l-9 22m9-22 12 13" stroke="#171923" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="338" cy="178" r="6" fill="#171923"/>
+  <circle cx="506" cy="188" r="12" fill="#F3C8A0"/>
+  <path d="M24 101h592m-592 204h592" stroke="#E0ABAB" stroke-opacity=".5" stroke-dasharray="4 7"/>
+</svg>

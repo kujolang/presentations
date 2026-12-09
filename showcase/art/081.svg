@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Solar panels on a sawtooth factory roof under a marked sun arc</title>
+  <defs>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#274766"/>
+      <stop offset=".7" stop-color="#374e6f"/>
+      <stop offset="1" stop-color="#947979"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff3bd"/>
+      <stop offset="1" stop-color="#e5a64e"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0h22v20H0z" stroke="#a5cad1" stroke-opacity=".68"/>
+      <path d="M3 3h16v14H3z" stroke="#84a4ba" stroke-opacity=".15"/>
+    </pattern>
+  </defs>
+  <circle cx="332" cy="80" r="46" fill="url(#sun)"/>
+  <path d="M88 159c41-83 153-123 245-126 96-3 207 44 232 130" stroke="#f6c986" stroke-dasharray="3 7" stroke-width="2"/>
+  <g fill="#f2cd8c">
+    <circle cx="131" cy="103" r="3.5"/><circle cx="221" cy="52" r="3.5"/><circle cx="445" cy="50" r="3.5"/><circle cx="530" cy="104" r="3.5"/>
+  </g>
+  <path d="M19 299l579-58 40 52-72 58H117z" fill="#696151" fill-opacity=".52"/>
+  <path d="M50 247l131-95 89 18 21 27 86-57 78 14 27 31 88-48 44 9v97l-162 110-402-51z" stroke="#e5c79d" stroke-width="1.5" fill="#a38266"/>
+  <path d="M50 247l131-95 89 18-131 89zm241-50 86-57 78 14-89 58zm191-12 88-48 44 9-80 52z" fill="#caa076" stroke="#e2ba8d"/>
+  <path d="M139 259l131-89 21 27-127 85zm227-47 89-58 27 31-87 56zm168-14 80-52v43l-57 34z" fill="#583c37"/>
+  <path d="M62 243l121-87 73 16-121 81zm244-47 73-51 64 13-77 50zm188-13 77-43 33 8-72 46z" fill="url(#glass)" stroke="#e6d2ae"/>
+  <path d="M62 243l121-87 73 16-121 81zm244-47 73-51 64 13-77 50zm188-13 77-43 33 8-72 46z" fill="url(#grid)"/>
+  <path d="M50 247l402 58v48L50 302zm402 58 162-116v54L452 353z" fill="#947759" stroke="#eecc9e"/>
+  <path d="M64 267l372 55v18L64 290z" fill="#593e33"/>
+  <path d="M86 271v22m24-19v22m25-19v23m25-19v22m25-17v21m25-18v21m26-16v21m26-18v21m26-18v21m26-17v21m26-17v21m25-17v20m26-17v21m26-17v20m22-38 152-105" stroke="#c59b73" stroke-width="1.4"/>
+  <path d="M199 99l-29 44m101-30-30 48m95-35-25 51m94-66-26 41m101-57-32 52m74-29-18 31" stroke="#f7d183" stroke-opacity=".65" stroke-width="1.6" stroke-dasharray="5 7"/>
+</svg>

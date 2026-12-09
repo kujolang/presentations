@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Unfolded off-white scent card with separate spaces for a first impression and a later note</title>
+  <defs><linearGradient id="face" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#EAD5B9"/><stop offset=".63" stop-color="#DBC5AB"/><stop offset="1" stop-color="#B38B76"/></linearGradient><linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EAD8BC"/><stop offset="1" stop-color="#A98576"/></linearGradient><pattern id="fiber" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0l3 2m3-2-2 5" fill="none" stroke="#87655A" stroke-opacity=".24" stroke-width=".3"/></pattern></defs>
+  <path d="m80 246 247-87 260 56-215 130Z" fill="#110D13"/>
+  <path d="m64 168 236-79 35 31-31 156L79 220Z" fill="url(#left)" stroke="#D8B49C" stroke-width="2"/>
+  <path d="m304 276 31-156 234 53-65 150Z" fill="url(#face)" stroke="#E8CDB0" stroke-width="2"/>
+  <path d="m64 168 236-79 35 31-31 156L79 220Zm240 108 31-156 234 53-65 150Z" fill="url(#fiber)"/>
+  <path d="m335 122-31 152" stroke="#F4E1C6" stroke-width="3" opacity=".7"/>
+  <path d="m120 172 135-44m-127 70 132-39m-124 62 119-31m110-20 144 33m-151-6 137 31m-143-2 133 31" stroke="#724D41" stroke-width="1.5" opacity=".63"/>
+  <path d="m196 137 18-16 16 5-18 16Z" fill="none" stroke="#9F6D52" stroke-width="2"/>
+  <path d="M340 235q55-9 119 36l-17 31q-43-50-102-59Z" fill="#F6E0C4" stroke="#C0AB9D"/>
+</svg>

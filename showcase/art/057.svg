@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0h28M0 0v28" fill="none" stroke="#D7B9B7" stroke-opacity=".2"/>
+    </pattern>
+    <linearGradient id="track">
+      <stop stop-color="#FFA46F" stop-opacity=".2"/>
+      <stop offset=".54" stop-color="#FFAB78"/>
+      <stop offset="1" stop-color="#FFF0D4"/>
+    </linearGradient>
+  </defs>
+  <path d="M23 52h594v295H23z" fill="url(#grid)"/>
+  <path d="M23 346h594M63 52v295" stroke="#FFDCCB" stroke-opacity=".49"/>
+  <g fill="none" stroke="#FDB894" stroke-opacity=".62">
+    <path d="M125 330V52m111 278V52m110 278V52m111 278V52m110 278V52" stroke-dasharray="3 7"/>
+    <path d="M23 130h594M23 215h594M23 300h594" stroke-dasharray="3 7"/>
+  </g>
+  <path d="M63 299C145 299 166 294 224 257c32-21 47-104 100-126 53-21 113-16 243-16" stroke="url(#track)" stroke-width="5" fill="none"/>
+  <g transform="translate(85 271)" fill="#FDA26F">
+    <rect width="50" height="50" fill-opacity=".19" stroke="#F8AD84" stroke-width="2"/>
+    <path d="M-11 0h-19m19 12h-30m30 12h-19" fill="none" stroke="#F8AD84" stroke-width="2"/>
+  </g>
+  <rect x="202" y="231" width="50" height="50" fill="#F8AD84" fill-opacity=".27" stroke="#F8AD84" stroke-width="2" transform="rotate(-14 227 256)"/>
+  <rect x="301" y="108" width="50" height="50" fill="#FDA26F" fill-opacity=".62" stroke="#F8AD84" stroke-width="2" transform="rotate(12 326 133)"/>
+  <rect x="428" y="91" width="50" height="50" fill="#FDA26F" fill-opacity=".82" stroke="#FFDCCB" stroke-width="2"/>
+  <rect x="541" y="89" width="52" height="52" fill="#FFEBD7"/>
+  <g stroke="#FFEBD7" stroke-opacity=".68" stroke-width="2">
+    <path d="M63 345v14m62-14v9m111-9v14m110-14v9m111-9v14m110-14v9m50-9v14"/>
+    <path d="M565 74h30m-15-15v30m-87 59h39m-20-9v18"/>
+  </g>
+</svg>

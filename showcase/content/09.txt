@@ -1,0 +1,318 @@
+@081 | Company overview | Facility owners exploring solar | warm light field maps | #33261f #fff0d4 #ffd078 | sans | sun arcs over panel rows
+! https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics
+! https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics
+## Start with the load at noon
+Solstice is a fictional solar developer. A print plant's example site lets us compare the timing of electric use with the hours offered by rooftop panels.
+## Measure what the roof can hold
+Map shading, access paths, roof conditions and service routes before fixing a layout. Access for ongoing roof care remains a constraint after the electricians leave.
+## Follow sunlight to the meter
+A photovoltaic cell produces direct-current electricity in light. Modules are wired into a system and an inverter converts DC into alternating current suitable for the intended electrical application.
++ flow | Light | Modules | Inverter | Meter
+## Read the production curve beside the workday
+The example print plant uses more power during midday production than after closing. Show expected solar generation at the same time resolution as the measured demand.
+## Treat peak power and energy separately
+A kilowatt figure describes instantaneous power. Kilowatt-hours accumulate across time, so two systems with equal rated power can deliver different energy over a year.
+## Give shade hours their own drawing
+An exhaust stack can shade one array zone as the Sun moves. Flag sensitive locations during site design and model the change across seasons.
++ map | Morning shadow | Noon position | Evening shadow
+## Evaluate how utility terms change the case
+A facility may receive different treatment for self-use and exported electricity. Obtain project-specific interconnection requirements and model tariff terms explicitly during diligence.
+## Ask when stored energy is needed
+A battery can deliver stored energy after the array stops generating. The service goal, available power and required duration determine which battery options merit comparison.
++ scenario | Daytime self-use: Schedule electricity-intensive work during likely solar generation. | Evening shift: Carry a portion of daytime generation into the evening. | Critical backup: First identify the essential circuits and how long they need power.
+## Keep construction outside the production line
+The fictional project uses regular delivery windows and planned electrical work so printing employees know which entrances, loading spaces and equipment are affected.
+## Leave operators with useful baselines
+Publish example values for normal output and define how unusual readings will be checked. Add simple records for weather, outages and maintenance before declaring a change in performance.
+## Inspect the lifecycle as well as the layout
+Include inspection access, roof replacement plans, spare parts and end-of-service responsibilities in the facility review. Each item can change the value of a proposed installation.
+## Start with recorded demand and a site walk
+Invite Solstice to study a year of facility demand and check the assumed array area with the building team. The outcome of that work is a site-specific feasibility brief.
+@082 | Technology explainer | Coastal partners and clean energy learners | dark nautical diagrams | #082c34 #edf9f6 #73e1cd | mono | reversible current lines and rotor
+! https://www.energy.gov/cmei/water/marine-energy-resource-assessment-and-characterization
+! https://oceanservice.noaa.gov/facts/current.html
+## Turn the current into a candidate
+Tidal is a fictional marine technology proposal. At a narrow coastal passage, the study follows whether the flow could justify a small demonstration.
+## Separate the tide's height from the current's speed
+A tide table gives changing water level. A current study describes the direction and movement of water past a point, which matters to an in-stream rotor.
+## Follow the rotor's work
+The rotor takes some energy from moving water, a generator converts rotation into electricity, and subsea and shore equipment carry the output to a connected system.
++ flow | Moving water | Rotor and generator | Cable | Shore equipment
+## Observe the quiet interval
+Between stronger flows, there can be times when the current weakens or changes direction. A predictable pattern still produces a changing output curve.
++ compare | Incoming flow | Weakening flow | Outgoing flow
+## Make a seabed case for installation
+Depth, seabed conditions, shipping traffic, protected features and cable landfall all affect whether a possible location deserves more engineering work.
+## Put monitoring in the proposal
+Measure a suitable baseline for wildlife, noise and seabed conditions with local expertise. Plan inspection and responsible operation before equipment enters the water.
+## Agree when a boat can work
+Some tasks need a weather and current window with reliable access. Record estimated downtime and retrieval options in the whole-project case.
+## Name what the pilot must teach
+Set specific learning goals for energy yield, vessel access, maintainability and environmental performance. Include review and shutdown responsibilities in the pilot agreement.
+## Let the measurements decide
+The fictional next step is a resource and siting study. A demonstration earns its way forward through permission, locally reviewed evidence and a workable operations plan.
+@083 | Farm practice keynote | Growers and agricultural educators | field cross-sections with root ink | #4b3427 #fcf0d5 #e0b97e | serif | seasonal roots and ground cover
+! https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-and-small-scale-agriculture
+## Take the field at its word
+Evergreen follows a fictional mixed farm considering how to improve soil function. Decisions begin with direct observation of a field, its weather and how it has been managed.
+## Keep a baseline where you can return
+Mark sampling locations and record the depth, season and method. Photograph ground cover from a consistent viewpoint so later comparisons have a useful reference.
+## Put the rotation on a seasonal strip
+Map harvest dates, planting windows and gaps when living roots are scarce. A cover crop can occupy a gap if it fits the next crop and available labor.
++ timeline | Spring planting | Summer canopy | Fall harvest | Winter cover
+## Start with an erosion-prone strip
+Choose a bounded trial area that will tell you whether one practice is worth expanding. Keep a similar reference strip and plan for the weather that might confound the comparison.
+## Try a lower-disturbance pass
+Reducing unnecessary disturbance is a soil health principle, and the right practice depends on the field and equipment. In the fictional trial, operators log pass count, fuel and planting success.
+## Read water movement after a rain
+Compare visible ponding and runoff signs on the trial and reference strips. Record recent rainfall, surface residue and root growth before drawing conclusions.
++ compare | Reference strip | Covered strip
+## Discuss weeds before choosing the mix
+A living cover uses water and changes field timing. Review termination options, species choice and the next crop's requirements with an adviser who knows the site.
+## Record traffic when the soil is wet
+Make a map of recurring heavy passes and compare it with the lanes that stay firm. The trial considers permanent traffic lanes where operations can accept them.
+## Take roots out with the soil around them
+Observe the shape of roots in a spade sample and record where they meet dense layers. Compare equivalent places and explain any differences in crop age or moisture.
+## Protect time the farm does not have
+A practice that needs an operator during the busiest harvest week must compete for that time. Discuss who would do the work before selecting the seed or machinery.
+## Keep the field trial understandable
+Mark what changed and what stayed consistent from one plot to the next. Additional practices can be considered in future trials after the first comparison has produced useful observations.
+## Give biological diversity a practical home
+Plan crop diversity across the calendar and protect useful field edges. Each change needs a reason linked to the farm's needs and a way to observe it.
+## Read the budget by season
+Write down seed, equipment and labor before measuring possible savings. Follow the same records through multiple growing seasons instead of promising a first-year return.
+## Invite people to interpret the same soil pit
+An agronomist, equipment operator and grower may notice different things. Record their observations separately before agreeing which detail to test.
+## Track disturbance and time separately
+Measure field operations from the operator's notes, then compare them with biological observations over time. Both move on different schedules and need their own units.
+## Change one more strip as evidence builds
+Choose the next area from observed results and operational fit. The point is a farm that can repeat useful practices through changing weather, land and labor constraints.
+@084 | Climate education keynote | Science classrooms and civic audiences | vivid carbon ledger diagrams | #162731 #eff9f7 #88e6aa | mono | stock and flow reservoirs
+! https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/
+## Carbon moves and carbon accumulates
+Atmosphere, oceans, living things, soils and rocks exchange carbon. The amount in a reservoir changes when movements into and out of it differ.
++ flow | Reservoir | Incoming flows | Outgoing flows
+## Make the ledger explicit
+If a box begins with 100 units of carbon, gains 8 and loses 6, it ends with 102. In the example, net change is 2 units over the accounting period.
++ bars | Start units:100 | End units:102
+## Follow a leaf through a year
+Plants use carbon dioxide during photosynthesis and make carbon compounds in tissue. Plant respiration and decomposition of dead material can return carbon to the air.
+## Follow another bit into the ocean
+Carbon dioxide can move across the sea surface in either direction. The prevailing conditions influence the balance between uptake and release.
+## Read a fast exchange and a slow transfer
+Movement through trees and soils can occur over seasons or years. Carbon can also circulate through rocks and sediments on geological timescales.
++ compare | Seasonal exchanges | Geological transfers
+## Move a stock out of long-term storage
+Burning fossil fuels releases carbon that was previously stored underground. That additional transfer changes the atmospheric budget even while large natural exchanges continue.
+## Separate a flow from a concentration
+An annual emission amount says how much entered during a period. Atmospheric concentration describes how much is present relative to the air mixture at a point in time.
+## Read a seasonal oscillation alongside a trend
+Growing and dormant seasons can leave periodic patterns in measurements. Compare equivalent months or inspect the longer series to distinguish seasonality from persistent change.
+## Ask which boundary is being measured
+A study may track carbon in a forest and soil, or carbon for a whole country. State the geographic boundary, reservoirs, units and time period before comparing estimates.
+## Follow a sink as conditions change
+A sink takes up more carbon than it releases over the stated period. Changes in weather, land management or disturbance can alter the rate or reverse the balance.
+## Draw the ocean chemistry consequence
+Part of absorbed carbon dioxide reacts in seawater, changing ocean chemistry. Moving carbon out of the atmosphere into the ocean has consequences inside the receiving reservoir.
+## Update the simple ledger
+Choose a teaching scenario, change one flow and calculate the net change for each affected reservoir. Then describe which quantities you would need to measure in the real world.
+@085 | Infrastructure proposal | Utility planners and municipal partners | sharp substation architecture | #16292c #e5f6ee #ffcf74 | mono | feeder paths and storage
+## Measure the feeder across a full day
+TerraGrid is a fictional infrastructure proposal for two growing districts that share a feeder. Three operating schedules show why one peak reading is insufficient for planning.
+## Write the service envelope
+Document present load, expected growth and equipment limits. Show the assumptions for days when heat, vehicle charging or industrial operating hours push demand upward.
+## Follow a unit of power to its load
+The overview draws the substation, feeder and local services. Storage is connected at a defined point where it can contribute to the operating goal.
++ flow | Substation | Feeder | Distribution services | Loads
+## Give voltage and capacity their own checks
+A proposal can pass an energy balance and still need separate network studies. Review equipment ratings, load behavior and expected voltage under the specific connection conditions.
+## Schedule around the evening peak
+In an illustrative case, the feeder needs 200 kW of support for two hours. That equals 400 kWh delivered before accounting for losses, reserve and operational constraints.
++ compare | Support power 200 kW | Duration 2 hours | Delivered energy 400 kWh
+## Compare a shifted charging block
+Some managed charging loads may move away from the highest-use hours. The scenario maintains a deadline for vehicle readiness so the apparent benefit reflects real operating needs.
+## Keep measurement quality in the design
+Write which readings are measured, which are estimated and what happens when a meter becomes unavailable. An operator needs to recognize an incomplete state.
+## Give dispatch rules boundaries
+Set staffed ownership for operating limits and decision escalation. The illustrative schedule reserves energy for agreed network needs before taking on additional commitments.
+## Show the pathway to normal service
+A planned control transition starts with coordination on responsibilities and commissioning checks. Document how changes to operations are tested and communicated to the team.
+## Compare a different investment
+A feeder upgrade can add physical capacity and storage can provide time-limited support. Compare timing, service conditions, cost and failure recovery for each portfolio.
++ scenario | Feeder reinforcement: Add physical capacity for continued growth. | Storage support: Deliver planned capacity for a bounded window. | Managed demand: Move flexible loads without losing their required service.
+## Pilot at one node
+Capture a baseline load profile and run representative operating cases with agreed test plans. Compare delivered service against the same conditions used in the proposal.
+## Define the decision that follows
+Proceed with the proposal if the pilot demonstrates usable capacity for the stated duration and acceptable reliability. Revisit equipment selection if either shortfall recurs.
+@086 | Technology field report | Growers and agricultural technology teams | practical field photography direction | #4a4126 #fff4da #f3cf70 | sans | weathered notebook and sensor traces
+! https://ers.usda.gov/data-products/charts-of-note/110550
+## Take fewer measurements with a purpose
+Field Notes follows a fictional grower deciding when to irrigate two trial blocks. A useful sensor reading changes a choice about where, when or how much to irrigate.
+## Walk the line before buying devices
+Map pressure differences, steep grades, soil variation and practical access. Place instrumentation to test a hypothesis formed during the walk.
+## Measure a zone before making a map
+Start with a bounded zone and cross-check the readings with a field observation. Extend the instrumentation after the measurement method makes sense on one test plot.
++ flow | Place sensor | Confirm reading | Observe crop | Record decision
+## Compare decisions rather than screen time
+On the example farm, two blocks are irrigated using different decision routines. The team records total water applied and any yield or quality differences with their measurement limits.
+## Make the cost of missing data visible
+Log battery gaps, broken cables and records lost while offline. A useful dashboard can show the date of the last reliable sample and leave gaps distinguishable from zero.
+## Bring the system to harvest
+Create an export that retains locations, units and timestamps. Analysts and growers can then interpret the season without having to retain the original device.
+## Set a small technical service budget
+Training time, sensor checks, vendor support and replacement parts all belong in the trial budget. Choose a fallback when the main service cannot be reached during irrigation.
+## Read adoption in its context
+USDA economic research reports differences by farm size and by technology. Use that as a prompt to ask about equipment fit and capital access, rather than assuming all digital tools have the same path.
+## Choose the decision worth testing next
+A farm review brings back one decision that improved and one that still took too much effort. Choose which measurement, if any, addresses the remaining bottleneck.
+@087 | Design strategy | Product, service and procurement teams | modular product disassembly | #eff0de #273229 #37654d | sans | replaceable seat and return loops
+! https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30002PR5.TXT
+## Begin with a chair built to be used again
+Second Life follows an illustrative office chair designed around repair, resale and recovery. The test is whether a real service team can use each pathway.
+## Locate the part that fails first
+Inspect returned chairs and record which components forced retirement. An example complaint register separates worn casters, torn upholstery, loose fasteners and broken frames.
+## Draw the assembly in reverse
+Map the tools, fasteners and time needed to extract the first repair part. Validate the sequence on a used and dirty product as well as a fresh sample.
++ flow | Access | Release | Replace | Verify
+## Allow for imperfect returns
+The condition check makes three routes clear: ready to reuse, repairable with a known part, and requiring material recovery. Give inspectors criteria and room to handle ambiguous cases.
+## Test what the warehouse needs to know
+A date and model mark help staff choose a compatible part. Put the mark somewhere accessible on an assembled chair and match it to the spare-parts catalog.
+## Price repair into the service
+A simple agreement can include spare-part availability, lead time and assembly support. Seize the chance to reduce unplanned work before counting any environmental benefit.
+## Design the return as part of delivery
+Use outgoing truck capacity for scheduled pickup where practical. Estimate handling and transport for the actual route and quantity instead of assuming every loop is short.
++ map | Customer site | Sorting hub | Repair facility | Next user
+## Sort clean material with a real outlet
+Confirm what the chosen recovery partner accepts. A durable material mark and clear disassembly instructions help ensure the parts arrive in the intended streams.
+## Show what a life-cycle comparison assumes
+Define a service unit such as one furnished seat-year. Show durability, service trips, cleaning and end-of-use assumptions before comparing a revised model against a conventional one.
+## Record what actually came back
+Number shipped and number returned belong together. Track return condition and service pathway in a small implementation record with inspection notes.
+## Simulate an old model at a new site
+Ask purchasing and service teams to maintain a prior-year model that has moved offices. Observe where part identification, paperwork or storage breaks the repair plan.
+## Launch the replacement piece first
+Pilot a single well-documented spare with a small customer group. Expand to another assembly only after service teams have repaired the first part using repeatable instructions.
+@088 | Conservation presentation | Landholders, conservation groups and donors | layered forest contour folio | #263c2e #f2f2d6 #d1df83 | serif | canopy gaps and riparian connections
+! https://www.fao.org/forestry/our-focus/forest-management/assisted-natural-regeneration/en
+! https://www.fao.org/sustainable-forest-management/toolbox/modules/forest-and-landscape-restoration/basic-knowledge/en/
+## The forest has neighbors
+Boreal is a fictional conservation organization. A watershed example follows land where mature stands, working woods, streams and open patches meet.
+## Start with mapping what can be verified
+Compare aerial imagery with a walk and with landholder accounts. Mark canopy cover, water crossings, access routes and the locations still needing direct observation.
+## Protect intact forest where feasible
+Map the highest-quality forest patches and discuss pressures affecting them. Establish durable agreements and name the people responsible for monitoring them.
++ map | Core stand | Stream corridor | Working forest
+## Read the corridor below the canopy
+A corridor's usefulness can depend on width, cover, disturbance and species. A shaded stream and a narrow strip across a road do different ecological jobs.
+## Ask what can regenerate
+If nearby seed sources and site conditions are favorable, natural regeneration may fill some gaps. Compare that approach with targeted planting where additional support is needed.
++ compare | Natural regeneration | Targeted planting
+## Keep temporary events in the record
+A windthrow, drought or fire can change the apparent trajectory of a stand. Record the event and assess whether the current goals and methods still fit after it.
+## Collect a few interpretable indicators
+Measure survival where planting occurred and monitor the establishment of desired species where it did not. Keep mapped habitat connections and water conditions in the wider assessment.
+## Make the partnership legible
+The fictional watershed group publishes land commitments and work windows. Residents can ask how a change affects trails, maintenance access, farming, or nearby homes.
+## Keep an unplanted comparison area
+Measure a similar untreated patch and record why it offers a reasonable comparison. This helps the field team distinguish intervention effects from a season that helped every patch.
+## Talk to people who work across the boundary
+A protected parcel can gain or lose benefits through management choices nearby. Discuss runoff, access and disturbance with adjacent holders before deciding where the first partnership should operate.
+## List what the aerial record cannot tell you
+Canopy imagery can show a gap and its progression. A field visit adds details about young trees, invasive cover or trail disturbance that may alter the interpretation.
+## Fold local evidence into the next season
+Ask the monitoring crew to nominate a plot that needs a different visit schedule. Keep earlier methods recorded so any shift in the monitoring design can be understood.
+## Test funding beyond the first planting date
+Allocate resources to monitoring and follow-up during the years when early results can still change. A grant proposal should show how an unsuccessful planting would be assessed.
+## Share reports as maps and records
+Publish a sketch of planned and completed areas with explanations anyone can read, plus field schedules and methods for partners who need to reproduce the observations.
+## Recognize who is still missing from the table
+Invite people responsible for land and water use to define outcomes alongside forest specialists. Seek feedback before an intervention that changes common access.
+## Keep sight of the watershed between visits
+Support a regular cycle of field verification, consultation and maintenance planning. Over time, that work gives a community grounds to assess how the forest is changing.
+@089 | Environmental science keynote | Public science audiences and educators | immersive blue ocean sections | #081f39 #edf8ff #72d9ec | sans | moving contours and float observations
+! https://oceanservice.noaa.gov/facts/current.html
+! https://oceanservice.noaa.gov/facts/thermocline.html
+! https://oceanservice.noaa.gov/facts/conveyor.html
+! https://oceanservice.noaa.gov/facts/light_travel.html
+! https://oceanacidification.noaa.gov/what-is-ocean-acidification/
+! https://science.nasa.gov/earth/earth-observatory/what-are-phytoplankton/
+! https://argo.ucsd.edu/how-do-floats-work/
+## Put an instrument in the water
+Blue Planet follows an imaginary observing voyage. A drifting instrument will help us understand how the ocean carries energy, supports life and records changes.
+## Mark the instrument's first position
+The point on a map is a starting coordinate, not a fixed station. Following how observations change with depth and time helps separate movement from local change.
++ map | Deployment point | First drift | Profile reported
+## Watch wind tow the surface
+Winds transfer momentum to ocean water. Coastlines and Earth’s rotation help shape where that moving water gathers and where it is deflected.
+## Distinguish tides with the timescale
+Currents in a narrow inlet can reverse with the tides. Trace velocity over time before deciding whether a movement belongs to local tides or a broader flow.
++ compare | Tidal exchange | Wind-driven surface current
+## Feel the change beneath the surface
+A depth profile of temperature can cross a strong gradient. Oceanographers often call that transition a thermocline, where water temperature changes rapidly with depth.
+## Measure salinity along with temperature
+Temperature and salinity influence water density. Where conditions allow relatively dense water to sink, the surface observations tell only part of the circulation story.
+## Follow a deep water mass
+Deep circulation forms part of the exchange between basins and layers. A conveyor is a teaching image, while actual pathways include branches, mixing and regions of slower movement.
++ flow | Surface exchange | Dense water sinks | Deep pathways | Return toward surface
+## Find the edge of useful sunlight
+Light dims with depth. Near the surface, suitable light can support photosynthesis, while changes in clarity can move the depth of productive waters.
+## Meet organisms that change the color
+Phytoplankton carry pigments that affect the light returning from water. A satellite can record a wide pattern, while samples let scientists check what the pattern represents.
+## Bring deep nutrients back toward light
+In upwelling regions, deeper water can rise and carry nutrients into sunlit waters. The added supply can support phytoplankton growth when other conditions fit.
++ flow | Deeper reservoir | Upwelling | Sunlit ecosystem
+## Look across the web of meals
+Food can move through many branches from microbes and plankton to larger animals. Some matter is recycled near the surface and some sinks.
+## Watch the export
+Sinking organic particles carry carbon into deeper layers. Organisms consume and transform much of this material on its way, changing where carbon stays or returns to other reservoirs.
+## Read the change in seawater chemistry
+When the ocean absorbs more carbon dioxide, the chemistry shifts toward lower pH and changes the availability of carbonate ions. The response of organisms depends on species and local conditions.
+## Pair a ship sample with a satellite pass
+Ship observations give context on what is present at one location and depth. A nearby satellite overpass can show how far the observed surface feature extends.
++ compare | Ship sample at depth | Satellite surface field
+## Let a float build the middle view
+Profiling floats help improve coverage over repeated dives and ascents. Argo instruments commonly measure temperature, conductivity and pressure as they profile the water column, then use those readings to calculate salinity.
+## Turn measurements into a map of confidence
+Surveys have gaps. Date the observations, identify which layers were sampled and mark where a map relies on interpolation or a model.
+## Compare a coastal site and open water
+The coast receives runoff, sediment and stronger local tidal signals. An open-water station may capture broad seasonal changes on a less sheltered route.
+## Make a chart choose a baseline
+A temperature anomaly is a difference from a defined reference. A viewer needs the measuring period, location or area, depths and units to understand it.
+## Put people on the chart
+Ask what a fishing crew, a port operator and a coastal scientist each need from the same observing region. Their tasks call for different spatial and temporal detail.
+## Ask the next instrument a specific question
+Choose where a new temperature profile would clarify an uncertain part of the voyage. State which reading would change your interpretation of what you have already seen.
+## Trace the voyage again without the map
+Describe the course in your own words: launch, drift at its programmed depth, profile during ascent and data sent back from the surface. Explain how each step adds evidence the earlier step could not provide.
+## Return to a layered ocean
+At the end of the voyage the surface still resembles a single sheet of blue. Below are exchanges of heat, matter and life that instruments help us separate, connect and follow over time.
+@090 | Community resilience proposal | Emergency planners, utilities and community groups | resilient civic systems diagrams | #213139 #f6f2e1 #f9c879 | mono | critical-load branches
+! https://www.energy.gov/cmei/femp/articles/islanding-microgrid
+## Define the services before the hardware
+Beyond the Grid follows fictional Moss Junction through a multi-day outage planning exercise. Food refrigeration, public communications, and a shared comfortable room come first.
+## Draw the places that deliver those services
+The library, cooling center and food storage occupy different buildings. A community exercise measures how people reach them and how operators communicate when normal channels fail.
++ map | Library notices | Cooling center | Food storage
+## Separate momentary and sustained demand
+An example resilient-hub model assumes a steady 30 kW for four hours, or 120 kWh delivered. Peaks, losses, loads outside those hours and reserves need separate accounting.
++ compare | Critical power 30 kW | Modeled window 4 hours | Delivered energy 120 kWh
+## Compare ways to maintain the service
+Building retrofits can reduce critical demand. A microgrid can operate disconnected from the main grid under proper design, and community coordination can move some services to resilient buildings.
++ scenario | Reduce critical load: Improve cooling and insulation so each essential service needs less energy. | Local microgrid: Evaluate distributed power and storage at a defined electrical boundary. | Shared service hub: Move selected emergency services to a staffed resilient building.
+## Establish utility and operator roles
+Project agreements identify who manages interconnection, which qualified people can operate equipment and how service notices reach residents.
+## Count people who need a ride
+A service hub has value only to the people it can serve. Test routes, vehicle access, space, staffing and family needs before claiming a coverage figure.
+## Practice a low-input communications plan
+The fictional pilot designates in-person notice points and printed signs, with phone and radio procedures owned by emergency planners. A visitor can verify which locations are open.
+## Exercise the scenario in daylight
+Run a tabletop rehearsal with utilities, building staff and volunteers. Then assess what a longer outage would change for staffing, supplies and transport.
+## Keep a separate log of operating costs
+The capital budget has to sit beside training, testing, maintenance, fuel if used and storage replacement allowances. Identify which budget owner bears each cost.
+## Reconcile what the dashboard and room tell you
+In the example exercise, building power availability receives a separate status from public access. A staffed door and a working room matter as much to residents as electrical output.
+## Publish the commitments people rely on
+Keep a plain-language map with activation conditions, routes, support numbers and expected services. Update it when the project chooses new buildings or hours.
+## Approve feasibility before purchasing capacity
+The next step is a verified demand profile and review with community partners, qualified designers and the utility. All sites, loads and operating scenarios in this deck are illustrative.

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Conceptual temperature profile curves sharply through a thermocline between warmer surface and cooler deeper water</title>
+  <defs>
+    <linearGradient id="depth" x2="0" y2="1">
+      <stop stop-color="#3fabc6"/>
+      <stop offset=".22" stop-color="#347dac"/>
+      <stop offset=".55" stop-color="#153e75"/>
+      <stop offset="1" stop-color="#0b2546"/>
+    </linearGradient>
+    <pattern id="lines" width="30" height="25" patternUnits="userSpaceOnUse">
+      <path d="M0 15q7-6 15 0t15 0" stroke="#c0eaf2" stroke-opacity=".23"/>
+    </pattern>
+  </defs>
+  <path d="M17 60h607v292H17z" fill="url(#depth)" stroke="#5e9dbc"/>
+  <path d="M17 60h607v292H17z" fill="url(#lines)"/>
+  <path d="M17 130h607v103H17z" fill="#6690b1" fill-opacity=".4"/>
+  <path d="M17 130h607m-607 103h607" stroke="#bae3ea" stroke-opacity=".72" stroke-dasharray="6 6"/>
+  <rect x="299" y="66" width="310" height="279" fill="#0a2745" fill-opacity=".5"/>
+  <path d="M348 94v222h237m-12-6 12 6-12 6m-231-20 6 10 6-10" stroke="#c0dee8" stroke-width="1.5"/>
+  <path d="M571 94 C570 154 533 151 489 171 C428 196 400 234 391 253 Q378 290 377 314" stroke="#eecc91" stroke-width="5" stroke-linecap="round"/>
+  <path d="M443 195h44l17-26" stroke="#fff0d0" stroke-width="1.5"/>
+  <g fill="#edf9ff" font-family="system-ui,sans-serif" font-size="17" font-weight="650">
+    <text x="34" y="103">Warmer surface water</text>
+    <text x="34" y="191">Thermocline</text>
+    <text x="34" y="281">Cooler deeper water</text>
+    <text x="399" y="338">Warmer temperature</text>
+  </g>
+  <text x="328" y="220" fill="#edf9ff" font-family="system-ui,sans-serif" font-size="15" transform="rotate(-90 328 220)">Depth increases</text>
+  <text x="19" y="380" fill="#bde5ec" font-family="system-ui,sans-serif" font-size="16">Illustrative profile · layer depths vary by place and season</text>
+</svg>

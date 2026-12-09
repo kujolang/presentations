@@ -1,0 +1,316 @@
+@071 | School vision | Founding families and faculty | colorful illustrated workbook | #fff3dc #1e2143 #78429b | sans | folded prompts and field sketches
+## Begin with a school day worth repeating
+Tomorrow School is a fictional model for grades six through eight. Each morning asks students to learn something useful, make their learning visible and practice asking for help.
+## The first question is outside
+Students circle the block and map places where they hear moving water. Later, science and writing lessons give them language to describe what they observed.
++ map | School gate | Pocket park | Storm drain
+## Teach a skill before the project needs it
+On Tuesday, the mathematics lesson works through scale. Project teams use that same method to make a map they can hand to a visitor.
+## A studio needs predictable routines
+Each studio starts by reading the brief and ends by returning supplies and recording one decision. This leaves common materials ready for the next group.
+## Keep quiet learning in the schedule
+The day has a protected reading block and a place to work away from group talk. Teachers meet students during that block to offer additional practice or a new challenge.
+## Ask families what the map leaves out
+Students bring home a draft and invite someone to add a place they use. Family members can respond with a written note, marker or voice recording.
+## Show the revision
+In the student exhibition, each team displays its first map, a marked-up version and an explanation of one change it chose to make.
++ timeline | Observe | Draft | Ask | Revise | Exhibit
+## Record the skill individually
+Students do a short independent task after the exhibition to demonstrate the skills used by the group. Feedback identifies the next thing a student can practice.
+## Open a room for future teachers
+At the founding open house, families and faculty can try the mapping lesson and review what a finished student portfolio would include.
+@072 | Museum keynote | Students and general museum audiences | gallery of material eras | #211a32 #fff6df #eeb875 | mono | punched card to luminous hyperlink
+! https://www.computerhistory.org/timeline/computers/
+! https://www.computerhistory.org/timeline/networking-the-web/
+! https://www.computerhistory.org/storageengine/timeline/
+! https://computerhistory.org/apple-timeline/
+! https://home.cern/science/computing/the-birth-of-the-web/
+## What can a machine remember?
+This history follows the instructions. Each room moves them a little closer to the person asking the question, from the pattern in a card to the link on a screen.
+## Take a card in your hand
+A punched card has physical positions where a hole may or may not exist. When those positions have an agreed meaning, a machine can read what somebody previously prepared.
+## Tabulating is a separate job
+In punched-card workflows, collecting records, ordering them and adding selected fields could be distinct operations. The boxes of cards already reveal how physical organizing became part of computation.
++ flow | Prepare cards | Sort records | Tabulate fields
+## A wired program has a geography
+Early ENIAC programming involved setting switches and routing cables. A changed calculation meant work at the machine as well as work on paper.
+## Put the instructions in memory
+In 1948 the Manchester Baby ran a program held electronically in memory. A coded instruction could now be loaded and accessed by the machine along with the values it calculated.
++ timeline | 1948 Manchester Baby | 1949 EDSAC
+## The operator is part of the machine room
+A program alone could not keep a room-sized computer working. Operators managed input and output, prepared jobs for the machine and helped trace what went wrong during a run.
+## Run a service for other people
+EDSAC began running at Cambridge in 1949 and offered a computing service for researchers. A timetable for shared access makes a new kind of institution around the machine.
+## Give different models an instruction set
+IBM's System/360 family, announced in 1964, spanned several performance levels while keeping much of the instruction model shared. Customers could plan around a compatible family of hardware.
++ compare | Separate instruction sets | One family with multiple models
+## Read the cost of waiting
+A batch user might submit a prepared job and see results later. Interactive time-sharing let several users take turns on a shared resource and see responses during a session.
+## Memory changes its materials
+Magnetic-core memory uses tiny magnetized rings. Semiconductor memories encode states in electronic circuits. Both expose an addressable operation even though their physical storage differs.
+## Hold the processor on a chip
+The Intel 4004 appeared commercially in 1971 after development for a calculator project. Its scale illustrates how microprocessors could enter products that needed their own controller.
++ feature | Processor | Program memory | Input and output
+## Send a message between computers
+In early networked email, the address named a recipient and the machine hosting their account. The at sign helped distinguish those two parts.
+## Open windows on the Alto
+The Xerox Alto, a research system demonstrated in the 1970s, brought a mouse, bitmap display and graphical interaction into prominent view. The network connected it to work beyond its single desk.
+## Take the machine home
+Several late-1970s personal computers arrived as assembled products. They allowed owners to explore computing using machines that could live on a desk or share a household screen.
+## Disks move the project between sessions
+Removable disks gave users physical copies they could label, carry and reload. Those gestures influenced how saving and transferring files were explained.
+## A business desk becomes a market
+IBM introduced its PC in 1981. A growing combination of business applications, compatible peripherals and competing machines helped define what buying a personal computer could mean.
+## Put a document under the pointer
+The Macintosh arrived in 1984 with graphical interaction as a defining part of the product. A new user could learn that working with files involved looking, selecting and moving.
+## Follow a reference across machines
+At CERN, Tim Berners-Lee described the proposal that led to the Web in 1989. Hypertext and network access together made it possible to reach a connected document from another document.
++ map | Reader | Link | Document on another machine
+## The source can travel with the page
+Web pages distinguish the authored document from how a browser displays it. View-source culture gave learners a way to investigate an effect and adapt the underlying structure for a new page.
+## A handset changes the threshold
+Portable computers let people take the machine somewhere else. Networked phones made checking a schedule, photographing a receipt and finding a route part of the moment itself.
+## The server room never left
+A light device can depend on remote databases, network connections and someone else's servers. The earlier communal machine room now exists behind many interfaces that appear personal.
+## Ask where the instruction lives now
+Choose a device today and identify what it remembers on its own, what it requests over the network and which instructions you can change. The answer tells you who can keep the machine useful tomorrow.
+@073 | Platform proposal | School technology and curriculum teams | clean open-book graphics | #eaf3ed #152f37 #166960 | sans | stacked lesson cards
+## A useful lesson survives a missed day
+Open Classroom is a fictional curriculum platform proposed for schools with interrupted schedules and mixed device access. Each lesson package should make sense even when a student starts it alone.
+## Give the first screen an outcome
+Display a clear task and expected study time before lesson navigation. The goal tells a student what they will be able to do after completing it.
+## One lesson, several legitimate routes
+A lesson offers the same essential content in structured HTML and downloadable text. Optional audio provides another way in, with its transcript reachable from the player.
++ flow | Read | Listen with transcript | Complete practice
+## Limit where a connection is required
+Keep the core reading and practice in a small downloadable bundle. Explain which submissions and comments require reconnection.
+## Design around the pause
+A learner saving work at a library computer needs clear feedback and a way to continue later. A prototype distinguishes private saved progress from work shared with a teacher.
+## Align the skill and the feedback
+Every exercise names the skill practiced, shows one worked example and explains the expected reasoning. The learner can compare a response without guessing the scoring logic.
+## Give paper a working place
+A printed lesson carries its own diagram labels, practice instructions and short answer prompts. The student can return the work after class without recreating it on a screen.
+## Protect a class from drift
+Teachers can mark the lesson version used by each group. An erratum updates new copies and gives the class a visible note, while the submitted work keeps its original version reference.
+## Add translations with room to grow
+Plain headings, stable anchors and generous line wrapping help translators. Review text expansion, reading direction and illustration labels in the lesson itself.
+## Examine the places learners stop
+Pilot interviews ask students where they paused, why they left and what let them resume. Log the screen or printed page involved and the kind of device available.
+## Choose a small pilot on purpose
+Test three modules with two classes using different device arrangements. Ask faculty to demonstrate review, export and reuse before committing a semester of curriculum.
+## Show the same lesson three ways
+In the follow-up review, complete one practice task in a browser, with an assistive reading setup and from print. The adoption decision depends on whether each route yields assessable work.
+@074 | Fundraising presentation | Local partners and nonprofit funders | documentary field notebook | #223133 #f6efe0 #8edfcf | serif | village pipe and sampling markers
+## What happens the morning after installation?
+Water for All is a fictional nonprofit initiative. The proposal follows a small piped system after opening day, when working taps rely on maintenance, records and people who know what to check.
+## Map the places water is collected
+Meet residents at collection points throughout the day. Record typical walking routes, places that feel difficult to reach and where people turn when a tap stops working.
++ map | Source intake | Shared tank | Three neighborhood taps
+## Clarify who can stop a service
+A local operating group needs contact information, escalation rules and support when it has to close a compromised tap. Residents need a dependable way to hear about the closure.
+## Start with a full design review
+Local qualified partners lead source assessment, treatment design and testing. A public meeting reviews responsibilities and how households will be informed about any changes.
+## Fund the system and its care
+Of an illustrative $90,000 budget, $45,000 buys installation, $18,000 supports operator training and staffing, $12,000 covers monitoring, and $15,000 is held for contingencies.
++ bars | Installation $k:45 | Operations and training $k:18 | Monitoring $k:12 | Contingency $k:15
+## Make ownership a deliverable
+The proposal requires a maintenance calendar with named tasks and enough access to make repairs. The group agrees who holds spare parts and how emergency costs are approved.
+## Track the hours when a tap fails
+Report unplanned downtime in hours, separately by tap. Pair the record with the cause, the repair path and whether another safe supply was available.
+## Put records where they can be questioned
+Keep a public account of planned work, actual spend and testing status, with support for people who want the information in a meeting or paper format.
+## Give the pilot a defined horizon
+The example allows staged installation, a supervised turnover, then a trial period under the local operating group. Progress depends on authorizations, testing and the readiness of the operators.
++ timeline | Design review | Installation | Supervised turnover | Local operation
+## Pay for continuity at commitment
+Donations fund the setup and documented operating support. Local partners are asked to confirm the reporting dates and who funds repairs when that support ends.
+## Let replacement parts have a route
+List each consumable or wear item, where it comes from and how long the trip can take. Keep an alternative supplier or a practical support arrangement for long-lead essentials.
+## Review queues as an access measure
+Visit during the busiest collection period and ask who comes back later. The team can adjust collection points or schedule only when it knows where time is being lost.
+## Ask the operators for a trial report
+Operators should be able to describe a recent complaint from receipt through closure, including the action on site and any follow-up. Add that record to the funding review.
+## Make exceptions part of the budget
+Choose how price increases, delayed installation and emergency repair would be handled. Give each contingency use a documented purpose and a named approval responsibility.
+## Keep the project small until it keeps working
+Review reliability, repair time, reported access issues and operator workload before adding any tap. Record how the local group weighs each result.
+## Fund the work after the ribbon
+Consider supporting one of the four cost categories, then follow the same public maintenance and budget record through its first year. All case details and amounts are illustrative.
+@075 | Public service proposal | Municipal service owners and residents | uncluttered civic wayfinding | #ecf2f8 #142b46 #285da0 | sans | service counters and status receipts
+## The application starts when a question appears
+Civic Lab is a fictional proposal to improve the street-use permit process. An applicant begins by asking what their event needs, long before they see a form.
+## Write the eligibility page with the desk
+Use the questions service staff answer repeatedly to structure a short introduction. Give people a named path for unusual requests.
+## Turn the checklist into a handoff
+Each required item explains why it is needed, who supplies it and what to do when it is missing. Put examples next to the request to prevent rework.
++ flow | Check need | Gather details | Submit | Track decision
+## Leave room for the case that differs
+The prototype lets an applicant explain an unusual boundary or timing without choosing a false preset. It can route that item for a conversation before the full package is reviewed.
+## Keep document requests honest
+Collect the particulars reviewers actually need, and state how those records are handled. The example service uses separate spaces for public event details and private contact information.
+## Make a receipt that works by phone
+Each successful submission generates a short reference and the next expected action. An applicant can read the reference aloud to a support worker and retrieve the same status.
+## Say why a revision is needed
+A revision request names the item, what reviewers require and how to send it. The rest of the submitted material stays visible so the applicant can understand the context.
+## Simulate an incomplete request
+Walk through a fictional block event with deliberately missing safety contact information. Observe whether a resident can find the correction and confirm it was received.
++ compare | Missing item | Staff request | Corrected packet
+## Test the counter and the web together
+A staff member tries the same case using the assisted path. Check that even when a resident begins in person and follows up online, both channels refer to one case history.
+## Protect the plain-language release
+Schedule a review of instructions with a person who applies rarely, a frequent applicant and someone who answers support calls. Address disagreements before the next intake period.
+## Make an approval useful on the street
+An event organizer may need to print the decision or show it on a phone away from home. Include the permitted location, times and conditions in the approval itself.
+## Give a neighbor enough information to ask
+Publish a local notice with the street segment, closure window and accessible route on it. Provide a contact who can answer questions about the event and its effect on nearby addresses.
+## Decide who updates a date
+Document how an organizer requests a postponement and how staff tell affected teams and neighbors. Link the changed decision to its original permit reference.
+## Measure throughput without losing the difficult cases
+Compare time to first response and completed applications by channel. Include withdrawals, repeat visits and issues raised by applicants who could not submit.
+## Launch with a genuine fallback
+Keep a help line and counter option staffed during the pilot. Document service continuity if the form goes offline during an event deadline.
+@076 | Workshop | Students practicing independent study | tactile index cards and bold counters | #292647 #fff2da #ffca70 | sans | flashcards and elapsed time
+! https://ies.ed.gov/ncee/wwc/PracticeGuide/1
+## Run a small memory experiment
+Read these three words once: lantern, compass, river. Look away and write as many as you can remember. Bring this rough score with you to the end.
++ feature | Lantern | Compass | River
+## Let retrieval happen before checking
+Recall requires producing something from memory. Checking afterward keeps a missing word from being mistaken for a remembered one.
+## Turn a heading into a question
+Replace “The water cycle” on the front of a study card with “What moves water from a surface into air?” Put an explanation and example on the back.
++ compare | Topic heading | Answerable question
+## Spread the work over more than one day
+Choose three short study appointments instead of repeating all cards in one sitting. At each appointment, begin with a recall attempt before reopening your notes.
++ timeline | Today | In two days | Next week
+## Blend problems once the basics are familiar
+Mix a few line-graph, fraction and estimation questions. Deciding which method to use becomes part of the practice.
+## Score the explanation
+Mark which step was missing or incorrect, then write one short correction. Give yourself a sketch or definition to reconstruct on the next attempt.
+## Choose a realistic practice target
+One lesson and four prompts are enough for a first test. Add more only once you have used the repeat appointments and can judge the workload.
+## Return to the three words
+Write the words from the first slide before checking. Compare this result with the opening score and name a detail that helped you find one of them.
+## Carry the method to tomorrow
+Choose one idea you need to remember next week. Write a recall prompt now and schedule the first check before you leave the workshop.
+@077 | Classroom lesson | Middle-school science learners | undersea field sketchbook | #092d3c #edfaff #79e2ca | sans | descent through a water column
+! https://oceanservice.noaa.gov/facts/light_travel.html
+! https://origin.oceanexplorer.noaa.gov/ocean-fact/seeps-vents/
+## How far can a sunbeam go?
+The distance depends on water conditions and light intensity. Start with sunlight near the surface, then follow what changes as the class descends through the water column.
++ timeline | Near surface | Dim water | Darkness
+## Follow light as it thins
+In clear water, enough sunlight for much of ocean photosynthesis is generally concentrated near the surface. Suspended material can change how quickly a beam fades.
+## Meet the drifting producers
+Microscopic phytoplankton use light to make organic matter. A sample that looks clear to the eye may still contain many organisms.
+## Connect a meal to a route
+In a simple food web, plankton can be eaten by small drifting animals and those can feed fish. Real food webs branch as organisms change diet and share prey.
++ flow | Phytoplankton | Small grazers | Fish
+## Enter the twilight band
+From about 200 to 1,000 meters, limited natural light may help an animal see forms above it. There is too little light in this band to sustain photosynthesis.
+## Up at night, down by day
+Some marine animals shift depths daily. Light cues, access to food and the risk of being eaten are among the factors researchers examine.
+## Bring a lamp past the sun's reach
+Below the depth where detectable daylight ends, an illuminated camera reveals only a small area at once. An unseen animal may sit just outside the beam.
+## Let organisms provide the light
+Bioluminescence is light produced by living organisms. Depending on the animal, the light can be used in communication, feeding or defense.
+## Sink an imaginary particle
+The small bits of organic material falling from above are one food source for deep-water communities. Many particles are consumed or transformed before reaching the seabed.
++ flow | Surface production | Drifting particles | Deep consumers
+## Compare a vent community
+In some deep-sea vent systems, microbes obtain energy from chemical reactions. Those organisms can form the base of a local food web without relying on local sunlight.
+## Choose instruments for the question
+A camera shows forms and behavior in its field of view. A water sample, light sensor or temperature profile describes different parts of the same station.
+## Rebuild a depth diagram from memory
+Sketch the lighted surface, twilight and dark layers. Place one kind of observation and one plausible energy source beside each, then explain your choices to the class.
+@078 | Accessibility keynote | Frontend designers and engineers | high-contrast annotated interface | #202524 #f6faee #bde964 | mono | focus traversal and landmarks
+! https://www.w3.org/TR/WCAG22/
+! https://www.w3.org/WAI/ARIA/apg/
+## Start with a complete task
+Make a test subject find a library room, choose a time and confirm a booking. The important evidence is where a person can move, understand and finish.
+## Follow the screen by keyboard
+Begin with Tab and check what receives focus and in which order. The route should follow the task as presented and the current element should be easy to identify.
++ flow | Find room | Choose time | Confirm | Receipt
+## An outline needs space
+Focus indicators must remain visible near page edges, overlapping elements and sticky headers. Try zooming before reviewing the first and last visible controls.
+## Use buttons and links for their jobs
+A link goes to a destination. A button performs an action such as revealing filters or submitting a booking. Browser behavior, names and assistive technology semantics support the distinction.
+## Make a list of landmarks worth using
+A heading and appropriate structural elements help navigation. Compare reaching the booking form by headings with tabbing through the full page.
+## Give error text an address
+When a field fails, place the error beside that field and associate it programmatically. A summary can aid recovery when several errors are spread across a long form.
+## Let the status stay visible
+A confirmation can appear on the page with a clear reference. If it is a dynamic update, review how an assistive technology user discovers it without a disruptive focus change.
+## Check the chart as information
+Label categories, units and the main finding. Add a complete textual equivalent when reading exact values is necessary and verify it remains associated with the chart.
++ compare | Chart labels | Written result | Data table
+## Move without requiring motion
+A demonstration can use movement to illustrate the sequence while leaving every state understandable when animation is disabled or reduced.
+## Watch reflow under pressure
+Increase type and test a narrow screen. The same booking and cancellation controls must be reachable with readable content and no avoidable sideways scrolling.
+## Give every icon a job
+A calendar-shaped control needs an accessible name that describes what it does in this setting. An icon beside already descriptive text can stay out of the accessibility tree.
+## Advertise the free slot in two ways
+Use a text status in each time option as well as any color cue. Make the selected state apparent to people using visual interfaces and assistive technology.
+## Close the calendar without a detour
+Review how focus enters a dialog, which controls it can reach while the dialog is open, and where it returns when the dialog closes.
+## Explain the irreversible part before submission
+A charge, cancellation window or requirement to bring identification belongs before confirmation. Read it aloud on a small screen to make sure someone can locate it without scanning fine print.
+## Try the alternative input before release
+Combine automatable rules with keyboard, screen reader and zoom tests, plus user evaluation where possible. Document tools, versions, criteria and any remaining work.
+## Leave the tester a repeatable path
+Provide a sample search, a slot to select, what confirmation looks like and how to cancel. Re-run that path as the service changes.
+@079 | Civic institution vision | Library trustees, staff and community partners | welcoming public floor plans | #f1eada #2b372d #576d39 | serif | neighborhood reading rooms
+## A public building holds unfinished work
+This fictional vision follows a library day from the earliest drop-off to the last evening meeting. Each hour has a different reason for sharing space.
+## Let the front door explain the building
+Visitors see the welcome desk, immediate seating and a direct route to the main collection. Event notices sit where a person can step aside and read them.
+## Make a quiet route past the busy hour
+A side aisle reaches the reading room while the children's program is arriving. Staff can keep sightlines clear without turning study seats into checkpoints.
++ map | Welcome | Busy room | Quiet route
+## Give group work a door
+Shared workrooms make video calls, lessons and public service appointments possible. The booking process includes a way to request help and different equipment.
+## Design around the shelf people return to
+The public can browse the most-used part of the collection without crossing a queue. Display heights and reach depend on who uses the materials and how they find them.
+## Keep public technology public
+Offer guest access at workstations and make session practices legible. Reserve a separate help area for sensitive tasks so others need not see the screen.
+## Restore the room between uses
+Community programs use furniture stored near the room and floor layouts simple enough to reset. Set staffing and cleanup expectations when a booking is approved.
+## Take the collection outside through partners
+Coordinate rotating shelves and programs at neighborhood sites. The library is responsible for schedules and a clear contact when a place changes.
+## Build the after-hours boundary deliberately
+The community room, accessible restroom and one entry can be kept open after the full library closes. The rest of the floor can be secured while a meeting ends.
++ flow | Open vestibule | Shared room | Closed collection
+## Write a staffing pattern first
+Match host coverage and equipment support to the busiest program times. Show who pauses another duty when a visitor needs longer help.
+## Choose metrics people can understand
+Track public room hours, booking success by channel and how quickly equipment is repaired. Invite residents to read the numbers beside written user experiences.
+## Trial the library before building
+Mark out one future room arrangement in an existing building and host an ordinary program. A trustee should watch setup and closing as well as the event.
+@080 | Annual impact report | Community members, funders and volunteers | humble report with ledger margins | #f5ebe7 #432e2b #814838 | serif | attendance ledger and handwritten routes
+## An open door can be measured
+This fictional annual report follows Bridge Room, a community organization pairing short courses with practical help. Numbers report illustrative activity and outcomes at different levels.
+## Start with the repeat visits
+Eighty illustrative households attended at least once and 46 returned during the year. A repeat visit can signal the program is useful, but a household may also have completed a one-time task.
++ bars | Attended households:80 | Returning households:46
+## Follow one composite household
+In an invented example, Hana visits for help sending a form. She later returns to use a practice computer with her brother. Composite characters illustrate how programs connect while protecting real identities.
+## Account for the people who could not reach us
+Staff record known turn-aways, hours with full rooms and periods when demand is unclear. That evidence helps distinguish a waiting list from a quiet room that is difficult to access.
+## Show one outcome with its denominator
+In the illustrative skills course, 30 participants submitted a final task and 24 met its criteria. Twelve additional enrollments did not submit, so the total enrolled was 42.
++ bars | Enrolled:42 | Submitted:30 | Met criteria:24
+## Read the operating costs alongside the story
+The fictional $72,000 annual spend covers $42,000 in staffing, $16,000 in space and $14,000 in materials and participant support.
++ bars | Staff $k:42 | Space $k:16 | Support $k:14
+## Name the change we would make
+The next offer tests one extra session outside weekday working hours. The team will look at new attendance, return rates and cost before making it permanent.
+## Record the work of volunteers
+Volunteer shifts are a separate contribution from cash spending. Staff still carry responsibility for facilitation standards, follow-up and keeping private information secure.
+## Keep outcomes separate from activity
+A warm room made available is an output. A participant completing a specific task can be an outcome when the program records what changed and how that was assessed.
+## Say how voices reached the report
+The example team uses voluntary exit responses and adds a note about missing responses. Readers can judge what part of the program the comments represent.
+## Put next year's promise on a calendar
+The fictional board will revisit the extra session after two months. The report names what evidence will be available by then and how a change will be announced.
+## Invite the public to watch the decision
+At the annual meeting, share the illustrative dashboard beside the accounting detail, read the proposed schedule and take questions about which service should grow.

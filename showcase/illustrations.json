@@ -1,0 +1,60 @@
+{
+  "100": {
+    "The diagram marks a place to act": "stop-plan",
+    "Let the place keep talking": "display"
+  },
+  "096": {
+    "The borrowed atlas": "atlas",
+    "How the plains make room": "elevators"
+  },
+  "047": {
+    "The cap gets its own frame": "cap",
+    "The package opens in one direction": "box",
+    "Place the objects in reach": "objects",
+    "Paper can set the tempo": "card"
+  },
+  "003": {
+    "A finding needs a reason": "evidence",
+    "Three teams share the result": "recipients"
+  },
+  "008": {
+    "Place a boundary on ownership": "ownership",
+    "Separate migration from deployment": "migration"
+  },
+  "065": {
+    "Draw the floodable edge first": "flood-edge",
+    "Put the tower on the ground": "ground-floor",
+    "Scenario B shares the line": "station-streets"
+  },
+  "072": {
+    "Take a card in your hand": "punched-card",
+    "A wired program has a geography": "wired-program",
+    "Memory changes its materials": "memory-materials"
+  },
+  "017": {
+    "The business in one job": "pump",
+    "Show the earnings bridge": "earnings"
+  },
+  "021": {
+    "The plan begins with an object": "casting",
+    "Photograph the work in progress": "fixture"
+  },
+  "040": {
+    "Wait for another crossing": "crossing",
+    "Let starlight skim the atmosphere": "atmosphere",
+    "Compare light in and out of transit": "spectrum"
+  },
+  "057": {
+    "Carry an accent across a cut": "match-cut"
+  },
+  "058": {
+    "The lane belongs to deliveries": "delivery",
+    "The corner changes at the school bell": "crosswalk",
+    "Rain relocates the evening": "rain"
+  },
+  "089": {
+    "Feel the change beneath the surface": "thermocline",
+    "Follow a deep water mass": "deep-circulation",
+    "Let a float build the middle view": "float-cycle"
+  }
+}

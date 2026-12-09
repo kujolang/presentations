@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Ocean depth section with surface and deep currents and a profiling float</title>
+  <defs>
+    <linearGradient id="blue" x2="0" y2="1">
+      <stop stop-color="#438fba"/>
+      <stop offset=".28" stop-color="#186491"/>
+      <stop offset="1" stop-color="#081f39"/>
+    </linearGradient>
+    <linearGradient id="silt" x2="0" y2="1">
+      <stop stop-color="#1a5062"/>
+      <stop offset="1" stop-color="#0d233c"/>
+    </linearGradient>
+    <linearGradient id="ray" x2="0" y2="1">
+      <stop stop-color="#a6e7dc" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#a6e7dc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 63q49 12 94 0t83 0q59 11 122-2t117 1q49 11 108 0t116 0v338H0z" fill="url(#blue)"/>
+  <path d="M0 63q49 12 94 0t83 0q59 11 122-2t117 1q49 11 108 0t116 0" stroke="#a8eef0" stroke-width="2"/>
+  <path d="M61 64l102 245h46L94 65zm87 3 115 251h89L179 64zm133-3 112 216h42L311 59z" fill="url(#ray)"/>
+  <path d="M0 349q44-2 99-15l57-15 39-42 61 62 73 23 75-3 40-23 54-30 57 16 85-34v112H0z" fill="url(#silt)" stroke="#3d7c8a" stroke-width="1.5"/>
+  <path d="M0 372q54 1 99-10t67-17l38-40 34 38 68 35 85 6 96-50 72 13 81-30M41 395q73-5 141-28l21-20 53 29 53 17m127 3 80-40 49 15 75-29" stroke="#5c9faa" stroke-opacity=".3"/>
+  <g stroke="#91e9e3" stroke-width="1.5" stroke-linecap="round">
+    <path d="M38 110q56 17 123-1t129 2q53 16 109 7t150-18m-19-6 19 6-16 10"/>
+    <path d="M87 133q46 13 95-2t91 0q63 18 127 10" opacity=".55"/>
+    <path d="M591 127q-2 63-43 90t-113 39q-60 10-123-4-61-14-122-1t-113 29m16 4-16-4 13-12" stroke="#7ebddb"/>
+    <path d="M564 140q-3 57-53 79t-98 23" opacity=".45"/>
+    <path d="M131 230q49-1 91-13t109 4q41 11 79 1m-14-4 14 4-12 7" opacity=".55"/>
+  </g>
+  <path d="M321 61c-6 37-10 89-3 141s26 87 30 113" stroke="#f4df9f" stroke-width="1.5" stroke-dasharray="3 6"/>
+  <circle cx="321" cy="63" r="7" fill="#f8e6ab" stroke="#345c6a" stroke-width="3"/>
+  <g transform="translate(313 175) rotate(-9)">
+    <rect x="0" y="0" width="14" height="43" rx="6" fill="#f2b66c" stroke="#fff1c6" stroke-width="1.5"/>
+    <path d="M7-10V0m-7 8h14m-14 25h14" stroke="#fff1c6"/>
+  </g>
+  <circle cx="348" cy="316" r="4" fill="#e9d298"/>
+  <g fill="#8ce3df" opacity=".7">
+    <path d="M83 149c11-7 24-7 40 1l11-6-1 13-10-5c-18 8-30 8-40-3zm-29 13c9-5 18-4 26 0l8-3v8l-8-4c-12 7-22 7-26-1zm110-16c7-4 16-4 24 0l6-3-1 7-5-3c-10 5-20 5-24-1z"/>
+    <circle cx="115" cy="88" r="2"/><circle cx="122" cy="96" r="1.5"/><circle cx="145" cy="91" r="2"/>
+    <circle cx="480" cy="195" r="2"/><circle cx="466" cy="208" r="1.5"/><circle cx="459" cy="198" r="2"/>
+  </g>
+</svg>

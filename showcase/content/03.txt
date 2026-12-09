@@ -1,0 +1,301 @@
+@021 | Manufacturing keynote | Midwest manufacturers, workers and training partners | Charcoal factory plates with safety orange and steel | #242827 #f1eee2 #ffa756 | mono | Assembly from casting to crate
+## First light on the line
+The fictional Detroit Works redevelopment starts in an empty machine bay on the west side. By shift change, that bay must explain what it can make, who can make it and when the first qualified part can leave.
+## The plan begins with an object
+A modest electric drive housing pulls the proposal into focus. Its mounting faces, bearing seats and cooling passages let the team discuss casting, machining, inspection and assembly through one part.
+## Walk the first ten feet
+Incoming housings enter a receiving area next to quarantine and clean stock. Operators can identify a new batch and move a suspect delivery aside without blocking a forklift aisle.
+## Quality starts with the drawing
+The design team records the surfaces that need precise alignment and the reason each one matters. The supplier and machinist agree which surfaces serve as references for inspection.
+## Carry the casting through the plant
+The housing moves through a multi-stage process, and its lot ID accompanies it. That identity connects dimensional inspection, rework and final assembly without a second manual log.
++ flow | Cast housing | Face and bore | Clean and inspect | Assemble and pack
+## Put steel to work twice
+The machine fixture locates the housing for one operation and returns to the same mounting pattern after changeover. Operators test a reference part before moving to production.
+## Photograph the work in progress
+A close view of the fixture and cutter tells the audience where the material actually changes. An assembly drawing beside it explains which dimensions depend on that change.
+## Plan a stop before production
+A measurement outside the approved range holds the part and notifies the shift lead. The team decides who checks the tool, reviews earlier parts and authorizes restart.
+## Connect the two shifts
+A second-shift worker opens the same batch record and sees the tooling adjustment, updated inspection and outstanding questions. The handover adds context while preserving the original observation.
+## Learn from time spent waiting
+Three comparable sample runs show how dwell changes at an intermediate cleaning station. The illustrative measurements are minutes from queue arrival to scheduled processing.
++ bars | Early sample:36 | Staged totes:24 | Scheduled pickup:17
+## Ask who designed the workstation
+The assembler describes where the new housing catches on a locating pin. Their observation leads to a fixture change that is tested on representative units.
+## Train at a safe practice station
+The training partner gives apprentices a mock fixture, sample drawings and known-good parts to compare. A supervisor verifies readiness before the worker moves to production equipment.
+## Make controls visible to maintenance
+A dashboard distinguishes an exhausted tool-life counter from a rejected inspection measurement. Maintenance can see the station and relevant history before leaving the shop.
+## Retrofit with boundaries
+The working line retains equipment that can perform its job safely and to specification. New sensing and controls are scoped to places where a verified measurement will improve a real decision.
+## Listen to the supplier’s schedule
+A supplier must reserve capacity before the factory’s launch order. An early forecast and a written commitment date help both sides prepare material and labor.
+## Keep an alternate part route
+A machine outage can send qualified work to an approved partner with compatible fixtures and inspection. The buyer verifies what can move and records the expected recovery date.
+## Check energy at the real bottleneck
+The bay measures load when the cutter runs, when coolant pumps circulate and when upstream equipment waits. The observation tells the team which operating change to test first.
+## Build a route for recovered material
+Cast-off material and machining chips have distinct handling requirements. Production segregates them by the buyer’s accepted categories and tracks weights and pickup frequency.
+## Show the cost of a late change
+A relocation of the mounting holes alters the fixture, inspection routine and packaging nest. The change review gathers those owners before production promises a revised ship date.
+## Prove one whole batch
+Receive, machine, check and pack a traceable lot. Record which steps passed first time, which required a correction and whether another shift can reproduce the same result.
+## Ask what travels to the next plant
+The approved drawing, process records and training notes can move. The capacity, local skills and supplier timing need a new check at each site.
+## Back at the loading door
+When the first batch leaves, open one traveler from receiving to shipment and follow it through the people and equipment that made it. Use the record to decide how much capacity to add.
+@022 | Vehicle product reveal | Mobility buyers and fleet engineering teams | Midnight vehicle studio with copper edge highlights | #151a27 #f1f3fa #e8ab79 | sans | Electric chassis layers
+! https://afdc.energy.gov/vehicles/electric-basics-ev
+## The last delivery sets the brief
+Motive is a fictional electric light van built around urban deliveries. The design starts with the final stop of a route, when the driver still needs access to the load and the depot needs a predictable return time.
+## Build around the floor
+A low, wide cargo deck keeps loading height consistent along the opening. Wheel wells, step geometry and divider rails determine which containers fit without rearranging the route.
+## Give the driver an honest view
+A large mirror area and visible loading-zone edges help the driver judge a tight arrival. The cabin keeps current range and the next route action in the same readable area.
+## Reveal the layers
+The underfloor pack sits behind protective structure. The drive unit and cooling circuit occupy separate service areas so a technician can follow a component from removal point to connector.
++ flow | Cargo body | Battery enclosure | Drive and cooling
+## Design a route, then size the battery
+A compact route includes stop density, vehicle load, weather and depot charging time. The fictional pack options illustrate how route assumptions change the design brief.
+## Compare energy across use cases
+These illustrative energy needs represent three modeled routes in kilowatt-hours. They are scenario inputs for a concept, with no tested vehicle range or charging claim.
++ bars | Dense neighborhood:26 | Mixed route:34 | Outer district:43
+## Charge in the duty window
+A van that stays parked overnight may use a different charger than a van assigned across consecutive shifts. The fleet manager compares available power with vehicle return schedules.
+## Let braking energy return
+When conditions permit, regenerative braking uses the drive motor to slow the vehicle and return energy to the battery. Friction brakes remain available for stopping across operating conditions.
+## Plan for a winter route
+Cold weather can change battery behavior, heat demand and road speeds. The route rehearsal includes a cold-start window and the time needed to prepare the cabin.
+## Keep maintenance in reach
+An access panel places common service items within reach from the side. The service plan identifies which tasks require a qualified high-voltage technician and dedicated facilities.
+## Show one concept in use
+A fleet trial would use a route roster, loaded cargo samples and customer-approved access stops. Team members would record arrival readiness, charging completion and time spent loading.
+## Roll the van back into the depot
+The reveal ends where the next route starts. The vehicle returns with a visible charge plan, a retrievable route log and a cargo space ready to configure.
+@023 | Manufacturing capability deck | Sourcing engineers and quality managers | Silver drawing archive with vermilion dimension marks | #e9eceb #1e2d33 #9f402e | mono | Exploded fixture
+## The part one customer could not replace
+Ironline presents a fictional low-volume production job for a valve carrier. A documented process needs to outlive the individual who first learned to make the part.
+## Put the function on the drawing
+The carrier’s reference face sets the mating position. A bore and two bolt relationships affect fit, while less critical edges can use a broader tolerancing agreement.
+## Choose stock and confirm receipt
+Material records distinguish the purchase lot, supplier certification and arrival condition. A quarantine lane holds unresolved stock before it enters the machine schedule.
+## Plan a first operation
+The machinist uses the most stable face for locating the blank. The first cuts create a known reference for operations that follow.
+## Make the fixture explain itself
+Stops locate the blank and clamps retain it. The drawing shows which faces control repeatability and where the operator can inspect placement before cycling.
++ feature | Reference face | Locator pin | Clamping face
+## Compare a direct and flipped setup
+A single orientation can remove a setup stage, but may put a difficult feature beyond tool access. The process engineer compares the reference chain before investing in a fixture.
+## Machine the first article
+The first unit follows the documented route and supplies a complete inspection report. Set-up notes describe which changes were made and what the approved version contains.
+## Design inspection around uncertainty
+The customer and supplier select an inspection method appropriate to the tolerance. A study of repeated measurements distinguishes gauge spread from variation in the sample part.
+## Treat evidence as a deliverable
+The delivery folder includes revision, lot number, test summary and disposition of exceptions. It gives a receiving team enough context to match the part to the order.
+## Work through a supplier change
+If raw-stock lead time changes, engineering compares equivalent candidates and follows the customer’s approval requirements before substituting. The certificate and measurement record remain attached.
+## Preserve the rework boundary
+A failed feature can sometimes be corrected after engineering review. A rework plan names the authorized method and inspection steps without rewriting the original observation.
+## Review one production day
+A customer visits while a job changes from first-piece inspection to ordinary production. The manufacturing team shows how it handles tool replacement and material traceability.
+## Send two parts and the process
+A sample order ships with the inspection and process summaries. The buyer can decide whether the equipment, quality record and communication meet its sourcing needs together.
+@024 | Industrial automation proposal | Factory operations and controls engineers | Dark turquoise plant schematic with paper labels | #123038 #e5faff #6dd9bd | mono | Factory event path
+## A plant that can explain its delays
+Shift Systems follows a fictional packaging line that meets its nightly count while forcing supervisors to reconstruct interruptions from handwritten notes. An event timeline gives those delays context.
+## Keep the control boundary
+Machine controls continue managing the equipment. The analytics layer consumes a defined set of approved signals and gives operators a way to add context.
+## Define shared clock rules
+A timestamp from a label printer may differ from a conveyor clock. Translate events to a shared time base while retaining original times for review.
+## Distinguish a hold from a stop
+A controlled hold keeps equipment ready while the next station clears. A fault requires investigation and follows the plant’s operating procedures.
++ compare | Downstream hold | Equipment fault
+## Make the history local
+A line-level event buffer can retain useful status during a connection interruption. After reconnection it publishes delayed events with their original order and time.
+## Put operators in charge of reasons
+The dashboard can show which station stopped first. The operator adds whether a case jammed or labels ran out after seeing what occurred.
+## Start with the current shift
+Shift view groups active stops, blocked states and open checks. Each row shows time, station and owner so the lead can decide where to go.
+## Illustrative time lost to common events
+Three categories account for most of the fictional shift’s recorded delay. These are minutes in a training dataset.
++ bars | Label replenishment:27 | Case alignment:19 | Downstream hold:11
+## Test an apparent improvement
+Fewer alerts may mean the sensor went quiet. Compare output, event completeness and the floor notes before treating the dashboard as evidence of improvement.
+## Introduce the system in parallel
+Observe one line first and compare two shifts against the existing log. Operators identify event labels and time windows that require a change.
+## Agree who supports each layer
+Controls engineers own the machine signal contract. Operations owns reason categories, and the analytics owner watches collection and display.
+## Start with a bottleneck question
+Choose the handoff you most often reconstruct by phone. The first installation earns its place by answering that one question on a normal shift.
+@025 | Lean training workshop | Production teams and line supervisors | White training board with bold cobalt markers | #f9f7ed #252938 #214fa8 | sans | Work-cell cards
+## Follow the bracket
+A fabrication team will observe a fictional bracket from withdrawal of stock to the assembly bin. The exercise records waiting, transport and touches along the way.
+## Separate touch time from lead time
+Bending and drilling occupy part of the morning. The bracket waits much longer in a staging rack, which means shorter drilling time alone may leave delivery unchanged.
+## Make an aisle map
+Draw the stock bin, press and inspection bench. Walk the path with a person who does the job and record where they need to turn, lift or wait.
++ map | Stock bin | Press | Inspection bench | Assembly bin
+## Find a visible stop condition
+A missing inspection card keeps a bracket from entering the assembly bin. The stop signal identifies where to get help and what evidence closes it.
+## Make materials easy to replenish
+Keep a modest buffer at the point of use and let a clear marker identify when replenishment is due. The team agrees how many parts the real supply route can support.
+## Compare two arrangements
+Move tools needed for the same job into one reach zone during an authorized trial. Observe whether searching, reaching and replenishment are easier across the shift.
+## Log the trial
+The shift lead records output, walking distance and missed replenishment cues for matched orders. Workers can add a note when the setup changes the pace of another station.
+## Share the improvement with night shift
+The night team walks the route and confirms that labels, lighting and stocking work under its conditions. Adjust the new layout before calling it standard.
+## Repeat with a different bracket
+Run the route with a bracket from another batch and compare the same measures. Observe whether the new arrangement works during a changeover, too.
+@026 | Robotics product launch | Automation buyers and operations engineers | Ultramarine motion lab with white joint silhouettes | #101f56 #ecf5ff #83e8fa | sans | Joint trajectory
+## Move a bin without losing sight of the work
+Northstar Robotics presents a fictional arm moving inspection bins from conveyor to rack. The design team begins with what happens when a bin arrives skewed or the rack is full.
+## Define the work envelope
+The arm approaches the conveyor and reaches marked levels of the rack inside a reviewed cell. A site layout accounts for equipment, walkways and service access.
+## Match the grip to the object
+Flat, clean totes can suit a different gripper from vented containers. A trial records the tote dimensions, surfaces and payload range before the engineering team chooses a gripping method.
+## Plan the three moves
+The arm approaches from a clear direction, verifies a secure grasp and travels to the assigned slot. The cycle ends with confirmation that the tote rests on the shelf.
++ flow | Approach | Verify grip | Carry | Release safely
+## Recover from a shifted bin
+A skewed tote prompts a hold and a clear status at the cell. The operator follows the reviewed intervention procedure and records what prevented the cycle from finishing.
+## Define input and output signals
+One signal identifies a bin ready for pickup and another records placement completion. The receiving system uses unique job IDs to keep the conveyor record in step.
+## Teach with empty containers
+An early trial uses test weights and empty inventory bins. Engineering observes movement and cycle states before involving an active production order.
+## Rate and availability are separate
+A faster pick cycle increases potential throughput. A rack that fills early or bins arriving unpredictably can still limit finished placements.
+## Keep behavior predictable on a pause
+When the cell pauses, its interface shows the last completed task and the condition required for the reviewed restart. The affected conveyor state stays visible to the line owner.
+## Model site acceptance
+Validate the cell under its expected loads, rack positions and documented fault cases with qualified staff. Each successful test leaves a result and an identified configuration.
+## Leave maintenance a clear route
+The maintenance plan includes safe access, scheduled inspection points and where to find replaceable parts. A maintenance representative reads it during commissioning.
+## Make space for the next cell
+Draw the tote route before installing a second arm, including wait points and traffic. The first cell’s data can help identify whether the real backlog belongs elsewhere.
+@027 | Engineering consultancy overview | Public asset owners and capital project teams | Blueprint folio with navy section drawings | #eef3f6 #142c42 #315c8d | serif | Layered section cuts
+## Bring one crossing into focus
+Gridform’s fictional commission adds a pedestrian bridge over an active maintenance yard. The design must keep both the public route and the yard’s working clearances viable.
+## Confirm where the crossing can land
+The first visit marks the ends, gradients and adjoining routes. Survey data identifies what can be built before the team develops renderings or sets structural spans.
+## Draw the service yard in section
+Trucks need vertical and turning clearance below. A north-south cut shows the space allocated to vehicle movement beside the depth of the proposed bridge.
+## Give each stakeholder a drawing
+A maintenance lead sees service access and shutdowns. A pedestrian user sees approach slopes, lighting and where the path joins an existing sidewalk.
+## Compare structural concepts
+A simple span can reduce work in the center of the yard. An intermediate support may change material demands and occupy a lane during construction.
++ scenario | Clear span: Preserve the whole drive aisle below while planning for a larger lifted member. | Intermediate support: Compare a shorter member with the effect of a permanent support and new footing in the yard.
+## Put construction staging on the plan
+Delivering a prefabricated member occupies a turning zone and needs a reviewed lifting plan. The owner can agree when that temporary impact is tolerable.
+## Coordinate drainage with adjacent work
+Surface water needs a route to approved collection points. The landscape and engineering teams verify that flow paths avoid doorways, junction boxes and yard access.
+## Locate inspection access
+Maintenance crews need access to bearings, joints and drains after the crossing opens. An access plan shows where checks can occur and where closures need scheduling.
+## Resolve one interface at a time
+Questions about guardrails and lighting sit in a decision register with their drawing reference. Designers can review the same geometry before updating separate sheets.
+## Show the approval sequence
+The example project separates concept review, construction permits and pre-opening acceptance. Completion dates depend on what each authority will need to see.
++ timeline | Concept review | Coordinated detail | Construction and inspection | Operations handoff
+## Follow the crossing after opening
+Document where users wait, gather or change direction near the ramps. The owner can compare these observations with the design assumptions and refine site management.
+## Verify the uninterrupted accessible route
+Walk from each public approach to the opposite sidewalk with the grading and lighting plans in hand. Review crossings, landing space and wayfinding at the points where a drawing can hide an awkward turn.
+## Rehearse the temporary closure
+The construction schedule names the alternate pedestrian route and the days when a truck lane must close. Yard personnel can test access before notifying adjacent businesses and public users.
+## Find the line item that funds care
+The owner assigns a routine budget for replacing lighting, clearing drains and inspecting joints. A maintenance lead checks where the tools, keys and traffic controls will come from.
+## Leave behind a component map
+The handoff includes the drawings, inspection history and access details for each maintained element. Future work can begin from the record of what was actually built.
+@028 | Materials science presentation | Product designers and materials engineering students | Laboratory field guide with layered green samples | #1f2724 #e7f4eb #a7deaf | serif | Material section and grain
+## Hold two equal shapes
+The fictional Apex laboratory hands the audience two coupons with identical dimensions. One is more resistant to a small deformation, and the other can absorb more energy before breaking.
+## Give stronger a specific meaning
+Stiffness concerns how a material deforms under load. Strength describes a stress a material can sustain under defined conditions, and toughness concerns energy absorbed before fracture.
+## Watch a test begin
+A coupon is pulled while a machine measures force and extension. A stress–strain plot compares samples after accounting for their initial dimensions.
+## Find the elastic part
+When load is released within its elastic range, the sample recovers its shape. The early slope indicates stiffness in an appropriately defined test.
+## Notice when shape stays changed
+Permanent deformation can mark a practical boundary for a bracket that must remain aligned. A yield measure depends on how the test and interpretation are specified.
+## Ask where the crack begins
+An internal inclusion, notch or surface defect can concentrate stress. Inspection of the fracture surface helps connect a failure to the material and its processing history.
+## See grain in a cross-section
+A prepared and examined metal section can show grains and boundaries. Their size and arrangement can influence how deformation or cracking proceeds.
+## Keep direction in the label
+A layered composite can carry loads differently along its fibers than across them. A record of sample orientation is essential for interpreting its test results.
++ compare | Load along fibers | Load across fibers
+## Move beyond one pull
+Repeated stresses can cause fatigue damage under conditions unlike a single tensile test. A candidate material needs evidence that matches how the product will be used.
+## Consider the service environment
+Moisture, temperature and exposure can change performance over time. A test plan describes the expected environment and which changes would matter to a particular application.
+## Compare illustrative densities
+The sample table uses hypothetical materials and densities in grams per cubic centimeter. A lightweight design still needs enough stiffness, strength and durability in its final shape.
++ bars | Sample A g per cm³:3 | Sample B g per cm³:5 | Sample C g per cm³:8
+## Test the actual assembly
+Coupon results guide selection. A final part adds joints, surface treatments and geometry that can produce failure modes absent from the test sample.
+## Follow manufacturing variation
+Different thermal histories or process settings can produce distinct structures within the same material grade. A validation plan includes realistic variation in samples and documented processing.
+## Keep an observable acceptance test
+State which property and test condition will distinguish acceptable parts. Write down which dimension, direction and sampling method the assessment assumes.
+## Pick material and shape together
+A stiffer material and a different section design may both keep deflection within a limit. Compare mass, process cost and measurement evidence before choosing one.
+## Return to the two coupons
+Choose one coupon for a spring clip that must flex repeatedly and another for a fixture that must retain alignment. Name the evidence still required for each decision.
+@029 | Logistics network presentation | Supply-chain managers and transport partners | Amber route atlas with freight-terminal symbols | #28282c #f9f3dd #f6bd6e | mono | Warehouse-to-store corridors
+## A crate with a deadline
+Freightline follows a fictional spare-parts crate from a consolidation center to a regional repair customer. A missed transfer will matter more than a small change in drive time.
+## Book capacity on a route
+A shipper declares dimensions, weight, pickup window and delivery commitment. The route planner checks whether the terminal can handle the crate in its booked transfer window.
+## Build the illustration from legs
+The shipment moves by collection truck, shared line haul and local delivery. Each handoff has an expected scan and a receiving owner.
++ map | Consolidation center | River terminal | Regional depot | Repair customer
+## Use a meaningful cutoff
+The yard checks which trucks can still reach the transfer before its scheduled close. A late arrival generates an exception before the shipment misses the connection.
+## Put dwell alongside distance
+The shortest route on a map may enter the busiest terminal. Estimates include loading, queueing, consolidation and unloading as well as travel.
+## Plan a transfer buffer
+The example timetable uses a deliberate gap at the river terminal. Use part of the gap for staging and keep a portion for short disruptions.
+## Draw two feasible alternatives
+One contingency keeps the original delivery commitment through a different terminal. Another changes the final delivery window and requires agreement from the customer.
++ scenario | Switch terminal: Preserve the delivery commitment if the alternate transfer still has capacity. | Confirm later arrival: Keep the established route and send the new delivery window to the customer.
+## Simulate a missed scan
+A freight event shows departure but the receiving terminal has no arrival record. The coordinator checks the manifest and calls the receiving contact before recoding the shipment.
+## Measure the delay by stage
+These illustrative minutes describe the crate’s waiting time at three stops. They can guide which terminal’s schedule to investigate first.
++ bars | Collection queue:31 | Transfer wait:74 | Final depot:21
+## Include a return journey
+The customer can return damaged parts using a separate receipt and collection window. That move may reuse capacity, provided its handling rules and dates fit.
+## Record what fits the trailer
+A carrier shares usable length and weight rather than a generic truck label. Booking records can identify loads that cannot be stacked or need special handling.
+## Watch peak-day commitments
+An evening terminal can pass its average target yet miss the busiest departures. Schedule scenario checks around the days and windows customers rely on most.
+## Make proof of delivery retrievable
+A delivery record ties the time, location and authorized recipient to the original order. The customer can resolve a missing crate using that reference.
+## Resolve exceptions before improving averages
+Review the route’s repeated failures and find which owner can change the underlying schedule. Record how the resulting change affects downstream cutoffs.
+## Compare routes with a returning load
+Build a route choice that includes the empty or return movement after delivery. That movement changes both vehicle availability and the next booking window.
+## Trace the next crate on one screen
+For tomorrow’s shipment, verify the booking, a named contact at each handoff and a contingency that preserves or renegotiates the promise.
+@030 | Manufacturing philosophy keynote | Plant supervisors and quality trainers | Parchment work cards with a single red mark | #f5efe3 #262c2b #a73936 | serif | Stop signal and restart
+! https://global.toyota/en/company/vision-and-philosophy/production-system/
+## The moment the line pauses
+At a fictional lamp assembly station, a worker notices that a lens has not seated properly. A good process lets the worker make the abnormality visible while the lens and its fitting are still together.
+## Describe ordinary work
+An agreed sample shows the correct lens alignment and how a worker checks it during the station cycle. New operators practice finding the difference on a demonstration fixture.
+## Give the signal meaning
+A visual call at the station includes its number and abnormal condition. A clear sound or text status carries the same message for people who cannot distinguish the indicator color.
+## Stop before passing the defect onward
+The example cell holds the suspect lamp and alerts the support role. The line team can inspect neighboring units before deciding whether other work may continue.
++ flow | Identify abnormal condition | Hold affected work | Investigate | Confirm restart
+## Rehearse the response
+The line lead arrives and confirms that the worker can explain what happened. They check the reference sample and record the decision about the affected lamp.
+## Discover why the lens shifted
+The review tests whether fixture wear or a changed component shape affected seating. Corrective work addresses the observed cause and includes a verification step.
+## Restart against a reference
+The first lamp after correction is examined using the agreed method. Its record links the new inspection to the condition that prompted the stop.
+## Improve the detector with the operator
+A fitter identifies a visible edge that appears only when the lens is correctly seated. The team evaluates whether documenting or sensing that edge would make recognition more reliable.
+## Take one abnormality back to the cell
+Choose an unclear defect, teach everyone what to observe and rehearse the response. Leave a clear way for the worker to call for help on the next shift.

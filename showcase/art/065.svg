@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Three districts connect along a harbor tram line</title>
+  <defs>
+    <linearGradient id="water" x2="1" y2="1">
+      <stop stop-color="#22534d" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#60cab1" stop-opacity=".53"/>
+    </linearGradient>
+    <pattern id="window" width="13" height="17" patternUnits="userSpaceOnUse">
+      <path d="M2 4h6v2H2zm0 7h6v2H2z" fill="#c0ebba" opacity=".4"/>
+    </pattern>
+  </defs>
+  <path d="M0 265L134 174 292 186 640 245v155H0z" fill="url(#water)"/>
+  <path d="M0 315l142-110 132 1 197 52 169 22m-640 80 139-119 129 5 208 57 164 23m-584 74 108-101 94 8 203 51 177 31M222 400l62-55 221 55" stroke="#85cda8" stroke-opacity=".35"/>
+  <path d="m25 262 168-88 238 35 170 80-35 17-161-47-210-35L43 278z" fill="#1d4038" stroke="#75ba94" stroke-width="1.5"/>
+  <path d="M52 252l140-62 215 28 155 58" stroke="#9be1a8" stroke-dasharray="3 5"/>
+  <g fill="#2c5b4d" stroke="#b3e8bb" stroke-width="1.5">
+    <path d="M114 225V149l45-19 27 15v65l-43 22z"/>
+    <path d="M187 201v-51l30-14 42 15v44l-37 19z"/>
+    <path d="M250 206V91l36-22 33 14v131l-25 12z"/>
+    <path d="M306 211V60l28-18 41 14v171l-30 22z" fill="#22483b"/>
+    <path d="M383 234v-87l35-16 39 19v97l-37 16z"/>
+    <path d="M471 248v-55l38-14 36 18v67l-32 13z"/>
+    <path d="M518 263v-42l29-9 42 17v68l-24-7z"/>
+  </g>
+  <g fill="url(#window)" stroke="#b3e8bb" stroke-opacity=".72">
+    <path d="M114 149l29 14 43-18m-43 18v69m44-82 35 11 37-10m-37 10v53M250 91l44 13 25-21m-25 21v122M306 60l39 12 30-16m-30 16v177m38-102 37 17 37-14m-37 14v99m51-70 42 16 32-12m-32 12v68m5-56 47 16 24-8m-24 8v66"/>
+    <path d="M145 165l38-18v60l-38 22zm78-1 33-10v39l-33 18zm72-60 22-18v125l-22 12zm51-30 27-16v169l-27 20zm75 92 33-12v90l-33 17zm93 44 29-11v62l-29 13zm52 28 21-7v62l-21-7z" stroke="none"/>
+  </g>
+  <path d="M10 281L160 233q25-7 59 0l147 21q60 9 106 27l135 43" stroke="#ddf8bb" stroke-width="2"/>
+  <g fill="#ecf3df" stroke="#1d473b" stroke-width="3">
+    <circle cx="136" cy="240" r="6"/>
+    <circle cx="312" cy="246" r="6"/>
+    <circle cx="515" cy="295" r="6"/>
+  </g>
+  <g stroke="#85cda8" stroke-opacity=".36">
+    <ellipse cx="134" cy="242" rx="49" ry="14"/>
+    <ellipse cx="134" cy="242" rx="81" ry="23"/>
+    <ellipse cx="313" cy="248" rx="63" ry="16"/>
+    <ellipse cx="313" cy="248" rx="106" ry="28"/>
+    <ellipse cx="517" cy="296" rx="52" ry="14"/>
+    <ellipse cx="517" cy="296" rx="91" ry="27"/>
+  </g>
+  <path d="M2 107h230m17 0h42m108-19h201m-118 58h125M104 93h120M19 173h77" stroke="#96ceb4" stroke-opacity=".25" stroke-dasharray="4 6"/>
+</svg>

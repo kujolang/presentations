@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Farm field cross-section with crop rows, roots and soil layers</title>
+  <defs>
+    <pattern id="grain" width="34" height="22" patternUnits="userSpaceOnUse">
+      <path d="M1 6h3m12 8h3m-8 6h4m11-11h4" stroke="#f2cc9b" stroke-width="1" stroke-opacity=".25"/>
+    </pattern>
+    <linearGradient id="soil" x2="0" y2="1">
+      <stop stop-color="#472920"/>
+      <stop offset=".38" stop-color="#74452c"/>
+      <stop offset="1" stop-color="#aa6f45"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 160q100-70 210-29t212-5q124-44 218 7v99H0z" fill="#8e8a53"/>
+  <path d="M0 184q117-43 204-22t157 5q190-50 279-5v77H0z" fill="#a3a36c"/>
+  <path d="M25 194q100-40 202-8t160-8m-387 43q145-61 270-14 71 27 202-20t168-17" stroke="#e1c38c" stroke-width="1.5" stroke-opacity=".8"/>
+  <path d="M0 207q82 20 152 2t152 2q105 23 175 1t161 0v188H0z" fill="url(#soil)"/>
+  <path d="M0 207q82 20 152 2t152 2q105 23 175 1t161 0v188H0z" fill="url(#grain)"/>
+  <path d="M0 267q77 16 158 0t150 3q78 23 183-2t149 0m-640 73q115-19 201-6t227 6q118-16 212-7" stroke="#edb983" stroke-width="1.4" stroke-opacity=".65"/>
+  <g stroke="#7f9c59" stroke-width="2.5" stroke-linecap="round" fill="#adbc73">
+    <path d="M115 214q9-32 0-72c17-3 27-15 29-26-17 0-28 12-29 26-6-10-12-17-27-17 4 11 12 17 27 17zm1-29c12 0 29-12 31-20-17 1-28 10-31 20zm1 11c-10-18-25-21-37-19 7 11 17 17 37 19z"/>
+    <path d="M256 208q-7-47 2-91c-13 3-26-2-34-14 14-2 29 4 34 14 7-10 14-18 31-18-5 12-14 17-31 18zm-6-34c-12-4-24-18-25-25 16 3 22 12 25 25zm-2-14c14-1 25-12 29-21-16-1-25 10-29 21z"/>
+    <path d="M385 225q10-39-7-77c18-4 23-11 29-25-16 6-23 9-29 25-7-9-18-16-31-13 8 12 13 16 31 13zm3-31c-8-10-22-16-36-12 8 9 20 12 36 12zm0 21c8-13 19-22 37-22-7 11-19 21-37 22z"/>
+    <path d="M533 206q-6-31 9-61c-9-6-14-15-14-29 10 6 15 17 14 29 7-10 18-14 28-13-6 12-15 15-28 13zm-9-21c-4-12-14-19-28-21 5 10 15 19 28 21zm3-9c15 0 26-11 29-18-16 2-22 6-29 18z"/>
+  </g>
+  <g stroke="#ecca95" stroke-width="1.4" stroke-linecap="round">
+    <path d="M115 212q-14 34-13 55l7 45-13 29m7-75-23 25-12 31m39-21 26 24 9 22m-33-109 26 19 8 18m-31-41-23 11-9 15"/>
+    <path d="M256 207q17 39 13 58l-20 56 8 43m13-110 25 21 17 36m-56 11-25 15-8 30m33-133-27 20-13 37m35 44 18 15"/>
+    <path d="M385 222q18 30 10 55l-20 56 11 37m8-96 28 17 18 38m-59-16-30 14-6 22m43-101-22 19-11 24m45-21 20 6"/>
+    <path d="M533 205q-18 35-12 54l22 46-6 48m-16-92-26 28-4 31m49-23 18 13 19 35m-49-116 22 26 15 9"/>
+  </g>
+  <g fill="#f4d49f" opacity=".75">
+    <circle cx="66" cy="301" r="2"/><circle cx="135" cy="292" r="2.5"/><circle cx="212" cy="266" r="2"/><circle cx="290" cy="312" r="2"/>
+    <circle cx="345" cy="310" r="2"/><circle cx="432" cy="277" r="2.5"/><circle cx="466" cy="310" r="2"/><circle cx="574" cy="239" r="2"/>
+  </g>
+</svg>

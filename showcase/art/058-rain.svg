@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>An empty chair pulled under a projecting awning above warm shop lights reflected in wet pavement</title>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#374455"/><stop offset="1" stop-color="#647681"/></linearGradient><linearGradient id="wet" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#5A6474"/><stop offset="1" stop-color="#202D38"/></linearGradient><linearGradient id="reflection" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FEC186" stop-opacity=".72"/><stop offset="1" stop-color="#EAB299" stop-opacity=".06"/></linearGradient><pattern id="rain" width="49" height="61" patternUnits="userSpaceOnUse" patternTransform="rotate(16)"><path d="M3 3v21m19 12v16m15-51v24m9 8v8" stroke="#B0C3C9" stroke-opacity=".28"/></pattern></defs>
+  <path d="M24 35h592v329H24Z" fill="url(#sky)"/>
+  <path d="M24 250 616 234v130H24Z" fill="url(#wet)"/>
+  <path d="M245 48h371v185l-371 20Z" fill="#4D444E"/>
+  <path d="m251 95 363-1-19 41-349 6-71-6Z" fill="#16272F"/>
+  <path d="m246 141 349-6-3 10-347 4-70-14Z" fill="#76717A"/>
+  <path d="M462 149h119v88l-119 9Z" fill="#C58867" stroke="#A17269" stroke-width="5"/>
+  <path d="M471 158h43v75l-43 3Zm54-1h46v72l-46 4Z" fill="#F8C38E"/>
+  <path d="M507 239l-25 106h103l-36-110Z" fill="url(#reflection)"/>
+  <path d="m516 256 40-4m-53 21 59-9m-70 24 78-13m-77 28 80-16m-77 31 88-14m-78 30 77-11" stroke="#FFE2B2" stroke-opacity=".35" stroke-width="3" fill="none"/>
+  <path d="M24 35h155v329H24Zm575 0h17v329h-17ZM179 145l61 14v205h-61Z" fill="url(#rain)"/>
+  <path d="M342 197 384 195l-4 55-41 2Z" fill="#A9927B" stroke="#272B34" stroke-width="4"/>
+  <path d="m338 251 42-1 17 18-47 1Z" fill="#B8A38B" stroke="#272B34" stroke-width="4"/>
+  <path d="M342 251l-9 51m16-34-8 40m55-40-1 37m-16-54 1 47" stroke="#242A36" stroke-width="4" fill="none"/>
+  <path d="M31 275l201-15m-187 59 106-15m30 35 119-15m99 18 84-7m-259-46 101-3m-146 31 97-12" stroke="#A2B3B7" stroke-opacity=".38" stroke-width="2"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Conceptual light curve with two equally spaced transit dips beneath three crossing positions</title>
+  <defs>
+    <radialGradient id="disc" cx=".4" cy=".4" r=".6"><stop stop-color="#FFF3BA"/><stop offset=".76" stop-color="#FFD990"/><stop offset="1" stop-color="#DB8952"/></radialGradient>
+  </defs>
+  <g fill="url(#disc)" stroke="#FFD08A" stroke-width="1"><circle cx="149" cy="125" r="49"/><circle cx="320" cy="125" r="49"/><circle cx="491" cy="125" r="49"/></g>
+  <path d="M69 125h502" stroke="#9BD1EF" stroke-dasharray="4 7" stroke-width="2" opacity=".75"/>
+  <g fill="#101F37" stroke="#9CE1FD" stroke-width="2"><circle cx="74" cy="125" r="13"/><circle cx="320" cy="125" r="13"/><circle cx="565" cy="125" r="13"/></g>
+  <path d="M66 220v121h509m-509-92h509m-509 48h509m-368-84v126m223-126v126" fill="none" stroke="#7396AC" stroke-opacity=".62" stroke-width="2"/>
+  <path d="M68 248h95q14 0 20 22l4 15q3 12 15 12h11q13 0 17-12l4-15q7-22 20-22h132q14 0 20 22l4 15q3 12 15 12h11q13 0 17-12l4-15q7-22 20-22h98" fill="none" stroke="#8DD8FC" stroke-width="4"/>
+  <path d="M207 323h223m-223-7v14m223-14v14" stroke="#FFD08A" stroke-width="2"/>
+  <path d="M54 246h12m-12 50h12m496 44h13" stroke="#AFCEE2" stroke-width="2"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <title>Axonometric courtyard homes with a shared central path</title>
+  <defs>
+    <linearGradient id="wall" x2="1" y2="1">
+      <stop stop-color="#fff6df"/>
+      <stop offset="1" stop-color="#e1caad"/>
+    </linearGradient>
+    <pattern id="pavers" width="24" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7l12-7 12 7-12 7z" stroke="#f5ede0" stroke-opacity=".7"/>
+    </pattern>
+  </defs>
+  <path d="M36 235l279-165 294 130-248 161z" fill="#b5bd93"/>
+  <path d="M95 264l251-147 107 52-261 143z" fill="#c1a58a"/>
+  <path d="M95 264l251-147 107 52-261 143z" fill="url(#pavers)"/>
+  <path d="M61 235l130-71 58 29-131 73z" fill="#718f6b"/>
+  <path d="M262 296l157-96 70 34-149 99z" fill="#718f6b"/>
+  <g stroke="#605749" stroke-width="1.5">
+    <path d="M52 202v-57l109-67 111 50v57l-108 65z" fill="url(#wall)"/>
+    <path d="M52 145l112-67 108 50-109 67z" fill="#883f35"/>
+    <path d="M163 195v55m-71-29v-31l31 16v30m63-1v-31l25-15v31m24-13v-31l22-13v31"/>
+    <path d="M275 121v-45l73-45 99 44v43l-75 49z" fill="url(#wall)"/>
+    <path d="M275 76l73-45 99 44-75 48z" fill="#ac5849"/>
+    <path d="M372 123v44m24-17v-24l20-13v24"/>
+    <path d="M360 287v-55l101-67 106 43v58l-105 67z" fill="url(#wall)"/>
+    <path d="M360 232l101-67 106 43-105 69z" fill="#a05042"/>
+    <path d="M462 277v56m-68-29v-32l34 15v32m51 3v-29l28-19v30m16-11v-29l26-16v29"/>
+  </g>
+  <g fill="#3b6455">
+    <path d="M61 197v-21l21 11v21zm75 34v-18l17 8v22zm54-3v-18l17-10v18zm48-28v-24l16-10v24zm156-38v-29l19-12v26zm-4 131v-19l29 13v28zm94 13v-14l18-12v15zm44-23v-13l17-12v16z"/>
+  </g>
+  <g stroke="#4d755b" stroke-width="2" fill="#71936b">
+    <path d="M202 271v-23m-13-3c-3-8 5-21 13-19 7-3 15 10 13 19-7 7-19 7-26 0z"/>
+    <path d="M290 249v-30m-18-4c-3-11 6-26 17-25 12-2 21 12 18 24-7 10-27 11-35 1z"/>
+    <path d="M344 217v-24m-13-6c-2-9 7-19 13-18s15 9 13 18c-5 7-20 7-26 0z"/>
+    <path d="M563 211v-32m-15-6c-2-10 6-24 16-23 12-2 21 13 17 24-8 9-24 8-33-1z"/>
+  </g>
+  <path d="M11 252l342 124 280-177m-279 174v16m-343-137v15m622-69v15" stroke="#547061" stroke-opacity=".65" stroke-dasharray="4 5"/>
+</svg>

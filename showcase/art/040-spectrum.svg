@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Matched in-transit and out-of-transit spectra with a stronger absorption feature during transit</title>
+  <defs><linearGradient id="band"><stop stop-color="#AE82E7"/><stop offset=".2" stop-color="#6390DF"/><stop offset=".41" stop-color="#6BD1D4"/><stop offset=".58" stop-color="#C9DC89"/><stop offset=".75" stop-color="#F8CA84"/><stop offset="1" stop-color="#DD887A"/></linearGradient></defs>
+  <path d="M145 64h428v55H145zm0 125h428v55H145z" fill="url(#band)"/>
+  <path d="M178 64h4v55h-4zm68 0h3v55h-3zm81 0h4v55h-4zm80 0h3v55h-3zm69 0h7v55h-7zm56 0h4v55h-4zM178 189h4v55h-4zm68 0h3v55h-3zm79 0h8v55h-8zm82 0h3v55h-3zm69 0h7v55h-7zm56 0h4v55h-4z" fill="#152035" opacity=".9"/>
+  <path d="M329 54v241m-17-115h34m-34 72h34" fill="none" stroke="#F3EAB3" stroke-opacity=".7" stroke-dasharray="4 5"/>
+  <path d="M145 302h428m-428 12v44h428" fill="none" stroke="#7990AB" stroke-width="2"/>
+  <path d="M149 316h149l14 1 10 17q7 15 15 0l10-17 13-1h209" fill="none" stroke="#A0E8EA" stroke-width="4"/>
+  <g fill="#F1EDE3" font-family="sans-serif" font-size="16"><text x="22" y="98">Outside transit</text><text x="22" y="222">During transit</text><text x="31" y="324">Difference</text><text x="491" y="381">Wavelength →</text></g>
+</svg>

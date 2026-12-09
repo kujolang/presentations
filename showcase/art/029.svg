@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <pattern id="graticule" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0h32" stroke="#d6c99c" stroke-opacity=".14"/></pattern>
+    <pattern id="land" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#f9f3dd" fill-opacity=".15"/></pattern>
+  </defs>
+  <rect x="36" y="26" width="568" height="348" rx="3" fill="#2d3232" stroke="#8e856f"/>
+  <path d="M36 26h568v348H36z" fill="url(#graticule)"/>
+  <path d="M151 27h112l-22 36-27 10-2 21 20 34 2 28-21 34 3 17 49 31 39 72-9 34-31 29H137l23-43-17-41-60-37-13-38 24-52-5-38 48-64z" fill="#576454" fill-opacity=".77"/>
+  <path d="M603 27H443l-51 58-12 59 28 62 54 18 14 29-8 39 23 33 14 48h98z" fill="#576454" fill-opacity=".77"/>
+  <path d="M151 27h112l-22 36-27 10-2 21 20 34 2 28-21 34 3 17 49 31 39 72-9 34-31 29H137l23-43-17-41-60-37-13-38 24-52-5-38 48-64zM603 27H443l-51 58-12 59 28 62 54 18 14 29-8 39 23 33 14 48h98z" fill="url(#land)" stroke="#85907a"/>
+  <path d="M132 287c26-24 44-39 63-59s35-21 59-18 22-19 37-52 53-66 98-49 66 51 102 50" stroke="#513819" stroke-width="11" stroke-linecap="round"/>
+  <path d="M132 287c26-24 44-39 63-59s35-21 59-18 22-19 37-52 53-66 98-49 66 51 102 50" stroke="#f6bd6e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M195 228c39 10 52 23 96 22s88-25 96-65 5-55 2-76" stroke="#f9f3dd" stroke-width="2" stroke-dasharray="6 6"/>
+  <g fill="#2d3232" stroke="#f6bd6e" stroke-width="3"><circle cx="132" cy="287" r="10"/><circle cx="195" cy="228" r="10"/><circle cx="389" cy="109" r="10"/><circle cx="491" cy="159" r="10"/></g>
+  <path d="M547 66v45m-22-22h44m-22-23 7 16-7-3-7 3z" stroke="#c8bc92" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M457 342h93m-93-5v10m46-10v10m47-10v10" stroke="#c8bc92" stroke-width="2"/>
+</svg>

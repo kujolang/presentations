@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Two produce crates at a loading lane, one at the curb and one inside a shop door</title>
+  <defs><linearGradient id="floor" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#97938D"/><stop offset="1" stop-color="#485866"/></linearGradient><linearGradient id="door"><stop stop-color="#14262B"/><stop offset="1" stop-color="#3A4B4D"/></linearGradient><pattern id="brick" width="27" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h27M0 6h27m8 0v6m13-12v6" fill="none" stroke="#FCDBB5" stroke-opacity=".24"/></pattern><pattern id="wood" width="20" height="7" patternUnits="userSpaceOnUse"><path d="M0 3q6-4 20 0m-14 3q3-1 8 0" fill="none" stroke="#795D43" stroke-opacity=".28"/></pattern></defs>
+  <path d="M44 38h550v322H44Z" fill="#5F6064"/>
+  <path d="M44 38h550v322H44Z" fill="url(#brick)"/>
+  <path d="M44 267 416 223l178 16v121H44Z" fill="url(#floor)"/>
+  <path d="M240 60h193v181l-193 20Z" fill="#AC8D78"/>
+  <path d="M251 67h166v164l-166 29Z" fill="url(#door)"/>
+  <path d="M321 69h9v172l-9 2Z" fill="#749193"/>
+  <path d="m417 68 67 13v164l-67-17Z" fill="#465B64" stroke="#364A55" stroke-width="4"/>
+  <path d="m437 96 30 4v120l-30-8Z" fill="#628083"/>
+  <path d="M44 305 427 246l167 26v12l-166-23L44 321Z" fill="#C4A78E"/>
+  <path d="m134 313 263-67 100 31-264 65Z" fill="#F4D5A3" opacity=".26"/>
+  <g fill="#C29C70" stroke="#392F28" stroke-width="2"><path d="m153 276 77-17 47 15-79 21Z"/><path d="m153 276 45 19v44l-45-19Zm45 19 79-21v44l-79 21Z"/><path d="m273 212 52-10 41 11-51 11Z"/><path d="m273 212 42 12v26l-42-13Zm42 12 51-11v25l-51 12Z"/></g>
+  <path d="m153 276 45 19v44l-45-19Zm45 19 79-21v44l-79 21Zm75-83 42 12v26l-42-13Zm42 12 51-11v25l-51 12Z" fill="url(#wood)"/>
+  <path d="m157 291 38 16m8-1 69-18m-115 21 38 16m8-1 69-18m6-85 33 9m7 1 44-9m-43 17 44-9" fill="none" stroke="#684B3D" stroke-width="2"/>
+</svg>

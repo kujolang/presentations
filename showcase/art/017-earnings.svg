@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <title>Illustrative operating earnings bridge from $3.2 million reported to $3.3 million adjusted</title>
+  <rect x="22" y="25" width="596" height="350" fill="#f7e9db" stroke="#b48181"/>
+  <path d="M62 82h527m-527 55h527m-527 55h527m-527 55h527m-527 55h527" stroke="#996677" stroke-opacity=".33"/>
+  <path d="M62 302h527" stroke="#562b3d" stroke-width="2"/>
+  <g fill="#513240" font-family="Georgia,serif" font-size="14">
+    <text x="45" y="48">Illustrative operating earnings ($m)</text>
+    <text x="39" y="306">0</text><text x="39" y="251">1</text><text x="39" y="196">2</text><text x="39" y="141">3</text><text x="39" y="86">4</text>
+  </g>
+  <path d="M98 126h82v176H98z" fill="#8d304c"/><path d="M233 109.5h82V126h-82z" fill="#536d54"/><path d="M366 109.5h82v11h-82z" fill="#be7b66"/><path d="M499 120.5h82V302h-82z" fill="#8d304c"/>
+  <path d="M180 126h53m82-16.5h51m82 11h51" stroke="#562b3d" stroke-dasharray="5 3"/>
+  <g fill="#513240" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle">
+    <text x="139" y="115">$3.2</text><text x="274" y="99">+$0.3</text><text x="407" y="99">−$0.2</text><text x="540" y="109">$3.3</text>
+  </g>
+  <g fill="#513240" font-family="Georgia,serif" font-size="14" text-anchor="middle">
+    <text x="139" y="328">Reported</text><text x="274" y="328">Relocation</text><text x="407" y="328">Recruiting</text><text x="540" y="328">Adjusted</text>
+  </g>
+</svg>
