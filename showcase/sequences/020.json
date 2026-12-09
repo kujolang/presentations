@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Year two includes year one",
+    "label": "Count the earnings that stay in the balance",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Begin with $100",
+        "text": "Ten counters stand for the original $100. The account has earned nothing yet in this example.",
+        "art": "counters-1"
+      },
+      {
+        "title": "Keep the first $10",
+        "text": "At 10% the first year adds $10, so year two starts at $110.",
+        "art": "counters-2"
+      },
+      {
+        "title": "Apply 10% to $110",
+        "text": "The second year adds $11 because the first $10 remains in the balance. The new total is $121.",
+        "art": "counters-3"
+      }
+    ]
+  },
+  {
+    "slide": "Compare the two kinds of increase",
+    "label": "Simple and compound growth on the same axes",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Same start, almost the same first steps",
+        "text": "Both examples start at $100. In year one both add $10. By year two the compound case is $121 and the simple case is $120.",
+        "art": "simple-versus-1"
+      },
+      {
+        "title": "Look for the widening distance",
+        "text": "The simple illustration adds the same $10 on every step. The compound line bends upward because each new gain stays in the base.",
+        "art": "simple-versus-2"
+      },
+      {
+        "title": "Compare at a common finish",
+        "text": "At year ten, simple interest reaches $200 and the compound calculation reaches approximately $259.37.",
+        "art": "simple-versus-3"
+      }
+    ]
+  },
+  {
+    "slide": "Predict the next result",
+    "label": "Test the same rule on a new starting amount",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Make the prediction first",
+        "text": "Begin with a new illustrative $200. Before showing the answer, invite each learner to compute a ten percent gain.",
+        "art": "predict-1"
+      },
+      {
+        "title": "Reveal the first result",
+        "text": "Ten percent of $200 is $20. Keep that amount in the balance and use $220 as the starting point for year two.",
+        "art": "predict-2"
+      },
+      {
+        "title": "Check the second result",
+        "text": "Ten percent of $220 is $22, so the new total is $242. Compare the two annual gains and name what changed between them.",
+        "art": "predict-3"
+      }
+    ]
+  }
+]

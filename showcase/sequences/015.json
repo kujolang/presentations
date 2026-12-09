@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A consolidation case",
+    "label": "Match the response to the evidence",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Inspect demand before adding capacity",
+        "text": "Check whether quoted work turns into repeat commitments. Add setup capacity only when the chosen trigger appears in the eastern region.",
+        "art": "case-matrix-1"
+      },
+      {
+        "title": "Test supply alternatives during a squeeze",
+        "text": "Verify lead times and specification fit. The decision depends on whether the service can use a qualified alternative or needs new terms.",
+        "art": "case-matrix-2"
+      },
+      {
+        "title": "Compare channels after buyer consolidation",
+        "text": "When buyers centralize procurement, compare direct access with the terms of a national partnership. Keep the possible loss of control visible.",
+        "art": "case-matrix-3"
+      }
+    ]
+  },
+  {
+    "slide": "Stage the investment",
+    "label": "Keep the second commitment gated",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Treat the lease as a bridge",
+        "text": "A short lease may meet a time-limited need. Its capacity and service terms should match the first stage of work.",
+        "art": "investment-1"
+      },
+      {
+        "title": "Revisit the evidence before purchase",
+        "text": "Bring actual utilization and staffing evidence into a capital review. The existence of a lease does not prove that ownership is warranted.",
+        "art": "investment-2"
+      },
+      {
+        "title": "Make the purchase a separate decision",
+        "text": "Only a satisfied gate opens the purchase decision. If the need remains uncertain, retain or release the option under its agreed terms.",
+        "art": "investment-3"
+      }
+    ]
+  },
+  {
+    "slide": "Design a procurement fallback",
+    "label": "A substitute must survive the same quality gate",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Put the constraint on the record",
+        "text": "Identify the component and which jobs could be delayed if the supplier slips. Keep the status visible before changing an order.",
+        "art": "fallback-1"
+      },
+      {
+        "title": "Qualify the alternative",
+        "text": "Run the alternate part through the same quality and fit checks. Record the applications where the substitute performs as required.",
+        "art": "fallback-2"
+      },
+      {
+        "title": "Make conditional use visible",
+        "text": "Mark jobs that can accept the part and flag jobs that still need customer review. The fallback should route the next decision rather than hide it.",
+        "art": "fallback-3"
+      }
+    ]
+  }
+]

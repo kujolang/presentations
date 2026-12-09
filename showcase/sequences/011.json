@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Begin with the opening allocation",
+    "label": "One hundred points of opening exposure",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Look at established holdings",
+        "text": "The first 61 points represent established holdings in the fictional starting portfolio. The next segments share the same denominator.",
+        "art": "opening-1"
+      },
+      {
+        "title": "Add developing positions",
+        "text": "Developing positions account for another 19 percentage points, leaving 20 points in reserve.",
+        "art": "opening-2"
+      },
+      {
+        "title": "Show cash alongside exposures",
+        "text": "Cash accounts for the final 20 points. Display it in the same visual span as invested holdings so it stays part of the allocation decision.",
+        "art": "opening-3"
+      }
+    ]
+  },
+  {
+    "slide": "Profit figures need a bridge",
+    "label": "Build a directional explanation of the margin move",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Isolate the volume change",
+        "text": "Higher shipment volume contributed to higher gross profit in the example. Record the reason before deciding what the margin percentage means.",
+        "art": "profit-drivers-1"
+      },
+      {
+        "title": "Identify overtime costs",
+        "text": "Extra shifts absorbed some of the improvement. Show this as a cost pressure separate from the change in units sold.",
+        "art": "profit-drivers-2"
+      },
+      {
+        "title": "Keep returns separate",
+        "text": "Returns absorbed another portion of the improvement. The final picture identifies all three drivers without implying a numerical size for any of them.",
+        "art": "profit-drivers-3"
+      }
+    ]
+  },
+  {
+    "slide": "Read valuation as a range",
+    "label": "What the range asks the manager to verify",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Begin with slower renewals",
+        "text": "Model slower customer renewal as its own case. Ask how the business would cover service costs under reduced recurring demand.",
+        "art": "valuation-1"
+      },
+      {
+        "title": "Inspect the expected case",
+        "text": "Use the operating evidence that supports an expected pace. Record what would invalidate that assumption before interpreting the range.",
+        "art": "valuation-2"
+      },
+      {
+        "title": "Test a faster renewal case",
+        "text": "A faster cycle can increase potential value. Ask how much support the distributor would need and whether the additional work is repeatable.",
+        "art": "valuation-3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "An illustrative day of work",
+    "label": "Allocate eight sample hours to distinct purposes",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Count the time spent making",
+        "text": "Four of the eight recorded hours went into production. Put them on the same hour basis as every other category in the sample.",
+        "art": "workday-1"
+      },
+      {
+        "title": "Add customer work",
+        "text": "Two hours involved customer work. The visual shows that work as a separate use of time even when it supports production.",
+        "art": "workday-2"
+      },
+      {
+        "title": "Make administration and planning visible",
+        "text": "Administration took one hour and planning took one. The diary now includes all eight recorded hours without claiming to represent every upholsterer.",
+        "art": "workday-3"
+      }
+    ]
+  },
+  {
+    "slide": "Find the cash bottleneck",
+    "label": "Distinguish when work happens from when payment clears",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Identify the material spend",
+        "text": "An illustrative deposit arrives around order start and may cover materials. Keep the coming cost visible beside the date of receipt.",
+        "art": "cash-timing-1"
+      },
+      {
+        "title": "Use a workable milestone",
+        "text": "Link a possible milestone payment to a documented point in the work. Record it separately from the initial deposit.",
+        "art": "cash-timing-2"
+      },
+      {
+        "title": "Inspect the final timing risk",
+        "text": "If payment arrives only after delivery, the last checkpoint carries more uncertainty. Keep the final invoice and the receipt date as separate records.",
+        "art": "cash-timing-3"
+      }
+    ]
+  },
+  {
+    "slide": "End with one more Tuesday",
+    "label": "Compare the same work before and after a change",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Carry the first record forward",
+        "text": "Take the recorded categories and unresolved bottleneck from the original diary. Keep the same observation window for the follow-up.",
+        "art": "second-tuesday-1"
+      },
+      {
+        "title": "Observe a single change",
+        "text": "Return after an invoicing or scheduling change. Ask the owner to show where the work now happens and identify any added steps.",
+        "art": "second-tuesday-2"
+      },
+      {
+        "title": "Check where the effort moved",
+        "text": "Compare the two diaries and the owner’s interpretation. Saving time in one task matters only if the work did not quietly shift into another.",
+        "art": "second-tuesday-3"
+      }
+    ]
+  }
+]

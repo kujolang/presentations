@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Let the customer leave and return",
+    "label": "Recover an application at the point of interruption",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Save the fields already answered",
+        "text": "Dani reaches the identity step after entering contact information. The service shows which earlier fields are already stored.",
+        "art": "resume-1"
+      },
+      {
+        "title": "Record where the session paused",
+        "text": "The return screen identifies the step clearly and keeps the earlier fields intact. Dani can review or correct those details first.",
+        "art": "resume-2"
+      },
+      {
+        "title": "Continue with the outstanding check",
+        "text": "The next screen opens at identity verification and lists what Dani should prepare. The already submitted information stays visible.",
+        "art": "resume-3"
+      }
+    ]
+  },
+  {
+    "slide": "Make a rent set-aside",
+    "label": "A set-aside changes the spendable view",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start after funds settle",
+        "text": "In this fictional interface, $2,400 has settled. With no rent funds set aside yet, the demonstration displays the whole $2,400 as spendable.",
+        "art": "rent-1"
+      },
+      {
+        "title": "Ring-fence $900 for rent",
+        "text": "Dani sets aside $900 for rent. The available-to-plan figure becomes $1,500 while the account total remains $2,400.",
+        "art": "rent-2"
+      },
+      {
+        "title": "Inspect before changing the plan",
+        "text": "The same breakdown remains beside the self-entered rent date. Dani can inspect the set-aside without treating it as a completed rent payment.",
+        "art": "rent-3"
+      }
+    ]
+  },
+  {
+    "slide": "Label waiting money",
+    "label": "States tell customers what has and has not happened",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Name the commitment",
+        "text": "A scheduled commitment identifies something planned. Its date and status should stay visible while Dani inspects the balance.",
+        "art": "activity-1"
+      },
+      {
+        "title": "Identify a pending authorization",
+        "text": "A pending card authorization is labeled as pending. Keep its status attached to the transaction so support can refer to it.",
+        "art": "activity-2"
+      },
+      {
+        "title": "Mark a settled payment",
+        "text": "A settled item is confirmed in the account activity. The row keeps its date and amount alongside the word settled.",
+        "art": "activity-3"
+      }
+    ]
+  }
+]

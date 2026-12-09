@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Make coverage boundaries visible",
+    "label": "Separate three questions before inspecting the policy",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Start with studio property",
+        "text": "Ask whether the item is among the studio’s own property. The example points to the property section and leaves the coverage decision with the actual policy review.",
+        "art": "coverage-1"
+      },
+      {
+        "title": "Ask about interrupted work",
+        "text": "Lost work time raises a separate interruption question. It should have its own category and reference instead of inheriting an equipment answer.",
+        "art": "coverage-2"
+      },
+      {
+        "title": "Identify third-party items",
+        "text": "A customer’s piece is not automatically treated as the studio’s equipment. The fictional summary routes it to a distinct policy review.",
+        "art": "coverage-3"
+      }
+    ]
+  },
+  {
+    "slide": "Capture the incident once",
+    "label": "Build one case from report to review",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Open the report",
+        "text": "The studio records the time, incident and damaged equipment once. The saved case number travels through each later interaction.",
+        "art": "report-1"
+      },
+      {
+        "title": "Connect existing evidence",
+        "text": "Attach records the studio already has, such as equipment photos or invoices. Keep the main report accessible while documents upload.",
+        "art": "report-2"
+      },
+      {
+        "title": "Send the complete case to review",
+        "text": "The reviewer picks up the same case and can request specific missing details. The studio sees who is handling it and what remains.",
+        "art": "report-3"
+      }
+    ]
+  },
+  {
+    "slide": "Handle an unavailable file",
+    "label": "A file error should not erase a claim",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Keep the report in place",
+        "text": "The owner has already entered the incident and equipment details. Those fields stay saved while the studio tries to attach another record.",
+        "art": "file-recovery-1"
+      },
+      {
+        "title": "Name the file problem",
+        "text": "A receipt fails the example upload check. Explain the format problem and offer the accepted-format list at the same point in the task.",
+        "art": "file-recovery-2"
+      },
+      {
+        "title": "Resume with the retained record",
+        "text": "Return to the same case after selecting a supported file. Review the newly received attachment next to the earlier records.",
+        "art": "file-recovery-3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#182b28;--ink:#eef1df;--accent:#d6c082">
+<title>Three planning cases rise from a shared architectural baseline</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M82 301h477" stroke="var(--accent)" stroke-width="9"/>
+<path d="M113 301v-96l71-49 70 49v96m-83-104v104m126 0V125l68-37 72 37v176m-70-174v174m108 0V236l57-39 57 39v65" opacity=".9"/>
+<path d="M122 205h125m59-80h123m52 111h107" stroke="var(--accent)" stroke-width="4"/>
+<path d="M128 274h112m65 0h122m67 0h75" stroke-dasharray="9 11"/>
+</g>
+</svg>

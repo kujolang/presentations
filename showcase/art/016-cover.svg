@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#e8f3eb;--ink:#203832;--accent:#21705d">
+<title>One incident record hands off to a named human contact</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M106 90h231l56 57v157H106z"/><path d="M337 90v57h56m-244 46h146m-146 31h108m-108 31h181" opacity=".68"/>
+<path d="M352 239c42 0 57-28 104-28" stroke="var(--accent)" stroke-width="9"/>
+<circle cx="500" cy="211" r="59" fill="var(--accent)" stroke="var(--accent)"/>
+<circle cx="500" cy="192" r="17" fill="var(--ground)" stroke="none"/><path d="M473 239q27-37 54 0" stroke="var(--ground)" stroke-width="9"/>
+</g>
+</svg>

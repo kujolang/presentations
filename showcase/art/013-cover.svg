@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#fcf4da;--ink:#303129;--accent:#8a4e17">
+<title>Weekly cash receipts and bills form a dated waterfall</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M73 302h493M93 69v233" stroke-width="4"/>
+<path d="M128 302v-97h58v97m55-97v-66h57v66m51-66v49h58v-49m52 163V188h58v114" fill="var(--accent)" stroke="var(--accent)" stroke-width="3"/>
+<path d="M186 205h55m57-66h51m58 49h52" stroke-dasharray="5 9"/>
+<path d="M125 333h60m57 0h57m51 0h57m53 0h57" stroke-width="9"/>
+<path d="m265 113 6-11 6 11m91 97 9 10 9-10" stroke-width="6"/>
+</g>
+</svg>

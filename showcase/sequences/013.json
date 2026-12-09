@@ -1,0 +1,73 @@
+[
+  {
+    "slide": "Add the week’s cash bridge",
+    "label": "Opening balance, receipts, payments and close",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start at $3,600",
+        "text": "The opening balance is already available. The first bar runs from zero to $3,600.",
+        "art": "cash-bridge-1"
+      },
+      {
+        "title": "Lift the running balance",
+        "text": "The counter-sales deposit adds $2,400. The top of the second bar shows $6,000 before payments.",
+        "art": "cash-bridge-2"
+      },
+      {
+        "title": "Subtract $4,500 in payments",
+        "text": "Supplier payments and payroll total $4,500. The lower end of the deduction marks $1,500 still available.",
+        "art": "cash-bridge-3"
+      },
+      {
+        "title": "Read the closing balance",
+        "text": "The closing bar measures the remaining $1,500 from zero. The outstanding fleet invoice stays in receivables.",
+        "art": "cash-bridge-4"
+      }
+    ]
+  },
+  {
+    "slide": "Count receipts when they arrive",
+    "label": "Distinguish cash from an invoice raised",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Record cash already held",
+        "text": "Enter the $3,600 opening cash balance in the bank ledger.",
+        "art": "ledger-1"
+      },
+      {
+        "title": "Post the deposits",
+        "text": "Counter sales put $2,400 in the bank, leaving $6,000 before bills.",
+        "art": "ledger-2"
+      },
+      {
+        "title": "Record the invoice separately",
+        "text": "The $3,000 fleet invoice is owed to the shop. Until it clears, keep it outside the available balance.",
+        "art": "ledger-3"
+      }
+    ]
+  },
+  {
+    "slide": "Try a late-payment case",
+    "label": "Compare a planned and a later collection",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Carry $1,500 forward",
+        "text": "The prior cash bridge closes at $1,500 and remains the start for both scenarios.",
+        "art": "payment-date-1"
+      },
+      {
+        "title": "Receive the invoice as planned",
+        "text": "If the fleet customer pays in the expected week, the example shows $4,500 before new bills or receipts.",
+        "art": "payment-date-2"
+      },
+      {
+        "title": "Move it one week later",
+        "text": "If payment slips, the expected week stays at $1,500. The rise to $4,500 appears one column later and depends on actual receipt.",
+        "art": "payment-date-3"
+      }
+    ]
+  }
+]

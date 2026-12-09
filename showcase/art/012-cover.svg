@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#dff5fb;--ink:#102f46;--accent:#005f89">
+<title>Account opening card frames connected to an available balance dock</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<rect x="75" y="113" width="237" height="148" rx="24" fill="var(--accent)" stroke="var(--accent)" transform="rotate(-11 193 186)"/>
+<rect x="112" y="153" width="238" height="151" rx="25" fill="var(--ground)"/>
+<path d="M138 194h59m-60 41h104m-104 24h63" stroke="var(--accent)" stroke-width="10"/>
+<path d="M363 226h132m-32-29 33 29-33 29" stroke="var(--accent)" stroke-width="10"/>
+<circle cx="524" cy="226" r="40"/><path d="m505 225 13 16 24-32" stroke="var(--accent)" stroke-width="8"/>
+</g>
+</svg>

@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Avoid overlapping exposure",
+    "label": "Different tools, some of the same customers",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Follow the scheduling product",
+        "text": "One scheduling product sells to regional operators. Industry labels describe the tool but do not identify who holds its budget.",
+        "art": "overlap-1"
+      },
+      {
+        "title": "Add the distribution company",
+        "text": "A distribution portal can reach those same operators under another product category. The customer overlap appears as the second line.",
+        "art": "overlap-2"
+      },
+      {
+        "title": "Distinguish shared and independent demand",
+        "text": "A maintenance tracker reaches both the common operators and some other buyers. That distinction helps the committee ask where concentration really lies.",
+        "art": "overlap-3"
+      }
+    ]
+  },
+  {
+    "slide": "Example allocation of commitments",
+    "label": "Separate commitment, reserve and cost",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with initial checks",
+        "text": "The sample allocates 48% to initial checks. Each example company would still need its own diligence.",
+        "art": "commitments-1"
+      },
+      {
+        "title": "Keep follow-ons visible",
+        "text": "The follow-on reserve occupies 37% of total commitments. The reserve remains separate from the amount used for initial checks.",
+        "art": "commitments-2"
+      },
+      {
+        "title": "Show the operating line",
+        "text": "Expenses and fees make up the last 15% of the hypothetical example. The three portions together account for all commitments.",
+        "art": "commitments-3"
+      }
+    ]
+  },
+  {
+    "slide": "Write the case for declining",
+    "label": "A committee record that shows how to reopen the case",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Record what looked promising",
+        "text": "The product had a visible role in day-to-day operations. Capture that promise in a way the committee can test against actual use.",
+        "art": "decline-1"
+      },
+      {
+        "title": "Separate the missing proof",
+        "text": "The example buyer needs substantial services before paying. The committee asks whether another rollout repeats the burden.",
+        "art": "decline-2"
+      },
+      {
+        "title": "Name the reopening evidence",
+        "text": "A paid rollout with bounded implementation effort would support reopening the discussion. Leave that trigger beside the recorded decision.",
+        "art": "decline-3"
+      }
+    ]
+  }
+]

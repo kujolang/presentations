@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#eee5d9;--ink:#252733;--accent:#8b4634">
+<title>Separate investments connect to a shared operating portfolio</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<rect x="99" y="93" width="449" height="224" rx="5"/>
+<path d="M99 153h449M271 153v164m112-164v164" opacity=".55"/>
+<path d="M156 254v-55l49-26 49 26v55l-49 27z" stroke="var(--accent)" stroke-width="6"/>
+<path d="M298 232h58m-29-29v58m84-40h109m-109 33h72" stroke="var(--accent)" stroke-width="12"/>
+<path d="M137 120h122" stroke-width="12"/>
+</g>
+</svg>

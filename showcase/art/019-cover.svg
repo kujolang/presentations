@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" style="--ground:#ffefd6;--ink:#362743;--accent:#874e6f">
+<title>A four-day fieldwork diary with visible preparation and waiting</title>
+<g fill="none" stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M91 70h455v262H91zM91 118h455m-450 98h447m-342-98v213m112-213v213m111-213v213"/>
+<path d="M121 148h54m55 0h58m56 0h58m53 0h62m-400 103h48m62 0h67m50 0h40m70 0h60" stroke="var(--accent)" stroke-width="12"/>
+<path d="M124 177h35m72 4h52m60-4h34m80 4h54m-391 97h76m38 7h56m62-5h55m58 8h33" opacity=".55" stroke-width="7"/>
+<path d="M135 51v41m365-41v41" stroke="var(--accent)" stroke-width="11"/>
+</g>
+</svg>

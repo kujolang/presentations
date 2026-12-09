@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Show before and after",
+    "label": "Compare like handoffs on a shared scale",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Measure intake waiting",
+        "text": "The fictional median fell from 21 hours to 9 hours at intake. The bars share a zero baseline and 24-hour range.",
+        "art": "handoff-compare-1"
+      },
+      {
+        "title": "Measure inspection separately",
+        "text": "Inspection median waiting fell from 17 hours to 11 hours. Its comparison uses the same hour scale as intake.",
+        "art": "handoff-compare-2"
+      },
+      {
+        "title": "Read both changes in context",
+        "text": "Display both handoffs together. The differences describe the measurements shown and do not prove a permanent or transferable effect.",
+        "art": "handoff-compare-3"
+      }
+    ]
+  },
+  {
+    "slide": "Explain queue time to the room",
+    "label": "Give waiting and hands-on work their own measures",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Log the repair work",
+        "text": "Four hands-on hours measure active labor, even if the unit remains at the depot for much longer.",
+        "art": "waiting-time-1"
+      },
+      {
+        "title": "Log the waiting time",
+        "text": "The fictional unit waits four elapsed days for review, shown as 96 hours on the same scale.",
+        "art": "waiting-time-2"
+      },
+      {
+        "title": "Choose which interval to improve",
+        "text": "The measured delay points at the review queue. Separate the causes of waiting from the duration of the repair itself.",
+        "art": "waiting-time-3"
+      }
+    ]
+  },
+  {
+    "slide": "Close the feedback loop with a return",
+    "label": "Trace a returned unit into the original evidence",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Recognize the same unit",
+        "text": "Use its serial number to link the new return with the prior inspection. Preserve the symptom the customer reports today.",
+        "art": "return-loop-1"
+      },
+      {
+        "title": "Compare possible explanations",
+        "text": "The technician reviews the diagnosis, replaced part and operating condition. Give each explanation a way to be tested against evidence.",
+        "art": "return-loop-2"
+      },
+      {
+        "title": "Send the next decision to an owner",
+        "text": "Record whether to retest, inspect a part or ask about service conditions. Name a person to act and a time to review the answer.",
+        "art": "return-loop-3"
+      }
+    ]
+  }
+]
