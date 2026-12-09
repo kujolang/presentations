@@ -1217,6 +1217,9 @@ main h2 {
 }
 
 @media print {
+  .layout-signature th,.layout-signature td {
+    padding-block: 1mm;
+  }
   .sequence-static img {
     width: min(100%, 14rem);
   }
