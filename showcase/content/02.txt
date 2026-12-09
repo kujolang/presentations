@@ -105,7 +105,7 @@ The fictional company starts with two service regions, limited implementation ca
 ## Separate outside conditions from choices
 Demand, input costs and customer consolidation sit outside managers’ direct control. Capacity, contract mix and investment pace remain in their hands.
 ## Define a stable baseline
-In the reference case, request volume increases gradually and current contracts remain in place. The firm’s budget first funds replacement equipment and standard training.
+In the reference case, request volume increases gradually and current contracts remain in place. For the model, completed requests start at a synthetic index of 100 in 2027. Compare them on the same scale through 2030 before looking separately at margin and staffing.
 ## A faster-demand case
 A cluster of larger customers opens new work in the eastern region. Meeting that demand requires additional setup teams and scheduling coverage on a particular date.
 ## An input-squeeze case

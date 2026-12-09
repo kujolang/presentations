@@ -64,5 +64,32 @@
         "art": "fallback-3"
       }
     ]
+  },
+  {
+    "slide": "Define a stable baseline",
+    "label": "Four illustrative paths on a common service completion index",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Reference case",
+        "text": "The reference index reads 100, 103, 106 and 109 from 2027 to 2030. Current contracts remain in place and budget goes to replacement equipment and training.",
+        "art": "forecast-1"
+      },
+      {
+        "title": "Faster demand",
+        "text": "The faster-demand index reads 100, 108, 116 and 124. The 2030 result assumes setup coverage is ready by the eastern region’s start date.",
+        "art": "forecast-2"
+      },
+      {
+        "title": "Input squeeze",
+        "text": "The input-squeeze index reads 100, 101, 99 and 103. Longer lead times reduce completed work in 2029 and a qualified alternative allows a partial recovery.",
+        "art": "forecast-3"
+      },
+      {
+        "title": "Buyer consolidation",
+        "text": "The consolidation index reads 100, 98, 105 and 113. Centralized buying slows the early period. The late increase assumes a viable national partner. Compare margin and obligations separately.",
+        "art": "forecast-4"
+      }
+    ]
   }
 ]
