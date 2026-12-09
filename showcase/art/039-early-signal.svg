@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Arial,sans-serif">
+<title>An abstract molecule silhouette sits beside a research question and competing explanations</title>
+<defs><radialGradient id="orb" cx="34%" cy="26%" r="79%"><stop stop-color="#f8f4fe"/><stop offset="1" stop-color="#997dd1"/></radialGradient></defs>
+<rect width="640" height="400" fill="#eeeaf5"/>
+<text x="36" y="43" fill="#241a3b" font-size="26" font-weight="700">An early signal starts a question</text>
+<path d="M36 61h569" stroke="#ac98d0" stroke-width="2"/>
+<g fill="none" stroke="#664898" stroke-width="10" stroke-linecap="round"><path d="m105 195 70-64 78 32 33 87-66 49-88-44zM175 131l31 88 14 80M206 219l47-56"/></g>
+<g fill="url(#orb)" stroke="#664898" stroke-width="2">
+<circle cx="105" cy="195" r="21"/><circle cx="175" cy="131" r="24"/><circle cx="253" cy="163" r="26"/><circle cx="286" cy="250" r="22"/><circle cx="220" cy="299" r="20"/><circle cx="132" cy="255" r="21"/><circle cx="206" cy="219" r="22"/>
+</g>
+<path d="M331 99v219m0-110h34" stroke="#ac98d0" stroke-width="2"/>
+<g fill="#241a3b"><text x="365" y="131" font-size="19" font-weight="700">What was observed?</text><text x="365" y="155" font-size="16">Record the signal and its context.</text><text x="365" y="214" font-size="19" font-weight="700">What else might explain it?</text><text x="365" y="238" font-size="16">Name a competing explanation.</text><text x="365" y="296" font-size="19" font-weight="700">What would contradict it?</text><text x="365" y="320" font-size="16">Keep uncertainty in the record.</text></g>
+<text x="36" y="371" fill="#55387e" font-size="15">Conceptual molecule illustration. No actual candidate or study result.</text>
+</svg>

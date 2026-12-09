@@ -192,7 +192,7 @@ Invite residents who tried to reach care and those who stopped trying. Offer com
 ## Start with an assessment
 Combine travel observations with community strengths, local service hours and feedback. Identify which barriers the coalition can influence with the partners in the room.
 ## Put appointment supply on the same page
-A clinic can be close with a closed schedule. Compare the days a destination accepts new bookings with the days a bus actually takes a rider there.
+A clinic can be close with a closed schedule. Compare the days a destination accepts new bookings with the days a bus actually takes a rider there. The synthetic neighborhood map shows illustrative shares of residents aged 65 or older: North Loop 18%, East Market 27% and Quarry Road 35%. These broad planning shares do not identify households or tell us who can get an appointment.
 + compare | Route availability | Booking availability
 ## Count trips in the same unit
 This simulated weekday example compares one-way minutes from each neighborhood hub to the same clinic, including scheduled transfers.

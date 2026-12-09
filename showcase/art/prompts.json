@@ -65,7 +65,8 @@
     "alt": "A dark planet silhouetted across the face of a warm star"
   },
   "041": {
-    "alt": "A durable trigger bottle, refill pouch, and spare part arranged inside concentric marks"
+    "prompt": "Photorealistic product editorial for an original fictional refillable household essentials brand. At the edge of a matte pale-green kitchen sink, a single reusable amber brown glass pump bottle with brushed metal pump sits beside a low unprinted moss-green refill pouch and natural cleaning cloth, one object kept and one replaced. Soft winter light, detail in wood, glass and folded paper, subdued sustainable craft tone. Horizontal 3:2, clean but truthful, no readable text, no brand logos or watermark.",
+    "alt": "A refill pouch stands beside a reusable amber pump bottle by a kitchen sink"
   },
   "042": {
     "prompt": "Architectural editorial photograph of a low bentwood chair and compact oak sideboard in a sunlit modern apartment, tactile natural grain, white walls, warm side-light, precise independent design publication style, unbranded. Landscape 16:10. No logos or text.",
@@ -80,7 +81,8 @@
     "alt": "Three slim blue, green and coral cans with white wave graphics"
   },
   "045": {
-    "alt": "A wooden peg and measuring spoon cast shadows across a kitchen surface"
+    "prompt": "Landscape 3:2 editorial product photograph, minimalist still life for a fictional everyday-objects collection. Three discrete objects spaced apart on a pale ash kitchen drawer in soft morning side-light: one small beechwood clothes peg with a metal spring, one simple black folded steel binder clip, and one flat-backed unmarked brushed-stainless measuring spoon. Slightly top-down near overhead, carefully composed, off-white and wood grain, honest touched surfaces; an ordinary drawer rather than a luxury studio. Frame all three objects fully. No logos, lettering, watermarks, hands, awls or extra objects.",
+    "alt": "A wooden peg, a black clip and a flat-backed measuring spoon on a pale wood tray"
   },
   "046": {
     "prompt": "Outdoor brand editorial photograph for fictional Trailmark. Single distant hiker with a vividly chartreuse shell worn over a muted fleece, traversing wet gravel on a foggy rocky trail just below a forest ridgeline. Gentle believable wind, droplets on fabric, low cloud moving across dark pines, foreground granite and weathered brush. Unbranded realistic apparel, tactile seams and shoulder construction, candid medium-wide horizontal 3:2 shot, hiker visible but landscape matters. No logo text or watermark.",
@@ -159,5 +161,9 @@
     "prompt": "Generate a fresh companion photograph using the supplied rainy street photograph only as a visual continuity reference. Go low to the wet paving along the same fictional dusk block beneath green overhead ironwork. In shallow rippling water, chalky cyan-green light and warm amber shop light form distinct narrow reflections among glistening charcoal slab joints and the soft line of a wet curb. Rain, naturally imperfect film grain, subdued cinematic mood, 16:10 wide composition. Include a little distant brick grain but no visible people, readable text, logos, signage, watermarks, or border.",
     "alt": "Green and amber light reflected in wet paving beside the rail line",
     "reference": "showcase/art/058.webp"
+  },
+  "045-still-life": {
+    "prompt": "Minimalist true-to-life paired photographic material study. Two identical unbranded flat-handled stainless measuring spoons placed parallel, bowls facing the same direction, centered left and right in the frame, on the same warm grey chemistry-free archival paper. One on the left has a new even brushed finish. The one on the right has faint honest scuffs in the bowl and a smoother polished spot where a thumb repeatedly went. Both have the same design, contours, apparent size, lighting and angle so wear is the only difference. Same clear late-morning window reflection strip crosses both. Generous negative space. Horizontal close-up 16:10. No lettering, logos, watermark, hands or extra props.",
+    "alt": "Two matching steel spoons under the same window light, with fine scuffs on the bowl at right"
   }
 }

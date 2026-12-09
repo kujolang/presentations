@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Arial,sans-serif">
+<title>Illustrative shares aged 65 or older are 18 percent in North Loop, 27 in East Market and 35 in Quarry Road</title>
+<rect width="640" height="400" fill="#eff4df"/>
+<g fill="#1d332d"><text x="35" y="48" font-size="25" font-weight="700">Residents aged 65 or older</text><text x="35" y="75" font-size="15">Synthetic neighborhood shares · percent of residents</text></g>
+<g stroke="#426659" stroke-width="2">
+<path d="M45 103 249 98 292 172 225 231 49 213Z" fill="#e0ead1"/>
+<path d="M292 172 377 115 592 121 591 242 411 258 225 231Z" fill="#bfd5b3"/>
+<path d="M49 213 225 231 411 258 513 329 86 331Z" fill="#a0be99"/>
+</g>
+<path d="M88 198q67-20 148-12t158 33 147-34M123 262l105-74 98-44 124 43 81 46" fill="none" stroke="#eff4df" stroke-width="3" stroke-dasharray="7 6"/>
+<g fill="#1d332d" font-size="18" font-weight="700"><text x="86" y="134">North Loop</text><text x="420" y="158">East Market</text><text x="139" y="286">Quarry Road</text></g>
+<g fill="#1d332d" font-size="29" font-weight="700"><text x="87" y="165">18%</text><text x="421" y="190">27%</text><text x="140" y="317">35%</text></g>
+<path d="M558 86v-41m-9 10 9-10 9 10" fill="none" stroke="#1d332d" stroke-width="2"/>
+<text x="552" y="103" fill="#1d332d" font-size="14">N</text>
+<path d="M35 350h570" stroke="#426659" stroke-width="1"/>
+<text x="35" y="375" fill="#1d332d" font-size="15">Fictional areas and values. Compare with routes and booking hours.</text>
+</svg>

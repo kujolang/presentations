@@ -661,7 +661,7 @@
     ],
     "voice": "Materials-led consumer editorial",
     "identity": "Uncoated green paper and vessel labels",
-    "imagery": "Draw a refill tray and the visible state of one bottle",
+    "imagery": "Pair a kitchen-counter photograph with drawn refill hardware and fixture tests",
     "icons": "Name closure, bottle, stock and return surfaces",
     "charts": "Describe the illustrative test and its limits",
     "motion": "Reveal packaging details in the order someone uses them",
@@ -736,12 +736,13 @@
     ],
     "voice": "Concise still-life labels",
     "identity": "Morning paper, warm wood and negative space",
-    "imagery": "Isolate a peg, spoon and tool to compare how people use them",
+    "imagery": "Pair a product still life with steady side light on an unused and worn spoon",
     "icons": "Identify repaired surfaces and working edges",
     "charts": "Use paired examples instead of decorative metrics",
     "motion": "Shift from intact object to contact point and after-use condition",
     "signature": "A spoon earns its place by resting without rocking",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "coverArtwork": "primary"
   },
   "046": {
     "style": "route",
