@@ -144,15 +144,51 @@ function layoutFor(deck, slide, index) {
   return ['column','margin','center','wide'][(+deck.id + index) % 4];
 }
 
+function sequenceGraphic(deck, sequence, index, screen) {
+  const {label, steps, transition, marker} = sequence;
+  const last = steps.length - 1;
+  const transcript = `<ol class="sequence-transcript">${steps.map(step =>
+    `<li><strong>${h(step.title)}</strong> <span>${h(step.text)}</span></li>`).join('')}</ol>`;
+  const frame = (step, position) => {
+    const {art, point} = step;
+    return `<img src="/assets/catalog/${deck.slug}-${art.suffix}.${art.extension}" width="${art.width}" height="${art.height}"
+      alt="${screen ? '' : h(art.alt)}"${screen ? ` data-sequence-frame${position === last ? ' data-active' : ''}${point ? ` data-point="${point.join(',')}"` : ''}` : ''}>`;
+  };
+  if (!screen) {
+    return `<figure class="sequence-static"><figcaption>${h(label)}</figcaption>${frame(steps[last], last)}${transcript}</figure>`;
+  }
+  const id = 'sequence-' + index;
+  const pin = marker ? `<i class="sequence-marker" data-sequence-marker
+    style="left:${steps[last].point[0] / 6.4}%;top:${steps[last].point[1] / 4}%"></i>` : '';
+  return `<figure class="sequence-figure" data-sequence="${transition}" aria-labelledby="${id}-label">
+    <figcaption id="${id}-label">${h(label)}</figcaption>
+    <div class="sequence-stage" aria-hidden="true">${steps.map(frame).join('')}${pin}</div>
+    <div class="sequence-controls" data-sequence-controls role="group" aria-label="Select a step" hidden>
+      ${steps.map((step, position) => `<button type="button" data-sequence-step="${position}" aria-pressed="${position === last}">${h(step.title)}</button>`).join('')}
+    </div>
+    <p class="sequence-current" data-sequence-current hidden></p>
+    <span class="sequence-announcement" data-sequence-announcement role="status"></span>
+    <details class="sequence-all" open><summary>Read the complete sequence</summary>${transcript}</details>
+  </figure>`;
+}
+
 function slideBody(deck, slide, index, mode) {
   const rendered = mode === 'screen';
-  const composition = layoutFor(deck, slide, index);
+  const sequence = deck.sequences?.get(index);
+  const composition = sequence ? 'signature' : layoutFor(deck, slide, index);
   const asset = deck.slideArt.get(index);
-  const art = asset ? originalArt(deck, asset, rendered) : '';
+  const art = asset && !sequence ? originalArt(deck, asset, rendered) : '';
+  const graphicMarkup = graphic(slide.visual, {
+    staticMode: !rendered, id: 'choices-' + (index + 1),
+    timing: deck.id === '057' && slide.visual?.kind === 'scenario',
+  });
+  const supplement = sequence && graphicMarkup && rendered
+    ? `<details class="sequence-context"><summary>Supporting slide details</summary>${graphicMarkup}</details>`
+    : graphicMarkup;
   return `<article class="slide-frame layout-${composition}${art ? ' with-art' : ''}${art && slide.visual ? ' with-art-and-figure' : ''}"${rendered ? ` data-frame data-effect="${effects[(+deck.id + index) % effects.length]}"` : ''}>
     <div class="slide-copy">${mode === 'reading' ? `<p class="eyebrow">Slide ${index + 1}</p>` : ''}
     <${rendered ? 'h1' : 'h2'}${rendered ? ' tabindex="-1" data-slide-title' : ''}>${h(slide.title)}</${rendered ? 'h1' : 'h2'}>
-    <p>${h(slide.body)}</p></div>${graphic(slide.visual, { staticMode: !rendered, id: 'choices-' + (index + 1), timing: deck.id === '057' && slide.visual?.kind === 'scenario' })}${art}</article>`;
+    <p>${h(slide.body)}</p></div>${sequence ? sequenceGraphic(deck, sequence, index, rendered) : ''}${supplement}${art}</article>`;
 }
 
 function sources(deck) {

@@ -19,6 +19,7 @@ function enhance(player) {
   let navigation;
   let loadedMotion;
   let animations = [];
+  let scheduled = [];
   const enabled = () => !disabled && !reduced.matches;
   const update = () => {
     motion.hidden = replay.hidden = false;
@@ -35,6 +36,77 @@ function enhance(player) {
     generation++;
     for (const animation of animations) animation.cancel();
     animations = [];
+    for (const timer of scheduled) clearTimeout(timer);
+    scheduled = [];
+    player.querySelector('[data-sequence-frame][data-previous]')?.removeAttribute('data-previous');
+  }
+
+  function finishSequence() {
+    const figure = player.querySelector('[data-sequence]');
+    if (figure) selectStep(figure, figure.querySelectorAll('[data-sequence-frame]').length - 1);
+  }
+
+  function initializeSequence() {
+    const figure = player.querySelector('[data-sequence]');
+    if (!figure) return;
+    figure.querySelector('[data-sequence-controls]').hidden = false;
+    figure.querySelector('[data-sequence-current]').hidden = false;
+    figure.querySelector('.sequence-all').open = false;
+    finishSequence();
+  }
+
+  function selectStep(figure, index, queue, announce = false) {
+    const frames = [...figure.querySelectorAll('[data-sequence-frame]')];
+    const next = frames[index];
+    if (!next) return;
+    const active = figure.querySelector('[data-sequence-frame][data-active]');
+    const status = figure.querySelector('[data-sequence-current]');
+    const description = figure.querySelectorAll('.sequence-transcript li span')[index].textContent;
+    status.textContent = description;
+    if (announce) figure.querySelector('[data-sequence-announcement]').textContent = description;
+    figure.querySelectorAll('[data-sequence-step]').forEach((button, step) => {
+      button.setAttribute('aria-pressed', String(index === step));
+    });
+    figure.querySelector('[data-sequence-frame][data-previous]')?.removeAttribute('data-previous');
+    if (active !== next) {
+      active?.removeAttribute('data-active');
+      if (queue) active?.setAttribute('data-previous','');
+      next.setAttribute('data-active','');
+    }
+    if (queue && active !== next) {
+      const transitions = {
+        dissolve: {opacity: [0, 1]},
+        wipe: {clipPath: ['inset(0 100% 0 0)', 'inset(0 0 0 0)']},
+        push: {transform: ['translateX(12%)', 'none'], opacity: [.35, 1]},
+      };
+      const keyframes = transitions[figure.dataset.sequence];
+      if (keyframes) queue(next, keyframes, {duration:.38});
+    }
+    const marker = figure.querySelector('[data-sequence-marker]');
+    if (marker) {
+      const coordinates = frame => {
+        const [x,y] = frame.dataset.point.split(',').map(Number);
+        return [x / 6.4 + '%', y / 4 + '%'];
+      };
+      const [x,y] = coordinates(next);
+      if (queue && active && active !== next) {
+        const [oldX,oldY] = coordinates(active);
+        queue(marker, {left:[oldX,x], top:[oldY,y]}, {duration:.44, ease:'easeInOut'});
+      }
+      Object.assign(marker.style, {left:x, top:y});
+    }
+  }
+
+  function animateSequence(figure, queue) {
+    selectStep(figure, 0);
+    const descriptions = [...figure.querySelectorAll('.sequence-transcript li span')];
+    let elapsed = 0;
+    for (const [index, description] of descriptions.slice(0, -1).entries()) {
+      // Allow longer captions more reading time while keeping the initial play short.
+      const words = description.textContent.trim().split(/\s+/).length;
+      elapsed += Math.min(4800, Math.max(2400, words * 150));
+      scheduled.push(setTimeout(() => selectStep(figure, index + 1, queue), elapsed));
+    }
   }
 
   async function animateFrame() {
@@ -49,6 +121,11 @@ function enhance(player) {
       const queue = (element, keyframes, options) => {
         if (element) animations.push(animate(element, keyframes, { duration: .46, ease: 'easeOut', ...options }));
       };
+      const sequence = frame.querySelector('[data-sequence]');
+      if (sequence) {
+        animateSequence(sequence, queue);
+        return;
+      }
       const title = frame.querySelector('h1');
       const artwork = frame.querySelector('.story-art, .figure');
       const moves = {
@@ -105,6 +182,7 @@ function enhance(player) {
       if (push) history.pushState(null, '', url);
       frame.querySelector('[data-slide-title]').focus({preventScroll: true});
       window.scrollTo(0, 0);
+      initializeSequence();
       animateFrame();
     } catch {
       if (!current.signal.aborted) location.assign(url);
@@ -112,6 +190,12 @@ function enhance(player) {
   }
 
   player.addEventListener('click', event => {
+    const step = event.target.closest('[data-sequence-step]');
+    if (step) {
+      stop();
+      selectStep(step.closest('[data-sequence]'), Number(step.dataset.sequenceStep), undefined, true);
+      return;
+    }
     const link = event.target.closest('[data-prev], [data-next]');
     if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     event.preventDefault();
@@ -129,7 +213,11 @@ function enhance(player) {
     if (event.target.matches('[data-study="timing"] input[type=radio]')) animateFrame();
   });
   window.addEventListener('popstate', () => go(location.href, false));
-  reduced.addEventListener('change', () => { stop(); update(); });
+  reduced.addEventListener('change', () => {
+    stop();
+    if (reduced.matches) finishSequence();
+    update();
+  });
   fullscreen.addEventListener('click', async () => {
     try {
       if (document.fullscreenElement) await document.exitFullscreen();
@@ -141,10 +229,12 @@ function enhance(player) {
     disabled = !disabled;
     try { sessionStorage.setItem(preferenceKey, disabled ? 'off' : 'on'); } catch { /* Storage is optional. */ }
     stop();
+    if (disabled) finishSequence();
     update();
   });
   replay.addEventListener('click', animateFrame);
   window.addEventListener('beforeprint', stop);
   update();
+  initializeSequence();
   animateFrame();
 }

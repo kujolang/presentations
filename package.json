@@ -23,7 +23,8 @@
     "deploy:site": "npm run build:site && npx --yes wrangler@4.151.3 deploy",
     "build:mission": "node scripts/build-site.mjs --mission-preview",
     "preview:mission": "node scripts/serve-showcase.mjs",
-    "verify:mission": "node scripts/verify-showcase-catalog.mjs"
+    "verify:mission": "node scripts/verify-showcase-catalog.mjs",
+    "verify:sequences": "node scripts/verify-showcase-sequences.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",

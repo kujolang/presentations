@@ -6,7 +6,7 @@ import { join, resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
 
 test('public showcase preserves four complete original decks and indexes eligible additions', () => {
-  const root = '.build/public-site';
+  const root = join(process.env.PRESENTATION_SITE_BUILD_ROOT || '.build', 'public-site');
   const landing = readFileSync(`${root}/index.html`, 'utf8');
   const sitemap = readFileSync(`${root}/sitemap.xml`, 'utf8');
   const registry = JSON.parse(readFileSync(`${root}/presentation-registry.json`, 'utf8'));
@@ -56,7 +56,7 @@ test('failed showcase staging preserves the existing publication and releases it
   try {
     // Bypass deck generation so this fixture reaches the missing-site-input error.
     const result=spawnSync(process.execPath,[resolve('scripts/build-site.mjs')],{
-      cwd:workspace,env:{...process.env,KUJO_BIN:'/usr/bin/true'},encoding:'utf8',timeout:15000,
+      cwd:workspace,env:{...process.env,PRESENTATION_SITE_BUILD_ROOT:'',KUJO_BIN:'/usr/bin/true'},encoding:'utf8',timeout:15000,
     });
     assert.notEqual(result.status,0);
     assert.match(result.stderr,/deployment[/\\]index\.html/);

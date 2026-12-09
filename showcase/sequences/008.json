@@ -88,7 +88,7 @@
     ]
   },
   {
-    "slide": "Trace risk through dependencies",
+    "slide": "Trace shared-code risk",
     "label": "Follow a shared change across separate rollouts",
     "steps": [
       {

@@ -132,7 +132,7 @@ export function readArt(id, prompts, extensions = ['webp','svg']) {
       [width, height] = [(packed & 0x3fff) + 1, ((packed >>> 14) & 0x3fff) + 1];
     }
     if (!width || !height) throw new Error('Missing asset dimensions: ' + source);
-    return {source, extension, type, body, width, height, alt: details.alt || title || '', prompt: details.prompt};
+    return {source, extension, type, body, width, height, alt: details.alt || title || '', prompt: details.prompt, reference: details.reference};
   }
 }
 

@@ -1,79 +1,123 @@
 {
+  "100": {
+    "status": "accepted",
+    "score": 92,
+    "reviewer": "Healthcare, consumer and creative reviewer",
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Signature sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
+  },
   "003": {
-    "status": "revise",
-    "score": 84,
+    "status": "accepted",
+    "score": 88,
     "reviewer": "Technology, finance and industry reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Signature sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "008": {
-    "status": "revise",
-    "score": 77,
+    "status": "accepted",
+    "score": 92,
     "reviewer": "Technology, finance and industry reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Rebuilt late-deck and headline review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "017": {
-    "status": "revise",
-    "score": 81,
+    "status": "accepted",
+    "score": 92,
     "reviewer": "Technology, finance and industry reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Independent review of new late-deck scenes",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "021": {
-    "status": "revise",
-    "score": 85,
+    "status": "accepted",
+    "score": 92,
     "reviewer": "Technology, finance and industry reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Signature sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "047": {
-    "status": "revise",
-    "score": 82,
+    "status": "accepted",
+    "score": 93,
     "reviewer": "Healthcare, consumer and creative reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Refined editorial sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "057": {
-    "status": "revise",
-    "score": 84,
+    "status": "accepted",
+    "score": 93,
     "reviewer": "Healthcare, consumer and creative reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Refined editorial sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "065": {
-    "status": "revise",
-    "score": 82,
+    "status": "accepted",
+    "score": 93,
     "reviewer": "Architecture, education and environment reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Revised closing sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "072": {
-    "status": "revise",
-    "score": 82,
+    "status": "accepted",
+    "score": 92,
     "reviewer": "Architecture, education and environment reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Fresh independent complete-deck acceptance audit",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "089": {
-    "status": "revise",
-    "score": 84,
+    "status": "accepted",
+    "score": 92,
     "reviewer": "Architecture, education and environment reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Integrated illustration review"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Signature sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   },
   "096": {
-    "status": "revise",
-    "score": 85,
+    "status": "accepted",
+    "score": 93,
     "reviewer": "Healthcare, consumer and creative reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Refined preview"
-  },
-  "100": {
-    "status": "revise",
-    "score": 87,
-    "reviewer": "Healthcare, consumer and creative reviewer",
-    "evidence": "docs/showcase-expansion-report.md#independent-visual-review",
-    "revision": "Refined preview"
+    "evidence": "docs/signature-sequence-review.md",
+    "revision": "Revised closing sequence review",
+    "accessibility": "passed",
+    "visual": "passed",
+    "content": "passed",
+    "technical": "passed"
   }
 }

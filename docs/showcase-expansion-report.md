@@ -1,5 +1,7 @@
 # Kujo Presentations expansion
 
+The following report records the initial review build. Current scores and publication eligibility are documented in the [signature sequence review](signature-sequence-review.md).
+
 ## Release status
 
 The review build contains 100 new decks and preserves the four established demos. Production eligibility still depends on independent creative, content, accessibility and technical acceptance. The release gate left every new deck in preview. The public build continues to stage the four established decks. No deployment was performed.

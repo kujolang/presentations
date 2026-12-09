@@ -238,7 +238,7 @@ Compare release schedules, outcomes and recovery exercises before applying the s
 One platform group owns the deployment interface and its compatibility period. Product teams can propose changes through a shared review with an accountable maintainer.
 ## Make common controls self-service
 A team requests a staged rollout using the normal deployment configuration. The platform verifies the required health policy and exposes a receipt with what it used.
-## Trace risk through dependencies
+## Trace shared-code risk
 A small library change may affect search and billing even when their artifacts ship separately. List known consumers and verify their contracts during the library release.
 ## Protect the busiest hour
 Publish change windows as a local reliability decision. A customer event may justify extra monitoring or delaying a change with unclear reversal steps.

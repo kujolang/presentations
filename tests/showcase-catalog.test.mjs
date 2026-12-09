@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { cover, readArt } from '../scripts/showcase-art.mjs';
+import { cover, readArt, escape } from '../scripts/showcase-art.mjs';
 import { loadShowcase, registryEntry } from '../scripts/showcase-model.mjs';
 import { deckPage } from '../scripts/showcase-render.mjs';
 
@@ -45,4 +45,31 @@ test('authored covers use bounded dimensions and preserve raster provenance', ()
   assert(art.prompt && art.alt && art.width > 0 && art.height > 0);
   assert(cover({...deck,art}).includes('viewBox="0 0 800 450"'));
   assert(cover({...deck,art}).includes('data:image/webp;base64,'));
+});
+
+test('the flagship signatures have authored local stages and complete text and print transcripts', async () => {
+  const {loadSequences} = await import('../scripts/showcase-sequences.mjs');
+  const {decks} = loadShowcase({requireComplete:true});
+  loadSequences(decks, JSON.parse(readFileSync('showcase/art/prompts.json', 'utf8')));
+  const flagships = decks.filter(deck => deck.length === 'Flagship');
+  assert.equal(flagships.length, 10);
+  for (const deck of flagships) {
+    assert(deck.sequences?.size >= 3, deck.title);
+    deck.slideArt = new Map();
+    const entry = registryEntry(deck);
+    assert(entry.interactive);
+    const print = deckPage(deck, entry, 'print');
+    for (const [index, sequence] of deck.sequences) {
+      const slide = deckPage(deck, entry, 'slide', {index});
+      assert(slide.includes('data-sequence="'));
+      assert.equal((slide.match(/data-sequence-frame/g) || []).length, sequence.steps.length);
+      assert.equal((slide.match(/data-active/g) || []).length, 1);
+      assert.equal((slide.match(/data-sequence-step=/g) || []).length, sequence.steps.length);
+      assert(print.includes(escape(sequence.steps.at(-1).art.alt)));
+      for (const step of sequence.steps) {
+        assert(print.includes(escape(step.text)));
+        assert(entry.assets.includes(step.art.suffix + '-' + deck.id));
+      }
+    }
+  }
 });

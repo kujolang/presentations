@@ -1,8 +1,8 @@
 # Authoring the presentation showcase
 
-The showcase has two build targets. `npm run build:site` deploys the established four Kujo decks and any independently accepted additions to `.build/public-site`. `npm run build:mission` builds the full review collection to `.build/mission-preview`. Wrangler reads the public target. The review target carries crawler exclusions.
+The showcase has two build targets. `npm run build:site` builds the established four Kujo decks and any independently accepted additions to `.build/public-site`. `npm run build:mission` builds the full review collection to `.build/mission-preview`. Wrangler reads the public target. The review target carries crawler exclusions.
 
-Run `npm ci` and use the dependency setup in [the deployment guide](deployment.md). Both builds stage output and replace it after a successful build. The original decks still flow through `build.kujo`, Kujo SSG and their existing layout contracts. The additional decks are pre-rendered by the showcase build step. The player loads one slide at a time. The overview, slide, text and print routes render from the same authored copy.
+Run `npm ci` and use the dependency setup in [the deployment guide](deployment.md). Both builds stage output and replace it after a successful build. Set `PRESENTATION_SITE_BUILD_ROOT` to an absolute directory to stage and verify on a different filesystem. Wrangler still points at the default public target. The original decks still flow through `build.kujo`, Kujo SSG and their existing layout contracts. The additional decks are pre-rendered by the showcase build step. The player loads one slide at a time. The overview, slide, text and print routes render from the same authored copy.
 
 ## Add a deck
 
@@ -20,6 +20,30 @@ Run `npm ci` and use the dependency setup in [the deployment guide](deployment.m
 4. Add `showcase/art/101.svg` for a self-contained vector illustration with a meaningful title and viewBox. For a generated bitmap, add `101.webp` and an entry in `showcase/art/prompts.json` with the actual prompt and visual alternative. Inspect original artwork before saving the optimized variant. In this project, `cwebp -q 76 -resize 880 0 input.png -o 101.webp` produced the web variants. The build records dimensions, bytes, file hash and slide usage. Map an exact slide title to a filename suffix in `showcase/illustrations.json` for a separate interior illustration such as `101-crossing.svg`.
 5. Run `npm run build:mission`, then `npm run preview:mission`. Check the title, outline and direct slide links. Verify the text and print editions, keyboard navigation, reduced motion, visible focus and charts at mobile and desktop sizes.
 6. Run `npm run verify:mission` while the preview server is running to capture Chromium reports, thumbnails and slide screenshots in `.build/mission-evidence/expanded`. Make contact sheets with `python3 scripts/showcase-contact-sheets.py .build/mission-evidence/expanded .build/mission-preview/presentation-registry.json` in an environment with Pillow. Run `npm test` for the project regression suite. Independent reviewers record scores and evidence in `showcase/review.json`. Acceptance requires passing marks for content, visual, accessibility and technical review and the score threshold for the deck’s length.
+
+## Animate a subject through successive states
+
+Add `showcase/sequences/101.json` to a deck with a slide titled “The block at noon.” Stages use owned artwork and written explanations. A dissolve can bridge changing light, a cut can move between viewpoints, and a wipe can expose a progressive diagram.
+
+```json
+[
+  {
+    "slide": "The block at noon",
+    "label": "Follow a pedestrian through lunch",
+    "transition": "wipe",
+    "marker": "Pedestrian position",
+    "steps": [
+      {"title":"Read the menu","text":"The menu faces the crossing.","art":"menu","point":[130,210]},
+      {"title":"Find the queue","text":"The line starts behind the corner.","art":"queue","point":[290,210]},
+      {"title":"Find a seat","text":"An open path reaches the shaded benches.","art":"seats","point":[510,170]}
+    ]
+  }
+]
+```
+
+Create `101-menu.svg`, `101-queue.svg` and `101-seats.svg` under `showcase/art/` with descriptive titles and a shared 640 × 400 viewBox. Use a marker only if each step supplies a point in the common viewBox. Sequences without markers can use described WebP photos with provenance. The suffix `art` uses the deck’s primary artwork. The sequence finishes automatically and can be stepped by keyboard. Reduced motion, no JavaScript, text and print editions preserve the final state and complete ordered transcript. An existing chart or scenario remains available as supporting slide details.
+
+Run `npm run verify:sequences` against the running preview for keyboard, accessibility, playback and print checks on all signature sequences.
 
 ## Composition and delivery
 

@@ -1,6 +1,7 @@
-import { cpSync, lstatSync, mkdirSync, mkdtempSync, renameSync, rmdirSync, rmSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { constants, cpSync, lstatSync, mkdirSync, mkdtempSync, renameSync, rmdirSync, rmSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { transformSync } from 'esbuild';
 import { spawnSync } from 'node:child_process';
+import { isAbsolute, join } from 'node:path';
 import { buildCatalog } from './build-showcase-catalog.mjs';
 
 const preview = process.argv.includes('--mission-preview');
@@ -21,6 +22,7 @@ function directory(path) {
 
 function copySiteInput(source, destination, options = {}) {
   cpSync(source, destination, {
+    mode: constants.COPYFILE_FICLONE,
     ...options,
     filter(path) {
       const stats = lstatSync(path);
@@ -101,10 +103,16 @@ function buildShowcase(target) {
   return { decks: catalog.count, urls: preview ? 0 : urls.length };
 }
 
-const target = preview ? '.build/mission-preview' : '.build/public-site';
+const configuredRoot = process.env.PRESENTATION_SITE_BUILD_ROOT;
+if (configuredRoot && !isAbsolute(configuredRoot)) {
+  throw new Error('PRESENTATION_SITE_BUILD_ROOT must be an absolute directory');
+}
+const root = configuredRoot || '.build';
+const target = join(root, preview ? 'mission-preview' : 'public-site');
 const backup = target + '.previous';
 const lock = '.build/.public-site.lock';
 if (!directory('.build')) mkdirSync('.build');
+if (root !== '.build' && !directory(root)) mkdirSync(root);
 try {
   mkdirSync(lock);
 } catch (error) {
@@ -119,7 +127,7 @@ try {
     renameSync(backup, target);
   }
   const hasPrevious = directory(target);
-  stage = mkdtempSync('.build/showcase-');
+  stage = mkdtempSync(join(root, 'showcase-'));
   const count = buildShowcase(stage);
   if (hasPrevious) renameSync(target, backup);
   try {

@@ -1,4 +1,5 @@
 import { readFileSync, readdirSync } from 'node:fs';
+import { deckArtwork } from './showcase-sequences.mjs';
 
 export const origin = 'https://presentations.kujolang.ai';
 const data = path => JSON.parse(readFileSync('showcase/' + path, 'utf8'));
@@ -129,7 +130,7 @@ export function registryEntry(deck) {
     route: '/' + deck.slug + '/', reading: '/' + deck.slug + '/reading/', print: '/' + deck.slug + '/print/',
     motionIntensity: deck.length === 'Flagship' ? 'High' : 'Moderate', interactive: deck.interactive,
     dataVisualization: deck.data, featured: deck.featured, fictional: /fictional|illustrative|synthetic|simulated/i.test(deck.brief + " " + deck.slides.map(slide => slide.body).join(" ")),
-    sources: deck.sources, assets: ['cover-' + deck.id, ...[...(deck.slideArt?.values() || [])].map(art => art.suffix + '-' + deck.id)],
+    sources: deck.sources, assets: ['cover-' + deck.id, ...deckArtwork(deck).map(({art}) => art.suffix + '-' + deck.id)],
     review: deck.review, publication: deck.review.status === 'accepted' ? 'eligible' : 'preview',
   };
 }

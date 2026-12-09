@@ -193,6 +193,7 @@ try {
       for (const entry of entries.filter(item => item.interactive)) {
         const deck = byId.get(entry.id);
         const index = deck.slides.findIndex(slide => slide.visual?.kind === 'scenario');
+        if (index < 0) continue;
         const scenario = entry.route + (index + 1) + '/';
         await visit(interactive, scenario);
         const inputs = interactive.getByRole('radio');

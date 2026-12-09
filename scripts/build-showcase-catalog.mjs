@@ -4,6 +4,7 @@ import { dirname } from 'node:path';
 import { loadShowcase, registryEntry, legacyEntries, origin } from './showcase-model.mjs';
 import { assetRecord, cover, readArt } from './showcase-art.mjs';
 import { deckPage, gallery } from './showcase-render.mjs';
+import { loadSequences, deckArtwork } from './showcase-sequences.mjs';
 
 export function buildCatalog(target, { preview = false } = {}) {
   const { decks, catalog } = loadShowcase();
@@ -11,6 +12,7 @@ export function buildCatalog(target, { preview = false } = {}) {
   const published = preview ? decks : reviews;
   const legacy = legacyEntries(target, readdirSync);
   const prompts = JSON.parse(readFileSync('showcase/art/prompts.json'));
+  loadSequences(decks, prompts);
   const illustrations = JSON.parse(readFileSync('showcase/illustrations.json'));
   const write = (path, body) => {
     const destination = target + path;
@@ -32,10 +34,10 @@ export function buildCatalog(target, { preview = false } = {}) {
     const usedSuffixes = new Set([...deck.slideArt.values()].map(art => art.suffix));
     for (const [title, suffix] of Object.entries(illustrations[deck.id] || {})) {
       const index = deck.slides.findIndex(slide => slide.title === title);
-      if (index < 0 || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(suffix) || usedSuffixes.has(suffix)) {
+      if (index < 0 || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(suffix) || (usedSuffixes.has(suffix) && suffix !== 'art')) {
         throw new Error('Invalid illustration assignment for ' + deck.id + ': ' + title);
       }
-      const detail = readArt(deck.id + '-' + suffix, prompts);
+      const detail = suffix === 'art' ? deck.art : readArt(deck.id + '-' + suffix, prompts);
       if (!detail) throw new Error('Missing assigned illustration for ' + deck.id + ': ' + title);
       usedSuffixes.add(suffix);
       deck.slideArt.set(index, { ...detail, suffix });
@@ -58,7 +60,7 @@ export function buildCatalog(target, { preview = false } = {}) {
         ...item, workPackage: 'Collection ' + item.collection,
         status: deck?.review.status === 'pending' ? 'implemented' : deck?.review.status || 'pending',
         slideCount: deck?.slides.length ?? 0, assetCount: deck ? registryEntry(deck).assets.length : 0,
-        source: deck?.source, qualityScore: deck?.review.score ?? null,
+        source: deck?.source, signatureSequences: deck?.sequences?.size || 0, qualityScore: deck?.review.score ?? null,
         evidence: deck?.review.evidence || null, publication: 'preview',
       };
     }) });
@@ -90,13 +92,13 @@ export function buildCatalog(target, { preview = false } = {}) {
       source: 'scripts/showcase-art.mjs', tool: 'Authored SVG composition', licensing: 'Original artwork',
       review: deck.review.visual || 'pending',
     }));
-    for (const [slide, art] of deck.slideArt) {
+    for (const {art, slides} of deckArtwork(deck)) {
       const path = '/assets/catalog/' + deck.slug + '-' + art.suffix + '.' + art.extension;
       write(path, art.body);
       assets.push(assetRecord(art.suffix + '-' + deck.id, path, art.body, {
-        deckId: deck.id, slides: [slide + 1], width: art.width, height: art.height, source: art.source,
+        deckId: deck.id, slides: [...slides].sort((a,b) => a - b), width: art.width, height: art.height, source: art.source,
         tool: art.prompt ? 'OpenAI built-in ImageGen' : 'Authored SVG',
-        prompt: art.prompt, alt: art.alt || deck.motif, licensing: 'Original artwork',
+        prompt: art.prompt, reference: art.reference, alt: art.alt || deck.motif, licensing: 'Original artwork',
         review: deck.review.visual || 'pending',
       }));
     }
