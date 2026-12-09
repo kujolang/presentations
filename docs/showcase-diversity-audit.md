@@ -2,6 +2,20 @@
 
 The board compares the full set of 104 covers, one interior from every deck and the deck-by-deck slide contact sheets. Use the contact images and exact slide links together. The same web viewer provides navigation, focus, playback and text editions across the collection while the authored content determines how the evidence is presented. Contact sheets are in `.build/mission-evidence/final-release/catalog/contacts/`.
 
+## Layout revision after the 100-slide reel
+
+The reel exposed how often the same stage-and-copy layout appeared across otherwise distinct narratives. The revised viewer uses each deck’s creative brief to place headlines, evidence, artwork and controls. It also chooses a layout when the content calls for a comparison, a map, a rehearsal or a photographic sequence. The same selected slide routes were used for the before-and-after reel.
+
+| Coverage | Earlier render | Revised render |
+| --- | ---: | ---: |
+| Most common composition in the 100-slide reel | 62 shots | 15 shots |
+| Compositions across the 308 signature scenes | 1 shared base layout | 12 screen compositions |
+| Slides in the five most common compositions | 1,066 of 1,338 | 826 of 1,338 |
+
+The revision changes spatial composition, image scale, type hierarchy and control placement. For example, Forge puts the explanation and title above a verification panel, while Atlas Compute places the topology first and the copy beside it. Meridian Data moves step controls into a narrow column alongside its chart. The Modern Museum lets a photograph lead, then pairs its title and explanation below it. The counts describe the renderer’s shared layouts.
+
+The comparison verified all 1,338 slide bodies and all 300 new overview, reading and print pages against the earlier build. Twelve mobile checks exercised keyboard stage selection and the visible art across the signature compositions. [Composition map](../scripts/showcase-layouts.mjs)
+
 ## Where the visual identities differ
 
 - Vector Intelligence builds a work record in dark systems panels, while Detroit Works follows a physical casting across the factory. The sequence changes the subject and the meaning of the attention cue in each deck.
