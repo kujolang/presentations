@@ -11,6 +11,8 @@ const base = new URL(process.argv[2] ?? 'http://127.0.0.1:8089/');
 const evidence = process.argv[3] ?? '.build/mission-evidence/expanded';
 const mode = process.argv[4] ?? 'full';
 const screenshot = process.env.SHOWCASE_SCREENSHOTS !== '0';
+const captureIds = new Set((process.env.SHOWCASE_REVIEW_IDS || '').split(',').filter(Boolean));
+const inCapture = entry => !captureIds.size || captureIds.has(entry.id);
 const at = path => new URL(path, base).href;
 const start = performance.now();
 const failures = [];
@@ -108,6 +110,7 @@ try {
     const {decks} = loadShowcase({requireComplete:true});
     const entries = registry.decks.filter(entry => !entry.id.startsWith('legacy-'));
     assert.equal(entries.length, decks.length);
+    for (const id of captureIds) assert(entries.some(entry => entry.id === id), 'Unrecognized capture deck: ' + id);
     const assets = (await (await get('/asset-registry.json')).json()).assets;
     for (const asset of assets) {
       const bytes = Buffer.from(await (await get(asset.path)).arrayBuffer());
@@ -131,8 +134,10 @@ try {
     for (const id of new Set(entries.map(entry => entry.collection))) await get('/collections/' + id + '/');
     report.routes.slides = slides.length;
 
-    if (mode !== 'full') {
-      const lanes = Array.from({length: 6}, (_, index) => slides.filter((_, position) => position % 6 === index));
+    const toCapture = mode === 'full' ? slides.filter(({entry}) => inCapture(entry)) : [];
+    const routeOnly = mode === 'full' ? slides.filter(({entry}) => !inCapture(entry)) : slides;
+    if (routeOnly.length) {
+      const lanes = Array.from({length: 6}, (_, index) => routeOnly.filter((_, position) => position % 6 === index));
       await Promise.all(lanes.map(async routes => {
         for (const {route} of routes) await get(route);
       }));
@@ -196,6 +201,10 @@ try {
         if (index < 0) continue;
         const scenario = entry.route + (index + 1) + '/';
         await visit(interactive, scenario);
+        const supporting = interactive.locator('details.sequence-context:has(input[type=radio])');
+        if (await supporting.count() && !await supporting.evaluate(element => element.open)) {
+          await supporting.locator('summary').click();
+        }
         const inputs = interactive.getByRole('radio');
         if (await inputs.count() < 2) continue;
         await inputs.first().focus();
@@ -237,8 +246,8 @@ try {
         const page = await newPage({viewport:{width:960,height:600}, reducedMotion:'reduce', deviceScaleFactor: .5});
         instrument(page);
         try {
-          while (cursor < slides.length) {
-            const {entry,index,title,route} = slides[cursor++];
+          while (cursor < toCapture.length) {
+            const {entry,index,title,route} = toCapture[cursor++];
             try {
               await visit(page, route, false);
               report.routes.checked++;
@@ -266,7 +275,7 @@ try {
     if (screenshot) {
       const covers = await newPage({viewport:{width:1200,height:900}, reducedMotion:'reduce'});
       await visit(covers,'/');
-      for (const entry of registry.decks) {
+      for (const entry of registry.decks.filter(inCapture)) {
         const image = covers.locator(`[data-results] a[href="${entry.route}"] img`);
         await image.scrollIntoViewIfNeeded();
         await image.evaluate(img => img.decode());

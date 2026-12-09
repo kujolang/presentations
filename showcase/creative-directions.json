@@ -1,0 +1,470 @@
+{
+  "001": {
+    "style": "interface",
+    "cover": "split",
+    "objective": "Get a delivery lead to trial one real handoff",
+    "arc": [
+      "Missed ownership",
+      "changed record",
+      "accepted next action"
+    ],
+    "voice": "Plainspoken dispatch updates",
+    "identity": "Electric-blue rail, charcoal panels and status chips",
+    "imagery": "Show work cards crossing team lanes",
+    "icons": "Use labeled nodes for people and acknowledgements",
+    "charts": "Name each branch and its outcome",
+    "motion": "Route a task as ownership passes between teams",
+    "signature": "The coordinator sees one exception and its owner",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "002": {
+    "style": "plate",
+    "cover": "reverse",
+    "objective": "Explain how the architecture holds its service promise",
+    "arc": [
+      "Promise",
+      "isolated responsibilities",
+      "measured regional rehearsal"
+    ],
+    "voice": "Engineering review margin notes",
+    "identity": "Charcoal elevation with pale green sections",
+    "imagery": "Layer an entry point, region and state plane",
+    "icons": "Mark boundaries, traffic and state distinctly",
+    "charts": "Label workload and region units before comparison",
+    "motion": "Activate network paths and isolate a region",
+    "signature": "Traffic remains legible after a simulated region removal",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "004": {
+    "style": "terminal",
+    "cover": "stack",
+    "objective": "Demonstrate a reproducible developer task from one checkout",
+    "arc": [
+      "Missing instruction",
+      "checked workspace",
+      "repeatable evidence"
+    ],
+    "voice": "Operator notebook with terse output",
+    "identity": "Dark olive terminal and amber brackets",
+    "imagery": "Draw terminal panes and pipeline handoffs",
+    "icons": "Use terminal output beside labeled build steps",
+    "charts": "Keep outcomes tied to the same task",
+    "motion": "Advance declared inputs through cache, execution and artifact",
+    "signature": "A clean checkout reaches the same task result",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "005": {
+    "style": "plate",
+    "cover": "top",
+    "objective": "Show leaders how a defensive readiness exercise informs decisions",
+    "arc": [
+      "Service priority",
+      "recovery evidence",
+      "board capability"
+    ],
+    "voice": "Calm incident coordination",
+    "identity": "Dark control room with muted yellow annotation",
+    "imagery": "Show team boundaries, spare capacity and incident evidence",
+    "icons": "Label controls, teams and restoration states",
+    "charts": "Expose actual illustrative recovery units",
+    "motion": "Progress through defensive operational responses",
+    "signature": "A restoration record goes from sample to accountable update",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "006": {
+    "style": "poster",
+    "cover": "top",
+    "objective": "Make durable public links a design acceptance test",
+    "arc": [
+      "First link",
+      "varied access paths",
+      "maintained public service"
+    ],
+    "voice": "Direct civic keynote",
+    "identity": "Cream Swiss grid and electric blue hierarchy",
+    "imagery": "Draw interface fragments as public signage and printed notices",
+    "icons": "Give public actions plain-language labels",
+    "charts": "Compare service availability states with captions",
+    "motion": "Reveal independent doors and maintenance handoffs in reading order",
+    "signature": "One public link still gives a useful response across access paths",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "007": {
+    "style": "instrument",
+    "cover": "split",
+    "objective": "Show which shelf signal merits a retail decision",
+    "arc": [
+      "Physical unit",
+      "dependable metric",
+      "action and feedback"
+    ],
+    "voice": "Analyst notes grounded in store work",
+    "identity": "Plum editorial and thin lilac marks",
+    "imagery": "Connect shelf, record and decision through insets",
+    "icons": "Pair markers with readable store and dataset names",
+    "charts": "Keep baseline, observation and action legible on common frames",
+    "motion": "Pass a unit through the filter and into a decision",
+    "signature": "An availability record becomes an accountable store action",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "009": {
+    "style": "folio",
+    "cover": "reverse",
+    "objective": "Show how a useful personal copy stays under its owner's control",
+    "arc": [
+      "Offline writing",
+      "shared edits",
+      "portable record"
+    ],
+    "voice": "Independent-press manifesto",
+    "identity": "Warm paper with rust annotation and a notebook spine",
+    "imagery": "Treat sync edits as marginalia and separate paper leaves",
+    "icons": "Label copy ownership, edits and shared fields",
+    "charts": "Show conflict states as two explicit edits",
+    "motion": "Follow an offline edit into a readable reconciliation",
+    "signature": "A conflicted notebook retains both drafts before resolution",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "010": {
+    "style": "route",
+    "cover": "stack",
+    "objective": "Give maintainers a sustainable path for a first contribution",
+    "arc": [
+      "Invitation",
+      "decision authority",
+      "funded operations"
+    ],
+    "voice": "Concise civic handbook",
+    "identity": "Green letterpress routes and paper blocks",
+    "imagery": "Map a contributor and the people who can act",
+    "icons": "Give roles readable labels alongside path intersections",
+    "charts": "Show contributions and decision steps explicitly",
+    "motion": "Trace one useful report into review and ongoing ownership",
+    "signature": "A newcomer can see who makes the release decision",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "011": {
+    "style": "ledger",
+    "cover": "split",
+    "objective": "Explain the year's allocations and prepare an LP discussion",
+    "arc": [
+      "Mandate",
+      "material allocation and exit",
+      "open questions"
+    ],
+    "voice": "Measured annual letter",
+    "identity": "Ivory prospectus and navy financial rules",
+    "imagery": "Render capital allocations as ruled portfolio folios",
+    "icons": "Use small labeled headings for capital and cash",
+    "charts": "Keep dated allocations and illustrative amounts aligned",
+    "motion": "Move from opening allocation through an exit decision and cash",
+    "signature": "The reader can trace an exit into year-end stewardship questions",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "012": {
+    "style": "interface",
+    "cover": "reverse",
+    "objective": "Make account opening and a first paycheck comprehensible",
+    "arc": [
+      "Application",
+      "useful account",
+      "guided decisions"
+    ],
+    "voice": "Welcoming service language",
+    "identity": "Bright harbor signage with blue interface frames",
+    "imagery": "Show application, paycheck and transaction help as service screens",
+    "icons": "Link each waiting state to a human next step",
+    "charts": "Use equivalent amount and timing labels",
+    "motion": "Reveal where the account is in its journey and who can help",
+    "signature": "A pay deposit turns into legible available and planned money",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "013": {
+    "style": "worksheet",
+    "cover": "stack",
+    "objective": "Let a shop owner reconcile weekly cash timing",
+    "arc": [
+      "Opening balance",
+      "receipts and bills",
+      "late-case reconciliation"
+    ],
+    "voice": "Supportive workshop pace",
+    "identity": "Buttery café ledger with monospace dollar columns",
+    "imagery": "Pair shop cues with hand-ruled cash sheets",
+    "icons": "Show inflows and outflows with labels and signs",
+    "charts": "Hold opening and closing balances on an explicit scale",
+    "motion": "Step cash through receipts and bills to balance the week",
+    "signature": "A late receipt changes available cash even with the same sale",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "014": {
+    "style": "folio",
+    "cover": "split",
+    "objective": "Explain how an allocator would test the operating thesis",
+    "arc": [
+      "Coordination problem",
+      "first repeatable sale",
+      "portfolio discipline"
+    ],
+    "voice": "Judicious investment memo",
+    "identity": "Clay ruled folio with inset portfolio blocks",
+    "imagery": "Show how an operator steps into a physical-work deal",
+    "icons": "Pair process icons with named founder and operator roles",
+    "charts": "Disclose example commitments and exposure assumptions",
+    "motion": "Advance through real diligence questions before capital staging",
+    "signature": "A deployment decision becomes a portfolio discipline",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "015": {
+    "style": "instrument",
+    "cover": "reverse",
+    "objective": "Help executives choose an option that survives several futures",
+    "arc": [
+      "Starting position",
+      "three plausible cases",
+      "threshold and revisit"
+    ],
+    "voice": "Calm board scenario notes",
+    "identity": "Dark green working papers with gold columns",
+    "imagery": "Contrast cases in architectural trays sharing a baseline",
+    "icons": "Use clearly named cases and decision gates",
+    "charts": "Use disclosed illustrative assumptions in each pane",
+    "motion": "Change uncertainty around one stable investment decision",
+    "signature": "The same option is compared across demand and supply conditions",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "016": {
+    "style": "interface",
+    "cover": "stack",
+    "objective": "Design an intelligible claim journey with a clear human contact",
+    "arc": [
+      "Coverage wording",
+      "incident evidence",
+      "explanation and follow-up"
+    ],
+    "voice": "Empathetic service documentation",
+    "identity": "Soft mint with nested record frames",
+    "imagery": "Follow one evidence entry through contact and decision",
+    "icons": "Name time, document and human role at each stage",
+    "charts": "Keep policy examples illustrative and decision parts distinct",
+    "motion": "Make evidence move through a bounded service process",
+    "signature": "The customer can see who will explain the next step",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "018": {
+    "style": "worksheet",
+    "cover": "reverse",
+    "objective": "Test whether one service change reduces waiting without hiding work",
+    "arc": [
+      "A queued repair",
+      "diagnosis and routes",
+      "measured pilot"
+    ],
+    "voice": "Plain workshop observation",
+    "identity": "Warm cream and brick process blocks",
+    "imagery": "Draw actual intake, diagnosis and parts-counter signals",
+    "icons": "Name queues, operators and waiting steps",
+    "charts": "Compare equal elapsed timelines and disclose example conditions",
+    "motion": "Show a repair through a visible counterfactual path",
+    "signature": "The part and paperwork reach the same handoff owner",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "019": {
+    "style": "folio",
+    "cover": "top",
+    "objective": "Help local programs understand independent work and delays",
+    "arc": [
+      "Four Tuesdays",
+      "hidden time and cash",
+      "useful local program"
+    ],
+    "voice": "Respectful field reporting",
+    "identity": "Sunlit cream with plum calendar lines",
+    "imagery": "Show diaries, desk tools and handoffs between jobs",
+    "icons": "Mark each kind of work with name and shape",
+    "charts": "Label hypothetical schedules, waiting and licenses as illustrations",
+    "motion": "Assemble a workday from visible work and preparation",
+    "signature": "The hours beside the deliverable explain the cash gap",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "020": {
+    "style": "poster",
+    "cover": "split",
+    "objective": "Let a learner predict the next compounding period",
+    "arc": [
+      "Same starting amount",
+      "two kinds of increase",
+      "changed assumptions"
+    ],
+    "voice": "Patient numeracy workshop",
+    "identity": "Violet schoolbook with large numerical forms",
+    "imagery": "Arrange counters and growing blocks as manipulable proofs",
+    "icons": "Use count labels and direct amount markers",
+    "charts": "Show hypothetical rates, years and costs explicitly",
+    "motion": "See the second period act on the updated balance",
+    "signature": "The learner can tell balance growth from contribution",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "022": {
+    "style": "theater",
+    "cover": "reverse",
+    "objective": "Assess a fictional van against a delivery route",
+    "arc": [
+      "Loading and sightlines",
+      "drivetrain layers",
+      "duty-window fit"
+    ],
+    "voice": "Focused vehicle reveal",
+    "identity": "Midnight studio with copper edge highlights",
+    "imagery": "Reveal the chassis from familiar delivery objects inward",
+    "icons": "Distinguish each vehicle layer and driver view",
+    "charts": "Label illustrative energy and route assumptions",
+    "motion": "Separate body, floor, battery and traction stages",
+    "signature": "The parts reveal explains what a courier can load",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "023": {
+    "style": "plate",
+    "cover": "stack",
+    "objective": "Show a buyer how physical inspection supports repeatability",
+    "arc": [
+      "Unreplaceable part",
+      "setup and first article",
+      "traceable handover"
+    ],
+    "voice": "Precise drawing review",
+    "identity": "Silver archive with vermilion datum marks",
+    "imagery": "Explode stock, fixture and first-article evidence",
+    "icons": "Label drawing references and inspection operations",
+    "charts": "Compare setups with common datum identities",
+    "motion": "Validate workholding before showing measurement and evidence",
+    "signature": "A first article is tied to the setup that made it",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "024": {
+    "style": "instrument",
+    "cover": "reverse",
+    "objective": "Help a shift team see the origin and owner of downtime",
+    "arc": [
+      "Opaque delay",
+      "bounded event log",
+      "operator route and support"
+    ],
+    "voice": "Control-room note with plain decisions",
+    "identity": "Teal plant panels and mint observation lines",
+    "imagery": "Mark controller boundary and event history in layers",
+    "icons": "Name stop, hold and documented reason independently",
+    "charts": "Keep event times and duration units explicit",
+    "motion": "Trace an event into a shared explanation and fallback",
+    "signature": "The visible trend is checked against what the current shift can confirm",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "025": {
+    "style": "worksheet",
+    "cover": "top",
+    "objective": "Give line teams a practical trial for a bracket work cell",
+    "arc": [
+      "Follow the part",
+      "compare arrangement",
+      "hand over one repeatable change"
+    ],
+    "voice": "Hands-on training voice",
+    "identity": "Paper worksheet and cobalt marks",
+    "imagery": "Show actual distance through a training floor",
+    "icons": "Name material, travel and replenishment",
+    "charts": "Compare observations on shared units where shown",
+    "motion": "Move a bracket between stations and expose extra travel",
+    "signature": "A trial removes a trip while preserving a clear replenishment path",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "026": {
+    "style": "theater",
+    "cover": "split",
+    "objective": "Show how to accept a robotic cell that can recover visibly",
+    "arc": [
+      "Object and grip",
+      "bounded trajectory",
+      "pause and site acceptance"
+    ],
+    "voice": "Demonstration day with deliberate safety cues",
+    "identity": "Ultramarine lab and white mechanism silhouettes",
+    "imagery": "Render joint positions and cell boundaries as states",
+    "icons": "Use named stages for approach, transfer and release",
+    "charts": "Distinguish rate, availability and operating assumptions",
+    "motion": "Bring the same bin through three measurable poses",
+    "signature": "A paused cell leaves the bin and procedure in a legible state",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "027": {
+    "style": "plate",
+    "cover": "reverse",
+    "objective": "Explain how a buildable crossing survives public interfaces",
+    "arc": [
+      "Landing",
+      "section and drainage",
+      "access and care"
+    ],
+    "voice": "Site section field notes",
+    "identity": "Light plan folio and navy section marks",
+    "imagery": "Layer structure, water and inspection access",
+    "icons": "Name stakeholders and physical interfaces at their locations",
+    "charts": "Show alternative structural regions as comparable sections",
+    "motion": "Reveal constraints and access paths in the same slice",
+    "signature": "A clear access route survives a cut through the service yard",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "028": {
+    "style": "theater",
+    "cover": "top",
+    "objective": "Teach a designer how to read material behavior against the job",
+    "arc": [
+      "Equal shapes",
+      "test and recovery",
+      "use-based acceptance"
+    ],
+    "voice": "Laboratory field observation",
+    "identity": "Muted green specimen field and pale grain lines",
+    "imagery": "Draw coupons, strain and visible fractures as separate states",
+    "icons": "Pair test landmarks with the observed behavior",
+    "charts": "Label comparisons as illustrative and identify units",
+    "motion": "Hold a specimen in the same reference frame as load changes",
+    "signature": "The viewer sees which deformation persists after unloading",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "029": {
+    "style": "route",
+    "cover": "stack",
+    "objective": "Help a transport team plan a crate through a constrained route",
+    "arc": [
+      "Capacity booking",
+      "transfer and exception",
+      "recoverable proof"
+    ],
+    "voice": "Exact dispatch atlas",
+    "identity": "Warm amber route cutouts on charcoal",
+    "imagery": "Draw terminals, connections and proof of receipt",
+    "icons": "Name hubs, missed scans and destination",
+    "charts": "Put dwell and transit on labeled stage units",
+    "motion": "Follow the crate as realistic legs and buffers change",
+    "signature": "A missed scan becomes a traceable exception before a team labels the crate lost",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "030": {
+    "style": "poster",
+    "cover": "reverse",
+    "objective": "Show a supervisor how to rehearse an abnormality",
+    "arc": [
+      "Normal work",
+      "human stop",
+      "referenced restart"
+    ],
+    "voice": "Slow, practical work-card narration",
+    "identity": "Warm parchment with one safety-red mark",
+    "imagery": "Use line diagrams and a clear reference sample",
+    "icons": "Name abnormality, hold, check and restart",
+    "charts": "Keep before and after work conditions distinct",
+    "motion": "Stop the sequence and show deliberate confirmation before moving",
+    "signature": "The restarted line matches the reference part",
+    "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  }
+}

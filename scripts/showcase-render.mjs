@@ -235,5 +235,6 @@ export function deckPage(deck, entry, mode, { preview, related = [], index = 0 }
     ${index > 0 ? link(entry.route + index + '/', '← Previous', 'data-prev') : link(entry.route, '← Overview', 'data-prev')}
     <span class="progress" aria-label="Slide ${index + 1} of ${entry.slideCount}">${index + 1} / ${entry.slideCount}</span>
     ${index + 1 < entry.slideCount ? link(entry.route + (index + 2) + '/', 'Next →', 'data-next') : link(entry.reading, 'Read the deck →', 'data-next')}</nav>
-    </main>`, { utility: true, script: 'player', theme: theme(deck), className: 'viewer-page design-' + profile(deck) });
+    </main>`, { utility: true, script: 'player', theme: theme(deck),
+    className: 'viewer-page design-' + profile(deck) + (deck.direction ? ' direction-' + deck.direction.style : '') });
 }

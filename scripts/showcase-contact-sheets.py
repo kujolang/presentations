@@ -24,10 +24,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('evidence', type=Path)
     parser.add_argument('registry', type=Path)
+    parser.add_argument('--decks', help='Comma-separated IDs from a scoped capture')
     args = parser.parse_args()
     directory = args.evidence / 'contacts'
     directory.mkdir(exist_ok=True)
     registry = json.loads(args.registry.read_text())['decks']
+    if args.decks:
+        ids = set(args.decks.split(','))
+        registry = [deck for deck in registry if deck['id'] in ids]
+        if len(registry) != len(ids):
+            parser.error('Include only known presentation IDs')
     covers = [args.evidence / (deck['id'] + '-cover.jpg') for deck in registry]
     contact_sheet(covers, directory / 'all-covers.jpg', 8, 208, 124)
     for deck in registry:

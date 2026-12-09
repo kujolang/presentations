@@ -14,6 +14,11 @@ const legacy = [
 
 const hex = /^#[0-9a-f]{6}$/i;
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const artDirections = new Set(['interface', 'plate', 'terminal', 'poster', 'instrument',
+  'folio', 'route', 'ledger', 'worksheet', 'theater']);
+const coverDirections = new Set(['split', 'reverse', 'stack', 'top']);
+const directionFields = ['objective', 'voice', 'identity', 'imagery', 'icons', 'charts',
+  'motion', 'signature', 'accessibility'];
 const visualKinds = new Set(['flow', 'timeline', 'compare', 'bars', 'quote', 'feature', 'map', 'scenario',
   'matrix', 'network', 'line', 'gallery', 'stack', 'steps', 'layers', 'table', 'journey', 'sequence', 'motion']);
 
@@ -92,6 +97,14 @@ export function loadShowcase({ requireComplete = false } = {}) {
   const entries = new Map();
   const briefs = new Map(catalog.map(entry => [entry.id, entry]));
   for (const file of readdirSync('showcase/content').filter(name => /^\d+\.txt$/.test(name)).sort()) parseContent(file, entries, briefs);
+  for (const [id, direction] of Object.entries(data('creative-directions.json'))) {
+    const deck = entries.get(id);
+    const written = value => typeof value === 'string' && Boolean(value.trim());
+    if (!deck || !direction || !artDirections.has(direction.style) || !coverDirections.has(direction.cover) ||
+        !Array.isArray(direction.arc) || direction.arc.length !== 3 || !direction.arc.every(written) ||
+        !directionFields.every(field => written(direction[field]))) throw new Error('Invalid creative direction ' + id);
+    deck.direction = direction;
+  }
   for (const [id, review] of Object.entries(statuses)) {
     if (!entries.has(id) || !review.reviewer || !review.evidence || !['accepted','revise'].includes(review.status)) throw new Error('Invalid independent review ' + id);
     if (review.status === 'accepted' && (review.score < (entries.get(id).slides.length >= 21 ? 92 : 85) ||

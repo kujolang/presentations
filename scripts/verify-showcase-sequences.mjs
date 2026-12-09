@@ -10,6 +10,9 @@ const evidence = process.argv[3] || '.build/mission-evidence/signature-sequences
 const {decks} = loadShowcase({requireComplete: true});
 const prompts = JSON.parse(await readFile('showcase/art/prompts.json', 'utf8'));
 loadSequences(decks, prompts);
+const scope = new Set((process.env.SHOWCASE_REVIEW_IDS || '').split(',').filter(Boolean));
+const tested = decks.filter(deck => deck.sequences?.size && (!scope.size || scope.has(deck.id)));
+if (scope.size) assert.equal(tested.length, scope.size, 'Expected every requested deck to have sequences');
 await mkdir(evidence, {recursive: true});
 const results = {decks:[], stages:0, controls:[], axe:[], prints:[], issues:[]};
 const browser = await chromium.launch();
@@ -28,7 +31,7 @@ function pages(pdf) {
 }
 
 try {
-  for (const deck of decks.filter(entry => entry.sequences?.size)) {
+  for (const deck of tested) {
     results.decks.push({id:deck.id, routes:[...deck.sequences.keys()].map(index => index + 1)});
     for (const [index, sequence] of deck.sequences) {
       const url = route(deck,index + 1);

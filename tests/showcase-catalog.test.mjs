@@ -73,3 +73,18 @@ test('the flagship signatures have authored local stages and complete text and p
     }
   }
 });
+
+test('collection design briefs bind each art direction to a cover and three or more sequences', async () => {
+  const {loadSequences} = await import('../scripts/showcase-sequences.mjs');
+  const {decks} = loadShowcase({requireComplete:true});
+  const prompts = JSON.parse(readFileSync('showcase/art/prompts.json', 'utf8'));
+  loadSequences(decks, prompts);
+  const revised = decks.filter(deck => deck.direction);
+  assert(revised.length >= 26);
+  for (const deck of revised) {
+    const artwork = readArt(deck.id + '-cover', prompts, ['svg']);
+    assert(artwork?.alt, deck.id + ' authored cover');
+    assert(deck.sequences?.size >= 3, deck.id + ' narrative sequences');
+    assert(cover(deck, artwork).includes('xMidYMid meet'), deck.id + ' cover geometry');
+  }
+});

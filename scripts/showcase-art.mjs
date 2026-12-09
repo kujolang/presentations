@@ -70,10 +70,10 @@ function titleLines(title, width) {
 
 export const fontFamily = { serif: 'Georgia, serif', sans: 'Arial, sans-serif', mono: 'monospace' };
 
-export function cover(deck) {
+export function cover(deck, authoredArt) {
   const [background, foreground, accent] = deck.palette;
   const seed = sha(deck.motif);
-  const layout = parseInt(seed.slice(-4), 16) % 4;
+  const layout = deck.direction ? ['split', 'reverse', 'top', 'stack'].indexOf(deck.direction.cover) : parseInt(seed.slice(-4), 16) % 4;
   const [title, subtitle] = deck.title.split(' — ');
   const stacked = layout > 1;
   const width = stacked ? 29 : 15;
@@ -96,7 +96,9 @@ export function cover(deck) {
   };
   const titleText = lines.map((line, i) => `<text x="${x}" y="${y + 60 + i * size}" font-size="${size}" ${metrics(line, size)} font-weight="${deck.font === 'serif' ? 400 : 700}">${escape(line)}</text>`).join('');
   const subtitleText = subs.map((line, i) => `<text x="${x}" y="${y + 79 + (lines.length - 1) * size + (i + 1) * 25}" font-size="20" ${metrics(line, 20)}>${escape(line)}</text>`).join('');
-  const art = deck.art ? `<image x="0" y="0" width="${artW}" height="${artH}" preserveAspectRatio="xMidYMid slice" href="data:${deck.art.type};base64,${deck.art.body.toString('base64')}"/>`
+  const artwork = authoredArt || deck.art;
+  const fit = authoredArt ? 'meet' : 'slice';
+  const art = artwork ? `<image x="0" y="0" width="${artW}" height="${artH}" preserveAspectRatio="xMidYMid ${fit}" href="data:${artwork.type};base64,${artwork.body.toString('base64')}"/>`
     : ink({ seed, width: artW, height: artH, accent, foreground });
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
   <title>${escape(deck.title)}</title>

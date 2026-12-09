@@ -51,4 +51,8 @@ Use `flow`, `timeline`, `network`, `map`, `steps` and `journey` for sequences or
 
 Motion.js is loaded locally through the pinned Motion mini bundle. Bars, paths, marks and art can animate on entry. The player provides replay and an off switch, honors the system motion preference and cancels work when a new slide loads. All slide links work without the player script. Use the Tabler sprite with a text label for controls. Add meaningful labels and alternatives for charts, interaction states and visuals. The print edition renders the complete static state with landscape pages.
 
+The expanded technology, finance and engineering briefs are in `showcase/creative-directions.json`. Each entry adds a narrative arc, art and chart direction, composition, motion purpose and accessibility treatment to the audience, palette and format in the deck header. A cover-specific SVG at `showcase/art/NNN-cover.svg` can accompany that brief. The build fits the original illustration into the authored cover composition and records the source path in the asset registry.
+
+Set `SHOWCASE_REVIEW_IDS` to a comma-separated list of deck IDs when collecting a batch. The catalog verifier still verifies every route and captures the selected covers and slides in full mode. The sequence verifier runs the selected decks' controls, transcript and print checks. Pass the same list to `showcase-contact-sheets.py --decks` to assemble the scoped contact sheets.
+
 The production build includes overview and reading URLs in the sitemap for accepted decks. Individual slide and print URLs have `noindex,follow`. Existing deck URLs retain their established behavior. Use the existing [deployment and rollback process](deployment.md) after release authorization.

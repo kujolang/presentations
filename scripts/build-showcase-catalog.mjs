@@ -60,7 +60,8 @@ export function buildCatalog(target, { preview = false } = {}) {
         ...item, workPackage: 'Collection ' + item.collection,
         status: deck?.review.status === 'pending' ? 'implemented' : deck?.review.status || 'pending',
         slideCount: deck?.slides.length ?? 0, assetCount: deck ? registryEntry(deck).assets.length : 0,
-        source: deck?.source, signatureSequences: deck?.sequences?.size || 0, qualityScore: deck?.review.score ?? null,
+        source: deck?.source, creativeDirection: deck?.direction, signatureSequences: deck?.sequences?.size || 0,
+        qualityScore: deck?.review.score ?? null,
         evidence: deck?.review.evidence || null, publication: 'preview',
       };
     }) });
@@ -85,11 +86,12 @@ export function buildCatalog(target, { preview = false } = {}) {
   const assets = [];
   for (const [index, deck] of published.entries()) {
     const entry = entries[index];
-    const illustration = cover(deck);
+    const coverArtwork = deck.direction ? readArt(deck.id + '-cover', prompts, ['svg']) : undefined;
+    const illustration = cover(deck, coverArtwork);
     write(entry.cover, illustration);
     assets.push(assetRecord('cover-' + deck.id, entry.cover, illustration, {
       deckId: deck.id, slides: [], width: 800, height: 450, alt: entry.coverAlt,
-      source: 'scripts/showcase-art.mjs', tool: 'Authored SVG composition', licensing: 'Original artwork',
+      source: coverArtwork?.source || 'scripts/showcase-art.mjs', tool: 'Authored SVG composition', licensing: 'Original artwork',
       review: deck.review.visual || 'pending',
     }));
     for (const {art, slides} of deckArtwork(deck)) {
