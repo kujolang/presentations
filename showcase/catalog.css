@@ -1342,7 +1342,57 @@ main h2 {
   box-shadow: 0 .6rem 2rem #10152038;
 }
 
+.direction-documentary .layout-signature h1,
+.direction-exhibition .layout-signature h1 {
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.direction-documentary .sequence-stage {
+  outline: none;
+  background: color-mix(in srgb, var(--paper) 85%, var(--ink));
+}
+
+.direction-documentary .sequence-figure figcaption,
+.direction-exhibition .sequence-figure figcaption {
+  font-weight: 500;
+}
+
+.direction-specimen .sequence-figure {
+  border-block: 1px solid currentColor;
+  padding-block: .9rem;
+}
+
+.direction-specimen .sequence-controls button {
+  font-variant-numeric: tabular-nums;
+}
+
+.direction-exhibition .sequence-stage {
+  outline-offset: .4rem;
+  outline-color: color-mix(in srgb, var(--ink) 35%, transparent);
+}
+
 @media (min-width: 900px) {
+  .direction-documentary .slide-frame.layout-signature {
+    grid-template-columns: minmax(14rem, .7fr) minmax(0, 1.3fr);
+    gap: 1.4rem clamp(1.6rem, 5vw, 5rem);
+  }
+
+  .direction-exhibition .slide-frame.layout-signature {
+    grid-template-columns: minmax(0, 1.2fr) minmax(16rem, .8fr);
+    gap: 1.6rem clamp(2rem, 7vw, 7rem);
+  }
+
+  .direction-exhibition .layout-signature .slide-copy {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .direction-exhibition .sequence-figure {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
   .direction-interface .slide-frame.layout-signature,
   .direction-instrument .slide-frame.layout-signature {
     grid-template-columns: minmax(16rem, .68fr) minmax(0, 1.32fr);

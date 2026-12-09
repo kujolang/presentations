@@ -15,7 +15,7 @@ const legacy = [
 const hex = /^#[0-9a-f]{6}$/i;
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const artDirections = new Set(['interface', 'plate', 'terminal', 'poster', 'instrument',
-  'folio', 'route', 'ledger', 'worksheet', 'theater']);
+  'folio', 'route', 'ledger', 'worksheet', 'theater', 'documentary', 'specimen', 'exhibition']);
 const coverDirections = new Set(['split', 'reverse', 'stack', 'top']);
 const directionFields = ['objective', 'voice', 'identity', 'imagery', 'icons', 'charts',
   'motion', 'signature', 'accessibility'];
@@ -101,6 +101,7 @@ export function loadShowcase({ requireComplete = false } = {}) {
     const deck = entries.get(id);
     const written = value => typeof value === 'string' && Boolean(value.trim());
     if (!deck || !direction || !artDirections.has(direction.style) || !coverDirections.has(direction.cover) ||
+        (direction.coverArtwork !== undefined && direction.coverArtwork !== 'primary') ||
         !Array.isArray(direction.arc) || direction.arc.length !== 3 || !direction.arc.every(written) ||
         !directionFields.every(field => written(direction[field]))) throw new Error('Invalid creative direction ' + id);
     deck.direction = direction;

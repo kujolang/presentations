@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { cover, readArt, escape } from '../scripts/showcase-art.mjs';
+import { cover, readArt, readCoverArt, escape } from '../scripts/showcase-art.mjs';
 import { loadShowcase, registryEntry } from '../scripts/showcase-model.mjs';
 import { deckPage } from '../scripts/showcase-render.mjs';
 
@@ -82,7 +82,7 @@ test('collection design briefs bind each art direction to a cover and three or m
   const revised = decks.filter(deck => deck.direction);
   assert(revised.length >= 26);
   for (const deck of revised) {
-    const artwork = readArt(deck.id + '-cover', prompts, ['svg']);
+    const artwork = readCoverArt(deck, prompts);
     assert(artwork?.alt, deck.id + ' authored cover');
     assert(deck.sequences?.size >= 3, deck.id + ' narrative sequences');
     assert(cover(deck, artwork).includes('xMidYMid meet'), deck.id + ' cover geometry');

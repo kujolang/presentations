@@ -2,7 +2,7 @@ import Ajv from 'ajv';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { loadShowcase, registryEntry, legacyEntries, origin } from './showcase-model.mjs';
-import { assetRecord, cover, readArt } from './showcase-art.mjs';
+import { assetRecord, cover, readArt, readCoverArt } from './showcase-art.mjs';
 import { deckPage, gallery } from './showcase-render.mjs';
 import { loadSequences, deckArtwork } from './showcase-sequences.mjs';
 
@@ -86,12 +86,14 @@ export function buildCatalog(target, { preview = false } = {}) {
   const assets = [];
   for (const [index, deck] of published.entries()) {
     const entry = entries[index];
-    const coverArtwork = deck.direction ? readArt(deck.id + '-cover', prompts, ['svg']) : undefined;
+    const coverArtwork = readCoverArt(deck, prompts);
+    if (deck.direction && !coverArtwork?.alt) throw new Error('Missing described cover artwork for ' + deck.id);
     const illustration = cover(deck, coverArtwork);
     write(entry.cover, illustration);
     assets.push(assetRecord('cover-' + deck.id, entry.cover, illustration, {
       deckId: deck.id, slides: [], width: 800, height: 450, alt: entry.coverAlt,
-      source: coverArtwork?.source || 'scripts/showcase-art.mjs', tool: 'Authored SVG composition', licensing: 'Original artwork',
+      source: coverArtwork?.source || 'scripts/showcase-art.mjs', tool: 'Authored SVG composition',
+      prompt: coverArtwork?.prompt, reference: coverArtwork?.reference, licensing: 'Original artwork',
       review: deck.review.visual || 'pending',
     }));
     for (const {art, slides} of deckArtwork(deck)) {

@@ -32,7 +32,8 @@
     "alt": "Cover-crop rows in front of a low hedgerow"
   },
   "031": {
-    "alt": "Terracotta wayfinding line through a row of clinic entrances"
+    "prompt": "Photorealistic editorial documentary photograph for a fictional community health clinic called Wellward. A nurse in muted green scrubs at equal eye level with a seated adult patient, in a calm clinic consultation room, listening with an open posture. Late-morning warm daylight through frosted windows, cream walls, olive upholstery, wood and matte surfaces, gentle dignity, candid and unposed, no distressed expressions. Use a close medium landscape composition with both people, centered enough for thumbnail cropping. Fictional people. No text, branding, watermarks, monitors, or visible paperwork.",
+    "alt": "A nurse and patient speak at equal eye level in a sunlit consultation room"
   },
   "032": {
     "alt": "Twisting DNA strands and short sequence reads aligned above and below them"
@@ -41,7 +42,8 @@
     "alt": "Stylized sleep-stage trace between a crescent moon and the rising sun"
   },
   "034": {
-    "alt": "Green and peach speech bubbles on a lined notebook page"
+    "prompt": "Photorealistic editorial documentary still for a mental wellness public education slide. Two adult friends of different ages taking a calm walk together along a quiet public park path, one listening and matching the other's pace. Dappled morning light, light moss and terracotta accents, gentle realistic body language, a little distance from camera to respect privacy, dignified and ordinary. Horizontal medium-wide composition with subjects in central frame. No medical context, sadness clichés, visible text, logos, or watermark.",
+    "alt": "Two adult friends talk as they walk side by side through a park"
   },
   "035": {
     "alt": "A dotted job trace crosses rooms on a hospital floor plan"
@@ -70,22 +72,26 @@
     "alt": "A bentwood chair and oak sideboard in a sunlit apartment"
   },
   "043": {
-    "alt": "Folded roasted-coffee bag next to a steaming cup"
+    "prompt": "Editorial product photograph for a fictional specialty coffee brand After Hours. One unmarked paper coffee bag with a small burnt-amber geometric circle, ribbed ceramic tasting cup, and a small tray of roast beans on worn walnut. Nighttime coffee-bar interior behind, amber desk lamp catches the paper grain, mocha shadows, intentionally crafted but credible packaging. Objects are clustered centrally for layout use. Horizontal 3:2. No legible text, logos, watermark or references to existing brands.",
+    "alt": "Coffee bag with an amber circle, a ceramic cup and roasted beans on a walnut counter"
   },
   "044": {
-    "alt": "Three sparkling-water cans identified by a wedge, circle, and arch"
+    "prompt": "Commercial product photography for the fictional Wildwater beverage launch. Three slim blank aluminum sparkling-water cans arranged like a bold color study, an ultramarine can, lime-green can and pink-orange can. Each package repeats the same oversized abstract flowing white wave mark, no letters, highly legible silhouettes. Lime-green studio floor and saturated blue backdrop, vivid specular highlights, droplets of condensation, clean high-energy composition, equivalent of a 50mm editorial lens, isolated own-brand design. Horizontal 3:2, no slogans, text, logos, or watermarks.",
+    "alt": "Three slim blue, green and coral cans with white wave graphics"
   },
   "045": {
     "alt": "A wooden peg and measuring spoon cast shadows across a kitchen surface"
   },
   "046": {
-    "alt": "Technical outline of an outdoor shell laid over layered terrain contours"
+    "prompt": "Outdoor brand editorial photograph for fictional Trailmark. Single distant hiker with a vividly chartreuse shell worn over a muted fleece, traversing wet gravel on a foggy rocky trail just below a forest ridgeline. Gentle believable wind, droplets on fabric, low cloud moving across dark pines, foreground granite and weathered brush. Unbranded realistic apparel, tactile seams and shoulder construction, candid medium-wide horizontal 3:2 shot, hiker visible but landscape matters. No logo text or watermark.",
+    "alt": "A hiker in a chartreuse shell follows a wet, rocky trail below a pine ridge"
   },
   "048": {
     "alt": "Store floor plan tracing separate routes to pickup and browsing"
   },
   "049": {
-    "alt": "Three dinner plates with differently arranged grains, vegetables, and lemon"
+    "prompt": "Photorealistic editorial food photograph for the fictional Sunday Kitchen lentils-and-lemon dinner. Show a shallow bowl of very small brown-green lentils with abundant visibly sliced lemon wedges, finely chopped mint, roasted carrot pieces and greens. The distinct tiny flat lentils must be visible, use lentils only, no chickpeas, no bread and no large beans. Used fork, small stack of plates and unmarked kraft meal sleeve on a warm kitchen table. Side-lit window, unstyled dinner texture, subtle blush and dark green details, landscape 3:2, meal centered. No lettering, logos or watermark.",
+    "alt": "A bowl of green lentils, lemon wedges and roasted vegetables beside a kraft meal sleeve"
   },
   "050": {
     "alt": "Stackable desk-tray prototypes staggered beside a paper revision tag"

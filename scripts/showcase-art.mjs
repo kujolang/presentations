@@ -138,6 +138,11 @@ export function readArt(id, prompts, extensions = ['webp','svg']) {
   }
 }
 
+export function readCoverArt(deck, prompts) {
+  if (!deck.direction) return undefined;
+  return deck.direction.coverArtwork === 'primary' ? readArt(deck.id, prompts) : readArt(deck.id + '-cover', prompts);
+}
+
 export function assetRecord(id, path, body, rest) {
   return { id, path, bytes: Buffer.byteLength(body), sha256: sha(body), ...rest };
 }

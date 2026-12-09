@@ -466,5 +466,520 @@
     "motion": "Stop the sequence and show deliberate confirmation before moving",
     "signature": "The restarted line matches the reference part",
     "accessibility": "Use descriptive alternatives, visible stage labels, keyboard selection and the completed still with ordered transcript; preserve reading and print."
+  },
+  "031": {
+    "style": "documentary",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Help clinic teams test a visit from a patient’s point of view",
+    "arc": [
+      "A question at home",
+      "an arrival with fewer obstacles",
+      "a next step someone can repeat"
+    ],
+    "voice": "Warm clinical editorial",
+    "identity": "Terracotta ledger and calm portrait panels",
+    "imagery": "Show an equal-eye-level conversation and the route from street to room",
+    "icons": "Label doors, service roles and referral states",
+    "charts": "Compare a patient’s choices in words",
+    "motion": "Follow a visit through arrival, explanation and acknowledged referral",
+    "signature": "A visitor can tell someone what happens next",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "032": {
+    "style": "specimen",
+    "cover": "reverse",
+    "objective": "Explain how a human reference sequence is assembled conceptually",
+    "arc": [
+      "Cell and chromosome",
+      "abstract reads and overlaps",
+      "reference coordinates"
+    ],
+    "voice": "Introductory science atlas",
+    "identity": "Dark plates, mint base links and numbered axes",
+    "imagery": "Move from a human chromosome silhouette to schematic fragments",
+    "icons": "Keep the four color marks paired with written names",
+    "charts": "Separate identity, position and variation",
+    "motion": "Magnify the scale in successive explanatory plates",
+    "signature": "Abstract overlaps illustrate the idea without providing real sequence content",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "033": {
+    "style": "theater",
+    "cover": "split",
+    "objective": "Separate the urge to sleep from the timing of sleep",
+    "arc": [
+      "An ordinary night",
+      "two signals",
+      "a different schedule"
+    ],
+    "voice": "Unhurried midnight field notes",
+    "identity": "Lavender traces and a deep ink night sky",
+    "imagery": "Give each night trace its own named track",
+    "icons": "Use track labels on both qualitative signals",
+    "charts": "Keep diagrams qualitative and separate from personal measurements",
+    "motion": "Reveal pressure, clock and stage variation at different beats",
+    "signature": "The same signals can align differently on a changed schedule",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "034": {
+    "style": "documentary",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Help community readers practice a respectful offer of support",
+    "arc": [
+      "Notice a change",
+      "listen and invite",
+      "find a reachable resource"
+    ],
+    "voice": "Plain community language",
+    "identity": "Warm paper, muted green and photographic encounters",
+    "imagery": "Show ordinary human contact in public space with generous room for captions",
+    "icons": "Name prompts in plain language rather than relying on emotion symbols",
+    "charts": "Use short examples of possible next steps",
+    "motion": "Move through check-in, invitation and service access",
+    "signature": "One invitation leaves the other person free to choose",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "035": {
+    "style": "instrument",
+    "cover": "split",
+    "objective": "Give an operations team a patient-flow interface they can rehearse",
+    "arc": [
+      "Confirmed event",
+      "shared workflow",
+      "degraded operation"
+    ],
+    "voice": "Technical proposal",
+    "identity": "Cyan event traces on a hospital floor-plate",
+    "imagery": "View the handoff through a room plan and status receipts",
+    "icons": "Name every room, message and unresolved state",
+    "charts": "Pair component timings with the task they measure",
+    "motion": "Stage the public room state and document the fallback",
+    "signature": "The paper and digital records rejoin at a named step",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "036": {
+    "style": "specimen",
+    "cover": "top",
+    "objective": "Show how small coastal organisms connect to a larger habitat",
+    "arc": [
+      "Sunlit water",
+      "forms and relationships",
+      "changing conditions"
+    ],
+    "voice": "Museum field label",
+    "identity": "Amethyst microscope field with amber diatom textures",
+    "imagery": "Layer benign marine forms and the surface-to-depth gradient",
+    "icons": "Identify the illustrated organisms and water layers by name",
+    "charts": "Keep relationships qualitative and avoid implied depth measurements",
+    "motion": "Reveal habitat context before comparing forms and interactions",
+    "signature": "A small marine organism makes sense in its habitat",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "037": {
+    "style": "route",
+    "cover": "reverse",
+    "objective": "Choose reachable service points for a fictional neighborhood",
+    "arc": [
+      "A missed appointment",
+      "resident paths",
+      "measure whether access changed"
+    ],
+    "voice": "Neighborhood planning atlas",
+    "identity": "Moss routes over yellow paper with parcel and stop outlines",
+    "imagery": "Draw the actual route, a timetable and alternate service points",
+    "icons": "Distinguish walking, transferring and waiting",
+    "charts": "Report program counts and intended denominator together",
+    "motion": "Move through the journey residents need to repeat",
+    "signature": "A short map distance can still hide a long trip",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "038": {
+    "style": "plate",
+    "cover": "stack",
+    "objective": "Connect the movement of a cup to joints, muscles and gravity",
+    "arc": [
+      "Observe a reach",
+      "name the mechanics",
+      "compare with a different action"
+    ],
+    "voice": "Anatomical drawing note",
+    "identity": "Pale blue field plates and oxblood traces",
+    "imagery": "Layer bones, axes and the object’s path",
+    "icons": "Label structures near their working part in the drawing",
+    "charts": "Compare movement diagrams without prescribing ideal forms",
+    "motion": "Show segment relationships in a shared coordinate system",
+    "signature": "The arm and cup take different paths during a reach",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "039": {
+    "style": "ledger",
+    "cover": "split",
+    "objective": "Explain why evidence, uncertainty and participant protection affect each research decision",
+    "arc": [
+      "Research question",
+      "separate risks and stages",
+      "a reason to continue or stop"
+    ],
+    "voice": "Patient council dossier",
+    "identity": "Lavender sheets and branched evidence rules",
+    "imagery": "Show questions, independent oversight and reporting artifacts",
+    "icons": "Use stage names and written eligibility gates",
+    "charts": "Keep examples hypothetical and explain which comparisons change a decision",
+    "motion": "Follow evidence into a warranted next review",
+    "signature": "A negative result and its uncertainty still belong in the record",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "040": {
+    "style": "theater",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Explain how an astronomical observation supports a limited claim",
+    "arc": [
+      "Collect light",
+      "compare transit and spectra",
+      "communicate uncertainty"
+    ],
+    "voice": "Planetarium narration",
+    "identity": "Violet-black fields with pale blue measurement marks",
+    "imagery": "Use a planet image beside orbital silhouettes and spectral plots",
+    "icons": "Name stars, sight lines and observed dips",
+    "charts": "Distinguish conceptual examples from instrument measurements",
+    "motion": "Animate successive positions relative to a common sight line",
+    "signature": "Repeat crossings build evidence with the observation geometry in view",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "041": {
+    "style": "folio",
+    "cover": "stack",
+    "objective": "Make a single refill system legible from kitchen to shelf",
+    "arc": [
+      "Container on the counter",
+      "refill and return",
+      "a shop trial"
+    ],
+    "voice": "Materials-led consumer editorial",
+    "identity": "Uncoated green paper and vessel labels",
+    "imagery": "Draw a refill tray and the visible state of one bottle",
+    "icons": "Name closure, bottle, stock and return surfaces",
+    "charts": "Describe the illustrative test and its limits",
+    "motion": "Reveal packaging details in the order someone uses them",
+    "signature": "The same bottle stays in use while the refill changes",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "042": {
+    "style": "exhibition",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Let a small-space buyer compare clearance, joinery and daily use",
+    "arc": [
+      "Room plan",
+      "object detail",
+      "serviceable construction"
+    ],
+    "voice": "Furniture catalog",
+    "identity": "Linen field, furniture photograph and measured inset plates",
+    "imagery": "Show how room-scale fit leads to a close joint detail",
+    "icons": "Label the people-space and the part-space separately",
+    "charts": "Provide dimensions and clearance in the same units",
+    "motion": "Move from a plan view to the opening joint",
+    "signature": "A chair slides away without making the room unusable",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "043": {
+    "style": "documentary",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Help a cafe test coffee packaging and service as one occasion",
+    "arc": [
+      "An evening occasion",
+      "recognizable package",
+      "a workable counter"
+    ],
+    "voice": "Quiet late-night copy",
+    "identity": "Walnut, amber lamp and warm letterpress tones",
+    "imagery": "Pair coffee packaging photography with counter plans and supply paths",
+    "icons": "Label the bag cue, origin path and counter work positions",
+    "charts": "Use service examples without performance claims",
+    "motion": "Change scale from bag to lot to evening counter",
+    "signature": "The front of the bag makes ordering easier in low light",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "044": {
+    "style": "poster",
+    "cover": "stack",
+    "coverArtwork": "primary",
+    "objective": "Give buyers and operators a package they can recognize in a crowded cooler",
+    "arc": [
+      "Cooler reveal",
+      "distinct colors in one family",
+      "a real event trial"
+    ],
+    "voice": "Campaign art direction",
+    "identity": "Ultramarine, citrus and hot coral with a repeat wave",
+    "imagery": "Show condensation, can tops and a consistent wrap mark",
+    "icons": "Combine color with named flavor and position",
+    "charts": "Keep fictional defaults distinct from trial outcomes",
+    "motion": "Reveal the top, package face and group silhouette",
+    "signature": "One wave mark still reads from above and beside neighboring cans",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "045": {
+    "style": "exhibition",
+    "cover": "split",
+    "objective": "Use a few everyday objects to make design values concrete",
+    "arc": [
+      "A cluttered drawer",
+      "one function at a time",
+      "use and wear"
+    ],
+    "voice": "Concise still-life labels",
+    "identity": "Morning paper, warm wood and negative space",
+    "imagery": "Isolate a peg, spoon and tool to compare how people use them",
+    "icons": "Identify repaired surfaces and working edges",
+    "charts": "Use paired examples instead of decorative metrics",
+    "motion": "Shift from intact object to contact point and after-use condition",
+    "signature": "A spoon earns its place by resting without rocking",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "046": {
+    "style": "route",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Show how a trail user reaches and adjusts layers in changing weather",
+    "arc": [
+      "Trail conditions",
+      "garment use",
+      "a straightforward trial"
+    ],
+    "voice": "Field observation",
+    "identity": "Charcoal pine, chartreuse shell and contour bands",
+    "imagery": "Use terrain photography, seam plates and zipper reach",
+    "icons": "Use distinct names for each layer and closure",
+    "charts": "Distinguish the trial conditions from product claims",
+    "motion": "Carry a consistent route through exposure, garment detail and use",
+    "signature": "A hiker finds what to open without unpacking the system",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "048": {
+    "style": "interface",
+    "cover": "reverse",
+    "objective": "Design a store path around how customers ask for help",
+    "arc": [
+      "Product question",
+      "browsing and pickup routes",
+      "state shared across touchpoints"
+    ],
+    "voice": "Operator walkthrough",
+    "identity": "Slate floor map with counter lanes and ticket marks",
+    "imagery": "Draw queue separation and handoff records in the same spatial language",
+    "icons": "Label service points with words and arrows",
+    "charts": "Use example inventory and queue records consistently",
+    "motion": "Move the same request from order to front counter",
+    "signature": "Pickup can stay quick without blocking the browsing aisle",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "049": {
+    "style": "documentary",
+    "cover": "split",
+    "coverArtwork": "primary",
+    "objective": "Give a grocery buyer an ordinary meal occasion to test",
+    "arc": [
+      "A weekday dinner",
+      "ingredient and pack decisions",
+      "households try it"
+    ],
+    "voice": "Evening kitchen editorial",
+    "identity": "Warm food photography with blush paper and terracotta labels",
+    "imagery": "Show a real-scale bowl and let packaging details lead to serving decisions",
+    "icons": "Identify ready time, allergen panels and portion information with words",
+    "charts": "Keep illustrative planning figures out of pack claims",
+    "motion": "Reveal what someone can learn before, during and after opening",
+    "signature": "A household can decide if the meal fits before bringing it home",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "050": {
+    "style": "worksheet",
+    "cover": "reverse",
+    "objective": "Turn a customer observation into a documented prototype decision",
+    "arc": [
+      "A rough prototype",
+      "specific observations",
+      "accountable revision"
+    ],
+    "voice": "Workshop bulletin",
+    "identity": "Blush pink paper, version stamps and physical parts",
+    "imagery": "Use exploded organizer drawings and clearly numbered revisions",
+    "icons": "Give each prototype version a visible identifier",
+    "charts": "Keep requests, made changes and deferred changes distinct",
+    "motion": "Replace one part and track the fields that changed",
+    "signature": "Version notes let customers trace what their feedback changed",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "051": {
+    "style": "theater",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Show commissioning partners how a small crew builds a film from decisions",
+    "arc": [
+      "Story beat",
+      "controlled coverage",
+      "delivery framing"
+    ],
+    "voice": "Working filmmaker’s notes",
+    "identity": "Plum screen, rose registration and cinematic crops",
+    "imagery": "Use the same bridge story across shot sizes and edit transitions",
+    "icons": "Separate coverage labels from output dimensions",
+    "charts": "Put destination and crop on the same frame",
+    "motion": "Demonstrate what survives a cut or output-format change",
+    "signature": "A repeating diagonal links shots without hiding the edit",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "052": {
+    "style": "instrument",
+    "cover": "split",
+    "objective": "Show how a visual trace relates to a sound in space",
+    "arc": [
+      "Cycle",
+      "partials and spectrum",
+      "the room changes what arrives"
+    ],
+    "voice": "Hands-on audio explanation",
+    "identity": "Indigo oscilloscope field and citrus traces",
+    "imagery": "Plot wave, frequency components and path geometry on separate plates",
+    "icons": "Label cycle axes, partials and path names",
+    "charts": "Supply schematic units when a timing or frequency comparison needs them",
+    "motion": "Accumulate harmonics and compare room paths",
+    "signature": "A steady source can arrive differently at another listener position",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "053": {
+    "style": "specimen",
+    "cover": "stack",
+    "objective": "Make the structure of an announcement visible across typesetting choices",
+    "arc": [
+      "Reusable sorts",
+      "composition choices",
+      "a variable axis"
+    ],
+    "voice": "Printer’s specimen notes",
+    "identity": "Cream paper with rust highlights and carved black forms",
+    "imagery": "Show the same words held through different typographic arrangements",
+    "icons": "Use real letter names and visible axis terminology",
+    "charts": "Compare structure with the content held fixed",
+    "motion": "Move letters into a line, align the block, then vary one axis",
+    "signature": "Changing one axis preserves the announcement’s wording",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "054": {
+    "style": "exhibition",
+    "cover": "top",
+    "coverArtwork": "primary",
+    "objective": "Let a funder walk an exhibition from the threshold to the close",
+    "arc": [
+      "First object",
+      "room transitions",
+      "a visit accessible from many routes"
+    ],
+    "voice": "Curatorial label",
+    "identity": "Lilac gallery fields with a monochrome photograph",
+    "imagery": "Set photograph beside labeled spatial studies and artwork silhouettes",
+    "icons": "Label approaches, seated sight lines and thresholds",
+    "charts": "Explain spatial decisions with a walk rather than scores",
+    "motion": "Move from the door through successive viewing positions",
+    "signature": "A visitor locates the next object without relying on a wall label",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "055": {
+    "style": "folio",
+    "cover": "reverse",
+    "objective": "Show partners what a publishing issue promises its readers",
+    "arc": [
+      "Editorial point of view",
+      "a finished page",
+      "a transparent relationship"
+    ],
+    "voice": "Independent publishing voice",
+    "identity": "Warm newsprint, emerald ink and editorial rules",
+    "imagery": "Use folds, ragged page blocks and a fully labeled circulation visual",
+    "icons": "Identify the editorial and paid relationships on the page",
+    "charts": "Label proposed readership figures and periods",
+    "motion": "Assemble a spread and reveal where a sponsorship sits",
+    "signature": "The reader can identify sponsorship without losing the story",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "056": {
+    "style": "poster",
+    "cover": "split",
+    "objective": "Show how one client decision becomes a reliable design intervention",
+    "arc": [
+      "A brief",
+      "a physical choice",
+      "proof it worked in use"
+    ],
+    "voice": "Studio case notes",
+    "identity": "Turquoise field, aubergine rules and oversized icons",
+    "imagery": "Use fictional campaign and wayfinding artifacts with repeated landmarks",
+    "icons": "Label entrances, sign positions and observed decisions in plain words",
+    "charts": "Connect evidence to a prototype comparison without unsupported claims",
+    "motion": "Change the approach while retaining one visible design cue",
+    "signature": "Two entrances share a language without making their paths look identical",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "058": {
+    "style": "exhibition",
+    "cover": "reverse",
+    "coverArtwork": "primary",
+    "objective": "Ask viewers to notice how weather changes a familiar block",
+    "arc": [
+      "Morning work",
+      "movement and shelter",
+      "reflections after rain"
+    ],
+    "voice": "Sparse urban photo essay",
+    "identity": "Wet blue, warm amber and quiet letterform rhythm",
+    "imagery": "Use three linked synthetic rain photographs and clear framing studies",
+    "icons": "Use neutral image alternatives that specify viewpoint and visible objects",
+    "charts": "Observe change through photographs and captions",
+    "motion": "Dissolve from street-wide frame to shelter and wet surface",
+    "signature": "The empty chair and the reflected light describe the same storm at different scales",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "059": {
+    "style": "poster",
+    "cover": "stack",
+    "objective": "Help an independent artist choose a release sequence they can afford",
+    "arc": [
+      "A fictional release",
+      "distribution and community",
+      "a learning loop"
+    ],
+    "voice": "Independent venue report",
+    "identity": "Black-green screenprint and acid magenta layers",
+    "imagery": "Arrange simulated audience, date and local poster paths",
+    "icons": "Name audiences and routes without one universal funnel",
+    "charts": "Show illustrative counts with the interval and sample",
+    "motion": "Follow release actions and compare contrasting commitment levels",
+    "signature": "A date can coordinate people without proving audience growth",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+  },
+  "060": {
+    "style": "terminal",
+    "cover": "split",
+    "objective": "Show where public preservation can break after a website disappears",
+    "arc": [
+      "A lost event page",
+      "a dated capture",
+      "a public description with limits"
+    ],
+    "voice": "Archivist’s field record",
+    "identity": "Blue-gray index cards, deep navy and a restrained status rail",
+    "imagery": "Draw URL, capture date, missing resource and maintained description",
+    "icons": "Give each archived state a visible label",
+    "charts": "Distinguish chronology from completeness",
+    "motion": "Follow one URL into captures and back to a usable record",
+    "signature": "Visitors can see what survived and what test was performed",
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
   }
 }
