@@ -1,0 +1,806 @@
+{
+  "minimum": 85,
+  "rubricMaximum": {
+    "originality": 15,
+    "typography": 15,
+    "composition": 15,
+    "narrative": 15,
+    "imagery": 10,
+    "motion": 10,
+    "accessibility": 10,
+    "technical": 10
+  },
+  "decks": [
+    {
+      "id": "031",
+      "collection": 4,
+      "score": 88,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Warm consultation imagery and quiet tone frame a patient’s trip from entry instructions through confirm-back and a named referral outcome. The use of one patient keeps written and spoken instructions concrete. Several signature headings naturally hyphenate in the narrower column."
+      ],
+      "signatureRoutes": [
+        "/wellward/2/",
+        "/wellward/7/",
+        "/wellward/9/"
+      ],
+      "evidence": [
+        "review-04/031-contact.jpg",
+        "review-04/031-checks.json"
+      ]
+    },
+    {
+      "id": "032",
+      "collection": 4,
+      "score": 88,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Jewel-toned sequence atlas connects cell-scale organization to visible invented reads, overlap uncertainty and a reference coordinate. The title treatment and limited late illustrations are restrained, while the sequencing visual carries the scientific argument."
+      ],
+      "signatureRoutes": [
+        "/helix/2/",
+        "/helix/6/",
+        "/helix/8/"
+      ],
+      "evidence": [
+        "review-04/032-contact.jpg",
+        "review-04/032-checks.json"
+      ]
+    },
+    {
+      "id": "033",
+      "collection": 4,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "The night gradient separates sleep pressure and circadian timing, two qualitative stage traces show variation, and the shifted fixed-duration windows isolate timing. The illustrations retain labels and clearly avoid personal sleep predictions."
+      ],
+      "signatureRoutes": [
+        "/stillwater/3/",
+        "/stillwater/8/",
+        "/stillwater/9/"
+      ],
+      "evidence": [
+        "review-04/033-contact.jpg",
+        "review-04/033-checks.json"
+      ]
+    },
+    {
+      "id": "034",
+      "collection": 4,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Human-centered walking imagery and measured type accompany specific open questions, an actionable offer and verified access information without pathologizing the person. Cards focus on support steps rather than describing the listener as a diagnosis."
+      ],
+      "signatureRoutes": [
+        "/brightmind/3/",
+        "/brightmind/4/",
+        "/brightmind/8/"
+      ],
+      "evidence": [
+        "review-04/034-contact.jpg",
+        "review-04/034-checks.json"
+      ]
+    },
+    {
+      "id": "035",
+      "collection": 4,
+      "score": 86,
+      "rubric": {
+        "originality": 12,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Blueprint floor graphic and room-turnover narrative distinguish acknowledgment, completion and readiness; the paper fallback and component waits make the integration proposal operational. Compact flow and interface cards keep the emphasis on handoffs."
+      ],
+      "signatureRoutes": [
+        "/pulse/3/",
+        "/pulse/9/",
+        "/pulse/11/"
+      ],
+      "evidence": [
+        "review-04/035-contact.jpg",
+        "review-04/035-checks.json"
+      ]
+    },
+    {
+      "id": "036",
+      "collection": 4,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Original microscopy-inspired circles and ocean layers show diatoms beneath light, one transfer through a food web and the descent of some organic particles. The conclusion keeps sampling position and missing context visible instead of treating a view as a whole ecosystem."
+      ],
+      "signatureRoutes": [
+        "/terra-lab/2/",
+        "/terra-lab/5/",
+        "/terra-lab/11/"
+      ],
+      "evidence": [
+        "review-04/036-contact.jpg",
+        "review-04/036-checks.json"
+      ]
+    },
+    {
+      "id": "037",
+      "collection": 4,
+      "score": 88,
+      "rubric": {
+        "originality": 12,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "previousScore": 84,
+      "observations": [
+        "Accessible neighborhood route, outbound/return comparison and correctly separated simulated 26/8/6 outcomes support the policy case. The route graphics show destinations and connections, but no map displays an illustrative demographic pattern.",
+        "The new atlas uses broad, fictional neighborhood shares of residents aged 65+: 18%, 27%, 35%. Units and figures are printed in the map, repeated in the audience copy and preserved as alternative text. Mobile scroll brings all of the map above the sticky navigation."
+      ],
+      "signatureRoutes": [
+        "/horizon-health/2/",
+        "/horizon-health/7/",
+        "/horizon-health/13/"
+      ],
+      "evidence": [
+        "review-04/037-contact.jpg",
+        "review-04/037-checks.json",
+        "review-04/037-039-follow-up.json",
+        "review-04/037-039-follow-up.jpg",
+        "review-04/037-mobile-map.jpg"
+      ]
+    },
+    {
+      "id": "038",
+      "collection": 4,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "The cup gives the lesson a coherent through-line; the elbow diagram holds one fixed reference for changing angle, rotation and moment arm. Schematic plates communicate direction while the prose avoids prescribing joint ranges."
+      ],
+      "signatureRoutes": [
+        "/the-anatomy-of-movement/3/",
+        "/the-anatomy-of-movement/5/",
+        "/the-anatomy-of-movement/9/"
+      ],
+      "evidence": [
+        "review-04/038-contact.jpg",
+        "review-04/038-checks.json"
+      ]
+    },
+    {
+      "id": "039",
+      "collection": 4,
+      "score": 87,
+      "rubric": {
+        "originality": 12,
+        "typography": 12,
+        "composition": 12,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "previousScore": 84,
+      "observations": [
+        "A dossier timeline, participation choice, study-group comparison and FDA decision make a credible high-level development lesson. The opening tree and later forms do not supply the brief’s molecular imagery or a visually distinctive discovery-stage referent.",
+        "The new violet molecular plate visually marks the first evidence question and competing explanations. The plate explicitly labels the illustration conceptual and makes no candidate or result claim. Text and image alternative are preserved in both editions."
+      ],
+      "signatureRoutes": [
+        "/aster-research/5/",
+        "/aster-research/7/",
+        "/aster-research/10/"
+      ],
+      "evidence": [
+        "review-04/039-contact.jpg",
+        "review-04/039-checks.json",
+        "review-04/037-039-follow-up.json",
+        "review-04/037-039-follow-up.jpg"
+      ]
+    },
+    {
+      "id": "040",
+      "collection": 4,
+      "score": 92,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 15,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "Cinematic stellar image anchors an observation-led story. The transit sequence ties occlusion to a light-curve dip, the atmosphere sequence leads to spectral interpretation, and the late evidence bins preserve competing explanations. The candidate comparison clearly uses invented worlds."
+      ],
+      "signatureRoutes": [
+        "/beyond-earth/3/",
+        "/beyond-earth/11/",
+        "/beyond-earth/19/"
+      ],
+      "evidence": [
+        "review-04/040-contact.jpg",
+        "review-04/040-checks.json"
+      ]
+    },
+    {
+      "id": "041",
+      "collection": 5,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "previousScore": 88,
+      "observations": [
+        "The bottle stays recognizable from the stamped cover and opener to the match label on slide 4, shipping-case conversion on 7, and refill-count visual on 8. The count depicts a fictional household and supports a scoped packaging story without a broad environmental claim.",
+        "The new kitchen still life on /good-earth/1/ shows the amber pump bottle and refill pouch together by a real-use sink. The existing vector cover and packaging stages remain coherent with the initial review.",
+        "One generated photo-style opening asset strengthens natural-material texture and visual context. The approved packaging and refill sequences remain diagram-led."
+      ],
+      "signatureRoutes": [
+        "/good-earth/4/",
+        "/good-earth/7/",
+        "/good-earth/8/"
+      ],
+      "evidence": [
+        "review-05/041.jpg",
+        "review-05/041.json",
+        "review-05/041-revised.jpg",
+        "review-05/041-revised.json"
+      ]
+    },
+    {
+      "id": "042",
+      "collection": 5,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The sunlit room grounds the opening and cover, the route plan on slide 2 accounts for an occupied chair, slide 4 gives the underside equal weight, and slide 11 compares circulation on work and dinner setups in one room.",
+        "One sourced generated architectural interior on slide 1 and cover. Product and layout detail comes from original diagrams, including the underside. There is no separate furniture product photograph."
+      ],
+      "signatureRoutes": [
+        "/form-function/2/",
+        "/form-function/4/",
+        "/form-function/11/"
+      ],
+      "evidence": [
+        "review-05/042.jpg",
+        "review-05/042.json"
+      ]
+    },
+    {
+      "id": "043",
+      "collection": 5,
+      "score": 91,
+      "rubric": {
+        "originality": 14,
+        "typography": 14,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The amber café image and serif hierarchy establish a consistent late-shift identity. Slide 3 combines the roast symbol with text, slide 4 traces a fictional cup through its lot record, and slide 10 changes the queue rhythm with the coffee held constant.",
+        "One generated packaging/café still life reused on slide 1 and cover. Packaging changes and sourcing links are schematic instead of represented as actual supplier documentation."
+      ],
+      "signatureRoutes": [
+        "/after-hours/3/",
+        "/after-hours/4/",
+        "/after-hours/10/"
+      ],
+      "evidence": [
+        "review-05/043.jpg",
+        "review-05/043.json"
+      ]
+    },
+    {
+      "id": "044",
+      "collection": 5,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 14,
+        "composition": 13,
+        "narrative": 13,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The saturated can opener and large typography orient the campaign. Slides 2, 4 and 6 test three real viewing conditions: the rim in ice, the emerging front label, and a closed mixed tray. Shape and labels supplement color across the product choices.",
+        "One generated three-can packaging image, plus schematic package states. Slide 4 demonstrates the reveal in authored artwork; it is not recorded footage. The abstract graphics on the generated can skins differ from the later flat marks."
+      ],
+      "signatureRoutes": [
+        "/wildwater/2/",
+        "/wildwater/4/",
+        "/wildwater/6/"
+      ],
+      "evidence": [
+        "review-05/044.jpg",
+        "review-05/044.json"
+      ]
+    },
+    {
+      "id": "045",
+      "collection": 5,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 14,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "previousScore": 86,
+      "observations": [
+        "The peg opening on slide 2, specular spoon marks on 4, and replacement hook on 6 are legible in pale still-life and diagram styling. The quiet cover and serif type remain coherent with the collection’s repair story.",
+        "The new drawer still life is visible on the cover and /ordinary-goods/1/. Slide 4 compares two matching spoon shapes at consistent scale, light and background; the right bowl and handle show observable wear. The authored text calls the image synthetic.",
+        "Two generated photo-style assets, one open-drawer still life and one side-by-side spoon comparison. The lighting comparison illustrates material appearance without implying a measured real sample."
+      ],
+      "signatureRoutes": [
+        "/ordinary-goods/2/",
+        "/ordinary-goods/4/",
+        "/ordinary-goods/6/"
+      ],
+      "evidence": [
+        "review-05/045.jpg",
+        "review-05/045.json",
+        "review-05/045-revised.jpg",
+        "review-05/045-revised.json"
+      ]
+    },
+    {
+      "id": "046",
+      "collection": 5,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The wet trail image shows the outdoor use case, slide 2 tracks the crew over three terrain conditions, slide 4 relates the pocket to the hip belt, and slide 10 returns to the contour route to record layer changes during work.",
+        "One documented generated outdoor hero anchors slide 1 and cover. Slide 8 names dry and wet texture states but provides no matched comparison image. Treat that slide as a documentation instruction, not as textile performance evidence."
+      ],
+      "signatureRoutes": [
+        "/trailmark/2/",
+        "/trailmark/4/",
+        "/trailmark/10/"
+      ],
+      "evidence": [
+        "review-05/046.jpg",
+        "review-05/046.json"
+      ]
+    },
+    {
+      "id": "048",
+      "collection": 5,
+      "score": 87,
+      "rubric": {
+        "originality": 13,
+        "typography": 12,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The plan cover and slide 2 distinguish the pickup and browse journeys. Slide 8 presents the keep, substitute or cancel decisions explicitly. Slide 12 compares 8 and 5 minutes as simulated medians on one 0–10 scale and states the three-minute gap.",
+        "Vector floor plans and service-flow diagrams are appropriate. At 1440 px slide 8 breaks ‘substitutions’ into ‘substi-’ and ‘tutions’; it remains legible, but a wider heading column would improve the typography."
+      ],
+      "signatureRoutes": [
+        "/market-house/2/",
+        "/market-house/8/",
+        "/market-house/12/"
+      ],
+      "evidence": [
+        "review-05/048.jpg",
+        "review-05/048.json"
+      ]
+    },
+    {
+      "id": "049",
+      "collection": 5,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 14,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 8,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "A lentil bowl on the market-warm hero supports the product promise. Slides 4 and 5 separate pack contents from serving suggestions, while slide 9 stages the selection from the freezer aisle.",
+        "One documented generated food still life on slide 1 and the cover. The tray, serving variants and aisle use illustrations; the deck never presents those drawings as tested retail photographs."
+      ],
+      "signatureRoutes": [
+        "/sunday-kitchen/4/",
+        "/sunday-kitchen/5/",
+        "/sunday-kitchen/9/"
+      ],
+      "evidence": [
+        "review-05/049.jpg",
+        "review-05/049.json"
+      ]
+    },
+    {
+      "id": "050",
+      "collection": 5,
+      "score": 90,
+      "rubric": {
+        "originality": 14,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The sparse bulletin cover and exploded tray establish the maker identity. Slide 5 holds the desk and tray constant while changing the foot. Slide 6 builds the $30 from $12, $3, $5 and $10, labeled as margin before overhead, and slide 9 traces an example defect to its response.",
+        "Original SVG prototype renders, support records and cost diagram. The motion stages make intervention and evidence clear while keeping all figures fictional."
+      ],
+      "signatureRoutes": [
+        "/chapter-one/5/",
+        "/chapter-one/6/",
+        "/chapter-one/9/"
+      ],
+      "evidence": [
+        "review-05/050.jpg",
+        "review-05/050.json"
+      ]
+    },
+    {
+      "id": "051",
+      "collection": 6,
+      "score": 88,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The opening image sets an actual film set context. Three case threads stay tied to commissioning decisions, and storyboard panels, matched diagonals and the wide/square/tall lamp windows demonstrate the practical edit choices."
+      ],
+      "limitations": "Later title-only slides are quiet and storyboard drawings remain deliberately schematic.",
+      "signatureRoutes": [
+        "/frame/3/",
+        "/frame/5/",
+        "/frame/14/"
+      ],
+      "evidence": [
+        "review-06/051-contact.jpg",
+        "review-06/051-checks.json"
+      ]
+    },
+    {
+      "id": "052",
+      "collection": 6,
+      "score": 90,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 9,
+        "motion": 10,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "A lime and mauve oscilloscope system distinguishes fixed-window cycles, direct and reflected arrival, and a time trace versus normalized spectrum. The composite labels plot 2 Hz and 5 Hz with the right relative heights."
+      ],
+      "limitations": "The qualitative room study is an explanatory diagram with no audio dependency.",
+      "signatureRoutes": [
+        "/frequency/3/",
+        "/frequency/5/",
+        "/frequency/7/"
+      ],
+      "evidence": [
+        "review-06/052-contact.jpg",
+        "review-06/052-checks.json"
+      ]
+    },
+    {
+      "id": "053",
+      "collection": 6,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 14,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "A cream letterpress specimen moves reusable sorts, sets the same announcement on center and side anchors, and varies one weight axis. Korean examples and Mainz are handled separately and the 1928 New Typography reference fits."
+      ],
+      "limitations": "The asset models the weight axis with drawn strokes.",
+      "signatureRoutes": [
+        "/type-foundry/3/",
+        "/type-foundry/10/",
+        "/type-foundry/13/"
+      ],
+      "evidence": [
+        "review-06/053-contact.jpg",
+        "review-06/053-checks.json"
+      ]
+    },
+    {
+      "id": "054",
+      "collection": 6,
+      "score": 87,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 13,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The sculptural photograph and subdued curatorial colors set a different register. The repeated arch earns its three sizes, the visitor track shows the reverse view, and the installation mock-up makes a hidden label actionable.",
+        "The label was moved clear of the static visitor endpoint after review."
+      ],
+      "signatureRoutes": [
+        "/the-modern-museum/5/",
+        "/the-modern-museum/6/",
+        "/the-modern-museum/10/"
+      ],
+      "evidence": [
+        "review-06/054-contact.jpg",
+        "review-06/054-checks.json"
+      ]
+    },
+    {
+      "id": "055",
+      "collection": 6,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "A newsprint-style spread unfolds the same three captioned frames into a web stack. The distribution bar holds the 1,000-copy denominator while 600, 300 and 100 fill it, and the media kit keeps delivered copies separate from link activity."
+      ],
+      "limitations": "The photographic spread is an explicitly illustrated product mock-up.",
+      "signatureRoutes": [
+        "/echo/3/",
+        "/echo/5/",
+        "/echo/8/"
+      ],
+      "evidence": [
+        "review-06/055-contact.jpg",
+        "review-06/055-checks.json"
+      ]
+    },
+    {
+      "id": "056",
+      "collection": 6,
+      "score": 88,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "An assertive turquoise poster identity presents an entrance poster and pocket route, day-only changes in a library grid, and a square handing focus across three theater times. Each proof has a different visitor task."
+      ],
+      "limitations": "Campaign examples are deliberately fictional and more diagrammatic than environmental mock-ups.",
+      "signatureRoutes": [
+        "/studio-north/3/",
+        "/studio-north/6/",
+        "/studio-north/9/"
+      ],
+      "evidence": [
+        "review-06/056-contact.jpg",
+        "review-06/056-checks.json"
+      ]
+    },
+    {
+      "id": "058",
+      "collection": 6,
+      "score": 87,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 12,
+        "narrative": 13,
+        "imagery": 9,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 9
+      },
+      "observations": [
+        "The sequence dissolves across wide street, sheltered chair and wet pavement synthetic photographs with shared rainy color and place cues. The opening discloses the synthetic setting, and the bus and door exposure drawings explain camera decisions."
+      ],
+      "limitations": "Image pacing is strongest in the rain sequence. Several middle and closing beats are spare text-led observations.",
+      "signatureRoutes": [
+        "/city-in-layers/4/",
+        "/city-in-layers/11/",
+        "/city-in-layers/14/"
+      ],
+      "evidence": [
+        "review-06/058-contact.jpg",
+        "review-06/058-checks.json"
+      ]
+    },
+    {
+      "id": "059",
+      "collection": 6,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "The high-contrast poster treatment holds together release timing, planned receipts and an alternate release plan. The fixed $3,000 budget bar accurately shows $1,100 in tickets, $1,400 in preorders and the remaining $500 gap."
+      ],
+      "limitations": "The distribution options use a compact two-card comparison rather than a more elaborate poster composition.",
+      "signatureRoutes": [
+        "/new-wave/3/",
+        "/new-wave/6/",
+        "/new-wave/11/"
+      ],
+      "evidence": [
+        "review-06/059-contact.jpg",
+        "review-06/059-checks.json"
+      ]
+    },
+    {
+      "id": "060",
+      "collection": 6,
+      "score": 89,
+      "rubric": {
+        "originality": 13,
+        "typography": 13,
+        "composition": 13,
+        "narrative": 14,
+        "imagery": 8,
+        "motion": 9,
+        "accessibility": 9,
+        "technical": 10
+      },
+      "observations": [
+        "A period terminal identity turns one URL into dated records, then follows a missing font and a failed map link without erasing the gaps. The preserved map and capture record complement one another in the closing research journey."
+      ],
+      "limitations": "The festival and captures are illustrative examples.",
+      "signatureRoutes": [
+        "/the-internet-archive-of-tomorrow/3/",
+        "/the-internet-archive-of-tomorrow/4/",
+        "/the-internet-archive-of-tomorrow/12/"
+      ],
+      "evidence": [
+        "review-06/060-contact.jpg",
+        "review-06/060-checks.json"
+      ]
+    }
+  ]
+}
