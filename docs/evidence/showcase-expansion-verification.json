@@ -1,0 +1,175 @@
+{
+  "revision": "4491c06",
+  "renderedArtifactSha256": "7f33979a6a8375959d75da0e60c0160c738d7d7b1a391028eac5dedb589aad64",
+  "routeAndAssetResponses": 1975,
+  "newSlideCaptures": 1338,
+  "coverCaptures": 104,
+  "contactSheets": 102,
+  "responseAndControlFailures": 0,
+  "axeSamples": 25,
+  "axeViolations": 0,
+  "controls": {
+    "keyboardNavigation": true,
+    "motionToggle": true,
+    "reducedMotion": true,
+    "replay": true,
+    "fullscreen": true,
+    "scenarios": [
+      "/relay/6/",
+      "/atlas-compute/4/",
+      "/vector-intelligence/6/",
+      "/meridian-data/8/",
+      "/union-ledger/7/",
+      "/sterling-advisory/7/",
+      "/compound/7/",
+      "/gridform/5/",
+      "/freightline/7/",
+      "/stillwater/9/",
+      "/pulse/9/",
+      "/beyond-earth/10/",
+      "/form-function/11/",
+      "/after-hours/10/",
+      "/maison-vale/15/",
+      "/market-house/8/",
+      "/motion-matters/4/",
+      "/new-wave/11/",
+      "/habitat/8/",
+      "/skyline-2040/1/",
+      "/solstice/8/",
+      "/terragrid/10/",
+      "/beyond-the-grid/4/",
+      "/velocity/7/",
+      "/matchday/10/",
+      "/elsewhere/6/",
+      "/the-great-american-road-trip/9/",
+      "/beyond-the-plate/9/",
+      "/basecamp/6/",
+      "/stadium-of-tomorrow/8/",
+      "/the-human-experience/11/"
+    ],
+    "staticNavigation": true
+  },
+  "flagshipPdfChecks": [
+    {
+      "route": "/parallel/print/",
+      "bytes": 110715,
+      "pages": 22
+    },
+    {
+      "route": "/summit-partners/print/",
+      "bytes": 106736,
+      "pages": 22
+    },
+    {
+      "route": "/detroit-works/print/",
+      "bytes": 1423014,
+      "pages": 22
+    },
+    {
+      "route": "/maison-vale/print/",
+      "bytes": 1316458,
+      "pages": 22
+    },
+    {
+      "route": "/motion-matters/print/",
+      "bytes": 92455,
+      "pages": 22
+    },
+    {
+      "route": "/skyline-2040/print/",
+      "bytes": 1758379,
+      "pages": 22
+    },
+    {
+      "route": "/the-history-of-computing/print/",
+      "bytes": 627490,
+      "pages": 22
+    },
+    {
+      "route": "/blue-planet/print/",
+      "bytes": 184770,
+      "pages": 22
+    },
+    {
+      "route": "/the-great-american-road-trip/print/",
+      "bytes": 1229470,
+      "pages": 22
+    },
+    {
+      "route": "/the-human-experience/print/",
+      "bytes": 1091635,
+      "pages": 22
+    }
+  ],
+  "legacyScreenshotComparisons": [
+    {
+      "image": "investor-first.jpg",
+      "meanAbsolutePixelDifferencePct": 0.327
+    },
+    {
+      "image": "investor-overview.jpg",
+      "meanAbsolutePixelDifferencePct": 1.489
+    },
+    {
+      "image": "investor-print.jpg",
+      "meanAbsolutePixelDifferencePct": 0.171
+    },
+    {
+      "image": "investor-reading.jpg",
+      "meanAbsolutePixelDifferencePct": 0.755
+    },
+    {
+      "image": "live-talk-first.jpg",
+      "meanAbsolutePixelDifferencePct": 5.64
+    },
+    {
+      "image": "live-talk-overview.jpg",
+      "meanAbsolutePixelDifferencePct": 0.564
+    },
+    {
+      "image": "live-talk-print.jpg",
+      "meanAbsolutePixelDifferencePct": 0.833
+    },
+    {
+      "image": "live-talk-reading.jpg",
+      "meanAbsolutePixelDifferencePct": 0.253
+    },
+    {
+      "image": "original-first.jpg",
+      "meanAbsolutePixelDifferencePct": 3.019
+    },
+    {
+      "image": "original-overview.jpg",
+      "meanAbsolutePixelDifferencePct": 1.347
+    },
+    {
+      "image": "original-print.jpg",
+      "meanAbsolutePixelDifferencePct": 3.094
+    },
+    {
+      "image": "original-reading.jpg",
+      "meanAbsolutePixelDifferencePct": 0.345
+    },
+    {
+      "image": "sales-first.jpg",
+      "meanAbsolutePixelDifferencePct": 5.101
+    },
+    {
+      "image": "sales-overview.jpg",
+      "meanAbsolutePixelDifferencePct": 2.263
+    },
+    {
+      "image": "sales-print.jpg",
+      "meanAbsolutePixelDifferencePct": 0.386
+    },
+    {
+      "image": "sales-reading.jpg",
+      "meanAbsolutePixelDifferencePct": 0.371
+    }
+  ],
+  "reviewScope": {
+    "flagships": 10,
+    "otherDecks": 1,
+    "newDecksAccepted": 0
+  }
+}
