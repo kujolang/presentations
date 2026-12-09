@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Turn preparation into a map",
+    "label": "Follow an ingredient through prep and service",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Confirm the supplier’s yield",
+        "text": "Start by recording what the supplier can bring at the promised time and how much usable ingredient it provides.",
+        "art": "kitchen-1"
+      },
+      {
+        "title": "Assign the prep station",
+        "text": "Place the ingredient at a bench with an assigned equipment window. Check if another course needs the same oven.",
+        "art": "kitchen-2"
+      },
+      {
+        "title": "Confirm pace at the pass",
+        "text": "The service lead checks the timing at the pass. A late course changes the pace for the rest of the room.",
+        "art": "kitchen-3"
+      }
+    ]
+  },
+  {
+    "slide": "Test the table math",
+    "label": "Use a consistent scale for all three seating scenarios",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Read the quiet seating",
+        "text": "At 18 covers the room uses half of its available places. Hold the room size constant.",
+        "art": "covers-1"
+      },
+      {
+        "title": "Add the base case",
+        "text": "The illustrative base case fills 27 of the same 36 places. The bars can be compared directly.",
+        "art": "covers-2"
+      },
+      {
+        "title": "Check the full room",
+        "text": "At 36 covers the room is full. This counts guests for the modeled seating rather than forecasting the business.",
+        "art": "covers-3"
+      }
+    ]
+  },
+  {
+    "slide": "Draft two launch sequences",
+    "label": "Compare what each pilot can prove",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Rehearse three services in a residency",
+        "text": "The hosted residency buys a small set of observations using an existing licensed kitchen.",
+        "art": "pilot-1"
+      },
+      {
+        "title": "Define a limited opening separately",
+        "text": "The lower-frequency opening follows bids and approvals, then tests staffing in the leased space.",
+        "art": "pilot-2"
+      },
+      {
+        "title": "Ask for comparable measures",
+        "text": "Agree to report ticket time, waste, guest feedback and verified bids before deciding on the next funding tranche.",
+        "art": "pilot-3"
+      }
+    ]
+  }
+]

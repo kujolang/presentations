@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A check-in with a chair",
+    "label": "Follow three paths to the same welcome",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Use the shallow reception point",
+        "text": "The host can greet a guest at the cabinet from the front entry without building a full reception desk.",
+        "art": "arrival-1"
+      },
+      {
+        "title": "Complete check-in from a seat",
+        "text": "Two seats beside reception allow the same conversation and paperwork while seated.",
+        "art": "arrival-2"
+      },
+      {
+        "title": "Agree an assisted path individually",
+        "text": "Confirm what help a guest wants before arrival. In a rehearsal, verify that the supported route reaches the same welcome.",
+        "art": "arrival-3"
+      }
+    ]
+  },
+  {
+    "slide": "An unhurried room",
+    "label": "Unfold a room by the quiet tasks it has to support",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Take the curtains past the frame",
+        "text": "The blackout fabric overlaps the window edges to retain darkness when street lamps are on.",
+        "art": "room-1"
+      },
+      {
+        "title": "Put a surface on either side",
+        "text": "Both sides make room for a book and glasses. A guest does not need to put them on the floor.",
+        "art": "room-2"
+      },
+      {
+        "title": "Check both controls from the bed",
+        "text": "Test that the intended switches can be reached and identified in the actual room.",
+        "art": "room-3"
+      }
+    ]
+  },
+  {
+    "slide": "Ask the overnight host to draw the route",
+    "label": "Follow a late arrival without the daytime desk",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Find the right entrance",
+        "text": "Use instructions that describe which entrance is actually open after the daytime desk closes.",
+        "art": "night-1"
+      },
+      {
+        "title": "Meet the overnight host",
+        "text": "Show where the host can wait and how a guest reaches them without guessing whether to call.",
+        "art": "night-2"
+      },
+      {
+        "title": "Recognize the room landing",
+        "text": "Provide a tactile landmark and clear room marking at the last decision point.",
+        "art": "night-3"
+      }
+    ]
+  }
+]

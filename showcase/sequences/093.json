@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "The first rise was honest",
+    "label": "Read the ascent in the order Mara encountered it",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Leave the river gradually",
+        "text": "The first two landmarks rise from an illustrative 115 meters at the river to 242 at the bench.",
+        "art": "rise-1"
+      },
+      {
+        "title": "Reach the saddle",
+        "text": "The slope steepens before the saddle at 580 meters. Mara shortens her steps rather than chase the clock.",
+        "art": "rise-2"
+      },
+      {
+        "title": "Read the ridge line",
+        "text": "The ridge reaches 815 meters. The profile gives a spatial reason for that part of the day feeling longer.",
+        "art": "rise-3"
+      }
+    ]
+  },
+  {
+    "slide": "The volunteer kept a chair by the stove",
+    "label": "Read the penciled diversion at the shelter",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Find the shelter on the paper",
+        "text": "Mara stops beside the stove. The familiar route runs down into the meadow.",
+        "art": "detour-1"
+      },
+      {
+        "title": "Mark the route above the meadow",
+        "text": "The volunteer reports flooding below. Mara pencils a different route over the high pasture.",
+        "art": "detour-2"
+      },
+      {
+        "title": "Rejoin at the crossroads",
+        "text": "The higher route rejoins the old line at the crossroads. It changes what Mara can see over the watershed.",
+        "art": "detour-3"
+      }
+    ]
+  },
+  {
+    "slide": "The route returned to the river",
+    "label": "Let the return profile flatten at the story’s pace",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Leave the high pasture",
+        "text": "The fictional route descends from 720 meters to 545 at an old road.",
+        "art": "return-1"
+      },
+      {
+        "title": "Cross at the bridge",
+        "text": "The route reaches a bridge at 265 meters. Mara has a landmark to think about instead of the finish.",
+        "art": "return-2"
+      },
+      {
+        "title": "Settle near the trailhead",
+        "text": "The line returns to 112 meters at the trailhead. The falling profile ends where the day began beside water.",
+        "art": "return-3"
+      }
+    ]
+  }
+]

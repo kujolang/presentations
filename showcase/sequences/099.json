@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Draw approaches at walking speed",
+    "label": "Read the plaza from three street approaches",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Begin at transit",
+        "text": "Follow the walk from the transit stop and mark the place where guests meet the plaza.",
+        "art": "approaches-1"
+      },
+      {
+        "title": "Give drop-off its own approach",
+        "text": "Connect the accessible drop-off without relying on a single poorly marked crossing.",
+        "art": "approaches-2"
+      },
+      {
+        "title": "Keep the neighborhood connection",
+        "text": "Plot the ordinary neighborhood path at the same time. Look for shared points and verify how crossings will work.",
+        "art": "approaches-3"
+      }
+    ]
+  },
+  {
+    "slide": "The concourse works in two directions",
+    "label": "Compare arrival, interval and departure on the same plan",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Lead arrivals toward the seats",
+        "text": "Place direction cues along the inside of the through path and make the seating entrance visible.",
+        "art": "concourse-1"
+      },
+      {
+        "title": "Set interval queues back",
+        "text": "Move the refreshment line outside the continuous through path during the interval.",
+        "art": "concourse-2"
+      },
+      {
+        "title": "Reverse the departure cue",
+        "text": "Reverse the sign direction and check the crossing that forms as the bowl empties.",
+        "art": "concourse-3"
+      }
+    ]
+  },
+  {
+    "slide": "Wheelchair locations serve a range of budgets",
+    "label": "Walk the same view reference across three sections",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Include a lower-bowl position",
+        "text": "Mark one possible wheelchair location and companion seat, then check the field sightline from that level.",
+        "art": "sightlines-1"
+      },
+      {
+        "title": "Show a middle-level choice",
+        "text": "Add a separate level and connect it to its own service path and usable restroom in the next detailed plan.",
+        "art": "sightlines-2"
+      },
+      {
+        "title": "Keep a third price-band option",
+        "text": "A third level broadens the choice. Test the ability to reach and use each option before setting a final plan.",
+        "art": "sightlines-3"
+      }
+    ]
+  }
+]

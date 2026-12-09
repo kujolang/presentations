@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Book a first morning",
+    "label": "Follow one morning without filling the whole day",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Meet outside the station",
+        "text": "Give the meeting point and walking conditions before booking. Publish an alternative way to join.",
+        "art": "morning-1"
+      },
+      {
+        "title": "Walk at the host’s pace",
+        "text": "The market is the first shared stop. The host can change the pace and choose where the group lingers.",
+        "art": "morning-2"
+      },
+      {
+        "title": "Give the afternoon away",
+        "text": "After the shared morning, guests receive a named contact and can use the afternoon without a group plan.",
+        "art": "morning-3"
+      }
+    ]
+  },
+  {
+    "slide": "Pick a route that fits the day",
+    "label": "Compare river and hill choices from one meeting point",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Read the mostly level river route",
+        "text": "The river route includes two fixed seats and a return bus; the host shares the actual walking conditions.",
+        "art": "options-1"
+      },
+      {
+        "title": "Read the hill option",
+        "text": "The hill itinerary includes ridge steps, a sheltered halfway point and a longer return, with no fixed benches.",
+        "art": "options-2"
+      },
+      {
+        "title": "Compare what each day asks",
+        "text": "Review distance, elevation, seating and transport together before choosing either experience.",
+        "art": "options-3"
+      }
+    ]
+  },
+  {
+    "slide": "Print the essentials",
+    "label": "Build a field card that still works offline",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Print where to meet",
+        "text": "Put the full meeting address and time on the issued card. The example shows where that field belongs.",
+        "art": "card-1"
+      },
+      {
+        "title": "Add a contact for late changes",
+        "text": "Print the host number and staffed time so a guest does not need a data connection.",
+        "art": "card-2"
+      },
+      {
+        "title": "Give the closure fallback",
+        "text": "Name the alternative meeting place and explain when to use it. Check the paper and low-bandwidth formats together.",
+        "art": "card-3"
+      }
+    ]
+  }
+]

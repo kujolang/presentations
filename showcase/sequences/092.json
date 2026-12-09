@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "A ticket starts a chain of decisions",
+    "label": "Follow the same ticket before and after entry",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Send a useful arrival message",
+        "text": "Before matchday the ticket carries the named gate, transport information and an arrival contact.",
+        "art": "arrival-1"
+      },
+      {
+        "title": "Give the question an owner",
+        "text": "At the gate, mark where a steward can handle a question without stopping the scan line.",
+        "art": "arrival-2"
+      },
+      {
+        "title": "Help people leave predictably",
+        "text": "Give the guest a departure route before the end. Check what happens when their usual transport is unavailable.",
+        "art": "arrival-3"
+      }
+    ]
+  },
+  {
+    "slide": "Build around the half-hour wave",
+    "label": "Turn one arrival count into a realistic rehearsal",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Count the early arrivals",
+        "text": "In the fictional sample, 360 guests arrive before the final half hour.",
+        "art": "wave-1"
+      },
+      {
+        "title": "Show the half-hour surge",
+        "text": "The final 30 minutes account for 540 of the total 900 arrivals.",
+        "art": "wave-2"
+      },
+      {
+        "title": "Rehearse at the right time",
+        "text": "Put the staff rehearsal at the routes feeding the busiest gate during the actual surge window.",
+        "art": "wave-3"
+      }
+    ]
+  },
+  {
+    "slide": "Design for two different regulars",
+    "label": "Compare familiar standing with a reliable quiet route",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Give the regular a familiar route",
+        "text": "Show the weekly visitor how to find their standing area using the expected approach.",
+        "art": "regulars-1"
+      },
+      {
+        "title": "Give the caregiver a quiet path",
+        "text": "Map the quieter approach and state whether the caregiver can leave and return without changing ticket rights.",
+        "art": "regulars-2"
+      },
+      {
+        "title": "Keep both in the design",
+        "text": "Assess premium space only after checking both paths against queue and reentry needs.",
+        "art": "regulars-3"
+      }
+    ]
+  }
+]

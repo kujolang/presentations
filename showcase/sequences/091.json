@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Put the clock in the right place",
+    "label": "Time separate sections of the same lap",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Mark the opening interval",
+        "text": "Put the first gate after the opening acceleration. Record the setup so the next rep can use the same reference.",
+        "art": "gates-1"
+      },
+      {
+        "title": "Measure the middle interval",
+        "text": "Add a second gate after the bend before comparing the middle section against another run.",
+        "art": "gates-2"
+      },
+      {
+        "title": "Keep a common finish",
+        "text": "Use the same finish reference. The three times add to the full observed lap time.",
+        "art": "gates-3"
+      }
+    ]
+  },
+  {
+    "slide": "Read the splits as a conversation",
+    "label": "Compare two identical totals on one shared clock",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Read the opening first",
+        "text": "Rep A starts with 15 seconds, then records 19 and 20. Its three splits add to 54 seconds.",
+        "art": "splits-1"
+      },
+      {
+        "title": "Keep the scale for the second rep",
+        "text": "Rep B begins with 17 seconds, takes 19 through the middle and finishes in 18. Its total is also 54.",
+        "art": "splits-2"
+      },
+      {
+        "title": "Compare the last interval",
+        "text": "Rep B gains two seconds in the last interval after losing two at the start. The middle intervals and totals match.",
+        "art": "splits-3"
+      }
+    ]
+  },
+  {
+    "slide": "Start with the video at normal speed",
+    "label": "Read one movement cue without changing the camera",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Watch the approach once",
+        "text": "Play the rep once at normal speed and ask the athlete where it felt least settled.",
+        "art": "film-1"
+      },
+      {
+        "title": "Return to the turning interval",
+        "text": "Review the short interval where the athlete recalls a change. Keep angle and distance consistent between clips.",
+        "art": "film-2"
+      },
+      {
+        "title": "Look at the exit cue",
+        "text": "Use the agreed cue about looking up at the exit, and compare with the athlete’s account before drawing conclusions.",
+        "art": "film-3"
+      }
+    ]
+  }
+]

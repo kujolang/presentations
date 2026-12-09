@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Walk to the first junction together",
+    "label": "Trace a route a beginner can learn during the trip",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Agree a pace at orientation",
+        "text": "On leaving the start point, establish how the group will communicate and agree an early pace check.",
+        "art": "trail-1"
+      },
+      {
+        "title": "Use a safe rest point",
+        "text": "Pause together at a planned point so each guest can describe how the grade and pack feel.",
+        "art": "trail-2"
+      },
+      {
+        "title": "Keep the arrival instructions familiar",
+        "text": "Continue toward camp only after the pace and conditions have been checked. Rehearse how to reassemble the group.",
+        "art": "trail-3"
+      }
+    ]
+  },
+  {
+    "slide": "Let weather choose the route",
+    "label": "Rehearse where a route can change",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Name the junction before leaving",
+        "text": "Show the place where the team can review timing and group readiness together.",
+        "art": "weather-1"
+      },
+      {
+        "title": "See the upper-loop option",
+        "text": "In the illustrative steady-weather case, the guide may continue after checking readiness and available time.",
+        "art": "weather-2"
+      },
+      {
+        "title": "See the sheltered return",
+        "text": "If conditions deteriorate, the alternate stays lower and returns earlier. The guide makes the actual decision.",
+        "art": "weather-3"
+      }
+    ]
+  },
+  {
+    "slide": "Make the kit list concrete",
+    "label": "Separate what is loaned, brought and weather-dependent",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Show equipment available on loan",
+        "text": "State what the operator supplies and which sizes are available. Let guests handle a loaded example if they wish.",
+        "art": "kit-1"
+      },
+      {
+        "title": "Name what guests bring",
+        "text": "Write down what the participant needs for the chosen route. Explain its use in plain language.",
+        "art": "kit-2"
+      },
+      {
+        "title": "Discuss forecast adjustment",
+        "text": "Explain which items or arrangements might change and how the guide will communicate the update.",
+        "art": "kit-3"
+      }
+    ]
+  }
+]
