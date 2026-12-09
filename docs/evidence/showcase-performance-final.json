@@ -1,0 +1,1663 @@
+{
+  "measuredAt": "2026-12-09T17:11:35.118Z",
+  "smoke": false,
+  "scope": {
+    "newDecks": 100,
+    "allDecks": 104
+  },
+  "environment": {
+    "host": "darwin 25.6.0",
+    "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+    "node": "v26.12.1",
+    "chromium": "153.0.8010.12",
+    "transport": "loopback HTTP",
+    "profiles": {
+      "desktopAndMobile": "Unthrottled",
+      "mobileConstrained": {
+        "latencyMs": 150,
+        "downloadBytesPerSecond": 200000,
+        "uploadBytesPerSecond": 93750,
+        "cpuSlowdown": 4
+      }
+    }
+  },
+  "baseline": {
+    "evidencePath": ".build/mission-evidence/baseline/report.json",
+    "sha256": "2c3234a9baab21598909593ea9b861f10f9323d5405cc27afe7df987899b291b",
+    "pageLoads": [
+      {
+        "route": "/",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "loadMs": 467,
+        "domMs": 193,
+        "transferBytes": 265183,
+        "requests": 9,
+        "lcpMs": null
+      },
+      {
+        "route": "/",
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "loadMs": 365,
+        "domMs": 20,
+        "transferBytes": 265183,
+        "requests": 9,
+        "lcpMs": null
+      },
+      {
+        "route": "/",
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "loadMs": 307,
+        "domMs": 215,
+        "transferBytes": 265183,
+        "requests": 9,
+        "lcpMs": null
+      },
+      {
+        "route": "/",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "loadMs": 47,
+        "domMs": 34,
+        "transferBytes": 265183,
+        "requests": 9,
+        "lcpMs": null
+      },
+      {
+        "route": "/original/",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "loadMs": 532,
+        "domMs": 422,
+        "transferBytes": 802777,
+        "requests": 14,
+        "lcpMs": null
+      },
+      {
+        "route": "/original/1/",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "loadMs": 121,
+        "domMs": 87,
+        "transferBytes": 634613,
+        "requests": 11,
+        "lcpMs": null
+      }
+    ],
+    "build": {
+      "wallSeconds": 2.62,
+      "maxResidentSetBytes": 65421312
+    }
+  },
+  "final": {
+    "gallerySha256": "b14064748445a33db2a5e657a5d994586bbd0ac567d68e545cf887c8f7eed22d",
+    "registrySha256": "2236704c22d7d92cf72b87e02d4c17a63bb5ec931dcca334fa89248d79bc4d71",
+    "assetRegistrySha256": "e9f566353276dac005af8690cf2e01ade679f1df95e182b5aec84d0e5e775ae4",
+    "resourcesBuild": {
+      "wallSeconds": 6.35,
+      "maxResidentSetBytes": 118964224
+    },
+    "bundleBytes": {
+      "assets/site.css": 3617,
+      "assets/catalog/catalog.css": 22987,
+      "assets/catalog/gallery.js": 1893,
+      "assets/catalog/player.js": 10637,
+      "assets/catalog/motion-mini.js": 9811
+    },
+    "sampledRouteAndBundleSha256": {
+      "/assets/site.css": "56b3c435fc32c33b736bc19f8d45707997e04046e9149ed347ec5b6121c569da",
+      "/assets/catalog/catalog.css": "c39c289b9b978f549d27489136cdd8ce4061d9260925ed5963b15652ec3a0cf6",
+      "/assets/catalog/gallery.js": "eaa4aa5f840de5fa9ee5dac191d1da16f46c6788f80ac53497dde83880c74f36",
+      "/assets/catalog/player.js": "d32b5eb1d7e0ebddbf9c249a54ca81d85784e308c52eb52c8fc7f95dcfe2870a",
+      "/assets/catalog/motion-mini.js": "f6990b94b25a0092733f672609eeaa90086851cb7948ba30e1ae291502cc7065",
+      "/": "b14064748445a33db2a5e657a5d994586bbd0ac567d68e545cf887c8f7eed22d",
+      "/original/": "67c414dd30f7f48840d0b1d5a019a6dbc606a14982bf6b425860f9cc6883fa77",
+      "/original/1/": "2023842cde2265cf327c196f2f44fe847b357354cc3b6b98848ec33b764a7bdb",
+      "/vector-intelligence/": "c2afae95f4604c07d4c503f38d97ee5d871310f1f9f98cdbdbb54c9623f96b3e",
+      "/vector-intelligence/1/": "753589b5af2203252ce8eadb1eec2caadccfe58eac7c1e23253d4374f9edd6a0",
+      "/velocity/2/": "748e07ff37fc6e22e80edf9b4bea92dc3df9e716d523d906b12c9ca92a139d94"
+    },
+    "indexedByType": {
+      "svg": {
+        "count": 1105,
+        "bytes": 6345194
+      },
+      "webp": {
+        "count": 48,
+        "bytes": 3229518
+      }
+    },
+    "pageLoads": [
+      {
+        "path": "/",
+        "viewport": "desktop",
+        "attempt": 1,
+        "loadEventMs": 1329,
+        "domContentLoadedMs": 1276,
+        "firstContentfulPaintMs": 376,
+        "largestContentfulPaintMs": 736,
+        "observedWindowMs": 2197.7999999998137,
+        "cumulativeLayoutShift": 0.002609540841478052,
+        "transferBytes": 977106,
+        "encodedBodyBytes": 967806,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 31,
+        "completedImages": 24,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 104
+      },
+      {
+        "path": "/",
+        "viewport": "desktop",
+        "attempt": 2,
+        "loadEventMs": 1330.5,
+        "domContentLoadedMs": 1115.1000000000931,
+        "firstContentfulPaintMs": 368,
+        "largestContentfulPaintMs": 740,
+        "observedWindowMs": 2255.6999999999534,
+        "cumulativeLayoutShift": 0.002609540841478052,
+        "transferBytes": 977106,
+        "encodedBodyBytes": 967806,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 31,
+        "completedImages": 24,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 104
+      },
+      {
+        "path": "/",
+        "viewport": "desktop",
+        "attempt": 3,
+        "loadEventMs": 1394.6999999999534,
+        "domContentLoadedMs": 946.6999999999534,
+        "firstContentfulPaintMs": 352,
+        "largestContentfulPaintMs": 948,
+        "observedWindowMs": 2263.399999999907,
+        "cumulativeLayoutShift": 0.002609540841478052,
+        "transferBytes": 977106,
+        "encodedBodyBytes": 967806,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 31,
+        "completedImages": 24,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 104
+      },
+      {
+        "path": "/original/",
+        "viewport": "desktop",
+        "attempt": 1,
+        "loadEventMs": 582.2000000001863,
+        "domContentLoadedMs": 147,
+        "firstContentfulPaintMs": 584,
+        "largestContentfulPaintMs": 584,
+        "observedWindowMs": 1524.3000000000466,
+        "cumulativeLayoutShift": 0.0006143442161779836,
+        "transferBytes": 802777,
+        "encodedBodyBytes": 798577,
+        "htmlTransferBytes": 17767,
+        "completedRequests": 14,
+        "completedImages": 4,
+        "requestedScripts": [],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/original/",
+        "viewport": "desktop",
+        "attempt": 2,
+        "loadEventMs": 530.1000000000931,
+        "domContentLoadedMs": 310.10000000009313,
+        "firstContentfulPaintMs": 280,
+        "largestContentfulPaintMs": 280,
+        "observedWindowMs": 1394.1000000000931,
+        "cumulativeLayoutShift": 0.00017633458518197015,
+        "transferBytes": 802777,
+        "encodedBodyBytes": 798577,
+        "htmlTransferBytes": 17767,
+        "completedRequests": 14,
+        "completedImages": 4,
+        "requestedScripts": [],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/original/",
+        "viewport": "desktop",
+        "attempt": 3,
+        "loadEventMs": 502.29999999981374,
+        "domContentLoadedMs": 118.19999999995343,
+        "firstContentfulPaintMs": 420,
+        "largestContentfulPaintMs": 420,
+        "observedWindowMs": 1374.0999999998603,
+        "cumulativeLayoutShift": 0.00021501628943758572,
+        "transferBytes": 802777,
+        "encodedBodyBytes": 798577,
+        "htmlTransferBytes": 17767,
+        "completedRequests": 14,
+        "completedImages": 4,
+        "requestedScripts": [],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/original/1/",
+        "viewport": "desktop",
+        "attempt": 1,
+        "loadEventMs": 341.5,
+        "domContentLoadedMs": 333.89999999990687,
+        "firstContentfulPaintMs": 352,
+        "largestContentfulPaintMs": 352,
+        "observedWindowMs": 1301.6999999999534,
+        "cumulativeLayoutShift": 0.02993088145314911,
+        "transferBytes": 694517,
+        "encodedBodyBytes": 690617,
+        "htmlTransferBytes": 6743,
+        "completedRequests": 13,
+        "completedImages": 2,
+        "requestedScripts": [
+          "/original/assets/presentation/motion-presets.js",
+          "/original/assets/presentation/motion/motion-hybrid.js",
+          "/original/assets/presentation/viewer.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/original/1/",
+        "viewport": "desktop",
+        "attempt": 2,
+        "loadEventMs": 301.5,
+        "domContentLoadedMs": 285.19999999995343,
+        "firstContentfulPaintMs": 284,
+        "largestContentfulPaintMs": 472,
+        "observedWindowMs": 1171,
+        "cumulativeLayoutShift": 0.02993088145314911,
+        "transferBytes": 694517,
+        "encodedBodyBytes": 690617,
+        "htmlTransferBytes": 6743,
+        "completedRequests": 13,
+        "completedImages": 2,
+        "requestedScripts": [
+          "/original/assets/presentation/motion-presets.js",
+          "/original/assets/presentation/motion/motion-hybrid.js",
+          "/original/assets/presentation/viewer.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/original/1/",
+        "viewport": "desktop",
+        "attempt": 3,
+        "loadEventMs": 271.9000000001397,
+        "domContentLoadedMs": 61.699999999953434,
+        "firstContentfulPaintMs": 300,
+        "largestContentfulPaintMs": 300,
+        "observedWindowMs": 1140.4000000001397,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 694517,
+        "encodedBodyBytes": 690617,
+        "htmlTransferBytes": 6743,
+        "completedRequests": 13,
+        "completedImages": 2,
+        "requestedScripts": [
+          "/original/assets/presentation/motion-presets.js",
+          "/original/assets/presentation/motion/motion-hybrid.js",
+          "/original/assets/presentation/viewer.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/",
+        "viewport": "desktop",
+        "attempt": 1,
+        "loadEventMs": 439.19999999995343,
+        "domContentLoadedMs": 40,
+        "firstContentfulPaintMs": 284,
+        "largestContentfulPaintMs": 476,
+        "observedWindowMs": 1308,
+        "cumulativeLayoutShift": 0.000232932301378708,
+        "transferBytes": 325477,
+        "encodedBodyBytes": 322177,
+        "htmlTransferBytes": 7728,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "requestedScripts": [],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/",
+        "viewport": "desktop",
+        "attempt": 2,
+        "loadEventMs": 617,
+        "domContentLoadedMs": 106.69999999995343,
+        "firstContentfulPaintMs": 440,
+        "largestContentfulPaintMs": 628,
+        "observedWindowMs": 1487.2999999998137,
+        "cumulativeLayoutShift": 0.000232932301378708,
+        "transferBytes": 325477,
+        "encodedBodyBytes": 322177,
+        "htmlTransferBytes": 7728,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "requestedScripts": [],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/",
+        "viewport": "desktop",
+        "attempt": 3,
+        "loadEventMs": 524.1999999999534,
+        "domContentLoadedMs": 120.10000000009313,
+        "firstContentfulPaintMs": 320,
+        "largestContentfulPaintMs": 544,
+        "observedWindowMs": 1389.1000000000931,
+        "cumulativeLayoutShift": 0.000232932301378708,
+        "transferBytes": 325477,
+        "encodedBodyBytes": 322177,
+        "htmlTransferBytes": 7728,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "requestedScripts": [],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "desktop",
+        "attempt": 1,
+        "loadEventMs": 288.5,
+        "domContentLoadedMs": 190.20000000018626,
+        "firstContentfulPaintMs": 200,
+        "largestContentfulPaintMs": 212,
+        "observedWindowMs": 1155.6000000000931,
+        "cumulativeLayoutShift": 0.015700244709951558,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "desktop",
+        "attempt": 2,
+        "loadEventMs": 259.5999999998603,
+        "domContentLoadedMs": 147.30000000004657,
+        "firstContentfulPaintMs": 292,
+        "largestContentfulPaintMs": 292,
+        "observedWindowMs": 1209,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "desktop",
+        "attempt": 3,
+        "loadEventMs": 177.29999999981374,
+        "domContentLoadedMs": 51.699999999953434,
+        "firstContentfulPaintMs": 216,
+        "largestContentfulPaintMs": 216,
+        "observedWindowMs": 1067.2999999998137,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/velocity/2/",
+        "viewport": "desktop",
+        "attempt": 1,
+        "loadEventMs": 250.10000000009313,
+        "domContentLoadedMs": 204.5,
+        "firstContentfulPaintMs": 180,
+        "largestContentfulPaintMs": 180,
+        "observedWindowMs": 1171,
+        "cumulativeLayoutShift": 0.06307732240025399,
+        "transferBytes": 309794,
+        "encodedBodyBytes": 306494,
+        "htmlTransferBytes": 4916,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/velocity/2/",
+        "viewport": "desktop",
+        "attempt": 2,
+        "loadEventMs": 336.5,
+        "domContentLoadedMs": 329.30000000004657,
+        "firstContentfulPaintMs": 260,
+        "largestContentfulPaintMs": 260,
+        "observedWindowMs": 1265.0999999998603,
+        "cumulativeLayoutShift": 0.08990395038955333,
+        "transferBytes": 309794,
+        "encodedBodyBytes": 306494,
+        "htmlTransferBytes": 4916,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/velocity/2/",
+        "viewport": "desktop",
+        "attempt": 3,
+        "loadEventMs": 344.30000000004657,
+        "domContentLoadedMs": 332.10000000009313,
+        "firstContentfulPaintMs": 300,
+        "largestContentfulPaintMs": 300,
+        "observedWindowMs": 1248,
+        "cumulativeLayoutShift": 0.08990395038955333,
+        "transferBytes": 309794,
+        "encodedBodyBytes": 306494,
+        "htmlTransferBytes": 4916,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "galleryCards": 0
+      },
+      {
+        "path": "/",
+        "viewport": "mobile",
+        "attempt": 1,
+        "loadEventMs": 709.5,
+        "domContentLoadedMs": 655.3000000000466,
+        "firstContentfulPaintMs": 428,
+        "largestContentfulPaintMs": 688,
+        "observedWindowMs": 1571.5,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 853804,
+        "encodedBodyBytes": 849304,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 15,
+        "completedImages": 8,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 104
+      },
+      {
+        "path": "/",
+        "viewport": "mobile",
+        "attempt": 2,
+        "loadEventMs": 665,
+        "domContentLoadedMs": 561,
+        "firstContentfulPaintMs": 332,
+        "largestContentfulPaintMs": 544,
+        "observedWindowMs": 1540.3999999999069,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 853804,
+        "encodedBodyBytes": 849304,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 15,
+        "completedImages": 8,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 104
+      },
+      {
+        "path": "/",
+        "viewport": "mobile",
+        "attempt": 3,
+        "loadEventMs": 327.60000000009313,
+        "domContentLoadedMs": 222.69999999995343,
+        "firstContentfulPaintMs": 240,
+        "largestContentfulPaintMs": 328,
+        "observedWindowMs": 1199.5,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 865546,
+        "encodedBodyBytes": 860746,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 16,
+        "completedImages": 9,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 104
+      },
+      {
+        "path": "/vector-intelligence/",
+        "viewport": "mobile",
+        "attempt": 1,
+        "loadEventMs": 179.89999999990687,
+        "domContentLoadedMs": 50.5,
+        "firstContentfulPaintMs": 132,
+        "largestContentfulPaintMs": 184,
+        "observedWindowMs": 1041.8999999999069,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 325477,
+        "encodedBodyBytes": 322177,
+        "htmlTransferBytes": 7728,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "requestedScripts": [],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/",
+        "viewport": "mobile",
+        "attempt": 2,
+        "loadEventMs": 364.19999999995343,
+        "domContentLoadedMs": 314.79999999981374,
+        "firstContentfulPaintMs": 336,
+        "largestContentfulPaintMs": 364,
+        "observedWindowMs": 1224.1999999999534,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 325477,
+        "encodedBodyBytes": 322177,
+        "htmlTransferBytes": 7728,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "requestedScripts": [],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/",
+        "viewport": "mobile",
+        "attempt": 3,
+        "loadEventMs": 211.60000000009313,
+        "domContentLoadedMs": 97.60000000009313,
+        "firstContentfulPaintMs": 172,
+        "largestContentfulPaintMs": 216,
+        "observedWindowMs": 1073.9000000001397,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 325477,
+        "encodedBodyBytes": 322177,
+        "htmlTransferBytes": 7728,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "requestedScripts": [],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "mobile",
+        "attempt": 1,
+        "loadEventMs": 210.5,
+        "domContentLoadedMs": 209.89999999990687,
+        "firstContentfulPaintMs": 84,
+        "largestContentfulPaintMs": 216,
+        "observedWindowMs": 1080.1999999999534,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "mobile",
+        "attempt": 2,
+        "loadEventMs": 101.5,
+        "domContentLoadedMs": 100.5,
+        "firstContentfulPaintMs": 116,
+        "largestContentfulPaintMs": 116,
+        "observedWindowMs": 971.1999999999534,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "mobile",
+        "attempt": 3,
+        "loadEventMs": 187.19999999995343,
+        "domContentLoadedMs": 96.10000000009313,
+        "firstContentfulPaintMs": 208,
+        "largestContentfulPaintMs": 208,
+        "observedWindowMs": 1093.1999999999534,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/velocity/2/",
+        "viewport": "mobile",
+        "attempt": 1,
+        "loadEventMs": 177.20000000018626,
+        "domContentLoadedMs": 176,
+        "firstContentfulPaintMs": 164,
+        "largestContentfulPaintMs": 164,
+        "observedWindowMs": 1054.8000000000466,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 309794,
+        "encodedBodyBytes": 306494,
+        "htmlTransferBytes": 4916,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/velocity/2/",
+        "viewport": "mobile",
+        "attempt": 2,
+        "loadEventMs": 254.60000000009313,
+        "domContentLoadedMs": 251.5,
+        "firstContentfulPaintMs": 204,
+        "largestContentfulPaintMs": 288,
+        "observedWindowMs": 1130.1999999999534,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 309794,
+        "encodedBodyBytes": 306494,
+        "htmlTransferBytes": 4916,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/velocity/2/",
+        "viewport": "mobile",
+        "attempt": 3,
+        "loadEventMs": 190.5,
+        "domContentLoadedMs": 189.60000000009313,
+        "firstContentfulPaintMs": 112,
+        "largestContentfulPaintMs": 228,
+        "observedWindowMs": 1063.8000000000466,
+        "cumulativeLayoutShift": 0,
+        "transferBytes": 309794,
+        "encodedBodyBytes": 306494,
+        "htmlTransferBytes": 4916,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/",
+        "viewport": "mobile-constrained",
+        "attempt": 1,
+        "loadEventMs": 3487.5,
+        "domContentLoadedMs": 2415.1999999999534,
+        "firstContentfulPaintMs": 1972,
+        "largestContentfulPaintMs": 2468,
+        "observedWindowMs": 4464.600000000093,
+        "cumulativeLayoutShift": 0.017415515202797556,
+        "transferBytes": 651970,
+        "encodedBodyBytes": 648370,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 12,
+        "completedImages": 5,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 104
+      },
+      {
+        "path": "/",
+        "viewport": "mobile-constrained",
+        "attempt": 2,
+        "loadEventMs": 3355.899999999907,
+        "domContentLoadedMs": 1865.8999999999069,
+        "firstContentfulPaintMs": 1116,
+        "largestContentfulPaintMs": 1220,
+        "observedWindowMs": 4396.59999999986,
+        "cumulativeLayoutShift": 0.017415515202797556,
+        "transferBytes": 651970,
+        "encodedBodyBytes": 648370,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 12,
+        "completedImages": 5,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 104
+      },
+      {
+        "path": "/",
+        "viewport": "mobile-constrained",
+        "attempt": 3,
+        "loadEventMs": 3379.5,
+        "domContentLoadedMs": 1742.8000000000466,
+        "firstContentfulPaintMs": 1216,
+        "largestContentfulPaintMs": 1628,
+        "observedWindowMs": 4522,
+        "cumulativeLayoutShift": 0.017415515202797556,
+        "transferBytes": 651970,
+        "encodedBodyBytes": 648370,
+        "htmlTransferBytes": 138605,
+        "completedRequests": 12,
+        "completedImages": 5,
+        "requestedScripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 104
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "mobile-constrained",
+        "attempt": 1,
+        "loadEventMs": 2478.8000000000466,
+        "domContentLoadedMs": 1239,
+        "firstContentfulPaintMs": 1128,
+        "largestContentfulPaintMs": 1284,
+        "observedWindowMs": 3434,
+        "cumulativeLayoutShift": 0.007992598809248186,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "mobile-constrained",
+        "attempt": 2,
+        "loadEventMs": 2279.9000000001397,
+        "domContentLoadedMs": 897.7000000001863,
+        "firstContentfulPaintMs": 884,
+        "largestContentfulPaintMs": 932,
+        "observedWindowMs": 3200.600000000093,
+        "cumulativeLayoutShift": 0.007992598809248186,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      },
+      {
+        "path": "/vector-intelligence/1/",
+        "viewport": "mobile-constrained",
+        "attempt": 3,
+        "loadEventMs": 2241.6999999999534,
+        "domContentLoadedMs": 843.8000000000466,
+        "firstContentfulPaintMs": 836,
+        "largestContentfulPaintMs": 872,
+        "observedWindowMs": 3130.6999999999534,
+        "cumulativeLayoutShift": 0.007992598809248186,
+        "transferBytes": 326028,
+        "encodedBodyBytes": 323328,
+        "htmlTransferBytes": 3550,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "requestedScripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "galleryCards": 0
+      }
+    ],
+    "navigation": [
+      {
+        "viewport": "desktop",
+        "attempt": 1,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 37.39999999990687,
+        "nextPaintOpportunityMs": 171
+      },
+      {
+        "viewport": "desktop",
+        "attempt": 2,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 57.39999999990687,
+        "nextPaintOpportunityMs": 130.79999999981374
+      },
+      {
+        "viewport": "desktop",
+        "attempt": 3,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 115.39999999990687,
+        "nextPaintOpportunityMs": 232
+      },
+      {
+        "viewport": "desktop",
+        "attempt": 4,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 223,
+        "nextPaintOpportunityMs": 245.4000000001397
+      },
+      {
+        "viewport": "desktop",
+        "attempt": 5,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 106.69999999995343,
+        "nextPaintOpportunityMs": 304.5999999998603
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 1,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 34.800000000046566,
+        "nextPaintOpportunityMs": 82.39999999990687
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 2,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 28.5,
+        "nextPaintOpportunityMs": 65.89999999990687
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 3,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 30.5,
+        "nextPaintOpportunityMs": 81.4000000001397
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 4,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 47.5,
+        "nextPaintOpportunityMs": 103.80000000004657
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 5,
+        "from": "/vector-intelligence/1/",
+        "to": "/vector-intelligence/2/",
+        "updateMs": 32.699999999953434,
+        "nextPaintOpportunityMs": 238.19999999995343
+      }
+    ],
+    "animation": [
+      {
+        "viewport": "desktop",
+        "attempt": 1,
+        "path": "/velocity/2/",
+        "transition": "wipe",
+        "intervalMs": [
+          16.68600000000015,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991
+        ],
+        "sampledDurationMs": 599.886
+      },
+      {
+        "viewport": "desktop",
+        "attempt": 2,
+        "path": "/velocity/2/",
+        "transition": "wipe",
+        "intervalMs": [
+          16.699999999999818,
+          16.699999999999818,
+          16.600000000000364,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.800000000000182,
+          16.600000000000364,
+          16.699999999999818,
+          16.599999999999454,
+          16.700000000000728
+        ],
+        "sampledDurationMs": 583.3000000000002
+      },
+      {
+        "viewport": "desktop",
+        "attempt": 3,
+        "path": "/velocity/2/",
+        "transition": "wipe",
+        "intervalMs": [
+          16.59999999999991,
+          16.699999999999818,
+          16.600000000000364,
+          16.699999999999818,
+          16.699999999999818,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.600000000000364,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.699999999999818,
+          16.600000000000364,
+          16.699999999999818,
+          16.699999999999818,
+          16.600000000000364,
+          16.699999999999818,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.600000000000364,
+          16.699999999999818,
+          16.699999999999818,
+          16.600000000000364,
+          16.699999999999818,
+          16.599999999999454,
+          16.800000000000182
+        ],
+        "sampledDurationMs": 583.2999999999997
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 1,
+        "path": "/velocity/2/",
+        "transition": "wipe",
+        "intervalMs": [
+          16.687999999999647,
+          16.600000000000364,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.699999999999818,
+          16.600000000000364,
+          16.699999999999818,
+          16.699999999999818,
+          16.5,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273
+        ],
+        "sampledDurationMs": 599.8879999999999
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 2,
+        "path": "/velocity/2/",
+        "transition": "wipe",
+        "intervalMs": [
+          16.588000000000193,
+          16.699999999999818,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991
+        ],
+        "sampledDurationMs": 599.9880000000003
+      },
+      {
+        "viewport": "mobile",
+        "attempt": 3,
+        "path": "/velocity/2/",
+        "transition": "wipe",
+        "intervalMs": [
+          16.61999999999989,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.59999999999991,
+          16.799999999999727,
+          16.600000000000364,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.700000000000273,
+          16.59999999999991,
+          16.699999999999818,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273,
+          16.699999999999818,
+          16.700000000000273,
+          16.699999999999818,
+          16.59999999999991
+        ],
+        "sampledDurationMs": 583.2199999999998
+      }
+    ],
+    "artifactEquivalence": {
+      "verifiedAt": "2026-12-09T17:14:16.083710+00:00",
+      "measuredBuildFiles": 3039,
+      "releaseFiles": 3039,
+      "unchangedFiles": 3032,
+      "manifestSha256Method": "SHA-256 of sorted relative-path TAB lowercase-file-SHA-256 LF records",
+      "measuredBuildManifestSha256": "a31c1043d4d4b05a759931b90841ad70a6794ce8f958a4bdf2d432f0605c0905",
+      "releaseManifestSha256": "10b4b7e322e0aecd1aa3186c16f6c93a8ac62bc6923a0b31f9418dd3ea263665",
+      "changes": {
+        "boreal/index.html": {
+          "measuredBuildSha256": "a3b73afcd604dbcaf987fce67a7224e823ec7dbbb911bcc08e097f8f22f7f77d",
+          "releaseSha256": "a97004eb2c66f9530ddb956866933907677dca5d55b32361a4139f18f0eeb5d6"
+        },
+        "boreal/print/index.html": {
+          "measuredBuildSha256": "98b39694e462905ceda4a8f479a0d183901737b69518d42f0abf2be65e37e795",
+          "releaseSha256": "b72ed96c76d8495b0698ed7f8d0aeaf95c3000397e6a5c04f48ddda8f2b5b24a"
+        },
+        "boreal/reading/index.html": {
+          "measuredBuildSha256": "12adc5d6e9b8cb0fd7e6711cdbaaf7cfc07ea5bbdb76edbfb282cd8884d7acd1",
+          "releaseSha256": "c7f3d8b2bc9c64c5deca979baae148872e234fbeb19d9dd4fdb4c8ba9e76ed6c"
+        },
+        "horizon-health/index.html": {
+          "measuredBuildSha256": "b4875012a8787e8a24976e61978d4ff2bb904509700165c878b9bbea0339a5d4",
+          "releaseSha256": "a5b6ce0a8e1f57ee3def762c760351b555cf0d1c6b8427350447dfe7e7770df1"
+        },
+        "horizon-health/print/index.html": {
+          "measuredBuildSha256": "5ea5bae2dfe8f8023662349bf294e293d273b487383f273971b2c4c8bd5ea005",
+          "releaseSha256": "1cc303f2c5164ad8c9076f12b566608e62a96b3424017b4548e6692e7c43c078"
+        },
+        "horizon-health/reading/index.html": {
+          "measuredBuildSha256": "6706fc994d68e04a110c6666bd555586b6fa3eb476501880731723db30bd45cf",
+          "releaseSha256": "1a1aad4af318f8a090e4b8902cc40e04fe12a2c040806ddd6eb60cdec38e7c57"
+        },
+        "presentation-registry.json": {
+          "measuredBuildSha256": "fcd062a99fa7afd3aca197b39a163ba631385276f4c33ba2acc671fc3c5d3f34",
+          "releaseSha256": "2236704c22d7d92cf72b87e02d4c17a63bb5ec931dcca334fa89248d79bc4d71"
+        }
+      },
+      "httpVerifiedMeasurementRoutesAndBundles": 11,
+      "httpVerifiedNavigationTargets": [
+        "/vector-intelligence/2/"
+      ],
+      "measuredBuildResources": {
+        "wallSeconds": 5.72,
+        "maxResidentSetBytes": 118657024
+      },
+      "releaseBuildResources": {
+        "wallSeconds": 6.35,
+        "maxResidentSetBytes": 118964224
+      }
+    }
+  },
+  "summary": {
+    "pageLoads": [
+      {
+        "viewport": "desktop",
+        "path": "/",
+        "runs": 3,
+        "transferBytes": 977106,
+        "htmlTransferBytes": 138605,
+        "loadEventMs": 1330.5,
+        "firstContentfulPaintMs": 368,
+        "largestContentfulPaintMs": 740,
+        "cumulativeLayoutShift": 0.002609540841478052,
+        "completedRequests": 31,
+        "completedImages": 24,
+        "loadEventRangeMs": [
+          1329,
+          1394.6999999999534
+        ],
+        "scripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "desktop",
+        "path": "/original/",
+        "runs": 3,
+        "transferBytes": 802777,
+        "htmlTransferBytes": 17767,
+        "loadEventMs": 530.1000000000931,
+        "firstContentfulPaintMs": 420,
+        "largestContentfulPaintMs": 420,
+        "cumulativeLayoutShift": 0.00021501628943758572,
+        "completedRequests": 14,
+        "completedImages": 4,
+        "loadEventRangeMs": [
+          502.29999999981374,
+          582.2000000001863
+        ],
+        "scripts": [],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "desktop",
+        "path": "/original/1/",
+        "runs": 3,
+        "transferBytes": 694517,
+        "htmlTransferBytes": 6743,
+        "loadEventMs": 301.5,
+        "firstContentfulPaintMs": 300,
+        "largestContentfulPaintMs": 352,
+        "cumulativeLayoutShift": 0.02993088145314911,
+        "completedRequests": 13,
+        "completedImages": 2,
+        "loadEventRangeMs": [
+          271.9000000001397,
+          341.5
+        ],
+        "scripts": [
+          "/original/assets/presentation/motion-presets.js",
+          "/original/assets/presentation/motion/motion-hybrid.js",
+          "/original/assets/presentation/viewer.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "desktop",
+        "path": "/vector-intelligence/",
+        "runs": 3,
+        "transferBytes": 325477,
+        "htmlTransferBytes": 7728,
+        "loadEventMs": 524.1999999999534,
+        "firstContentfulPaintMs": 320,
+        "largestContentfulPaintMs": 544,
+        "cumulativeLayoutShift": 0.000232932301378708,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "loadEventRangeMs": [
+          439.19999999995343,
+          617
+        ],
+        "scripts": [],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "desktop",
+        "path": "/vector-intelligence/1/",
+        "runs": 3,
+        "transferBytes": 326028,
+        "htmlTransferBytes": 3550,
+        "loadEventMs": 259.5999999998603,
+        "firstContentfulPaintMs": 216,
+        "largestContentfulPaintMs": 216,
+        "cumulativeLayoutShift": 0,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "loadEventRangeMs": [
+          177.29999999981374,
+          288.5
+        ],
+        "scripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "desktop",
+        "path": "/velocity/2/",
+        "runs": 3,
+        "transferBytes": 309794,
+        "htmlTransferBytes": 4916,
+        "loadEventMs": 336.5,
+        "firstContentfulPaintMs": 260,
+        "largestContentfulPaintMs": 260,
+        "cumulativeLayoutShift": 0.08990395038955333,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "loadEventRangeMs": [
+          250.10000000009313,
+          344.30000000004657
+        ],
+        "scripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "mobile",
+        "path": "/",
+        "runs": 3,
+        "transferBytes": 853804,
+        "htmlTransferBytes": 138605,
+        "loadEventMs": 665,
+        "firstContentfulPaintMs": 332,
+        "largestContentfulPaintMs": 544,
+        "cumulativeLayoutShift": 0,
+        "completedRequests": 15,
+        "completedImages": 8,
+        "loadEventRangeMs": [
+          327.60000000009313,
+          709.5
+        ],
+        "scripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "mobile",
+        "path": "/vector-intelligence/",
+        "runs": 3,
+        "transferBytes": 325477,
+        "htmlTransferBytes": 7728,
+        "loadEventMs": 211.60000000009313,
+        "firstContentfulPaintMs": 172,
+        "largestContentfulPaintMs": 216,
+        "cumulativeLayoutShift": 0,
+        "completedRequests": 11,
+        "completedImages": 5,
+        "loadEventRangeMs": [
+          179.89999999990687,
+          364.19999999995343
+        ],
+        "scripts": [],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "mobile",
+        "path": "/vector-intelligence/1/",
+        "runs": 3,
+        "transferBytes": 326028,
+        "htmlTransferBytes": 3550,
+        "loadEventMs": 187.19999999995343,
+        "firstContentfulPaintMs": 116,
+        "largestContentfulPaintMs": 208,
+        "cumulativeLayoutShift": 0,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "loadEventRangeMs": [
+          101.5,
+          210.5
+        ],
+        "scripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "mobile",
+        "path": "/velocity/2/",
+        "runs": 3,
+        "transferBytes": 309794,
+        "htmlTransferBytes": 4916,
+        "loadEventMs": 190.5,
+        "firstContentfulPaintMs": 164,
+        "largestContentfulPaintMs": 228,
+        "cumulativeLayoutShift": 0,
+        "completedRequests": 11,
+        "completedImages": 3,
+        "loadEventRangeMs": [
+          177.20000000018626,
+          254.60000000009313
+        ],
+        "scripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "mobile-constrained",
+        "path": "/",
+        "runs": 3,
+        "transferBytes": 651970,
+        "htmlTransferBytes": 138605,
+        "loadEventMs": 3379.5,
+        "firstContentfulPaintMs": 1216,
+        "largestContentfulPaintMs": 1628,
+        "cumulativeLayoutShift": 0.017415515202797556,
+        "completedRequests": 12,
+        "completedImages": 5,
+        "loadEventRangeMs": [
+          3355.899999999907,
+          3487.5
+        ],
+        "scripts": [
+          "/assets/catalog/gallery.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      },
+      {
+        "viewport": "mobile-constrained",
+        "path": "/vector-intelligence/1/",
+        "runs": 3,
+        "transferBytes": 326028,
+        "htmlTransferBytes": 3550,
+        "loadEventMs": 2279.9000000001397,
+        "firstContentfulPaintMs": 884,
+        "largestContentfulPaintMs": 932,
+        "cumulativeLayoutShift": 0.007992598809248186,
+        "completedRequests": 9,
+        "completedImages": 1,
+        "loadEventRangeMs": [
+          2241.6999999999534,
+          2478.8000000000466
+        ],
+        "scripts": [
+          "/assets/catalog/motion-mini.js",
+          "/assets/catalog/player.js"
+        ],
+        "maxHorizontalOverflowPx": 0
+      }
+    ],
+    "navigation": [
+      {
+        "viewport": "desktop",
+        "runs": 5,
+        "medianUpdateMs": 106.69999999995343,
+        "medianPaintMs": 232,
+        "paintRangeMs": [
+          130.79999999981374,
+          304.5999999998603
+        ]
+      },
+      {
+        "viewport": "mobile",
+        "runs": 5,
+        "medianUpdateMs": 32.699999999953434,
+        "medianPaintMs": 82.39999999990687,
+        "paintRangeMs": [
+          65.89999999990687,
+          238.19999999995343
+        ]
+      }
+    ],
+    "animation": [
+      {
+        "viewport": "desktop",
+        "runs": 3,
+        "intervals": 106,
+        "medianIntervalMs": 16.699999999999818,
+        "p95IntervalMs": 16.77500000000032,
+        "intervalsAbove25Ms": 0
+      },
+      {
+        "viewport": "mobile",
+        "runs": 3,
+        "intervals": 107,
+        "medianIntervalMs": 16.699999999999818,
+        "p95IntervalMs": 16.76999999999989,
+        "intervalsAbove25Ms": 0
+      }
+    ],
+    "artwork": {
+      "count": 1153,
+      "bytes": 9574712
+    },
+    "publicImages": {
+      "count": 1193,
+      "bytes": 30176402,
+      "byFormat": {
+        "svg": {
+          "count": 1123,
+          "bytes": 6369176
+        },
+        "png": {
+          "count": 14,
+          "bytes": 20091096
+        },
+        "webp": {
+          "count": 56,
+          "bytes": 3716130
+        }
+      }
+    }
+  }
+}
