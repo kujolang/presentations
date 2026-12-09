@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Draw the site before pricing the work",
+    "label": "Map the working entry and construction service areas",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Start with the occupied entrance",
+        "text": "Identify the Cedar Hall door that has to stay available during work, then trace the normal route from the street.",
+        "art": "site-access-1"
+      },
+      {
+        "title": "Give deliveries a physical place",
+        "text": "Reserve a site staging area away from the public arrival and give the team a legible delivery route.",
+        "art": "site-access-2"
+      },
+      {
+        "title": "Review where routes can still conflict",
+        "text": "Check the access plan with building staff before pricing or scheduling works that would alter it.",
+        "art": "site-access-3"
+      }
+    ]
+  },
+  {
+    "slide": "Sequence the noisy work",
+    "label": "Put occupied use beside construction operations",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Put public access on the timeline",
+        "text": "Begin with the continuous commitment to occupants, then make it visible alongside shorter construction operations.",
+        "art": "noisy-work-1"
+      },
+      {
+        "title": "Agree a window for disruptive work",
+        "text": "Set a slot for noisy or dusty work with the operator. Make the affected rooms and notice period part of the same record.",
+        "art": "noisy-work-2"
+      },
+      {
+        "title": "Give deliveries their own slot",
+        "text": "Book service arrivals where they fit the access and work windows. Update the schedule when conditions change.",
+        "art": "noisy-work-3"
+      }
+    ]
+  },
+  {
+    "slide": "Commission alongside the future operators",
+    "label": "Give building operators an active role before handover",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Walk through ordinary operation",
+        "text": "The person who will run the building rehearses daily use with the contractor and commissioning team.",
+        "art": "commissioning-1"
+      },
+      {
+        "title": "Check how maintenance reaches it",
+        "text": "Inspect the service approach and access points in the finished space rather than relying on a schedule alone.",
+        "art": "commissioning-2"
+      },
+      {
+        "title": "Rehearse one documented fault safely",
+        "text": "Record how staff recognize a simulated fault and route it for attention. Keep unresolved items visible before calling the system complete.",
+        "art": "commissioning-3"
+      }
+    ]
+  }
+]

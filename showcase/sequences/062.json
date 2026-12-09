@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Map delay at the crossing",
+    "label": "Follow a crossing from approach through delay to the far curb",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Observe an ordinary approach",
+        "text": "The planning team notes which curb the person reaches and the time they arrive in the crossing sequence.",
+        "art": "cross-delay-1",
+        "point": [
+          218,
+          272
+        ]
+      },
+      {
+        "title": "Record delay and the sightline",
+        "text": "Log the wait, whether the traveler enters late in the signal and any parked vehicle that limits sight.",
+        "art": "cross-delay-2",
+        "point": [
+          269,
+          272
+        ]
+      },
+      {
+        "title": "Finish the observation at the far curb",
+        "text": "A crossing observation includes clearing the curb, not only the point when the person steps into the road.",
+        "art": "cross-delay-3",
+        "point": [
+          394,
+          260
+        ]
+      }
+    ],
+    "marker": "Illustrated pedestrian position"
+  },
+  {
+    "slide": "Pilot one corner",
+    "label": "Compare an existing wide turn with a reversible corner pilot",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Draw the existing corner first",
+        "text": "Mark the ramp and the ordinary pedestrian crossing, then describe the existing turn movement.",
+        "art": "corner-pilot-1"
+      },
+      {
+        "title": "Try the shorter crossing in reversible materials",
+        "text": "Place the temporary outline so the ramp remains clear. A reversible pilot lets the team inspect actual use before permanent changes.",
+        "art": "corner-pilot-2"
+      },
+      {
+        "title": "Test the service movements with their operators",
+        "text": "Emergency and sanitation teams can review turns. The pilot record should include both walking and service observations.",
+        "art": "corner-pilot-3"
+      }
+    ]
+  },
+  {
+    "slide": "Give shade a route",
+    "label": "Grow a sheltered route without closing the clear path",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Walk the least sheltered stretch",
+        "text": "Start from the route residents use, and note where the walk lets people pause or find shade today.",
+        "art": "shade-1"
+      },
+      {
+        "title": "Check whether planting is viable",
+        "text": "The proposed canopy needs viable soil and long-term watering, plus room around utility and access constraints.",
+        "art": "shade-2"
+      },
+      {
+        "title": "Keep walkable width in the same drawing",
+        "text": "Show shade alongside passing and meeting space so the design helps both people walking through and people who stop.",
+        "art": "shade-3"
+      }
+    ]
+  }
+]

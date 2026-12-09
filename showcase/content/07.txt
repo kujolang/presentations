@@ -286,6 +286,7 @@ Make test openings before finalizing price, keep contingency visible and revisit
 ## Start with a reversible test
 Run a temporary program in one suitable area where authorized. Learn how people arrive, where services are weak and which existing features support the use.
 @070 | Engineering lesson | Students learning structural mechanics | chalkboard diagrams and force vectors | #1f2229 #f8f0da #ffcf69 | mono | exaggerated load paths
+! https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium
 ## Give gravity a route to the ground
 A free-body diagram begins by isolating an object and labeling forces that act across its boundary. Follow a toy bridge from the deck through the beams and onto the supports.
 + flow | Deck load | Beam | Bearing | Ground

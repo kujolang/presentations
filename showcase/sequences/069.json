@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Warehouse to rehearsal hall",
+    "label": "Keep the warehouse shell legible as the inner room changes",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Begin with the open bay",
+        "text": "The fictional Bower warehouse has a long storage bay and a visible outer shell. Record those existing qualities before inserting an intervention.",
+        "art": "warehouse-room-1"
+      },
+      {
+        "title": "Place the rehearsal enclosure inside",
+        "text": "A separated inner room creates a place dedicated to rehearsal. Its acoustic details need expert review outside this illustrative concept.",
+        "art": "warehouse-room-2"
+      },
+      {
+        "title": "Check the retained reading of the shell",
+        "text": "The altered interior supports rehearsal while the street-facing wall remains recognizable from outside.",
+        "art": "warehouse-room-3"
+      }
+    ]
+  },
+  {
+    "slide": "Post office to advice center",
+    "label": "Follow the public approach and separate private interviews",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Read the old counter hall",
+        "text": "The entry connects to an existing counter and waits area, giving the concept a recognizable public arrival.",
+        "art": "post-advice-1"
+      },
+      {
+        "title": "Add a separated interview zone",
+        "text": "Place a small enclosure where staff can meet visitors without making sensitive discussion part of the open hall.",
+        "art": "post-advice-2"
+      },
+      {
+        "title": "Check the path into the new service",
+        "text": "Walk the route from the original main entrance to the counter and private rooms, then review signage and understanding with visitors.",
+        "art": "post-advice-3"
+      }
+    ]
+  },
+  {
+    "slide": "School to market",
+    "label": "Reassign rooms while keeping street-facing clues",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Start with the school’s recognizable facade",
+        "text": "The classroom windows and assembly hall describe the older building program before any reuse.",
+        "art": "school-market-1"
+      },
+      {
+        "title": "Put different market uses in different rooms",
+        "text": "Smaller shops can occupy rooms along the street. The larger produce hall fits the former assembly space in the conceptual plan.",
+        "art": "school-market-2"
+      },
+      {
+        "title": "Keep a public wayfinding signal",
+        "text": "The existing windows and a legible route help a market visitor identify where to enter and where the larger hall begins.",
+        "art": "school-market-3"
+      }
+    ]
+  }
+]

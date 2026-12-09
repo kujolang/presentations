@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Lin House gives the hallway a pause",
+    "label": "Make the bench a pause in the route rather than a blockage",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Locate where the door needs room",
+        "text": "Start by drawing the opening door, the hallway and the movement they share.",
+        "art": "bench-pause-1"
+      },
+      {
+        "title": "Sit within the recess",
+        "text": "Move the seating into the shallow recess so a person can pause without taking the route the door uses.",
+        "art": "bench-pause-2"
+      },
+      {
+        "title": "Keep the hall in view",
+        "text": "Put a small lamp at the edge of the bench and verify that a person can keep walking past it.",
+        "art": "bench-pause-3"
+      }
+    ]
+  },
+  {
+    "slide": "A warm material under the hand",
+    "label": "Compare surfaces by where a person encounters them",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "See the wood at reach height",
+        "text": "The handrail uses a tactile grain at the point the hand actually touches, with no performance claim from the picture.",
+        "art": "material-touch-1"
+      },
+      {
+        "title": "Review stone on the wet side",
+        "text": "Compare the stone at the threshold where wet umbrellas arrive, rather than treating its sample as a color swatch alone.",
+        "art": "material-touch-2"
+      },
+      {
+        "title": "Use linen where daylight enters",
+        "text": "Put the curtain texture in the drawing with the window so the material can be considered in the lighting condition it will receive.",
+        "art": "material-touch-3"
+      }
+    ]
+  },
+  {
+    "slide": "Light the task and leave the ceiling quiet",
+    "label": "Add task light without losing the evening route",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Identify the surfaces people use",
+        "text": "Begin with the reading seat and counter, where a visitor needs to see their immediate work.",
+        "art": "task-light-1"
+      },
+      {
+        "title": "Show a local light over the seat",
+        "text": "Place the small light close to its task instead of using the entire ceiling as a visual emphasis.",
+        "art": "task-light-2"
+      },
+      {
+        "title": "Retain an understandable evening path",
+        "text": "The door approach stays legible in the evening setting, so the visitor can leave or reach the counter without guessing the route.",
+        "art": "task-light-3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "slide": "Alder House starts at the boot bench",
+    "label": "Follow a covered arrival into the garden view",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Enter under cover",
+        "text": "The everyday entrance starts under a protective edge where a person can pause before stepping inside.",
+        "art": "alder-entry-1",
+        "point": [
+          133,
+          218
+        ]
+      },
+      {
+        "title": "Set down the wet boots",
+        "text": "The bench and boot zone sit alongside circulation, so settling in does not occupy the principal passage.",
+        "art": "alder-entry-2",
+        "point": [
+          228,
+          245
+        ]
+      },
+      {
+        "title": "Look through the room",
+        "text": "The high window admits daylight, while the room beyond keeps a garden-facing view legible from the entrance.",
+        "art": "alder-entry-3",
+        "point": [
+          482,
+          222
+        ]
+      }
+    ],
+    "marker": "Arrival sequence"
+  },
+  {
+    "slide": "Access from the same door",
+    "label": "Make one shared approach serve the residences",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Begin where everyone arrives",
+        "text": "Residents turn in from the same edge of the sidewalk rather than sorting into two entry points.",
+        "art": "brae-access-1",
+        "point": [
+          105,
+          214
+        ]
+      },
+      {
+        "title": "Use the shared approach to absorb grade",
+        "text": "The concept places the shallow grade change along the ordinary route. A built project still needs a site-specific access and grade review.",
+        "art": "brae-access-2",
+        "point": [
+          300,
+          214
+        ]
+      },
+      {
+        "title": "Reach each common entrance",
+        "text": "The path connects to both doors, allowing residents and visitors to arrive by the same spatial sequence.",
+        "art": "brae-access-3",
+        "point": [
+          410,
+          167
+        ]
+      }
+    ],
+    "marker": "Point on the common approach"
+  },
+  {
+    "slide": "One building fits three tempos",
+    "label": "Read the Beacon Room in quiet, workshop and meeting modes",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Make one quiet place",
+        "text": "A single reader can sit in the window bay between scheduled events without using the middle of the room.",
+        "art": "beacon-use-1"
+      },
+      {
+        "title": "Set up a workshop",
+        "text": "A long work surface gives the group an identifiable place to gather. The route around it stays visible in the plan.",
+        "art": "beacon-use-2"
+      },
+      {
+        "title": "Make a meeting without losing the aisle",
+        "text": "Stackable chairs change the room’s pace for a meeting. Following its clear route helps staff reverse the setup when the event ends.",
+        "art": "beacon-use-3"
+      }
+    ]
+  }
+]

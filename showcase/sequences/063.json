@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "See who already pays rent",
+    "label": "Separate rented space from vacant space",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Build the area ledger",
+        "text": "The illustrative property has 60,000 rentable square feet. Start with the whole building before assessing which suites contribute income.",
+        "art": "leased-area-1"
+      },
+      {
+        "title": "Show the leases",
+        "text": "Forty-eight thousand square feet are leased in the example. Separate references for tenancy and cash collection remain important.",
+        "art": "leased-area-2"
+      },
+      {
+        "title": "Keep the vacant space visible",
+        "text": "The remaining 12,000 square feet are vacant and generate no assumed rent in the opening period.",
+        "art": "leased-area-3"
+      }
+    ]
+  },
+  {
+    "slide": "Bridge the first year's operations",
+    "label": "Bridge illustrative effective income to operating income",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Begin at effective income",
+        "text": "The first-year example shows $1.44 million in effective income.",
+        "art": "noi-bridge-1"
+      },
+      {
+        "title": "Account for the operating expenses",
+        "text": "Subtract the illustrative $600,000 in operations from that $1.44 million.",
+        "art": "noi-bridge-2"
+      },
+      {
+        "title": "Show the net operating result",
+        "text": "The resulting net operating income is $840,000 before financing and capital work. No return to an investor is projected here.",
+        "art": "noi-bridge-3"
+      }
+    ]
+  },
+  {
+    "slide": "Model a slow leasing case",
+    "label": "Compare base and slow leasing on a common scale",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Start with the illustrative base case",
+        "text": "The example estimates $840,000 in net operating income before financing and capital work.",
+        "art": "slow-leasing-1"
+      },
+      {
+        "title": "Change the income assumption",
+        "text": "Slower leasing reduces effective income by $180,000 with operating expenses held at their prior assumption.",
+        "art": "slow-leasing-2"
+      },
+      {
+        "title": "Compare net operating income on the same scale",
+        "text": "The slow assumption results in $660,000 in net operating income. The illustrative gap informs a reserve and financing review.",
+        "art": "slow-leasing-3"
+      }
+    ]
+  }
+]

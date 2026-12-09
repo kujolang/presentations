@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Give gravity a route to the ground",
+    "label": "Trace a load from the deck into the support system",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Locate the applied load",
+        "text": "Start with a toy bridge deck, identify where an external load acts and define which part of the model is under discussion.",
+        "art": "gravity-1"
+      },
+      {
+        "title": "Transfer the load through the beams",
+        "text": "Follow the decking and beam system into the supports. An engineering force diagram then isolates one component to account for the forces across its boundary.",
+        "art": "gravity-2"
+      },
+      {
+        "title": "End at the supporting ground",
+        "text": "Trace the route through the supports to their footing or ground reaction in the model. This diagram describes a path rather than sizing members.",
+        "art": "gravity-3"
+      }
+    ]
+  },
+  {
+    "slide": "A beam bends under a transverse load",
+    "label": "Keep external forces separate from the deflected shape",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Mark the original span",
+        "text": "The ruler between two supports gives a reference position before the model receives a downward force.",
+        "art": "bend-1"
+      },
+      {
+        "title": "Show the supporting forces",
+        "text": "A centered vertical load in the idealized model is balanced by equal upward reactions. The arrows specify forces, while the straight line represents the initial span.",
+        "art": "bend-2"
+      },
+      {
+        "title": "Compare the shape with the reference",
+        "text": "An exaggerated deflection overlay shows movement while the original beam position remains visible. The diagram has no deflection scale.",
+        "art": "bend-3"
+      }
+    ]
+  },
+  {
+    "slide": "Check an offset point load",
+    "label": "Move the same 100 N load toward the left support",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Keep the load magnitude fixed",
+        "text": "The centered reference uses a single downward 100-newton load on an ideal simply supported beam.",
+        "art": "offset-1",
+        "point": [
+          320,
+          157
+        ]
+      },
+      {
+        "title": "Move the force to one quarter of the span",
+        "text": "Taking moments about the left support relates the load’s quarter-span lever to the full-span lever of the right reaction.",
+        "art": "offset-2",
+        "point": [
+          210,
+          157
+        ]
+      },
+      {
+        "title": "Check the reaction balance",
+        "text": "The right reaction is 25 newtons and the left is 75. Both act upward in the ideal model and their sum balances the downward load.",
+        "art": "offset-3",
+        "point": [
+          210,
+          157
+        ]
+      }
+    ],
+    "marker": "Point load along the beam"
+  }
+]

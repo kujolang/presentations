@@ -1,0 +1,68 @@
+[
+  {
+    "slide": "Show how one joint fits together",
+    "label": "Build the column-head concept in three layers",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Read the column head",
+        "text": "Begin with the bearing location and review which surface or component the team expects to set out first.",
+        "art": "column-head-1"
+      },
+      {
+        "title": "Introduce beam and connector",
+        "text": "Look at the separate placement envelope of the connector and the beam. A physical mock-up can reveal clashes that the drawing misses.",
+        "art": "column-head-2"
+      },
+      {
+        "title": "Check the deck edge in the same view",
+        "text": "Include access and panel installation in the mock-up review so all trades can see the interfaces together.",
+        "art": "column-head-3"
+      }
+    ]
+  },
+  {
+    "slide": "Protect the working deck through rain",
+    "label": "Make temporary water protection visible before enclosure",
+    "transition": "dissolve",
+    "steps": [
+      {
+        "title": "Begin with an exposed working deck",
+        "text": "Show which zones can receive rain during the planned sequence and where water could remain.",
+        "art": "rain-deck-1"
+      },
+      {
+        "title": "Review protection and water removal together",
+        "text": "Choose a site-specific protection approach with someone accountable for notice, maintenance and safe removal of standing water.",
+        "art": "rain-deck-2"
+      },
+      {
+        "title": "Connect inspection to the closing sequence",
+        "text": "Record relevant wetting and inspect the affected areas before adding layers that would hide them.",
+        "art": "rain-deck-3"
+      }
+    ]
+  },
+  {
+    "slide": "Keep the building stable between lifts",
+    "label": "Consider the incomplete structure at each stage",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Review the first installed frame",
+        "text": "A partly installed bay does not yet have all of its final supporting components. Show its temporary condition as its own design question.",
+        "art": "temporary-bay-1"
+      },
+      {
+        "title": "Check the condition between lifts",
+        "text": "Review how the approved erection plan maintains stability while the next bay is incomplete and how people would recognize a change in condition.",
+        "art": "temporary-bay-2"
+      },
+      {
+        "title": "Record who authorizes a change",
+        "text": "A qualified project team confirms when the next condition can be accepted and whether temporary bracing may be removed.",
+        "art": "temporary-bay-3"
+      }
+    ]
+  }
+]

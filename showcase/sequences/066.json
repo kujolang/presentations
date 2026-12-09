@@ -1,0 +1,81 @@
+[
+  {
+    "slide": "Give the entry a place to land",
+    "label": "Follow an apartment entry from storage to daylight",
+    "transition": "wipe",
+    "steps": [
+      {
+        "title": "Enter beside full-height storage",
+        "text": "The first cupboard gives ordinary household tools somewhere to live without taking up the center of the entry.",
+        "art": "landing-1"
+      },
+      {
+        "title": "Set keys on the landing shelf",
+        "text": "A low shelf stays visible just off the entry route. It has one everyday job, separate from deep storage.",
+        "art": "landing-2"
+      },
+      {
+        "title": "Follow the entry sightline",
+        "text": "A short passage opens towards daylight so the entrance belongs to the rooms beyond it.",
+        "art": "landing-3"
+      }
+    ]
+  },
+  {
+    "slide": "Three plans share the same priorities",
+    "label": "Keep three useful places visible in different home types",
+    "transition": "cut",
+    "steps": [
+      {
+        "title": "Read the compact arrangement",
+        "text": "The compact home locates storage by the entry, a work surface off the main route, and dining beside daylight.",
+        "art": "home-types-1"
+      },
+      {
+        "title": "Check the corner condition",
+        "text": "An additional window changes the light available to the dining area while retaining the same functional priorities.",
+        "art": "home-types-2"
+      },
+      {
+        "title": "Compare the adaptable option",
+        "text": "A flexible room takes a distinct place within the plan. The original three anchors remain available in the illustration.",
+        "art": "home-types-3"
+      }
+    ]
+  },
+  {
+    "slide": "Trace a trip home without steps",
+    "label": "Test the shared entry from pavement to lift",
+    "transition": "push",
+    "steps": [
+      {
+        "title": "Locate the common sidewalk approach",
+        "text": "The conceptual resident route starts in the same public space before reaching the shared arrival door.",
+        "art": "step-free-1",
+        "point": [
+          109,
+          231
+        ]
+      },
+      {
+        "title": "Test the lobby with ordinary uses in view",
+        "text": "Include the intercom, door swing and a resting place, so people can reason about waiting and passing.",
+        "art": "step-free-2",
+        "point": [
+          307,
+          231
+        ]
+      },
+      {
+        "title": "Continue through to the lift",
+        "text": "Keep the lift on the shared route. Site verification and local access review determine the real clearances and changes in level.",
+        "art": "step-free-3",
+        "point": [
+          495,
+          231
+        ]
+      }
+    ],
+    "marker": "Shared route position"
+  }
+]
