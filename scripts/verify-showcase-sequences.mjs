@@ -4,6 +4,7 @@ import { chromium } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { loadShowcase } from './showcase-model.mjs';
 import { loadSequences } from './showcase-sequences.mjs';
+import { printTaggedPdf } from './showcase-print-check.mjs';
 
 const base = process.argv[2] || 'http://127.0.0.1:8089/';
 const evidence = process.argv[3] || '.build/mission-evidence/signature-sequences';
@@ -64,7 +65,7 @@ try {
         for (const step of sequence.steps) assert((await page.locator('main').textContent()).includes(step.text),step.title);
       }
     }
-    const pdf = await page.pdf({preferCSSPageSize:true,printBackground:true,tagged:true});
+    const pdf = await printTaggedPdf(page);
     results.prints.push({id:deck.id,pages:pages(pdf),expected:deck.slides.length});
     assert.equal(pages(pdf),deck.slides.length,deck.slug);
   }

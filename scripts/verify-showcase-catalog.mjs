@@ -6,6 +6,7 @@ import { performance } from 'node:perf_hooks';
 import { chromium } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { loadShowcase } from './showcase-model.mjs';
+import { printTaggedPdf } from './showcase-print-check.mjs';
 
 const base = new URL(process.argv[2] ?? 'http://127.0.0.1:8089/');
 const evidence = process.argv[3] ?? '.build/mission-evidence/expanded';
@@ -218,7 +219,8 @@ try {
       report.print = [];
       for (const entry of entries.filter(entry => entry.length === 'Flagship')) {
         await visit(interactive, entry.print, false);
-        const pdf = await interactive.pdf({path:join(evidence, entry.id + '-print.pdf'),preferCSSPageSize:true,printBackground:true});
+        const pdf = await printTaggedPdf(interactive);
+        await writeFile(join(evidence, entry.id + '-print.pdf'), pdf);
         assert(pdf.byteLength > 10_000);
         const counts = [...pdf.toString('latin1').matchAll(/\/Type \/Pages\b(?:(?!endobj)[\s\S])*?\/Count (\d+)/g)];
         const pages = counts.length ? Math.max(...counts.map(match => Number(match[1]))) : null;
