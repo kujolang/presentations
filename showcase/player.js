@@ -136,7 +136,18 @@ function enhance(player) {
         trace: [title, {transform: ['translateY(12px)', 'none'], opacity: [.66, 1]}],
         sweep: [artwork || title, {clipPath: ['inset(12% 0 12% 100%)', 'inset(0 0 0 0)']}],
       };
-      queue(...moves[frame.dataset.effect]);
+      if (['photo', 'cinema'].includes(frame.dataset.effect)) {
+        const artworkReveal = frame.dataset.photo === 'band'
+          ? {clipPath: ['inset(0 0 12% 0)', 'inset(0)'], opacity: [.55, 1]}
+          : {transform: ['scale(1.055)', 'scale(1)'], opacity: [.45, 1]};
+        queue(artwork, artworkReveal, {duration: .9});
+        queue(frame.querySelector('.slide-copy'), {transform: ['translateY(28px)', 'none'], opacity: [0, 1]},
+          {duration: .64, delay: .12});
+        queue(frame.querySelector('.slide-icon'), {transform: ['scale(.75)', 'scale(1)'], opacity: [0, 1]},
+          {duration: .52, delay: .24});
+      } else {
+        queue(...moves[frame.dataset.effect]);
+      }
       frame.querySelectorAll('[data-mark]').forEach((node, index) => {
         queue(node, {transform: ['translateY(8px)', 'none'], opacity: [.4, 1]}, {delay: index * .07});
       });

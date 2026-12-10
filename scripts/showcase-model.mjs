@@ -16,6 +16,13 @@ const hex = /^#[0-9a-f]{6}$/i;
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const artDirections = new Set(['interface', 'plate', 'terminal', 'poster', 'instrument',
   'folio', 'route', 'ledger', 'worksheet', 'theater', 'documentary', 'specimen', 'exhibition']);
+const photoCompositions = new Set(['left', 'right', 'bottom', 'band']);
+const photoIcons = new Set(['air-conditioning', 'building-store', 'calendar-check', 'clipboard-check', 'droplet', 'gauge', 'phone', 'tools']);
+function validPhotoScenes(scenes, count) {
+  return scenes && typeof scenes === 'object' && !Array.isArray(scenes) &&
+    Object.entries(scenes).every(([slide, scene]) => /^[1-9]\d*$/.test(slide) && Number(slide) <= count &&
+      scene && photoCompositions.has(scene.composition) && (scene.icon === undefined || photoIcons.has(scene.icon)));
+}
 const coverDirections = new Set(['split', 'reverse', 'stack', 'top']);
 const directionFields = ['objective', 'voice', 'identity', 'imagery', 'icons', 'charts',
   'motion', 'signature', 'accessibility'];
@@ -102,6 +109,7 @@ export function loadShowcase({ requireComplete = false } = {}) {
     const written = value => typeof value === 'string' && Boolean(value.trim());
     if (!deck || !direction || !artDirections.has(direction.style) || !coverDirections.has(direction.cover) ||
         (direction.coverArtwork !== undefined && direction.coverArtwork !== 'primary') ||
+        (direction.photoScenes !== undefined && !validPhotoScenes(direction.photoScenes, deck.slides.length)) ||
         (direction.bleedSlides !== undefined && (!Array.isArray(direction.bleedSlides) ||
           !direction.bleedSlides.every(number => Number.isInteger(number) && number >= 1 && number <= deck.slides.length))) ||
         !Array.isArray(direction.arc) || direction.arc.length !== 3 || !direction.arc.every(written) ||

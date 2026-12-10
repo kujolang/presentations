@@ -177,9 +177,10 @@ function slideBody(deck, slide, index, mode) {
   const rendered = mode === 'screen';
   const sequence = deck.sequences?.get(index);
   const asset = deck.slideArt.get(index);
+  const photo = rendered && !sequence ? deck.direction?.photoScenes?.[index + 1] : undefined;
   const bleed = asset?.extension === 'webp' && deck.direction?.bleedSlides?.includes(index + 1);
-  const layout = rendered ? screenLayout(deck, slide, index, { sequence, asset, bleed }) : undefined;
-  const composition = sequence ? 'signature' : layout === 'cinema' ? 'bleed' : layoutFor(deck, slide, index);
+  const layout = photo ? 'photo-feature' : rendered ? screenLayout(deck, slide, index, { sequence, asset, bleed }) : undefined;
+  const composition = sequence ? 'signature' : layout === 'cinema' ? 'bleed' : photo ? 'photo-feature' : layoutFor(deck, slide, index);
   const art = asset && !sequence ? originalArt(deck, asset, rendered) : '';
   const graphicMarkup = graphic(slide.visual, {
     staticMode: !rendered, id: 'choices-' + (index + 1),
@@ -188,8 +189,10 @@ function slideBody(deck, slide, index, mode) {
   const supplement = sequence && graphicMarkup && rendered
     ? `<details class="sequence-context"><summary>Supporting slide details</summary>${graphicMarkup}</details>`
     : graphicMarkup;
-  return `<article class="slide-frame layout-${composition}${art ? ' with-art' : ''}${art && slide.visual ? ' with-art-and-figure' : ''}"${rendered ? ` data-frame data-layout="${layout}" data-effect="${effects[(+deck.id + index) % effects.length]}"` : ''}>
-    <div class="slide-copy">${mode === 'reading' ? `<p class="eyebrow">Slide ${index + 1}</p>` : ''}
+  const effect = photo ? 'photo' : layout === 'cinema' ? 'cinema' : effects[(+deck.id + index) % effects.length];
+  const badge = photo?.icon ? `<svg class="slide-icon" aria-hidden="true" width="64" height="64" viewBox="0 0 24 24"><use href="/assets/catalog/service-icons.svg#${h(photo.icon)}"/></svg>` : '';
+  return `<article class="slide-frame layout-${composition}${art ? ' with-art' : ''}${art && slide.visual ? ' with-art-and-figure' : ''}"${rendered ? ` data-frame data-layout="${layout}" data-effect="${effect}"${photo ? ` data-photo="${photo.composition}"` : ''}` : ''}>
+    <div class="slide-copy">${mode === 'reading' ? `<p class="eyebrow">Slide ${index + 1}</p>` : ''}${badge}
     <${rendered ? 'h1' : 'h2'}${rendered ? ' tabindex="-1" data-slide-title' : ''}>${h(slide.title)}</${rendered ? 'h1' : 'h2'}>
     <p>${h(slide.body)}</p></div>${sequence ? sequenceGraphic(deck, sequence, index, rendered) : ''}${supplement}${art}</article>`;
 }

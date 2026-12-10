@@ -89,3 +89,20 @@ PDF with `npm run export:pdf -- <deck-directory> <new-file.pdf>` after building.
 See [feature contracts](docs/presentation-features.md) for the notes format and
 print limitations. Verify actual hosting with the owner's URL and access policy;
 do not invent a deployment destination or treat a private URL as authentication.
+
+## Photo-led showcase slides
+
+For a slide with a standalone WebP in the showcase, assign its slide number in
+`showcase/creative-directions.json` under `photoScenes`. Choose `left`, `right`, or
+`bottom` to place the copy on a scrim over a full-frame photo. Use `band` for a
+full-width photo above a solid caption area. Keep the focal subject visible
+at desktop and phone widths. Record the image prompt and useful alt text in
+`showcase/art/prompts.json`. Assign interior images by exact slide heading in
+`showcase/illustrations.json`.
+
+An optional `icon` references an approved Tabler symbol from
+`vendor/tabler-service/icons.svg`. The heading and caption carry the full
+meaning. The viewer animates these compositions with a photographic fade and
+title reveal, and respects the motion preference. Reading and print editions
+use the regular static layout. Use `band` for a photo with a supporting
+comparison or figure so the supporting content stays below the copy.

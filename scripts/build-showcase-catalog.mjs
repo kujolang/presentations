@@ -42,6 +42,12 @@ export function buildCatalog(target, { preview = false } = {}) {
       usedSuffixes.add(suffix);
       deck.slideArt.set(index, { ...detail, suffix });
     }
+    for (const number of Object.keys(deck.direction?.photoScenes || {})) {
+      const index = Number(number) - 1;
+      if (deck.slideArt.get(index)?.extension !== 'webp' || deck.sequences?.has(index)) {
+        throw new Error('Photo scene requires standalone WebP artwork: ' + deck.id + ':' + number);
+      }
+    }
     return registryEntry(deck);
   });
   const all = [...legacy, ...entries];
@@ -74,6 +80,7 @@ export function buildCatalog(target, { preview = false } = {}) {
     ['showcase/catalog.css', 'catalog.css'], ['showcase/deck-layouts.css', 'deck-layouts.css'],
     ['showcase/player.js', 'player.js'], ['showcase/gallery.js', 'gallery.js'],
     ['vendor/motion/motion-mini.js','motion-mini.js'], ['vendor/motion/LICENSE.md','MOTION-LICENSE.md'],
+    ['vendor/tabler-service/icons.svg','service-icons.svg'], ['vendor/tabler-service/LICENSE','SERVICE-ICONS-LICENSE.txt'],
     ['.deps/site-kit/dist/icons/tabler.svg','tabler.svg'], ['.deps/site-kit/dist/icons/LICENSE.txt','TABLER-LICENSE.txt'],
   ]) copyFileSync(source, dir + '/' + name);
 
