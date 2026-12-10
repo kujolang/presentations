@@ -35,7 +35,7 @@ Use a planned window for a manageable fault or ask the dispatcher for the earlie
 + compare | Planned visit: reserve access outside the rush | Active disruption: request the earliest available assessment
 ## Check the affected fixture before handover
 After approved work, the technician checks the serviced fixture and confirms the result with the shift lead. The report lists any separate faults or inaccessible areas that still need attention.
-## Give the operator a prevention checklist
+## Prevent repeat call-outs
 Document where staff should report leaks and which recurring signs deserve attention. Use the service history to plan follow-up inspections for the fixtures that matter most to opening.
 ## Schedule the first walk-through
 Send the location, operating hours, current symptoms and preferred service window. Brassline will use the walk-through to agree on scope and access before quoting.

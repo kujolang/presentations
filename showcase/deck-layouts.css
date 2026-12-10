@@ -519,8 +519,8 @@
 }
 
 .viewer-page .slide-frame[data-photo="band"] h1 {
-  font-size: clamp(2.45rem, 5.8vw, 7rem);
-  max-inline-size: 18ch;
+  font-size: clamp(2.45rem, 5vw, 6rem);
+  max-inline-size: 21ch;
 }
 
 .viewer-page .slide-frame[data-photo="band"] .slide-icon {

@@ -104,7 +104,7 @@
     "Agree on the water interruption": "isolate",
     "Choose the service window": "schedule",
     "Check the affected fixture before handover": "proof",
-    "Give the operator a prevention checklist": "meter",
+    "Prevent repeat call-outs": "meter",
     "Schedule the first walk-through": "reopen"
   }
 }
