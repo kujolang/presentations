@@ -241,5 +241,69 @@
   "099": {
     "prompt": "Horizontal photoreal concept render for an imagined mid-sized civic sports venue. Eye-level blue metal and pale concrete stadium with open concourse entries and a broad, step-free civic plaza, a few ordinary visitors for scale, bright overcast daylight. No real franchise, legible text, logo or watermark.",
     "alt": "A concrete and blue metal stadium opens on a broad step-free plaza"
+  },
+  "101": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. Wide architectural view of commercial service technicians by packaged rooftop equipment at dusk, with the subjects to the right. No logos, branding or typography.",
+    "alt": "Technicians beside rooftop HVAC equipment at dusk"
+  },
+  "101-retail": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. An independent grocery storefront glowing at sunrise, photographed from the street. No logos, branding or typography.",
+    "alt": "A neighborhood grocery storefront at sunrise"
+  },
+  "101-gauges": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. Documentary close-up of gloved HVAC technician hands and a digital instrument beside an air handler. No logos, branding or typography.",
+    "alt": "Gloved hands hold a diagnostic instrument beside an air handler"
+  },
+  "101-filters": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. Clean commercial mechanical room, open access panels and an accessible filter rack in cool blue-gray light. No logos, branding or typography.",
+    "alt": "An open access panel reveals a commercial air filter rack"
+  },
+  "101-airflow": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. Architectural view along a grocery bakery aisle with visible ceiling vents. No logos, branding or typography.",
+    "alt": "Ceiling vents above a grocery bakery aisle"
+  },
+  "101-access": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. A grocery facilities manager and service technician meeting at a mechanical-room entrance. No logos, branding or typography.",
+    "alt": "A technician and site manager meet at the mechanical room"
+  },
+  "101-office": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. An unlettered service clipboard, a tablet and keys inside a service van. No logos, branding or typography.",
+    "alt": "A clipboard, tablet and keys inside a service van"
+  },
+  "101-handback": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. A manager and uniformed technician reviewing a blank service sheet in a commercial bakery. No logos, branding or typography.",
+    "alt": "A manager and HVAC technician review a service sheet"
+  },
+  "102": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. Wide after-hours commercial kitchen, polished tile and stainless-steel sink with warm practical lighting. No logos, branding or typography.",
+    "alt": "A stainless-steel sink in a restaurant kitchen after closing"
+  },
+  "102-van": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. An unmarked service van in a restaurant alley, deep teal and warm door lighting. No logos, branding or typography.",
+    "alt": "An unmarked van stands in a restaurant service alley"
+  },
+  "102-leak": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. A plumber’s gloved hand and inspection light on a damp brass fitting beneath a commercial sink. No logos, branding or typography.",
+    "alt": "A plumber inspects a brass fitting under a restaurant sink"
+  },
+  "102-isolate": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. An overhead-angled view of a restaurant prep sink and service tools against white tile, copper and forest green. No logos, branding or typography.",
+    "alt": "Tools beside a commercial prep sink"
+  },
+  "102-schedule": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. Quiet restaurant prep counter at dawn with a blank notebook and warm light. No logos, branding or typography.",
+    "alt": "A notebook rests on a restaurant prep counter at dawn"
+  },
+  "102-proof": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. Clean water streaming into a stainless commercial prep sink. No logos, branding or typography.",
+    "alt": "Water runs into a clean stainless-steel prep sink"
+  },
+  "102-meter": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. A plumber reading a gauge beside mechanical-room piping. No logos, branding or typography.",
+    "alt": "A technician reads a gauge beside mechanical-room pipes"
+  },
+  "102-reopen": {
+    "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. A restaurant shift lead and a service plumber at a working prep sink. No logos, branding or typography.",
+    "alt": "A plumber and shift lead review a working restaurant sink"
   }
 }

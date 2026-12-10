@@ -79,7 +79,7 @@ test('collection design briefs bind each art direction to a cover and three or m
   const {decks} = loadShowcase({requireComplete:true});
   const prompts = JSON.parse(readFileSync('showcase/art/prompts.json', 'utf8'));
   loadSequences(decks, prompts);
-  const revised = decks.filter(deck => deck.direction);
+  const revised = decks.filter(deck => Number(deck.id) <= 100 && deck.direction);
   assert(revised.length >= 26);
   for (const deck of revised) {
     const artwork = readCoverArt(deck, prompts);
@@ -97,7 +97,7 @@ test('signature scenes use the deck’s visual direction with multiple screen co
   for (const deck of decks) {
     deck.slideArt = new Map();
     const entry = registryEntry(deck);
-    for (const index of deck.sequences.keys()) {
+    for (const index of deck.sequences?.keys() ?? []) {
       const html = deckPage(deck, entry, 'slide', {index});
       const layout = html.match(/data-frame data-layout="([a-z-]+)"/)?.[1];
       assert(layout, deck.title);
@@ -109,4 +109,30 @@ test('signature scenes use the deck’s visual direction with multiple screen co
   const total = [...layouts.values()].reduce((sum, count) => sum + count, 0);
   assert(layouts.size >= 9, 'Expected visibly different ways to stage a signature scene');
   assert(Math.max(...layouts.values()) < total / 4, 'One layout dominates the signature catalog');
+});
+
+test('trade proposals use distinct, credited full-width photos with Tabler service icons', () => {
+  const { decks } = loadShowcase({ requireComplete: true });
+  const illustrations = JSON.parse(readFileSync('showcase/illustrations.json'));
+  const prompts = JSON.parse(readFileSync('showcase/art/prompts.json'));
+  const symbols = readFileSync('vendor/tabler-service/icons.svg', 'utf8');
+  for (const id of ['101', '102']) {
+    const deck = decks.find(deck => deck.id === id);
+    deck.slideArt = new Map(deck.slides.map((slide, index) => {
+      const suffix = index === 0 ? 'art' : illustrations[id][slide.title];
+      const art = readArt(index === 0 ? id : id + '-' + suffix, prompts);
+      assert(art?.alt && art.prompt && art.width >= 1440, slide.title);
+      return [index, { ...art, suffix }];
+    }));
+    assert.equal(new Set([...deck.slideArt.values()].map(art => art.suffix)).size, deck.slides.length);
+    const entry = registryEntry(deck);
+    for (const [index] of deck.slides.entries()) {
+      const { composition, icon } = deck.direction.photoScenes[index + 1];
+      const html = deckPage(deck, entry, 'slide', { index });
+      assert(html.includes('data-photo="' + composition + '"'));
+      assert(html.includes('data-effect="photo"'));
+      assert(html.includes('service-icons.svg#' + icon));
+      assert(symbols.includes('id="' + icon + '"'));
+    }
+  }
 });

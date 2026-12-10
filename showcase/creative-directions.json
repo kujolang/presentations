@@ -539,7 +539,12 @@
     "charts": "Use short examples of possible next steps",
     "motion": "Move through check-in, invitation and service access",
     "signature": "One invitation leaves the other person free to choose",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "035": {
     "style": "instrument",
@@ -648,7 +653,12 @@
     "charts": "Distinguish conceptual examples from instrument measurements",
     "motion": "Animate successive positions relative to a common sight line",
     "signature": "Repeat crossings build evidence with the observation geometry in view",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "041": {
     "style": "folio",
@@ -666,7 +676,12 @@
     "charts": "Describe the illustrative test and its limits",
     "motion": "Reveal packaging details in the order someone uses them",
     "signature": "The same bottle stays in use while the refill changes",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "042": {
     "style": "exhibition",
@@ -685,7 +700,12 @@
     "charts": "Provide dimensions and clearance in the same units",
     "motion": "Move from a plan view to the opening joint",
     "signature": "A chair slides away without making the room unusable",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "043": {
     "style": "documentary",
@@ -704,7 +724,12 @@
     "charts": "Use service examples without performance claims",
     "motion": "Change scale from bag to lot to evening counter",
     "signature": "The front of the bag makes ordering easier in low light",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "044": {
     "style": "poster",
@@ -723,7 +748,12 @@
     "charts": "Keep fictional defaults distinct from trial outcomes",
     "motion": "Reveal the top, package face and group silhouette",
     "signature": "One wave mark still reads from above and beside neighboring cans",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "right"
+      }
+    }
   },
   "045": {
     "style": "exhibition",
@@ -742,7 +772,12 @@
     "motion": "Shift from intact object to contact point and after-use condition",
     "signature": "A spoon earns its place by resting without rocking",
     "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
-    "coverArtwork": "primary"
+    "coverArtwork": "primary",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "046": {
     "style": "route",
@@ -761,7 +796,12 @@
     "charts": "Distinguish the trial conditions from product claims",
     "motion": "Carry a consistent route through exposure, garment detail and use",
     "signature": "A hiker finds what to open without unpacking the system",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "left"
+      }
+    }
   },
   "048": {
     "style": "interface",
@@ -798,7 +838,12 @@
     "charts": "Keep illustrative planning figures out of pack claims",
     "motion": "Reveal what someone can learn before, during and after opening",
     "signature": "A household can decide if the meal fits before bringing it home",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "050": {
     "style": "worksheet",
@@ -835,7 +880,12 @@
     "charts": "Put destination and crop on the same frame",
     "motion": "Demonstrate what survives a cut or output-format change",
     "signature": "A repeating diagonal links shots without hiding the edit",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "052": {
     "style": "instrument",
@@ -890,7 +940,12 @@
     "charts": "Explain spatial decisions with a walk rather than scores",
     "motion": "Move from the door through successive viewing positions",
     "signature": "A visitor locates the next object without relying on a wall label",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "055": {
     "style": "folio",
@@ -945,7 +1000,12 @@
     "charts": "Observe change through photographs and captions",
     "motion": "Dissolve from street-wide frame to shelter and wet surface",
     "signature": "The empty chair and the reflected light describe the same storm at different scales",
-    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions."
+    "accessibility": "Label each stage with a specific action and describe the image directly. Provide keyboard selection, the completed still and the ordered transcript in the player, reading and print editions.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "059": {
     "style": "poster",
@@ -1041,7 +1101,12 @@
     "charts": "Reconcile floor area and cash before comparing net operating income",
     "motion": "Take one step of the operating bridge at a time",
     "signature": "The same commercial building has different proceeds under a slow leasing case",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "064": {
     "style": "specimen",
@@ -1060,7 +1125,12 @@
     "charts": "Use design concepts without certification claims",
     "motion": "Separate layers and restore them in construction order",
     "signature": "The idealized timber detail changes as temporary protection is removed",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "066": {
     "style": "documentary",
@@ -1079,7 +1149,12 @@
     "charts": "Show comparative plans without implying certified dimensions",
     "motion": "Walk the same set of priorities through three dwellings",
     "signature": "A guest can follow the arrival path all the way to the lift",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "right"
+      }
+    }
   },
   "067": {
     "style": "terminal",
@@ -1098,7 +1173,12 @@
     "charts": "Distinguish requested time from verified readiness",
     "motion": "Walk through the safe route and then the linked handoff",
     "signature": "A review record tells the operator what work remains open",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "9": {
+        "composition": "bottom"
+      }
+    }
   },
   "068": {
     "style": "exhibition",
@@ -1117,7 +1197,12 @@
     "charts": "Favor small comparisons without unsupported acoustic claims",
     "motion": "Dissolve between task states as light and use change",
     "signature": "The same room remains legible at the hour someone actually uses it",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "069": {
     "style": "plate",
@@ -1208,7 +1293,12 @@
     "charts": "Use illustrative amounts proportional to one labeled budget",
     "motion": "Trace a water service and each budget item to its owner",
     "signature": "Maintenance is part of the funding request from the first proposal",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "right"
+      }
+    }
   },
   "075": {
     "style": "interface",
@@ -1302,7 +1392,12 @@
     "charts": "Distinguish use periods without invented participation claims",
     "motion": "Reveal thresholds and operating boundaries on one floor plan",
     "signature": "A meeting can stay open after the collection has closed",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "2": {
+        "composition": "band"
+      }
+    }
   },
   "080": {
     "style": "ledger",
@@ -1339,7 +1434,12 @@
     "charts": "Use named kW and keep given demand and supply distinct",
     "motion": "Follow generation from panels into useful power",
     "signature": "One common diagram shows what happens when midday output exceeds load",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "082": {
     "style": "instrument",
@@ -1376,7 +1476,12 @@
     "charts": "Label comparison boundaries and preserve the conditions",
     "motion": "Reveal layers from top surface down through the soil",
     "signature": "A crop decision is visible above and below a field’s surface",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "084": {
     "style": "instrument",
@@ -1431,7 +1536,12 @@
     "charts": "Label millimeters and keep the simulated inputs visible",
     "motion": "Follow one observation from position to operational decision",
     "signature": "A small comparison includes enough context for a grower to question it",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "right"
+      }
+    }
   },
   "087": {
     "style": "specimen",
@@ -1468,7 +1578,12 @@
     "charts": "Show fictional extents without misusing species or landowner data",
     "motion": "Walk connected habitat through a single visual footprint",
     "signature": "The gap between two stands can affect more than acreage",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "left"
+      }
+    }
   },
   "090": {
     "style": "interface",
@@ -1542,7 +1657,12 @@
     "charts": "Use meters for vertical values and schematic horizontal spacing",
     "motion": "Follow the route as a set of remembered chapters",
     "signature": "A weather detour changes the runner’s viewpoint and pacing",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "094": {
     "style": "route",
@@ -1561,7 +1681,12 @@
     "charts": "Explain what the illustration omits about actual distances",
     "motion": "Build an itinerary from shared morning to independent time",
     "signature": "A printed field card keeps a guest oriented offline",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "bottom"
+      }
+    }
   },
   "095": {
     "style": "exhibition",
@@ -1580,7 +1705,12 @@
     "charts": "Compare arrivals without inventing hotel operating data",
     "motion": "Dissolve through room details and rehearse the night route",
     "signature": "The same check-in remains usable whether seated or standing",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "097": {
     "style": "ledger",
@@ -1599,7 +1729,12 @@
     "charts": "Keep the 18, 27 and 36 covers on the same seating scale",
     "motion": "Reveal how an ingredient and pace affect each launch choice",
     "signature": "A potential investment buys a measurable learning milestone",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "band"
+      }
+    }
   },
   "098": {
     "style": "route",
@@ -1618,7 +1753,12 @@
     "charts": "Describe routes schematically and check exact travel conditions separately",
     "motion": "Follow the fixed route while keeping alternatives visible",
     "signature": "Guests see a turn-back option before reaching the high route",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "left"
+      }
+    }
   },
   "099": {
     "style": "instrument",
@@ -1637,6 +1777,117 @@
     "charts": "Hold the model scale while comparing operating phases",
     "motion": "Flip one circulation state at a time and keep views connected",
     "signature": "The accessible visitor route extends from neighborhood to chosen seat",
-    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print."
+    "accessibility": "Name the action and finished state, provide each stage in the keyboard-controlled player, and carry the complete visual transcript into reading and print.",
+    "photoScenes": {
+      "1": {
+        "composition": "right"
+      }
+    }
+  },
+  "101": {
+    "style": "theater",
+    "cover": "split",
+    "objective": "Win a commercial maintenance conversation by agreeing access, scope and approval.",
+    "arc": [
+      "Tour the site",
+      "Compare the service options",
+      "Book the walk"
+    ],
+    "voice": "Direct facilities proposal",
+    "identity": "Steel blue and night photography with bold sans-serif headings",
+    "imagery": "Photograph the site, equipment and handover as parts of the same service.",
+    "icons": "Use Tabler symbols for equipment, diagnostics, scope and contact beside written headings.",
+    "charts": "Use paired service options with concrete deliverables and no unsupported metrics.",
+    "motion": "Fade up the image, then lift the title and supporting copy.",
+    "coverArtwork": "primary",
+    "signature": "Pair operational specifics with a dedicated full-size image on every slide.",
+    "accessibility": "Keep icon meaning in the written copy, preserve alt text, and respect the player motion preference.",
+    "photoScenes": {
+      "1": {
+        "composition": "left",
+        "icon": "air-conditioning"
+      },
+      "2": {
+        "composition": "band",
+        "icon": "building-store"
+      },
+      "3": {
+        "composition": "bottom",
+        "icon": "gauge"
+      },
+      "4": {
+        "composition": "right",
+        "icon": "tools"
+      },
+      "5": {
+        "composition": "band",
+        "icon": "calendar-check"
+      },
+      "6": {
+        "composition": "left",
+        "icon": "clipboard-check"
+      },
+      "7": {
+        "composition": "bottom",
+        "icon": "clipboard-check"
+      },
+      "8": {
+        "composition": "right",
+        "icon": "phone"
+      }
+    }
+  },
+  "102": {
+    "style": "exhibition",
+    "cover": "top",
+    "objective": "Help a restaurant operator coordinate a plumbing visit around prep and service.",
+    "arc": [
+      "Describe the interruption",
+      "Agree the window",
+      "Check and hand back"
+    ],
+    "voice": "Editorial restaurant service proposal",
+    "identity": "Warm cream, bottle green and a large serif headline against stainless and tile",
+    "imagery": "Use edge-to-edge restaurant spaces and close-up evidence with editorial bands.",
+    "icons": "Use Tabler symbols for water, arrival, approval and follow-up beside written headings.",
+    "charts": "Compare planned visits and active disruptions by operator next step.",
+    "motion": "Reveal the photograph first, then bring in its band or caption.",
+    "coverArtwork": "primary",
+    "signature": "Pair operational specifics with a dedicated full-size image on every slide.",
+    "accessibility": "Keep icon meaning in the written copy, preserve alt text, and respect the player motion preference.",
+    "photoScenes": {
+      "1": {
+        "composition": "band",
+        "icon": "droplet"
+      },
+      "2": {
+        "composition": "bottom",
+        "icon": "phone"
+      },
+      "3": {
+        "composition": "right",
+        "icon": "tools"
+      },
+      "4": {
+        "composition": "band",
+        "icon": "clipboard-check"
+      },
+      "5": {
+        "composition": "band",
+        "icon": "calendar-check"
+      },
+      "6": {
+        "composition": "bottom",
+        "icon": "droplet"
+      },
+      "7": {
+        "composition": "band",
+        "icon": "gauge"
+      },
+      "8": {
+        "composition": "right",
+        "icon": "phone"
+      }
+    }
   }
 }

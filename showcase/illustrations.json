@@ -88,5 +88,23 @@
   },
   "097": {
     "One menu, several useful limits": "menu-card"
+  },
+  "101": {
+    "Time work around trading": "retail",
+    "Give each unit a record": "gauges",
+    "A service visit with clear scope": "filters",
+    "Compare two service plans": "airflow",
+    "Agree on the decision before repairs": "access",
+    "Leave a record the next shift can use": "office",
+    "Book the site walk": "handback"
+  },
+  "102": {
+    "Tell us what the shift is seeing": "van",
+    "Trace the fault to the affected branch": "leak",
+    "Agree on the water interruption": "isolate",
+    "Choose the service window": "schedule",
+    "Check the affected fixture before handover": "proof",
+    "Give the operator a prevention checklist": "meter",
+    "Schedule the first walk-through": "reopen"
   }
 }

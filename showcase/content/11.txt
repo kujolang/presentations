@@ -1,0 +1,41 @@
+@101 | Commercial HVAC proposal | Facilities managers and site owners | Dark industrial campaign with edge-to-edge photography | #0b1826 #f5f4ef #aeeaff | sans | Rooftop systems, uptime and service windows
+! https://www.energy.gov/cmei/femp/equipment-operations-and-maintenance-summaries
+! https://www.energystar.gov/buildings/save-energy-commercial-buildings/ways-save/checklists
+## Keep the building in business
+A commercial HVAC service proposal from fictional contractor Northline Mechanical. Start with one rooftop unit and a maintenance plan that puts the store’s trading hours first.
+## Time work around trading
+Walk the site with the manager. Agree on the busy periods, roof access, areas served by each unit, and who can authorize work during a visit.
+## Give each unit a record
+Capture the equipment model, condition and rooms served. Separate a confirmed fault from a suspected issue so the customer can see what the visit established.
+## A service visit with clear scope
+The proposed routine visit covers accessible filters, coils, condensate drainage and operating checks appropriate to the equipment. Confirm the equipment list and exclusions before quoting.
+## Compare two service plans
+Choose a seasonal visit with a written condition report, or a scheduled program that also reviews recurring faults between visits. Agree on call-out terms and excluded repairs in writing.
++ compare | Seasonal visit: scheduled service and a condition report | Scheduled program: recurring visits and a review of repeat faults
+## Agree on the decision before repairs
+For each issue, show the observed condition, the effect on operations, and the proposed next action. Quote parts or additional labor separately and obtain approval before beginning.
+## Leave a record the next shift can use
+Give the manager one report with the units checked, work completed, items deferred and the owner of each next step. Flag anything the opening team needs to know.
+## Book the site walk
+Choose a visit window and share the equipment list, roof-access requirements and site contact. Northline will prepare a written scope for review after the walk.
+
+@102 | Commercial plumbing service proposal | Restaurant operators and property managers | Warm restaurant editorial with large photographs and cream caption bands | #f5ecd9 #192820 #176247 | serif | Restaurant water reliability and service handover
+! https://www.epa.gov/watersense/types-facilities
+! https://www.epa.gov/watersense/leak-detection-and-flow-monitoring-devices
+## Keep service moving
+A commercial plumbing service proposal from fictional contractor Brassline Plumbing. Plan the visit around a restaurant’s prep and service schedule.
+## Tell us what the shift is seeing
+Share the location, time and symptoms, plus which fixtures can still be used. Identify the shift lead and the person who can approve work.
+## Trace the fault to the affected branch
+A technician inspects the reported fixture and accessible connections. The findings identify what was confirmed, what still needs access, and whether more work needs approval.
+## Agree on the water interruption
+Confirm which fixtures an interruption could affect, who needs advance notice and when the restaurant can release the area. The shift lead gets a clear point of contact.
+## Choose the service window
+Use a planned window for a manageable fault or ask the dispatcher for the earliest available assessment if a leak is disrupting operations. Emergency availability is confirmed when you call.
++ compare | Planned visit: reserve access outside the rush | Active disruption: request the earliest available assessment
+## Check the affected fixture before handover
+After approved work, the technician checks the serviced fixture and confirms the result with the shift lead. The report lists any separate faults or inaccessible areas that still need attention.
+## Give the operator a prevention checklist
+Document where staff should report leaks and which recurring signs deserve attention. Use the service history to plan follow-up inspections for the fixtures that matter most to opening.
+## Schedule the first walk-through
+Send the location, operating hours, current symptoms and preferred service window. Brassline will use the walk-through to agree on scope and access before quoting.

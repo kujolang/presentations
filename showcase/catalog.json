@@ -798,5 +798,21 @@
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
     "brief": "The final flagship presentation. A cinematic, multidisciplinary demonstration of the best capabilities developed throughout this project. It should integrate photography, typography, data visualization, diagrams, motion, narrative and interactivity without becoming an incoherent collection of effects."
+  },
+  {
+    "id": "101",
+    "slug": "northline-hvac",
+    "title": "Northline Mechanical — Commercial HVAC Service",
+    "industry": "Trade services",
+    "collection": 11,
+    "brief": "Fictional client-facing commercial HVAC service proposal for shops and food businesses, covering scope, access, operating windows and handover."
+  },
+  {
+    "id": "102",
+    "slug": "brassline-plumbing",
+    "title": "Brassline Plumbing — Restaurant Service Plan",
+    "industry": "Trade services",
+    "collection": 11,
+    "brief": "Fictional client-facing restaurant plumbing service proposal for planned maintenance, leak investigation and water interruption planning."
   }
 ]
