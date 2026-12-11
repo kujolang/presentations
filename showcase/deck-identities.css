@@ -604,6 +604,10 @@
   gap: .6rem;
 }
 
+.identity-opening[data-treatment="banner"] .identity-diagram {
+  --identity-rule: color-mix(in srgb,var(--ink) 45%,transparent);
+}
+
 .identity-diagram figcaption {
   font: 700 clamp(1.15rem,1.85vw,2rem)/1.19 var(--display);
 }
