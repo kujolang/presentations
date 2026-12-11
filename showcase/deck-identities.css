@@ -40,7 +40,7 @@
 
 .identity-header {
   display: grid;
-  gap: .85rem;
+  gap: clamp(.65rem,1vw,1.15rem);
 }
 
 .identity-label, .identity-subject {
@@ -60,8 +60,8 @@
 
 .viewer-page .identity-opening[data-layout] h1 {
   margin: 0;
-  font: 700 clamp(2.75rem,6.6vw,8.3rem)/.96 var(--display);
-  letter-spacing: -.064em;
+  font: 700 clamp(2.75rem,6.1vw,7.6rem)/1.02 var(--display);
+  letter-spacing: -.052em;
   max-inline-size: 19ch;
   text-wrap: balance;
 }
@@ -80,22 +80,22 @@
 .identity-exhibit > div {
   display: grid;
   align-content: start;
-  gap: .45rem;
+  gap: .6rem;
   min-width: 0;
   overflow-wrap: anywhere;
   border-block-start: 2px solid var(--identity-rule, currentColor);
-  padding-block-start: .85rem;
+  padding-block-start: 1rem;
 }
 
 .identity-exhibit dt {
-  font: 700 clamp(1.3rem,2.15vw,2.7rem)/1.05 var(--display);
+  font: 700 clamp(1.3rem,2.05vw,2.6rem)/1.15 var(--display);
   letter-spacing: -.025em;
 }
 
 .identity-exhibit dd {
   margin: 0;
   font-size: clamp(.98rem,1.22vw,1.35rem);
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 .identity-context {
@@ -487,9 +487,13 @@
   .identity-opening[data-treatment="photo-top"] > :not(.story-art) { margin-inline: clamp(1.2rem,3.15vw,4rem); }
   .identity-opening[data-treatment="photo-top"] .identity-exhibit { grid-template-columns: 1fr; gap: .55rem; }
   .identity-opening[data-treatment="photo-top"] .identity-exhibit > div {
-    grid-template-columns: minmax(6.2rem,.34fr) minmax(0,1fr);
+    grid-template-columns: minmax(8.5rem,.48fr) minmax(0,1fr);
     align-items: baseline;
     padding-block-start: .45rem;
+  }
+
+  .identity-opening[data-treatment="photo-top"] .identity-exhibit dt {
+    font-size: clamp(1.08rem,1.48vw,1.77rem);
   }
 
   .viewer-page .slide-frame.identity-opening[data-treatment="photo-tall"] {
@@ -500,7 +504,12 @@
     min-block-size: 86svh;
   }
 
-  .identity-opening[data-treatment="photo-tall"] .story-art { grid-area: photo; max-block-size: none; }
+  .identity-opening[data-treatment="photo-tall"] .story-art {
+    position: absolute;
+    inset: 0 auto 0 0;
+    inline-size: 51%;
+    max-block-size: none;
+  }
   .identity-opening[data-treatment="photo-tall"] .identity-header { grid-area: title; padding-block-start: 2.3rem; }
   .identity-opening[data-treatment="photo-tall"] .identity-exhibit { grid-area: exhibit; grid-template-columns: 1fr; gap: .75rem; }
   .identity-opening[data-treatment="photo-tall"] .identity-exhibit > div { padding-block-start: .55rem; }
@@ -581,45 +590,81 @@
   .edition-page .identity-takeaway { color: inherit; }
 }
 
+/* Diagram panel and its notes occupy their own row in the composition. */
 .identity-diagram {
+  --diagram-ink: color-mix(in srgb,var(--ink-accent) 59%,var(--ink));
+  color: var(--ink);
+  background: color-mix(in srgb,var(--ink-accent) 6%,var(--paper));
+  border: 1px solid var(--identity-rule);
+  border-block-start: .3rem solid var(--diagram-ink);
+  padding: clamp(.9rem,1.6vw,1.65rem);
+  margin: 0;
+  min-inline-size: 0;
+  display: grid;
+  gap: .6rem;
+}
+
+.identity-diagram figcaption {
+  font: 700 clamp(1.15rem,1.85vw,2rem)/1.19 var(--display);
+}
+
+.identity-diagram p {
+  margin: 0;
+  font-size: clamp(.9rem,1.12vw,1.15rem);
+  line-height: 1.45;
+  max-inline-size: 82ch;
+}
+
+.diagram-plot {
+  overflow-x: auto;
+  padding-block: .3rem;
+}
+
+.diagram-plot:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+.diagram-plot svg {
   display: block;
-  inline-size: 100%;
-  max-block-size: 15rem;
-  color: color-mix(in srgb,var(--ink-accent) 66%,var(--ink));
+  inline-size: min(100%,65rem);
+  min-inline-size: 34rem;
+  margin-inline: auto;
 }
 
-.identity-diagram-label {
-  font: 700 1.3rem var(--display);
-  fill: currentColor;
-  stroke: none;
+.diagram-label {
+  font: 600 18px Inter,Arial,sans-serif;
+  fill: var(--ink);
 }
 
-.identity-type-sample { font-size: 5.8rem; }
+.diagram-type { font-size: 5rem; }
+.diagram-rule { stroke: var(--identity-rule); stroke-width: 2; }
+.diagram-trace { stroke: var(--diagram-ink); stroke-width: 4; stroke-dasharray: 1; }
+.diagram-trace:not([data-draw]) { stroke-dasharray: none; }
+:is(.diagram-node,.diagram-point) { fill: var(--paper); stroke: var(--diagram-ink); stroke-width: 3; }
+.diagram-filled { fill: var(--diagram-ink); }
+
 @media (min-width: 1000px) {
   .viewer-page .slide-frame.identity-opening[data-diagram] {
-    --diagram-area: "header diagram" "exhibit exhibit" "context context";
-    grid-template-columns: minmax(0,1.05fr) minmax(0,.95fr);
-    grid-template-areas: var(--diagram-area);
+    grid-template-areas: "header" "diagram" "exhibit" "context";
+    grid-template-columns: minmax(0,1fr);
     align-content: center;
+    gap: clamp(.85rem,2vh,1.45rem);
+    padding-block: clamp(1.3rem,3.1vh,3rem);
   }
 
   .viewer-page .slide-frame.identity-opening[data-diagram] h1 {
-    font-size: clamp(2.8rem,5.3vw,6.4rem);
+    font-size: clamp(2.6rem,4.25vw,6rem);
+    max-inline-size: 25ch;
   }
 
   .identity-opening[data-diagram] .identity-header { grid-area: header; max-width: none; margin: 0; }
-  .identity-opening[data-diagram] .identity-diagram { grid-area: diagram; max-block-size: 24rem; align-self: center; }
+  .identity-opening[data-diagram] .identity-diagram { grid-area: diagram; }
   .identity-opening[data-diagram] .identity-exhibit { grid-area: exhibit; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 0; }
   .identity-opening[data-diagram] .identity-context { grid-area: context; }
+}
 
-  .viewer-page .slide-frame.identity-opening[data-treatment="typecase"][data-diagram] {
-    --diagram-area: "diagram header" "exhibit exhibit" "context context";
-  }
-
-  .viewer-page .slide-frame.identity-opening[data-treatment="signal"][data-diagram] {
-    --diagram-area: "header header" "diagram diagram" "exhibit exhibit" "context context";
-    row-gap: clamp(.6rem,2vw,1.7rem);
-  }
-
-  .identity-opening[data-treatment="signal"][data-diagram] .identity-diagram { max-block-size: 16rem; }
+@media (max-width: 700px) {
+  .identity-opening:not([data-treatment^="photo-"]) .identity-exhibit > div { min-block-size: 0; }
+  .identity-opening[data-treatment="photo-top"] .identity-exhibit { gap: .85rem; }
 }

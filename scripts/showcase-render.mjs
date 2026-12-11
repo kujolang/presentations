@@ -107,8 +107,15 @@ function graphic(visual, { staticMode = false, id = 'choices', timing = false } 
     const max = scale ?? Math.max(1, ...values.map(point => point.value));
     const caption = scale ? 'Illustrative data · shared scale 0–' + scale.toLocaleString('en-US') : 'Illustrative data';
     if (staticMode) return `<table><caption>${h(caption)}</caption><thead><tr><th scope="col">Category</th><th scope="col">Value</th></tr></thead><tbody>${values.map(({label,value}) => `<tr><th scope="row">${h(label)}</th><td>${value}</td></tr>`).join('')}</tbody></table>`;
-    const plot = kind === 'line' && values.length > 1 ? `<svg class="line-plot" viewBox="0 0 320 140" aria-hidden="true"><path data-draw pathLength="1" d="${values.map(({value}, index) => `${index ? 'L' : 'M'}${(index * 300 / (values.length - 1) + 10).toFixed(2)} ${(130 - value / max * 118).toFixed(2)}`).join(' ')}"/></svg>` : '';
-    return `<figure class="figure figure-${kind}">${plot}<ul>${values.map(({label,value}) => `<li><span>${h(label)}</span><strong>${value}</strong>${kind === 'bars' ? `<span class="bar-track" aria-hidden="true"><i data-bar style="--value:${100 * value / max}%"></i></span>` : ''}</li>`).join('')}</ul><figcaption>${h(caption)}</figcaption></figure>`;
+    const coordinates = values.map(({value}, index) => [
+      (index * 300 / Math.max(1, values.length - 1) + 10).toFixed(2),
+      (130 - value / max * 118).toFixed(2),
+    ]);
+    const plot = kind === 'line' && values.length > 1 ? `<svg class="line-plot" viewBox="0 0 320 140" aria-hidden="true">
+      <path class="chart-grid" d="M10 12h300M10 51h300M10 91h300M10 130h300M10 12v118"/>
+      <path data-draw pathLength="1" d="M${coordinates.map(point => point.join(' ')).join('L')}"/>
+      ${coordinates.map(([x,y]) => `<circle class="chart-point" cx="${x}" cy="${y}" r="3.5"/>`).join('')}</svg>` : '';
+    return `<figure class="figure figure-${kind}"><figcaption>${h(caption)}</figcaption>${plot}<ul>${values.map(({label,value}) => `<li><span>${h(label)}</span><strong>${value}</strong>${kind === 'bars' ? `<span class="bar-track" aria-hidden="true"><i data-bar style="--value:${100 * value / max}%"></i></span>` : ''}</li>`).join('')}</ul></figure>`;
   }
   if (kind === 'scenario' && !staticMode) {
     return `<fieldset class="figure scenario"${timing ? ' data-study="timing"' : ''}><legend>${timing ? 'Compare timing' : 'Explore the options'}</legend>${labels.map((label, index) => {

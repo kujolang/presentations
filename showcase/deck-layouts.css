@@ -12,7 +12,7 @@
 
 .viewer-page .slide-frame[data-layout] h1 {
   font-size: clamp(2.15rem, 4.6vw, 5.9rem);
-  line-height: 1.02;
+  line-height: 1.07;
   text-wrap: balance;
   max-inline-size: 22ch;
 }
@@ -37,10 +37,10 @@
   z-index: auto;
 }
 
-.viewer-page .slide-frame[data-layout] .slide-copy > p:last-child {
+.viewer-page .slide-frame[data-layout] .slide-copy > p:first-of-type {
   font-size: clamp(1.02rem, 1.45vw, 1.31rem);
   line-height: 1.5;
-  margin-block-start: .8rem;
+  margin-block-start: 1rem;
 }
 
 .viewer-page .slide-frame[data-layout] .sequence-stage {
@@ -71,7 +71,7 @@
 .viewer-page .slide-frame[data-layout="brief"] .slide-copy {
   max-inline-size: 60rem;
   border-block-start: 2px solid var(--layout-rule);
-  padding-block-start: 1.1rem;
+  padding-block-start: 1.35rem;
 }
 
 .viewer-page .slide-frame[data-layout="label"] .slide-copy {
@@ -98,7 +98,7 @@
 .viewer-page .slide-frame[data-layout="statement"] h1,
 .viewer-page .slide-frame[data-layout="poster"] h1 {
   font-size: clamp(2.7rem, 7.7vw, 8rem);
-  line-height: .96;
+  line-height: 1.01;
   letter-spacing: -.065em;
 }
 
@@ -164,9 +164,9 @@
     max-inline-size: none;
   }
 
-  .viewer-page .slide-frame[data-layout="lead"] .slide-copy > p:last-child,
-  .viewer-page .slide-frame[data-layout="poster"] .slide-copy > p:last-child,
-  .viewer-page .slide-frame[data-layout="register"] .slide-copy > p:last-child {
+  .viewer-page .slide-frame[data-layout="lead"] .slide-copy > p:first-of-type,
+  .viewer-page .slide-frame[data-layout="poster"] .slide-copy > p:first-of-type,
+  .viewer-page .slide-frame[data-layout="register"] .slide-copy > p:first-of-type {
     margin-block-start: 0;
   }
 
@@ -176,7 +176,7 @@
 
   .viewer-page .slide-frame[data-layout="register"] .slide-copy {
     border-block-end: 1px solid var(--layout-rule);
-    padding-block-end: .9rem;
+    padding-block-end: 1.15rem;
   }
 
   .viewer-page .slide-frame[data-layout="register"]:has(> .sequence-figure, > .figure) {
@@ -429,11 +429,11 @@
   font-size: clamp(2.65rem, 6.65vw, 8rem);
   max-inline-size: 13ch;
   letter-spacing: -.06em;
-  line-height: .93;
+  line-height: 1.01;
   overflow-wrap: break-word;
 }
 
-.viewer-page .slide-frame[data-photo] .slide-copy > p:last-child {
+.viewer-page .slide-frame[data-photo] .slide-copy > p:first-of-type {
   max-inline-size: 43ch;
   font-size: clamp(1.05rem, 1.6vw, 1.75rem);
   line-height: 1.4;
@@ -565,4 +565,58 @@
   .viewer-page .slide-frame[data-photo="band"] > .story-art {
     block-size: clamp(19rem, 48svh, 29rem);
   }
+}
+
+
+/* Keep rules and chart edges away from their labels in presentation mode. */
+.viewer-page .slide-frame[data-layout] > .figure {
+  min-inline-size: 0;
+}
+
+.viewer-page .slide-frame[data-layout] :is(.figure-bars,.figure-line) {
+  padding: clamp(1rem,2.1vw,2.2rem);
+  border: 1px solid var(--layout-rule);
+  background: color-mix(in srgb,var(--ink) 4%,var(--paper));
+}
+
+.viewer-page .slide-frame[data-layout] :is(.figure-bars,.figure-line) li {
+  gap: .35rem 1rem;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+.viewer-page .slide-frame[data-layout] :is(.figure-bars,.figure-line) ul {
+  gap: clamp(.7rem,1.3vw,1.35rem);
+}
+
+.viewer-page .slide-frame[data-layout] :is(.figure-bars,.figure-line) figcaption {
+  margin: 0 0 1rem;
+  padding-block-end: .65rem;
+  border-block-end: 1px solid var(--layout-rule);
+}
+
+.viewer-page .slide-frame[data-layout] .line-plot {
+  display: block;
+  margin-block-end: 1rem;
+}
+
+.viewer-page .line-plot .chart-grid {
+  fill: none;
+  stroke: var(--layout-rule);
+  stroke-width: .75;
+  stroke-dasharray: none;
+}
+
+.viewer-page .line-plot .chart-point {
+  fill: var(--paper);
+  stroke: var(--ink-accent);
+  stroke-width: 2.5;
+}
+
+.viewer-page .slide-frame[data-layout] .figure-list li {
+  line-height: 1.4;
+  padding: .75rem .85rem;
+  outline: none;
+  box-shadow: 0 0 0 1px var(--layout-rule);
+  overflow-wrap: anywhere;
 }
