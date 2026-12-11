@@ -333,5 +333,57 @@
   "069-campaign": {
     "prompt": "Premium architectural documentary photograph of an empty historic masonry workshop with an intact industrial steel structure, early light through left factory windows, camera showing the retained floor and brick perimeter, 16:9 full landscape, no words or branding.",
     "alt": "An empty masonry workshop with its original steel structure"
+  },
+  "012-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Early evening on the right side of a normal first-apartment kitchen. Young adult in casual work clothes looking at their phone held low, notebook and closed rent envelope at hand. Quiet domestic banking editorial, balanced for wide crop, web case study, no logos, legible text or interface overlay.",
+    "alt": "A customer at a kitchen table checks a phone beside a household budget notebook"
+  },
+  "014-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Operational documentary in a small industrial distributor. A supervisor and warehouse operator compare an unlettered pick sheet by well-used stock shelves, warm side light, visible workplace wear, premium venture fund report illustration, no logos or text.",
+    "alt": "A warehouse supervisor and operator compare a picking record beside a rack"
+  },
+  "018-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Wide documentary view down the intake and waiting racks of a real-looking small electric-motor repair depot. Heavy motor housings grouped by work bay, one unit prominently in foreground, an unlettered work traveler clipped nearby. Raking natural light, grounded operations case, no visible text or logos.",
+    "alt": "A motor waits on a rack in an industrial repair depot"
+  },
+  "025-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Wide photograph of a modest metal assembly shop. A half-finished steel bracket sits in foreground at a real workbench with component bins, visible route toward assembly racks behind it, no staged corporate posing, daylight, no writing or logo.",
+    "alt": "A steel bracket and component bins on a clean production line"
+  },
+  "033-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Interior editorial photograph of a peaceful ordinary apartment bedroom several hours before dawn, window on the right with faint streetlight, silhouette of empty bedside table and soft sheets, evocative deep slate and muted lavender, no people, no lettering, no overlay.",
+    "alt": "A dim bedroom in the hours before dawn"
+  },
+  "036-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. A field science lab table, shallow metal sampling spoon holding blue seawater, unbranded microscope and clear sample dishes, authentic water reflections and bench wear, documentary macro that works as a very wide photo, no labels or fantasy organisms or writing.",
+    "alt": "A spoonful of blue water beside a microscope and sample dishes"
+  },
+  "037-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Honest editorial photograph for a fictional community-health transportation study, a person waiting at a neighborhood bus stop with a long crossing and simple sidewalk approach, ordinary private homes and overcast afternoon, capture the distance, no recognizable city or visible words or logos.",
+    "alt": "A rider waits at a neighborhood bus stop beside a long crossing"
+  },
+  "048-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Retail editorial campaign photograph, customer and helpful shop worker comparing two unbranded dark ceramic mugs at a low display table, long shelves in a contemporary independent shop, daylight, lived-in material, no logos or legible text.",
+    "alt": "A customer and shop associate compare two products in a small retail shop"
+  },
+  "059-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Documentary photograph in an intimate independent music venue before doors open. A band member arranges blank-sleeve vinyl records at a merchandise table; small stage beyond, deep warm light, textured analog music photography, no words or logos.",
+    "alt": "A box of records and a merch table before a small venue opens"
+  },
+  "071-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. Candid editorial photography of a small middle school classroom studio, early teen students collaborating around an unlettered paper neighborhood map and pencils, teacher nearby but intent on listening, bright window light, believable non-staged session, no writing, logos or identifiers.",
+    "alt": "Students review a paper map during a classroom studio session"
+  },
+  "087-story": {
+    "prompt": "Generate a new photoreal rectangular landscape 16:9 editorial photograph for a product repair case study. The entire rectangle is a real repair workshop with daylight, edge to edge. Used office chair on the left, a technician holds a removed caster near the chair, bench and genuine workshop extending beyond every outer edge. Furniture industry case study photograph, one single rectangular full bleed scene. Photograph touches all four image edges. Absolutely no circle, mask, mat, paper frame, vignette, white corner, lettering or design overlay.",
+    "alt": "A technician examines a caster beside a used office chair on a workshop bench"
+  },
+  "092-story": {
+    "prompt": "Original photoreal 16:9 landscape presentation photography, 1920×1080 composition. High-end sports operations editorial photograph, first-time fans approaching gate lanes outside a modest football venue, seen from low eye level with strong architectural lines and amber late-afternoon light, readable open route and ordinary clothing, no emblems, text or brand signage.",
+    "alt": "Fans approach the gates of a neighborhood football venue"
+  },
+  "003-story": {
+    "prompt": "Original full-bleed rectangular 16:9 documentary editorial photograph for a fictional logistics company case study. A dispatch coworker and finance coworker compare a largely unreadable freight invoice at a real shipping desk with cartons and shipment paperwork, inactive background loading area. Authentic side lighting and normal workwear. Keep people and objects near middle of frame for wide crop. Contemporary commercial reportage, not abstract, no GUI overlay, blank logos, no readable writing, no borders or mat.",
+    "alt": "A shipping team compares a freight document beside cartons on a dispatch desk"
   }
 }

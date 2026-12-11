@@ -48,7 +48,7 @@
   },
   "003": {
     "slide": 1,
-    "layout": "photo-top",
+    "layout": "photo-edge",
     "font": "grotesk",
     "label": "Freight invoice review",
     "title": "One fee, three sources of evidence",
@@ -255,7 +255,7 @@
   },
   "012": {
     "slide": 1,
-    "layout": "ticket",
+    "layout": "photo-top",
     "font": "grotesk",
     "label": "First month with Harbor",
     "title": "See what the first paycheck has to cover",
@@ -301,7 +301,7 @@
   },
   "014": {
     "slide": 1,
-    "layout": "catalog",
+    "layout": "photo-edge",
     "font": "serif",
     "label": "Investment thesis",
     "title": "Back software that earns a place on the shop floor",
@@ -393,7 +393,7 @@
   },
   "018": {
     "slide": 1,
-    "layout": "lane",
+    "layout": "photo-tall",
     "font": "grotesk",
     "label": "Repair depot engagement",
     "title": "Find the motor that is waiting",
@@ -555,7 +555,7 @@
   },
   "025": {
     "slide": 1,
-    "layout": "path",
+    "layout": "photo-top",
     "font": "grotesk",
     "label": "Lean workshop observation sheet",
     "title": "Follow the bracket through the floor",
@@ -742,7 +742,7 @@
   },
   "033": {
     "slide": 1,
-    "layout": "signal",
+    "layout": "photo-deep",
     "font": "serif",
     "label": "Sleep education session",
     "title": "Give an ordinary night a shape",
@@ -788,7 +788,7 @@
   },
   "036": {
     "slide": 1,
-    "layout": "specimen",
+    "layout": "photo-tall",
     "font": "humanist",
     "label": "Microbial world exhibit",
     "title": "A spoonful of water contains many ways to live",
@@ -811,7 +811,7 @@
   },
   "037": {
     "slide": 1,
-    "layout": "field",
+    "layout": "photo-edge",
     "font": "humanist",
     "label": "Community access planning",
     "title": "Start with a trip that did not happen",
@@ -904,7 +904,7 @@
   },
   "048": {
     "slide": 1,
-    "layout": "shelf",
+    "layout": "photo-top",
     "font": "grotesk",
     "label": "Retail concept demonstration",
     "title": "Answer the product question where it starts",
@@ -1068,7 +1068,7 @@
   },
   "059": {
     "slide": 1,
-    "layout": "ticket",
+    "layout": "photo-deep",
     "font": "mono",
     "label": "Independent release planning",
     "title": "Separate a full room from a funded next release",
@@ -1231,7 +1231,7 @@
   },
   "071": {
     "slide": 1,
-    "layout": "lineup",
+    "layout": "photo-edge",
     "font": "humanist",
     "label": "Founding school open house",
     "title": "What does a useful school morning look like?",
@@ -1486,7 +1486,7 @@
   },
   "087": {
     "slide": 1,
-    "layout": "catalog",
+    "layout": "photo-tall",
     "font": "humanist",
     "label": "Circular product strategy",
     "title": "A repairable chair needs a service path",
@@ -1579,7 +1579,7 @@
   },
   "092": {
     "slide": 1,
-    "layout": "lineup",
+    "layout": "photo-deep",
     "font": "grotesk",
     "label": "Sports operations strategy",
     "title": "A good matchday begins before the turnstile",

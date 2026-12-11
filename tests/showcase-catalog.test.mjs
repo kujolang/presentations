@@ -151,6 +151,7 @@ test('reworked decks have their own exhibit, visible scene and actionable closin
   assert(mission.every(deck => Boolean(deck.identity) !== Boolean(deck.direction?.photoScenes)));
   assert.equal(new Set(identities.map(deck => deck.identity.title)).size, 71);
   assert(new Set(identities.map(deck => deck.identity.layout)).size > 20);
+  assert(identities.filter(deck => hasIdentityPhoto(deck.identity)).length >= 24);
   for (const deck of identities) {
     const { identity } = deck;
     const index = identity.slide - 1;
@@ -164,6 +165,11 @@ test('reworked decks have their own exhibit, visible scene and actionable closin
     const screen = deckPage(deck, entry, 'slide', { index });
     assert(screen.includes('data-treatment="' + identity.layout + '"'));
     assert(screen.includes(escape(identityTitle(deck, index))));
+    if (identity.diagram) {
+      assert.match(screen, /class="identity-diagram"[\s\S]*?<figcaption>[^<]+<\/figcaption>/);
+      assert.match(screen, /class="diagram-plot" tabindex="0"/);
+      assert.match(screen, /class="diagram-label">[^<]+<\/text>/);
+    }
     for (const item of identity.exhibit) assert(screen.includes(escape(item.text)));
     for (const mode of ['reading', 'print']) {
       const edition = deckPage(deck, entry, mode);

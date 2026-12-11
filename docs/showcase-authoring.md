@@ -76,3 +76,11 @@ provides context. Its three exhibit labels and descriptions should stand on
 their own and be supported by the deck. Choose a `photo-*` treatment only
 when a WebP with alt text and provenance is assigned to that slide. Review the
 scene and closing step in the viewer, reading edition and print edition.
+
+When a chart or diagram is the main exhibit, give it its own row and a plain
+caption. Name the quantities, steps or places directly on the artwork. Include
+units and comparable scales for numeric data. Keep qualifications near the
+exhibit and the underlying explanation in text. On narrow screens, the viewer
+lets readers scroll a wide diagram inside its panel while the caption and note
+wrap normally. Check the gaps between the heading, copy, chart and rules at
+both presentation and phone widths.

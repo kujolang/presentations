@@ -17,7 +17,8 @@
   },
   "003": {
     "A finding needs a reason": "evidence",
-    "Three teams share the result": "recipients"
+    "Three teams share the result": "recipients",
+    "The freight invoice that reached three desks": "story"
   },
   "008": {
     "Place a boundary on ownership": "ownership",
@@ -66,7 +67,8 @@
     "Let a float build the middle view": "float-cycle"
   },
   "037": {
-    "Put appointment supply on the same page": "population"
+    "Put appointment supply on the same page": "population",
+    "Draw the missed trip": "story"
   },
   "039": {
     "Name the question under study": "early-signal"
@@ -128,5 +130,38 @@
   },
   "069": {
     "The working life left in a building": "campaign"
+  },
+  "012": {
+    "The first paycheck should make sense": "story"
+  },
+  "014": {
+    "An operating fund for physical work": "story"
+  },
+  "018": {
+    "The repair that disappears in a queue": "story"
+  },
+  "025": {
+    "Follow the bracket": "story"
+  },
+  "033": {
+    "An ordinary night in cross section": "story"
+  },
+  "036": {
+    "A teaspoon of blue": "story"
+  },
+  "048": {
+    "The shop begins with a product question": "story"
+  },
+  "059": {
+    "Start with one fictional release": "story"
+  },
+  "071": {
+    "Begin with a school day worth repeating": "story"
+  },
+  "087": {
+    "Begin with a chair built to be used again": "story"
+  },
+  "092": {
+    "Start the season outside the gate": "story"
   }
 }
