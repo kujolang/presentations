@@ -179,3 +179,17 @@ test('reworked decks have their own exhibit, visible scene and actionable closin
     assert(identityCover(deck, art).includes(escape(identity.label.toUpperCase())));
   }
 });
+
+
+test('explicit trade publication authorization preserves independent review status', async () => {
+  const { eligibleForPublication } = await import('../scripts/showcase-model.mjs');
+  const { decks } = loadShowcase();
+  const trades = decks.filter(deck => deck.collection === 11);
+  assert.deepEqual(trades.map(deck => deck.id), ['101', '102']);
+  for (const deck of trades) {
+    assert.equal(deck.review.status, 'pending');
+    assert.equal(registryEntry(deck).publication, 'eligible');
+    assert.equal(eligibleForPublication({ ...deck, publicationAuthorization: undefined }), false);
+    assert.equal(eligibleForPublication({ ...deck, review: { status: 'revise' } }), false);
+  }
+});

@@ -1,7 +1,7 @@
 import Ajv from 'ajv';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
-import { loadShowcase, registryEntry, legacyEntries, origin } from './showcase-model.mjs';
+import { loadShowcase, registryEntry, legacyEntries, origin, eligibleForPublication } from './showcase-model.mjs';
 import { assetRecord, cover, identityCover, readArt, readCoverArt } from './showcase-art.mjs';
 import { hasIdentityPhoto } from './showcase-identities.mjs';
 import { deckPage, gallery } from './showcase-render.mjs';
@@ -9,8 +9,7 @@ import { loadSequences, deckArtwork } from './showcase-sequences.mjs';
 
 export function buildCatalog(target, { preview = false } = {}) {
   const { decks, catalog } = loadShowcase();
-  const reviews = decks.filter(deck => deck.review.status === 'accepted');
-  const published = preview ? decks : reviews;
+  const published = preview ? decks : decks.filter(eligibleForPublication);
   const legacy = legacyEntries(target, readdirSync);
   const prompts = JSON.parse(readFileSync('showcase/art/prompts.json'));
   loadSequences(decks, prompts);

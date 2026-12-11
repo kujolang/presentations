@@ -1,6 +1,6 @@
 # Authoring the presentation showcase
 
-The showcase has two build targets. `npm run build:site` builds the established four Kujo decks and any independently accepted additions to `.build/public-site`. `npm run build:mission` builds the full review collection to `.build/mission-preview`. Wrangler reads the public target. The review target carries crawler exclusions.
+The showcase has two build targets. `npm run build:site` builds the established four Kujo decks and additions eligible for publication to `.build/public-site`. `npm run build:mission` builds the full review collection to `.build/mission-preview`. Wrangler reads the public target. The review target carries crawler exclusions.
 
 Run `npm ci` and use the dependency setup in [the deployment guide](deployment.md). Both builds stage output and replace it after a successful build. Set `PRESENTATION_SITE_BUILD_ROOT` to an absolute directory to stage and verify on a different filesystem. Wrangler still points at the default public target. The original decks still flow through `build.kujo`, Kujo SSG and their existing layout contracts. The additional decks are pre-rendered by the showcase build step. The player loads one slide at a time. The overview, slide, text and print routes render from the same authored copy.
 
@@ -59,7 +59,7 @@ Set `bleedSlides` to the numbers of slides whose WebP illustration should cover 
 
 Set `SHOWCASE_REVIEW_IDS` to a comma-separated list of deck IDs when collecting a batch. The catalog verifier still verifies every route and captures the selected covers and slides in full mode. The sequence verifier runs the selected decks' controls, transcript and print checks. Pass the same list to `showcase-contact-sheets.py --decks` to assemble the scoped contact sheets.
 
-The production build includes overview and reading URLs in the sitemap for accepted decks. Individual slide and print URLs have `noindex,follow`. Existing deck URLs retain their established behavior. Use the existing [deployment and rollback process](deployment.md) after release authorization.
+The production build includes overview and reading URLs in the sitemap for eligible decks. Record explicit, deck-specific owner authorization in `showcase/publication-authorizations.json` with a dated evidence reference. A deck authorized this way retains its actual independent review status. Decks marked for revision require a new review before publication. Individual slide and print URLs have `noindex,follow`. Existing deck URLs retain their established behavior. Use the existing [deployment and rollback process](deployment.md) after release authorization.
 
 ## Deck identity and decision exhibits
 

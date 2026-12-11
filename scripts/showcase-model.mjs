@@ -90,6 +90,7 @@ function parseContent(file, decks, briefs) {
 export function loadShowcase({ requireComplete = false } = {}) {
   const catalog = data('catalog.json');
   const statuses = data('review.json');
+  const authorizations = data('publication-authorizations.json');
   const ids = new Set(), routes = new Set(legacy.map(([route]) => route));
   for (const brief of catalog) {
     if (!/^\d{3}$/.test(brief.id) || ids.has(brief.id) || !slug.test(brief.slug) || routes.has(brief.slug) ||
@@ -130,6 +131,13 @@ export function loadShowcase({ requireComplete = false } = {}) {
       throw new Error('Acceptance gates have not passed for ' + id);
     }
   }
+  for (const [id, authorization] of Object.entries(authorizations)) {
+    if (!entries.has(id) || statuses[id]?.status === 'revise' || authorization?.authorizedBy !== 'Site owner' ||
+        typeof authorization.authorizedOn !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(authorization.authorizedOn) ||
+        typeof authorization.evidence !== 'string' || !authorization.evidence.trim()) {
+      throw new Error('Invalid owner publication authorization ' + id);
+    }
+  }
   const decks = [...entries.values()].sort((a, b) => a.id.localeCompare(b.id));
   const titles = new Set();
   for (const deck of decks) {
@@ -140,6 +148,7 @@ export function loadShowcase({ requireComplete = false } = {}) {
       titles.add(slide.title);
     }
     deck.review = statuses[deck.id] || { status: 'pending' };
+    deck.publicationAuthorization = authorizations[deck.id];
     deck.featured = ['003','021','040','047','057','065','072','089','096','100'].includes(deck.id);
     deck.interactive = deck.slides.some(slide => slide.visual?.kind === 'scenario');
     deck.data = deck.slides.some(slide => ['bars', 'line', 'matrix', 'table'].includes(slide.visual?.kind));
@@ -147,6 +156,11 @@ export function loadShowcase({ requireComplete = false } = {}) {
   }
   if (requireComplete && decks.length !== catalog.length) throw new Error('Unauthored decks: ' + catalog.filter(item => !entries.has(item.id)).map(item => item.id).join(', '));
   return { decks, catalog, legacy };
+}
+
+export function eligibleForPublication(deck) {
+  return deck.review.status === 'accepted' ||
+    (deck.review.status === 'pending' && Boolean(deck.publicationAuthorization));
 }
 
 export function registryEntry(deck) {
@@ -161,7 +175,7 @@ export function registryEntry(deck) {
     motionIntensity: deck.length === 'Flagship' ? 'High' : 'Moderate', interactive: deck.interactive,
     dataVisualization: deck.data, featured: deck.featured, fictional: /fictional|illustrative|synthetic|simulated/i.test(deck.brief + " " + deck.slides.map(slide => slide.body).join(" ")),
     sources: deck.sources, assets: ['cover-' + deck.id, ...deckArtwork(deck).map(({art}) => art.suffix + '-' + deck.id)],
-    review: deck.review, publication: deck.review.status === 'accepted' ? 'eligible' : 'preview',
+    review: deck.review, publication: eligibleForPublication(deck) ? 'eligible' : 'preview',
   };
 }
 
