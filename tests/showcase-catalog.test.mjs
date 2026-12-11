@@ -136,3 +136,40 @@ test('trade proposals use distinct, credited full-width photos with Tabler servi
     }
   }
 });
+
+test('reworked decks have their own exhibit, visible scene and actionable closing', async () => {
+  const { identityCover } = await import('../scripts/showcase-art.mjs');
+  const { identityTitle, hasIdentityPhoto } = await import('../scripts/showcase-identities.mjs');
+  const { loadSequences } = await import('../scripts/showcase-sequences.mjs');
+  const { decks } = loadShowcase({ requireComplete: true });
+  const prompts = JSON.parse(readFileSync('showcase/art/prompts.json'));
+  const illustrations = JSON.parse(readFileSync('showcase/illustrations.json'));
+  loadSequences(decks, prompts);
+  const mission = decks.filter(deck => Number(deck.id) <= 100);
+  const identities = mission.filter(deck => deck.identity);
+  assert.equal(identities.length, 71);
+  assert(mission.every(deck => Boolean(deck.identity) !== Boolean(deck.direction?.photoScenes)));
+  assert.equal(new Set(identities.map(deck => deck.identity.title)).size, 71);
+  assert(new Set(identities.map(deck => deck.identity.layout)).size > 20);
+  for (const deck of identities) {
+    const { identity } = deck;
+    const index = identity.slide - 1;
+    const suffix = illustrations[deck.id]?.[deck.slides[index].title];
+    const source = suffix && suffix !== 'art' ? deck.id + '-' + suffix : deck.id;
+    const art = hasIdentityPhoto(identity) ? readArt(source, prompts, ['webp']) : undefined;
+    if (hasIdentityPhoto(identity)) assert(art?.alt, deck.id);
+    assert(!deck.sequences?.has(index));
+    deck.slideArt = art ? new Map([[index, { ...art, suffix: suffix || 'art' }]]) : new Map();
+    const entry = registryEntry(deck);
+    const screen = deckPage(deck, entry, 'slide', { index });
+    assert(screen.includes('data-treatment="' + identity.layout + '"'));
+    assert(screen.includes(escape(identityTitle(deck, index))));
+    for (const item of identity.exhibit) assert(screen.includes(escape(item.text)));
+    for (const mode of ['reading', 'print']) {
+      const edition = deckPage(deck, entry, mode);
+      assert(edition.includes(escape(identity.takeaway)));
+      assert(edition.includes(escape(identity.title)));
+    }
+    assert(identityCover(deck, art).includes(escape(identity.label.toUpperCase())));
+  }
+});

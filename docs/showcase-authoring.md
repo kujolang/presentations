@@ -60,3 +60,19 @@ Set `bleedSlides` to the numbers of slides whose WebP illustration should cover 
 Set `SHOWCASE_REVIEW_IDS` to a comma-separated list of deck IDs when collecting a batch. The catalog verifier still verifies every route and captures the selected covers and slides in full mode. The sequence verifier runs the selected decks' controls, transcript and print checks. Pass the same list to `showcase-contact-sheets.py --decks` to assemble the scoped contact sheets.
 
 The production build includes overview and reading URLs in the sitemap for accepted decks. Individual slide and print URLs have `noindex,follow`. Existing deck URLs retain their established behavior. Use the existing [deployment and rollback process](deployment.md) after release authorization.
+
+## Deck identity and decision exhibits
+
+An entry in `showcase/identities.json` gives a deck a display title and an
+exhibit for one full-width presentation scene, a matching gallery cover,
+heading typography across the deck, and a practical next step at the close.
+Choose the treatment based on the content. For example, a terminal suits a
+developer walkthrough, a decision docket suits an approval, a contact sheet
+fits a collection, and a photographic scene can show a place or product.
+
+Select a scene without a chart or interactive sequence so those scenes remain
+available in their established layouts. The selected slide’s existing prose
+provides context. Its three exhibit labels and descriptions should stand on
+their own and be supported by the deck. Choose a `photo-*` treatment only
+when a WebP with alt text and provenance is assigned to that slide. Review the
+scene and closing step in the viewer, reading edition and print edition.
