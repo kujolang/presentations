@@ -305,5 +305,33 @@
   "102-reopen": {
     "prompt": "Original 16:9 editorial trade photography for a fictional commercial service proposal. A restaurant shift lead and a service plumber at a working prep sink. No logos, branding or typography.",
     "alt": "A plumber and shift lead review a working restaurant sink"
+  },
+  "019-campaign": {
+    "prompt": "Documentary editorial photo, an independent upholsterer turning a worn ochre chair frame on a heavy timber bench, worn canvas and hand tools, winter afternoon light in a brick storefront workshop, subject center-left, 16:9 landscape, observational business feature, no words, logos or watermark.",
+    "alt": "An upholsterer working on a chair frame in a small workshop"
+  },
+  "022-campaign": {
+    "prompt": "Wide photoreal campaign still for a fictional commercial electric delivery van, unbranded white van with clean low loading floor parked in an urban distribution depot at blue hour, loading space clearly visible, strong diagonal of yellow curb marking, premium industrial photography, landscape 16:9, no words or logos.",
+    "alt": "A white electric delivery van parked at a loading depot"
+  },
+  "023-campaign": {
+    "prompt": "Cinematic photoreal close-up of CNC-machined replacement flanged steel part resting next to a worn older part on a clean inspection bench, tactile tool marks and directional side light, full-width 16:9 industrial services presentation, no lettering or logo.",
+    "alt": "A newly machined flanged steel part beside a worn part"
+  },
+  "026-campaign": {
+    "prompt": "Photoreal industrial magazine feature of a compact yellow enterprise robot moving a gray reusable tote inside a clean fenced work cell, guard perimeter and open aisle are visible, modern plant, disciplined warm-neutral palette, wide 16:9 landscape, no text or logos.",
+    "alt": "An industrial robot moving a tote inside a guarded work cell"
+  },
+  "050-campaign": {
+    "prompt": "Product development editorial photo for fictional design studio, unbranded hand-built ash plywood stool prototype on a worn pale worktable, visible pencil marks and used sanding block, direct daylight, modern studio materials campaign, 16:9 wide landscape, no explicit typography or logos.",
+    "alt": "An ash plywood stool prototype on a design studio workbench"
+  },
+  "055-campaign": {
+    "prompt": "Photoreal independent publishing editorial photograph, large open unlettered printed journal and folded test spreads on a dark red print-shop table, rich paper grain and graphic blocks, raking morning light, evocative and professional 16:9 landscape, avoid legible text or branding.",
+    "alt": "An open journal and test spreads on a print-shop table"
+  },
+  "069-campaign": {
+    "prompt": "Premium architectural documentary photograph of an empty historic masonry workshop with an intact industrial steel structure, early light through left factory windows, camera showing the retained floor and brick perimeter, 16:9 full landscape, no words or branding.",
+    "alt": "An empty masonry workshop with its original steel structure"
   }
 }

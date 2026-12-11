@@ -2,7 +2,8 @@ import Ajv from 'ajv';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { loadShowcase, registryEntry, legacyEntries, origin } from './showcase-model.mjs';
-import { assetRecord, cover, readArt, readCoverArt } from './showcase-art.mjs';
+import { assetRecord, cover, identityCover, readArt, readCoverArt } from './showcase-art.mjs';
+import { hasIdentityPhoto } from './showcase-identities.mjs';
 import { deckPage, gallery } from './showcase-render.mjs';
 import { loadSequences, deckArtwork } from './showcase-sequences.mjs';
 
@@ -48,6 +49,12 @@ export function buildCatalog(target, { preview = false } = {}) {
         throw new Error('Photo scene requires standalone WebP artwork: ' + deck.id + ':' + number);
       }
     }
+    if (deck.identity) {
+      const scene = deck.identity.slide - 1;
+      if (deck.sequences?.has(scene) || (hasIdentityPhoto(deck.identity) && deck.slideArt.get(scene)?.extension !== 'webp')) {
+        throw new Error('Identity scene needs its own slide and any required WebP: ' + deck.id);
+      }
+    }
     return registryEntry(deck);
   });
   const all = [...legacy, ...entries];
@@ -77,7 +84,7 @@ export function buildCatalog(target, { preview = false } = {}) {
   const dir = target + '/assets/catalog';
   mkdirSync(dir, { recursive: true });
   for (const [source, name] of [
-    ['showcase/catalog.css', 'catalog.css'], ['showcase/deck-layouts.css', 'deck-layouts.css'],
+    ['showcase/catalog.css', 'catalog.css'], ['showcase/deck-layouts.css', 'deck-layouts.css'], ['showcase/deck-identities.css', 'deck-identities.css'],
     ['showcase/player.js', 'player.js'], ['showcase/gallery.js', 'gallery.js'],
     ['vendor/motion/motion-mini.js','motion-mini.js'], ['vendor/motion/LICENSE.md','MOTION-LICENSE.md'],
     ['vendor/tabler-service/icons.svg','service-icons.svg'], ['vendor/tabler-service/LICENSE','SERVICE-ICONS-LICENSE.txt'],
@@ -94,13 +101,14 @@ export function buildCatalog(target, { preview = false } = {}) {
   const assets = [];
   for (const [index, deck] of published.entries()) {
     const entry = entries[index];
-    const coverArtwork = readCoverArt(deck, prompts);
-    if (deck.direction && !coverArtwork?.alt) throw new Error('Missing described cover artwork for ' + deck.id);
-    const illustration = cover(deck, coverArtwork);
+    const customPhoto = deck.identity && hasIdentityPhoto(deck.identity) ? deck.slideArt.get(deck.identity.slide - 1) : undefined;
+    const coverArtwork = deck.identity ? customPhoto : readCoverArt(deck, prompts);
+    if (!deck.identity && deck.direction && !coverArtwork?.alt) throw new Error('Missing described cover artwork for ' + deck.id);
+    const illustration = deck.identity ? identityCover(deck, coverArtwork) : cover(deck, coverArtwork);
     write(entry.cover, illustration);
     assets.push(assetRecord('cover-' + deck.id, entry.cover, illustration, {
       deckId: deck.id, slides: [], width: 800, height: 450, alt: entry.coverAlt,
-      source: coverArtwork?.source || 'scripts/showcase-art.mjs', tool: 'Authored SVG composition',
+      source: coverArtwork?.source || (deck.identity ? 'showcase/identities.json' : 'scripts/showcase-art.mjs'), tool: 'Authored SVG composition',
       prompt: coverArtwork?.prompt, reference: coverArtwork?.reference, licensing: 'Original artwork',
       review: deck.review.visual || 'pending',
     }));

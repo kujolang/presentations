@@ -72,7 +72,8 @@
     "Name the question under study": "early-signal"
   },
   "061": {
-    "Put borrowed light to work": "borrowed-light"
+    "Put borrowed light to work": "borrowed-light",
+    "A room with two fronts": "art"
   },
   "067": {
     "Treat the enclosed phase as a milestone": "art"
@@ -106,5 +107,26 @@
     "Check the affected fixture before handover": "proof",
     "Prevent repeat call-outs": "meter",
     "Schedule the first walk-through": "reopen"
+  },
+  "019": {
+    "One business, four Tuesdays": "campaign"
+  },
+  "022": {
+    "The last delivery sets the brief": "campaign"
+  },
+  "023": {
+    "The part one customer could not replace": "campaign"
+  },
+  "026": {
+    "Move a bin without losing sight of the work": "campaign"
+  },
+  "050": {
+    "Version 0.1 is on the table": "campaign"
+  },
+  "055": {
+    "One subject covers the table": "campaign"
+  },
+  "069": {
+    "The working life left in a building": "campaign"
   }
 }

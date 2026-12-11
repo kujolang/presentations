@@ -136,7 +136,12 @@ function enhance(player) {
         trace: [title, {transform: ['translateY(12px)', 'none'], opacity: [.66, 1]}],
         sweep: [artwork || title, {clipPath: ['inset(12% 0 12% 100%)', 'inset(0 0 0 0)']}],
       };
-      if (['photo', 'cinema'].includes(frame.dataset.effect)) {
+      if (frame.dataset.effect === 'identity') {
+        queue(artwork, {transform: ['scale(1.05)', 'none'], opacity: [.48, 1]}, {duration: .88});
+        queue(frame.querySelector('.identity-header'), {transform: ['translateY(25px)', 'none'], opacity: [0, 1]}, {duration: .65});
+        frame.querySelectorAll('[data-identity-mark]').forEach((item, index) => queue(item,
+          {transform: ['translateY(14px)', 'none'], opacity: [0, 1]}, {duration: .52, delay: .16 + index * .11}));
+      } else if (['photo', 'cinema'].includes(frame.dataset.effect)) {
         const artworkReveal = frame.dataset.photo === 'band'
           ? {clipPath: ['inset(0 0 12% 0)', 'inset(0)'], opacity: [.55, 1]}
           : {transform: ['scale(1.055)', 'scale(1)'], opacity: [.45, 1]};

@@ -108,6 +108,36 @@ export function cover(deck, authoredArt) {
 </svg>`;
 }
 
+export function identityCover(deck, photograph) {
+  const { layout, label, exhibit, font } = deck.identity;
+  const inverted = ['banner', 'lineup', 'poster'].includes(layout);
+  const [paper, ink, accent] = deck.palette;
+  const base = inverted ? ink : paper;
+  const text = inverted ? paper : ink;
+  const fontKey = font === 'grotesk' || font === 'humanist' ? 'sans' : font;
+  const lines = titleLines(deck.title.split(' — ')[0], 23);
+  const photo = photograph ? `<image width="800" height="450" preserveAspectRatio="xMidYMid slice"
+    href="data:${photograph.type};base64,${photograph.body.toString('base64')}"/>
+    <path fill="${base}" d="M0 218h800v232H0Z"/>` : '';
+  const head = photograph ? 274 : 107;
+  const coverTitle = lines.map((line, i) => `<tspan x="46" dy="${i ? 53 : 0}">${escape(line)}</tspan>`).join('');
+  const tabs = !photograph ? exhibit.map(({label}, i) => `<g transform="translate(${46+i*238} 341)">
+    <path d="M0 0h204" stroke="${accent}" stroke-width="${i===0 ? 8 : 2}"/>
+    <text y="36" font-size="19" textLength="${Math.min(200,label.length*10)}" lengthAdjust="spacingAndGlyphs">${escape(label)}</text>
+  </g>`).join('') : '';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+    <title>${escape(deck.title)}</title>
+    <rect width="800" height="450" fill="${base}"/>
+    ${photo}
+    <path d="M46 ${head - 14}h80" stroke="${accent}" stroke-width="8"/>
+    <g fill="${text}" font-family="${fontFamily[fontKey]}">
+      <text x="46" y="${head + 21}" font-size="18" letter-spacing="1.5">${escape(label.toUpperCase())}</text>
+      <text x="46" y="${head + 87}" font-size="56" font-weight="${font === 'serif' ? 400 : 700}">${coverTitle}</text>
+      ${tabs}
+    </g>
+  </svg>`;
+}
+
 export function readArt(id, prompts, extensions = ['webp','svg']) {
   for (const [extension, type] of [['webp','image/webp'], ['svg','image/svg+xml']]) {
     if (!extensions.includes(extension)) continue;

@@ -1,0 +1,1649 @@
+{
+  "001": {
+    "slide": 1,
+    "layout": "handoff",
+    "font": "grotesk",
+    "label": "Retail rollout handoff",
+    "title": "Thursday’s approval should reach the people doing the work",
+    "subject": "Packaging → Installation",
+    "exhibit": [
+      {
+        "label": "Approval",
+        "text": "Record the approved packaging"
+      },
+      {
+        "label": "Delivery",
+        "text": "Send the change to the installation lead"
+      },
+      {
+        "label": "Acceptance",
+        "text": "Capture who owns the response"
+      }
+    ],
+    "takeaway": "Pilot one approval-to-installation handoff and measure when the next owner actually sees it."
+  },
+  "002": {
+    "slide": 1,
+    "layout": "blueprint",
+    "font": "mono",
+    "label": "Service release map",
+    "title": "A release should have a visible boundary",
+    "subject": "Artifact → Runtime → Recovery",
+    "exhibit": [
+      {
+        "label": "Artifact",
+        "text": "Pin the version that moves between environments"
+      },
+      {
+        "label": "Runtime",
+        "text": "Show which services and resources it depends on"
+      },
+      {
+        "label": "Recovery",
+        "text": "Identify who can stop the rollout"
+      }
+    ],
+    "takeaway": "Walk the on-call team through a single release and its return path.",
+    "diagram": "pipeline"
+  },
+  "003": {
+    "slide": 1,
+    "layout": "photo-top",
+    "font": "grotesk",
+    "label": "Freight invoice review",
+    "title": "One fee, three sources of evidence",
+    "subject": "Illustrative distributor case",
+    "exhibit": [
+      {
+        "label": "Accounts payable",
+        "text": "Invoice and adjustment"
+      },
+      {
+        "label": "Logistics",
+        "text": "Shipment and delivery record"
+      },
+      {
+        "label": "Purchasing",
+        "text": "Agreed commercial terms"
+      }
+    ],
+    "takeaway": "Authorize a read-only shadow trial with an owner and a date to review the findings."
+  },
+  "004": {
+    "slide": 1,
+    "layout": "terminal",
+    "font": "mono",
+    "label": "Clean checkout walkthrough",
+    "title": "The first failed check should explain itself",
+    "subject": "Forge developer demo",
+    "exhibit": [
+      {
+        "label": "Task",
+        "text": "Read the inputs and expected output"
+      },
+      {
+        "label": "Doctor",
+        "text": "Surface the first setup mismatch"
+      },
+      {
+        "label": "Receipt",
+        "text": "Carry the result into review"
+      }
+    ],
+    "takeaway": "Ask a new teammate to run the test task from a clean checkout and record the first missing instruction."
+  },
+  "005": {
+    "slide": 1,
+    "layout": "docket",
+    "font": "mono",
+    "label": "Board exercise record",
+    "title": "Recovery needs a named witness",
+    "subject": "Warehouse dispatch rehearsal",
+    "exhibit": [
+      {
+        "label": "Service",
+        "text": "Name what the next shift must be able to do"
+      },
+      {
+        "label": "Evidence",
+        "text": "Record the restoration check"
+      },
+      {
+        "label": "Owner",
+        "text": "Identify who signs off on the result"
+      }
+    ],
+    "takeaway": "Bring one restored business activity, its validator and one untested dependency to the board."
+  },
+  "006": {
+    "slide": 1,
+    "layout": "poster",
+    "font": "grotesk",
+    "label": "Public web keynote",
+    "title": "Make the link do the work",
+    "subject": "An evening bus schedule",
+    "exhibit": [
+      {
+        "label": "Open",
+        "text": "Load the schedule on a basic phone"
+      },
+      {
+        "label": "Orient",
+        "text": "Show which route and service date it covers"
+      },
+      {
+        "label": "Share",
+        "text": "Keep the source visible when the address travels"
+      }
+    ],
+    "takeaway": "Follow an old route link on a basic device and record where the journey stops."
+  },
+  "007": {
+    "slide": 1,
+    "layout": "shelf",
+    "font": "serif",
+    "label": "Replenishment pilot",
+    "title": "A stocked warehouse can still leave a shelf bare",
+    "subject": "Fictional grocer case",
+    "exhibit": [
+      {
+        "label": "Shelf",
+        "text": "Record the local gap"
+      },
+      {
+        "label": "Warehouse",
+        "text": "Check what stock the record represents"
+      },
+      {
+        "label": "Replenishment",
+        "text": "Give a floor manager the next decision"
+      }
+    ],
+    "takeaway": "Review one missing-shelf record with the analyst and the floor manager who will act on it."
+  },
+  "008": {
+    "slide": 1,
+    "layout": "split",
+    "font": "grotesk",
+    "label": "Release design review",
+    "title": "Let search and billing ship on their own terms",
+    "subject": "Booking suite release train",
+    "exhibit": [
+      {
+        "label": "Search",
+        "text": "Choose one low-risk change to release separately"
+      },
+      {
+        "label": "Contract",
+        "text": "Maintain a backward-compatible connection"
+      },
+      {
+        "label": "Billing",
+        "text": "Verify that reconciliation stays stable"
+      }
+    ],
+    "takeaway": "Rehearse a rollback on search and have billing verify its routine independently."
+  },
+  "009": {
+    "slide": 2,
+    "layout": "folio",
+    "font": "serif",
+    "label": "Local-first design principle",
+    "title": "The nearby copy needs to be useful",
+    "subject": "Notebook behavior",
+    "exhibit": [
+      {
+        "label": "Write",
+        "text": "Edit immediately when the connection disappears"
+      },
+      {
+        "label": "Sync",
+        "text": "Reconcile edits once devices can communicate"
+      },
+      {
+        "label": "Export",
+        "text": "Keep a finished copy outside the app"
+      }
+    ],
+    "takeaway": "Try the offline edit, cross-device sync and export with the same paragraph."
+  },
+  "010": {
+    "slide": 1,
+    "layout": "path",
+    "font": "humanist",
+    "label": "Contributor journey",
+    "title": "A first contribution should have a route to release",
+    "subject": "Accessibility correction",
+    "exhibit": [
+      {
+        "label": "Discover",
+        "text": "Find a small issue without an introduction"
+      },
+      {
+        "label": "Review",
+        "text": "See how maintainers make decisions"
+      },
+      {
+        "label": "Release",
+        "text": "Trace the change into a shipped version"
+      }
+    ],
+    "takeaway": "Ask a first-time contributor to follow one issue and fix the first barrier they encounter."
+  },
+  "011": {
+    "slide": 1,
+    "layout": "letter",
+    "font": "serif",
+    "label": "Annual investor letter",
+    "title": "Where we held, added, and exited",
+    "subject": "Northmark Capital · Illustrative",
+    "exhibit": [
+      {
+        "label": "Held",
+        "text": "Keep cash available for the right conditions"
+      },
+      {
+        "label": "Added",
+        "text": "Commit when the evidence supports the thesis"
+      },
+      {
+        "label": "Exited",
+        "text": "Record what invalidated the decision"
+      }
+    ],
+    "takeaway": "Bring changed assumptions, concentration risk and the next verification question to the annual meeting."
+  },
+  "012": {
+    "slide": 1,
+    "layout": "ticket",
+    "font": "grotesk",
+    "label": "First month with Harbor",
+    "title": "See what the first paycheck has to cover",
+    "subject": "Dani’s month",
+    "exhibit": [
+      {
+        "label": "Payday",
+        "text": "See the first salary arrive"
+      },
+      {
+        "label": "Commitments",
+        "text": "Put rent and transport on the calendar"
+      },
+      {
+        "label": "Available",
+        "text": "Check what is left for groceries"
+      }
+    ],
+    "takeaway": "Demo the account application and the first rent decision as one continuous customer journey."
+  },
+  "013": {
+    "slide": 1,
+    "layout": "ledger",
+    "font": "mono",
+    "label": "Weekly cash worksheet",
+    "title": "Payroll comes before the invoice is paid",
+    "subject": "Bike shop workshop",
+    "exhibit": [
+      {
+        "label": "Opening cash",
+        "text": "Start with money the shop can use"
+      },
+      {
+        "label": "Cash out",
+        "text": "Put payroll on its due date"
+      },
+      {
+        "label": "Cash in",
+        "text": "Show when payment is expected to clear"
+      }
+    ],
+    "takeaway": "Reconcile actual receipts and payments against the next weekly forecast."
+  },
+  "014": {
+    "slide": 1,
+    "layout": "catalog",
+    "font": "serif",
+    "label": "Investment thesis",
+    "title": "Back software that earns a place on the shop floor",
+    "subject": "Foundry Ventures · Fictional strategy",
+    "exhibit": [
+      {
+        "label": "Trades",
+        "text": "Remove one costly coordination step"
+      },
+      {
+        "label": "Distribution",
+        "text": "Follow how a buyer sees the result"
+      },
+      {
+        "label": "Manufacturing",
+        "text": "Check whether the first sale can be repeated"
+      }
+    ],
+    "takeaway": "Ask the buyer and operator what changed during a normal workday and what it is worth."
+  },
+  "015": {
+    "slide": 1,
+    "layout": "split",
+    "font": "serif",
+    "label": "Executive scenario briefing",
+    "title": "Three choices for the next capacity decision",
+    "subject": "Illustrative 2030 planning case",
+    "exhibit": [
+      {
+        "label": "Add capacity",
+        "text": "Set the demand threshold and review date"
+      },
+      {
+        "label": "Automate",
+        "text": "Identify the queue and test the operating cost"
+      },
+      {
+        "label": "Partner",
+        "text": "Define the capability and the exit terms"
+      }
+    ],
+    "takeaway": "Approve reversible preparation first and name the trigger for a capacity commitment."
+  },
+  "016": {
+    "slide": 1,
+    "layout": "folder",
+    "font": "humanist",
+    "label": "Claims service walkthrough",
+    "title": "The claim should point back to the policy",
+    "subject": "Ceramics studio example",
+    "exhibit": [
+      {
+        "label": "Inventory",
+        "text": "Record what was installed before the incident"
+      },
+      {
+        "label": "Policy",
+        "text": "Keep limits and exclusions easy to retrieve"
+      },
+      {
+        "label": "Claim",
+        "text": "Return the summary to the same customer file"
+      }
+    ],
+    "takeaway": "Start renewal from the saved inventory, then see whether the same record helps with a claim."
+  },
+  "017": {
+    "slide": 1,
+    "layout": "docket",
+    "font": "serif",
+    "label": "Acquisition committee decision",
+    "title": "Approve confirmatory work on Beacon Pump Service",
+    "subject": "Fictional investment case",
+    "exhibit": [
+      {
+        "label": "Renewals",
+        "text": "Trace the customers that actually came back"
+      },
+      {
+        "label": "Earnings",
+        "text": "Reconcile gross profit by work type"
+      },
+      {
+        "label": "Continuity",
+        "text": "Specify how service calls will be covered"
+      }
+    ],
+    "takeaway": "Return to committee with the renewal cohort, earnings reconciliation and service continuity plan."
+  },
+  "018": {
+    "slide": 1,
+    "layout": "lane",
+    "font": "grotesk",
+    "label": "Repair depot engagement",
+    "title": "Find the motor that is waiting",
+    "subject": "Fieldwork Consulting · Sample engagement",
+    "exhibit": [
+      {
+        "label": "Intake",
+        "text": "Give the unit a location and an owner"
+      },
+      {
+        "label": "Diagnosis",
+        "text": "Identify the next technical decision"
+      },
+      {
+        "label": "Waiting",
+        "text": "Name whether the blocker is a quote, part or inspection"
+      }
+    ],
+    "takeaway": "Bring a single waiting unit to the first workshop and identify who can move it."
+  },
+  "019": {
+    "slide": 1,
+    "layout": "photo-edge",
+    "font": "serif",
+    "label": "Independent business field study",
+    "title": "What fits into a working Tuesday?",
+    "subject": "Four fictional businesses",
+    "exhibit": [
+      {
+        "label": "Upholsterer",
+        "text": "Balance paid bench time and admin"
+      },
+      {
+        "label": "Translator",
+        "text": "Track work the buyer may never see"
+      },
+      {
+        "label": "Electrician",
+        "text": "Make each trip count"
+      }
+    ],
+    "takeaway": "Use a second diary to test whether the workflow change truly saved time."
+  },
+  "020": {
+    "slide": 1,
+    "layout": "counters",
+    "font": "mono",
+    "label": "Financial literacy workshop",
+    "title": "Interest earns interest",
+    "subject": "Illustrative compounding example",
+    "exhibit": [
+      {
+        "label": "Starting balance",
+        "text": "$200"
+      },
+      {
+        "label": "After one year",
+        "text": "$220 at the example rate"
+      },
+      {
+        "label": "After two years",
+        "text": "$242 when the second year includes the first year’s return"
+      }
+    ],
+    "takeaway": "Write your prediction before revealing the result and name the assumptions behind it.",
+    "diagram": "compounding"
+  },
+  "021": {
+    "slide": 1,
+    "layout": "photo-edge",
+    "font": "mono",
+    "label": "Manufacturing keynote",
+    "title": "The first qualified part is the milestone",
+    "subject": "Detroit Works · Fictional redevelopment",
+    "exhibit": [
+      {
+        "label": "Bay",
+        "text": "Identify what the space can make"
+      },
+      {
+        "label": "Shift",
+        "text": "Show who can operate and inspect it"
+      },
+      {
+        "label": "Shipment",
+        "text": "Follow one traveler out the loading door"
+      }
+    ],
+    "takeaway": "Read the first batch’s traveler before committing to more capacity."
+  },
+  "022": {
+    "slide": 1,
+    "layout": "photo-top",
+    "font": "grotesk",
+    "label": "Commercial fleet reveal",
+    "title": "Design the van around the last stop",
+    "subject": "Motive · Fictional electric van",
+    "exhibit": [
+      {
+        "label": "Cargo",
+        "text": "Preserve access when the load has shifted"
+      },
+      {
+        "label": "Route",
+        "text": "Start with a real delivery pattern"
+      },
+      {
+        "label": "Depot",
+        "text": "Return with a charge plan and retrievable log"
+      }
+    ],
+    "takeaway": "Give fleet staff one representative route to evaluate before specifying the vehicle."
+  },
+  "023": {
+    "slide": 1,
+    "layout": "photo-tall",
+    "font": "mono",
+    "label": "Precision manufacturing capability",
+    "title": "The process should outlive the first machinist",
+    "subject": "Valve carrier sample order",
+    "exhibit": [
+      {
+        "label": "Drawing",
+        "text": "Mark the functional surfaces"
+      },
+      {
+        "label": "Setup",
+        "text": "Record how the operation is held and checked"
+      },
+      {
+        "label": "Inspection",
+        "text": "Ship the evidence with the parts"
+      }
+    ],
+    "takeaway": "Send the sample parts and process summary together for buyer review."
+  },
+  "024": {
+    "slide": 1,
+    "layout": "signal",
+    "font": "mono",
+    "label": "Production event review",
+    "title": "Explain the lost minutes on a normal shift",
+    "subject": "Packaging line event record",
+    "exhibit": [
+      {
+        "label": "Signal",
+        "text": "Capture events within the approved control boundary"
+      },
+      {
+        "label": "Reason",
+        "text": "Let operators record what happened"
+      },
+      {
+        "label": "Handoff",
+        "text": "Show the history to the next shift"
+      }
+    ],
+    "takeaway": "Pilot on the handoff supervisors usually have to reconstruct by phone."
+  },
+  "025": {
+    "slide": 1,
+    "layout": "path",
+    "font": "grotesk",
+    "label": "Lean workshop observation sheet",
+    "title": "Follow the bracket through the floor",
+    "subject": "Material movement exercise",
+    "exhibit": [
+      {
+        "label": "Pull",
+        "text": "Start at the point of stock withdrawal"
+      },
+      {
+        "label": "Observe",
+        "text": "Separate waiting, transport and touches"
+      },
+      {
+        "label": "Recheck",
+        "text": "Try the same measures during changeover"
+      }
+    ],
+    "takeaway": "Repeat the route on a different batch before drawing a conclusion."
+  },
+  "026": {
+    "slide": 1,
+    "layout": "photo-deep",
+    "font": "grotesk",
+    "label": "Robotics product reveal",
+    "title": "Design for the skewed tote and the full rack",
+    "subject": "Northstar Robotics · Fictional work cell",
+    "exhibit": [
+      {
+        "label": "Input",
+        "text": "Recognize the bin as it arrives"
+      },
+      {
+        "label": "Transfer",
+        "text": "Keep the work envelope clear"
+      },
+      {
+        "label": "Exception",
+        "text": "Define what happens when the rack cannot accept a tote"
+      }
+    ],
+    "takeaway": "Draw the next tote route and traffic before planning another cell."
+  },
+  "027": {
+    "slide": 1,
+    "layout": "blueprint",
+    "font": "serif",
+    "label": "Pedestrian crossing proposal",
+    "title": "Keep the yard working while people cross",
+    "subject": "Gridform · Fictional public commission",
+    "exhibit": [
+      {
+        "label": "Public route",
+        "text": "Confirm where the bridge can land"
+      },
+      {
+        "label": "Yard",
+        "text": "Preserve clearances and staging"
+      },
+      {
+        "label": "Care",
+        "text": "Show access for inspection after opening"
+      }
+    ],
+    "takeaway": "Hand off the component map and inspection access for the crossing as built.",
+    "diagram": "bridge"
+  },
+  "028": {
+    "slide": 1,
+    "layout": "specimen",
+    "font": "serif",
+    "label": "Materials lab comparison",
+    "title": "Stiffness and toughness answer different questions",
+    "subject": "Two equal test coupons",
+    "exhibit": [
+      {
+        "label": "Shape",
+        "text": "Hold the dimensions constant"
+      },
+      {
+        "label": "Small load",
+        "text": "Observe resistance to deformation"
+      },
+      {
+        "label": "Failure",
+        "text": "Compare energy absorbed before breaking"
+      }
+    ],
+    "takeaway": "Select a candidate for a spring clip and a separate candidate for a fixture, then name the missing test."
+  },
+  "029": {
+    "slide": 1,
+    "layout": "ticket",
+    "font": "mono",
+    "label": "Freight exception review",
+    "title": "A missed transfer reaches the repair bay",
+    "subject": "Spare-parts crate · Illustrative route",
+    "exhibit": [
+      {
+        "label": "Capacity",
+        "text": "Reserve space on the route"
+      },
+      {
+        "label": "Cutoff",
+        "text": "Name the last useful handoff"
+      },
+      {
+        "label": "Exception",
+        "text": "Tell the repair customer what is changing"
+      }
+    ],
+    "takeaway": "Trace the next crate on one screen with its owner at each exchange."
+  },
+  "030": {
+    "slide": 1,
+    "layout": "banner",
+    "font": "grotesk",
+    "label": "Quality-at-the-line lesson",
+    "title": "Make the stop signal actionable",
+    "subject": "Jidoka training scenario",
+    "exhibit": [
+      {
+        "label": "Ordinary work",
+        "text": "Show what a normal cycle looks like"
+      },
+      {
+        "label": "Abnormality",
+        "text": "Make the reason for the signal clear"
+      },
+      {
+        "label": "Response",
+        "text": "Agree when the team can restart"
+      }
+    ],
+    "takeaway": "Bring one actual abnormality back to the cell for a team walk-through.",
+    "diagram": "stop"
+  },
+  "031": {
+    "slide": 3,
+    "layout": "folio",
+    "font": "humanist",
+    "label": "Outpatient appointment service",
+    "title": "Give the patient a route they can plan",
+    "subject": "Wellward · Fictional care journey",
+    "exhibit": [
+      {
+        "label": "Before",
+        "text": "Explain where to go and what to bring"
+      },
+      {
+        "label": "Arrival",
+        "text": "Provide a name to ask for"
+      },
+      {
+        "label": "After",
+        "text": "Leave one next step and a useful contact"
+      }
+    ],
+    "takeaway": "Walk through the plan with a patient before testing it at the front desk."
+  },
+  "032": {
+    "slide": 4,
+    "layout": "specimen",
+    "font": "mono",
+    "label": "Genome education exhibit",
+    "title": "The same genome can support different jobs",
+    "subject": "Sequence and context",
+    "exhibit": [
+      {
+        "label": "Sequence",
+        "text": "Read the order of the bases"
+      },
+      {
+        "label": "Cell context",
+        "text": "Ask which parts are active in the cell"
+      },
+      {
+        "label": "Function",
+        "text": "Connect activity with the job the cell is doing"
+      }
+    ],
+    "takeaway": "Trace a diagram from the cell back to the sequence and name what it leaves out.",
+    "diagram": "genome"
+  },
+  "033": {
+    "slide": 1,
+    "layout": "signal",
+    "font": "serif",
+    "label": "Sleep education session",
+    "title": "Give an ordinary night a shape",
+    "subject": "An illustrative night",
+    "exhibit": [
+      {
+        "label": "Before sleep",
+        "text": "Notice how sleep pressure builds"
+      },
+      {
+        "label": "Through the night",
+        "text": "Follow changing periods of sleep"
+      },
+      {
+        "label": "Morning",
+        "text": "Compare the whole night before judging one moment"
+      }
+    ],
+    "takeaway": "Use a full-night sketch to explain the difference between a single stage and a pattern."
+  },
+  "035": {
+    "slide": 2,
+    "layout": "handoff",
+    "font": "humanist",
+    "label": "Hospital coordination proposal",
+    "title": "Confirmed departure can release the next task",
+    "subject": "Pulse · Fictional order handoff",
+    "exhibit": [
+      {
+        "label": "Trigger",
+        "text": "Use the confirmed departure event"
+      },
+      {
+        "label": "Owner",
+        "text": "Keep details with the system that owns them"
+      },
+      {
+        "label": "Follow-through",
+        "text": "Give the receiving team a clear duty"
+      }
+    ],
+    "takeaway": "Commission one handoff with its owners and check the exceptions before expanding."
+  },
+  "036": {
+    "slide": 1,
+    "layout": "specimen",
+    "font": "humanist",
+    "label": "Microbial world exhibit",
+    "title": "A spoonful of water contains many ways to live",
+    "subject": "Terra Lab science education",
+    "exhibit": [
+      {
+        "label": "Shape",
+        "text": "Look at how forms differ"
+      },
+      {
+        "label": "Habitat",
+        "text": "Identify what the water provides"
+      },
+      {
+        "label": "Role",
+        "text": "Ask how the organism makes a living"
+      }
+    ],
+    "takeaway": "Return to the first sample and describe which jobs you can infer and which require another observation."
+  },
+  "037": {
+    "slide": 1,
+    "layout": "field",
+    "font": "humanist",
+    "label": "Community access planning",
+    "title": "Start with a trip that did not happen",
+    "subject": "Horizon Health · Illustrative strategy",
+    "exhibit": [
+      {
+        "label": "Map",
+        "text": "Draw the trip as residents experience it"
+      },
+      {
+        "label": "Listen",
+        "text": "Ask where time, cost or confusion intervenes"
+      },
+      {
+        "label": "Assess",
+        "text": "Choose the barrier the pilot can change"
+      }
+    ],
+    "takeaway": "Describe the next trip from a resident’s perspective and identify the evidence of improvement."
+  },
+  "038": {
+    "slide": 1,
+    "layout": "blueprint",
+    "font": "humanist",
+    "label": "Movement lesson",
+    "title": "Trace the joints when a cup leaves the table",
+    "subject": "Classroom movement study",
+    "exhibit": [
+      {
+        "label": "Start",
+        "text": "Set a consistent reference position"
+      },
+      {
+        "label": "Axis",
+        "text": "Name the axis of the motion"
+      },
+      {
+        "label": "Return",
+        "text": "Compare what changes when the cup goes back"
+      }
+    ],
+    "takeaway": "Have learners redraw the motion from another view and use the same terms.",
+    "diagram": "joint"
+  },
+  "039": {
+    "slide": 2,
+    "layout": "ledger",
+    "font": "serif",
+    "label": "Research development briefing",
+    "title": "Be precise about the question each study answers",
+    "subject": "Aster Research education",
+    "exhibit": [
+      {
+        "label": "Discovery",
+        "text": "Describe the initial observation"
+      },
+      {
+        "label": "Study",
+        "text": "State which uncertainty is being tested"
+      },
+      {
+        "label": "Approval",
+        "text": "Keep the separate decision visible"
+      }
+    ],
+    "takeaway": "Share the verified result and the next open question in the same review."
+  },
+  "047": {
+    "slide": 1,
+    "layout": "photo-tall",
+    "font": "serif",
+    "label": "Fragrance presentation",
+    "title": "A bottle should feel right before it is opened",
+    "subject": "Maison Vale · Fictional fragrance",
+    "exhibit": [
+      {
+        "label": "Glass",
+        "text": "Show the smoked shoulder and silhouette"
+      },
+      {
+        "label": "Cap",
+        "text": "Let the closure read as a deliberate object"
+      },
+      {
+        "label": "Display",
+        "text": "Use light that makes the material visible"
+      }
+    ],
+    "takeaway": "Stage the bottle on the actual surface where customers will meet it."
+  },
+  "048": {
+    "slide": 1,
+    "layout": "shelf",
+    "font": "grotesk",
+    "label": "Retail concept demonstration",
+    "title": "Answer the product question where it starts",
+    "subject": "Market House · Fictional shop",
+    "exhibit": [
+      {
+        "label": "Item record",
+        "text": "Keep options and details together"
+      },
+      {
+        "label": "Floor",
+        "text": "Make comparison possible in person"
+      },
+      {
+        "label": "Follow-up",
+        "text": "Give staff a way to retrieve the same answer"
+      }
+    ],
+    "takeaway": "Test one product question with a customer and the person who handles follow-up."
+  },
+  "050": {
+    "slide": 1,
+    "layout": "photo-edge",
+    "font": "grotesk",
+    "label": "Public product development diary",
+    "title": "Put the first prototype in someone’s hands",
+    "subject": "Chapter One · Version 0.1",
+    "exhibit": [
+      {
+        "label": "Object",
+        "text": "Choose one piece to test"
+      },
+      {
+        "label": "Observation",
+        "text": "Record a problem seen in real use"
+      },
+      {
+        "label": "Decision",
+        "text": "Set a date for what changes next"
+      }
+    ],
+    "takeaway": "Publish the observed issue, the chosen revision and when you will test it again."
+  },
+  "052": {
+    "slide": 1,
+    "layout": "signal",
+    "font": "mono",
+    "label": "Sound interpretation lesson",
+    "title": "Read the trace before naming the sound",
+    "subject": "Frequency · Listening exercise",
+    "exhibit": [
+      {
+        "label": "Amplitude",
+        "text": "Compare the rise above and below center"
+      },
+      {
+        "label": "Pattern",
+        "text": "Notice what repeats and what combines"
+      },
+      {
+        "label": "Room",
+        "text": "Ask how the recording position changed the result"
+      }
+    ],
+    "takeaway": "Choose the next observation that would distinguish two plausible sound sources.",
+    "diagram": "waveform"
+  },
+  "053": {
+    "slide": 1,
+    "layout": "typecase",
+    "font": "serif",
+    "label": "Letterform history lesson",
+    "title": "The same words can make a different first impression",
+    "subject": "Type Foundry · Composition study",
+    "exhibit": [
+      {
+        "label": "Tool",
+        "text": "See what the printing method permits"
+      },
+      {
+        "label": "Spacing",
+        "text": "Change how the next line is found"
+      },
+      {
+        "label": "Hierarchy",
+        "text": "Make the first reading decision deliberate"
+      }
+    ],
+    "takeaway": "Show one announcement in two settings and ask a reader where they begin.",
+    "diagram": "letterforms"
+  },
+  "055": {
+    "slide": 1,
+    "layout": "photo-top",
+    "font": "serif",
+    "label": "Independent publisher media kit",
+    "title": "Build an issue readers will keep",
+    "subject": "Echo · Fictional publication",
+    "exhibit": [
+      {
+        "label": "Commission",
+        "text": "Approach one subject from several sides"
+      },
+      {
+        "label": "Partner",
+        "text": "Disclose where sponsorship supports production"
+      },
+      {
+        "label": "Calendar",
+        "text": "Give collaborators review dates and dimensions"
+      }
+    ],
+    "takeaway": "Give the next partner a realistic production calendar and keep room for corrections."
+  },
+  "056": {
+    "slide": 1,
+    "layout": "poster",
+    "font": "grotesk",
+    "label": "Agency portfolio",
+    "title": "The brief begins where the audience stands",
+    "subject": "Studio North · Fictional casework",
+    "exhibit": [
+      {
+        "label": "Sightline",
+        "text": "Capture what a visitor sees first"
+      },
+      {
+        "label": "Action",
+        "text": "Name the one thing they need to do"
+      },
+      {
+        "label": "Field test",
+        "text": "Run the first test where the work will live"
+      }
+    ],
+    "takeaway": "Bring a site image and the audience’s first question to the next client kickoff."
+  },
+  "057": {
+    "slide": 14,
+    "layout": "counters",
+    "font": "grotesk",
+    "label": "Motion design workshop",
+    "title": "Timing changes what the audience can read",
+    "subject": "One shape, different timing",
+    "exhibit": [
+      {
+        "label": "Arrival",
+        "text": "Use a beat to announce a change"
+      },
+      {
+        "label": "Connection",
+        "text": "Keep the relationship visible in motion"
+      },
+      {
+        "label": "Rest",
+        "text": "Hold the state long enough to understand it"
+      }
+    ],
+    "takeaway": "Replay the same movement at two timings and verify the final state with motion off.",
+    "diagram": "motion"
+  },
+  "059": {
+    "slide": 1,
+    "layout": "ticket",
+    "font": "mono",
+    "label": "Independent release planning",
+    "title": "Separate a full room from a funded next release",
+    "subject": "New Wave · Illustrative record release",
+    "exhibit": [
+      {
+        "label": "Preorders",
+        "text": "Track cash before release day"
+      },
+      {
+        "label": "Show",
+        "text": "Separate settlement from the ticket count"
+      },
+      {
+        "label": "Stock",
+        "text": "Record what is held and what remains payable"
+      }
+    ],
+    "takeaway": "Decide what the next record can afford after agreed payments, not from attendance alone."
+  },
+  "060": {
+    "slide": 1,
+    "layout": "folder",
+    "font": "mono",
+    "label": "Digital preservation proposal",
+    "title": "A saved map should still tell the story",
+    "subject": "Neighborhood festival example",
+    "exhibit": [
+      {
+        "label": "Capture",
+        "text": "Preserve the public schedule and map"
+      },
+      {
+        "label": "Context",
+        "text": "Record the source and event window"
+      },
+      {
+        "label": "Replay",
+        "text": "Make the changed parade route findable"
+      }
+    ],
+    "takeaway": "Ask a reader to reconstruct the event from the preserved materials."
+  },
+  "061": {
+    "slide": 4,
+    "layout": "photo-tall",
+    "font": "grotesk",
+    "label": "Architecture portfolio briefing",
+    "title": "Design the room to work from both sides",
+    "subject": "Habitat · Fictional commissions",
+    "exhibit": [
+      {
+        "label": "Arrivals",
+        "text": "Record how people approach the room"
+      },
+      {
+        "label": "Pause",
+        "text": "Find a resting place that keeps movement clear"
+      },
+      {
+        "label": "Care",
+        "text": "Show how closing and maintenance work"
+      }
+    ],
+    "takeaway": "Start the next brief with one ordinary weekday and mark the moments people need space."
+  },
+  "062": {
+    "slide": 2,
+    "layout": "field",
+    "font": "mono",
+    "label": "Walkability proposal",
+    "title": "Walk the errand with the people who make it",
+    "subject": "Eastbank · Illustrative crossing",
+    "exhibit": [
+      {
+        "label": "Customer",
+        "text": "Record where a short trip starts to feel long"
+      },
+      {
+        "label": "Delivery",
+        "text": "Trace the loading route at working hours"
+      },
+      {
+        "label": "Decision",
+        "text": "Show what a better crossing must prove"
+      }
+    ],
+    "takeaway": "Walk the grocery-to-library route with a resident before choosing the final section.",
+    "diagram": "crossing"
+  },
+  "065": {
+    "slide": 7,
+    "layout": "blueprint",
+    "font": "mono",
+    "label": "District growth review",
+    "title": "A tower plan has to work at street level",
+    "subject": "Rook Harbor · Fictional scenario",
+    "exhibit": [
+      {
+        "label": "Street",
+        "text": "Connect residents to the bus stop and shops"
+      },
+      {
+        "label": "Ground floor",
+        "text": "Check what people can do before reaching home"
+      },
+      {
+        "label": "Daily test",
+        "text": "Allow for waiting, errands and a child pickup"
+      }
+    ],
+    "takeaway": "Run the same door-to-kitchen route across the scenarios with the housing count held constant."
+  },
+  "069": {
+    "slide": 1,
+    "layout": "photo-deep",
+    "font": "mono",
+    "label": "Adaptive reuse research",
+    "title": "Keep what still works in the old building",
+    "subject": "Rebuild · Fictional reuse study",
+    "exhibit": [
+      {
+        "label": "Retained structure",
+        "text": "Verify before committing"
+      },
+      {
+        "label": "New use",
+        "text": "Name one obstacle the proposal must solve"
+      },
+      {
+        "label": "Trial",
+        "text": "Test a suitable area with permission"
+      }
+    ],
+    "takeaway": "Use a reversible pilot to learn how people arrive and which existing features support the use."
+  },
+  "070": {
+    "slide": 2,
+    "layout": "blueprint",
+    "font": "mono",
+    "label": "Structural mechanics lesson",
+    "title": "Label the forces before doing the arithmetic",
+    "subject": "Classroom bridge demonstrator",
+    "exhibit": [
+      {
+        "label": "Boundary",
+        "text": "Isolate the object under study"
+      },
+      {
+        "label": "Load",
+        "text": "Name what acts on the span"
+      },
+      {
+        "label": "Supports",
+        "text": "Predict how reactions change with load position"
+      }
+    ],
+    "takeaway": "Compare a drawn prediction with a measured classroom demonstration.",
+    "diagram": "load"
+  },
+  "071": {
+    "slide": 1,
+    "layout": "lineup",
+    "font": "humanist",
+    "label": "Founding school open house",
+    "title": "What does a useful school morning look like?",
+    "subject": "Tomorrow School · Fictional model",
+    "exhibit": [
+      {
+        "label": "Learn",
+        "text": "Teach a skill before a project needs it"
+      },
+      {
+        "label": "Make",
+        "text": "Let learners show the skill in an object"
+      },
+      {
+        "label": "Reflect",
+        "text": "Capture the individual student’s next step"
+      }
+    ],
+    "takeaway": "Invite families to try the mapping lesson and inspect a sample portfolio."
+  },
+  "072": {
+    "slide": 1,
+    "layout": "typecase",
+    "font": "mono",
+    "label": "Computing history exhibition",
+    "title": "Follow the instructions through the machine",
+    "subject": "Museum exhibition",
+    "exhibit": [
+      {
+        "label": "Card",
+        "text": "Encode a pattern in an object"
+      },
+      {
+        "label": "Machine room",
+        "text": "Find where a wired program lives"
+      },
+      {
+        "label": "Screen",
+        "text": "Ask who can change the instructions now"
+      }
+    ],
+    "takeaway": "Pick a device and classify what it stores, requests and lets a user change.",
+    "diagram": "computing"
+  },
+  "073": {
+    "slide": 1,
+    "layout": "folder",
+    "font": "humanist",
+    "label": "Curriculum platform proposal",
+    "title": "A missed day should still leave a lesson a student can use",
+    "subject": "Open Classroom · Fictional proposal",
+    "exhibit": [
+      {
+        "label": "Outcome",
+        "text": "Put the task on the first screen"
+      },
+      {
+        "label": "Pause",
+        "text": "Make it easy to resume later"
+      },
+      {
+        "label": "Paper",
+        "text": "Provide the same work in print"
+      }
+    ],
+    "takeaway": "Test one lesson using a browser, an assistive reading setup and paper."
+  },
+  "075": {
+    "slide": 1,
+    "layout": "ticket",
+    "font": "humanist",
+    "label": "Street-use service proposal",
+    "title": "Answer the permit question before showing the form",
+    "subject": "Civic Lab · Fictional public service",
+    "exhibit": [
+      {
+        "label": "Eligibility",
+        "text": "Explain which events need the permit"
+      },
+      {
+        "label": "Documents",
+        "text": "Ask only for what staff will use"
+      },
+      {
+        "label": "Receipt",
+        "text": "Give applicants a record that works by phone"
+      }
+    ],
+    "takeaway": "Keep phone and counter help available during the pilot and rehearse an online outage."
+  },
+  "076": {
+    "slide": 2,
+    "layout": "counters",
+    "font": "humanist",
+    "label": "Independent study workshop",
+    "title": "Try to remember before checking the page",
+    "subject": "Retrieval practice",
+    "exhibit": [
+      {
+        "label": "Prompt",
+        "text": "Write one question you want to answer tomorrow"
+      },
+      {
+        "label": "Recall",
+        "text": "Answer with the material closed"
+      },
+      {
+        "label": "Check",
+        "text": "Compare and set the next practice time"
+      }
+    ],
+    "takeaway": "Schedule the first unassisted check before leaving the workshop."
+  },
+  "077": {
+    "slide": 1,
+    "layout": "photo-deep",
+    "font": "humanist",
+    "label": "Ocean science classroom",
+    "title": "Follow the light down through the ocean",
+    "subject": "Water-column lesson",
+    "exhibit": [
+      {
+        "label": "Surface",
+        "text": "Start with light the water receives"
+      },
+      {
+        "label": "Twilight",
+        "text": "Notice what changes as light falls"
+      },
+      {
+        "label": "Dark",
+        "text": "Ask how organisms and instruments supply light"
+      }
+    ],
+    "takeaway": "Ask learners to rebuild the depth diagram from memory and explain their observations."
+  },
+  "078": {
+    "slide": 1,
+    "layout": "terminal",
+    "font": "mono",
+    "label": "Inclusive product testing keynote",
+    "title": "Test the whole library booking",
+    "subject": "Accessible booking walkthrough",
+    "exhibit": [
+      {
+        "label": "Find",
+        "text": "Reach a room through search and navigation"
+      },
+      {
+        "label": "Choose",
+        "text": "Select a time with keyboard and assistive technology"
+      },
+      {
+        "label": "Confirm",
+        "text": "See a status and learn how to cancel"
+      }
+    ],
+    "takeaway": "Save the steps, expected confirmation and cancellation path for future regression checks."
+  },
+  "080": {
+    "slide": 1,
+    "layout": "letter",
+    "font": "serif",
+    "label": "Community annual report",
+    "title": "Show who reached the program and who could not",
+    "subject": "Bridge Room · Illustrative impact report",
+    "exhibit": [
+      {
+        "label": "Activity",
+        "text": "Describe what the service offered"
+      },
+      {
+        "label": "Reach",
+        "text": "Record who could use it and where access failed"
+      },
+      {
+        "label": "Decision",
+        "text": "Choose which part of the service should grow"
+      }
+    ],
+    "takeaway": "Discuss the proposed schedule alongside the impact dashboard and accounting detail."
+  },
+  "082": {
+    "slide": 1,
+    "layout": "field",
+    "font": "mono",
+    "label": "Marine energy briefing",
+    "title": "The current comes before the turbine",
+    "subject": "Tidal · Fictional siting proposal",
+    "exhibit": [
+      {
+        "label": "Resource",
+        "text": "Measure flow conditions across the working window"
+      },
+      {
+        "label": "Access",
+        "text": "Agree when a boat can safely work"
+      },
+      {
+        "label": "Review",
+        "text": "Bring local partners into the permission decision"
+      }
+    ],
+    "takeaway": "Set the evidence and operating conditions before asking for a demonstration."
+  },
+  "084": {
+    "slide": 3,
+    "layout": "specimen",
+    "font": "mono",
+    "label": "Carbon cycle education",
+    "title": "Follow one leaf through a year",
+    "subject": "Stocks and flows",
+    "exhibit": [
+      {
+        "label": "Uptake",
+        "text": "Trace carbon into the plant"
+      },
+      {
+        "label": "Transfer",
+        "text": "Name where the leaf’s carbon goes next"
+      },
+      {
+        "label": "Accounting",
+        "text": "State which reservoir you are measuring"
+      }
+    ],
+    "takeaway": "Change one flow in the teaching example and explain the net change and measurement needs."
+  },
+  "085": {
+    "slide": 1,
+    "layout": "signal",
+    "font": "mono",
+    "label": "Utility infrastructure proposal",
+    "title": "Read the feeder across a full day",
+    "subject": "TerraGrid · Fictional shared feeder",
+    "exhibit": [
+      {
+        "label": "Demand",
+        "text": "Compare the schedules that share the feeder"
+      },
+      {
+        "label": "Service",
+        "text": "Check duration as well as peak capacity"
+      },
+      {
+        "label": "Decision",
+        "text": "Tie the pilot to usable capacity and reliable operation"
+      }
+    ],
+    "takeaway": "Use the pilot to verify both service duration and reliability before selecting equipment.",
+    "diagram": "feeder"
+  },
+  "087": {
+    "slide": 1,
+    "layout": "catalog",
+    "font": "humanist",
+    "label": "Circular product strategy",
+    "title": "A repairable chair needs a service path",
+    "subject": "Second Life · Illustrative product",
+    "exhibit": [
+      {
+        "label": "Part",
+        "text": "Identify the highest-priority spare"
+      },
+      {
+        "label": "Warehouse",
+        "text": "Make the part easy to find and ship"
+      },
+      {
+        "label": "Service",
+        "text": "Test the instructions with a real team"
+      }
+    ],
+    "takeaway": "Pilot one documented spare and watch service teams complete repeat repairs."
+  },
+  "089": {
+    "slide": 1,
+    "layout": "field",
+    "font": "humanist",
+    "label": "Ocean observation keynote",
+    "title": "A drifting instrument makes the ocean’s movement visible",
+    "subject": "Blue Planet · Imagined voyage",
+    "exhibit": [
+      {
+        "label": "Surface",
+        "text": "Observe what wind does to water"
+      },
+      {
+        "label": "Depth",
+        "text": "Measure temperature and salinity together"
+      },
+      {
+        "label": "Change",
+        "text": "Compare observations across times and places"
+      }
+    ],
+    "takeaway": "Ask which observations separate changes in heat, motion and life."
+  },
+  "090": {
+    "slide": 1,
+    "layout": "lineup",
+    "font": "mono",
+    "label": "Community outage exercise",
+    "title": "Choose the services that need to stay available",
+    "subject": "Moss Junction · Fictional scenario",
+    "exhibit": [
+      {
+        "label": "Food",
+        "text": "Define refrigeration needs"
+      },
+      {
+        "label": "Information",
+        "text": "Keep a public message available"
+      },
+      {
+        "label": "Comfort",
+        "text": "Name who can reach the shared room and who needs transport"
+      }
+    ],
+    "takeaway": "Bring a verified demand profile to the community, designers and utility before selecting equipment."
+  },
+  "091": {
+    "slide": 6,
+    "layout": "banner",
+    "font": "grotesk",
+    "label": "Coaching workshop",
+    "title": "Train the part of the lap where rhythm changes",
+    "subject": "Velocity · Practice review",
+    "exhibit": [
+      {
+        "label": "Segment",
+        "text": "Name where rhythm changed"
+      },
+      {
+        "label": "Observation",
+        "text": "Compare the coach’s view with the athlete’s account"
+      },
+      {
+        "label": "Next rep",
+        "text": "Choose one observable cue"
+      }
+    ],
+    "takeaway": "Save the video with the date, conditions and cue so the next session is comparable.",
+    "diagram": "track"
+  },
+  "092": {
+    "slide": 1,
+    "layout": "lineup",
+    "font": "grotesk",
+    "label": "Sports operations strategy",
+    "title": "A good matchday begins before the turnstile",
+    "subject": "Port City Breakers · Fictional club",
+    "exhibit": [
+      {
+        "label": "Arrival",
+        "text": "Make the first gate decision legible"
+      },
+      {
+        "label": "Seat",
+        "text": "Test the route with a first-time guest"
+      },
+      {
+        "label": "Review",
+        "text": "Connect each investment with something observed on matchday"
+      }
+    ],
+    "takeaway": "Run the route with a new visitor and record the first sign or instruction that fails."
+  },
+  "096": {
+    "slide": 1,
+    "layout": "photo-edge",
+    "font": "serif",
+    "label": "Travel essay",
+    "title": "Follow the road by the texture of a day",
+    "subject": "An imagined Great Lakes to Pacific drive",
+    "exhibit": [
+      {
+        "label": "Lakes",
+        "text": "Begin at the drawbridge"
+      },
+      {
+        "label": "Plains",
+        "text": "Give the machinery and towns time to be heard"
+      },
+      {
+        "label": "Pacific",
+        "text": "End at the seawall and trace the route from memory"
+      }
+    ],
+    "takeaway": "Name one stop worth staying for before adding another mile."
+  },
+  "100": {
+    "slide": 1,
+    "layout": "photo-deep",
+    "font": "serif",
+    "label": "Design showcase keynote",
+    "title": "Start with the person trying to get home",
+    "subject": "Jules · Fictional evening commute",
+    "exhibit": [
+      {
+        "label": "Place",
+        "text": "Follow the light at the bus stop"
+      },
+      {
+        "label": "Decision",
+        "text": "Show the repair and who owns it"
+      },
+      {
+        "label": "Evidence",
+        "text": "Keep the field notes beside the result"
+      }
+    ],
+    "takeaway": "End with one decision the audience can inspect and the evidence they can take with them."
+  }
+}

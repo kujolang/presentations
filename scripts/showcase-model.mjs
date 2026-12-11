@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { deckArtwork } from './showcase-sequences.mjs';
+import { validateIdentity } from './showcase-identities.mjs';
 
 export const origin = 'https://presentations.kujolang.ai';
 const data = path => JSON.parse(readFileSync('showcase/' + path, 'utf8'));
@@ -115,6 +116,11 @@ export function loadShowcase({ requireComplete = false } = {}) {
         !Array.isArray(direction.arc) || direction.arc.length !== 3 || !direction.arc.every(written) ||
         !directionFields.every(field => written(direction[field]))) throw new Error('Invalid creative direction ' + id);
     deck.direction = direction;
+  }
+  for (const [id, identity] of Object.entries(data('identities.json'))) {
+    const deck = entries.get(id);
+    validateIdentity(identity, deck);
+    deck.identity = identity;
   }
   for (const [id, review] of Object.entries(statuses)) {
     if (!entries.has(id) || !review.reviewer || !review.evidence || !['accepted','revise'].includes(review.status)) throw new Error('Invalid independent review ' + id);
