@@ -1,3 +1,4 @@
+import { editorialComposition, editorialOpening } from './showcase-editorial.mjs';
 import { escape as h, fontFamily } from './showcase-art.mjs';
 import { origin } from './showcase-model.mjs';
 import { exhibit, hasIdentityPhoto, identityTitle } from './showcase-identities.mjs';
@@ -125,8 +126,8 @@ function graphic(visual, { staticMode = false, id = 'choices', timing = false } 
     }).join('')}${timing ? squareStage : ''}</fieldset>`;
   }
   if (kind === 'quote') return `<blockquote class="figure quotation" data-mark>${labels.map(label => `<p>${h(label)}</p>`).join('')}</blockquote>`;
-  const sequence = ['flow','map','timeline','journey','steps','sequence','network'].includes(kind);
-  return `<figure class="figure figure-${kind}">${!staticMode && sequence ? '<svg class="track" viewBox="0 0 360 100" preserveAspectRatio="none" aria-hidden="true"><path data-draw pathLength="1" d="M5 78 C77 15 100 85 170 48 S256 37 355 12"/></svg>' : ''}${itemList(sequence ? 'ol' : 'ul')}</figure>`;
+  const ordered = ['flow','timeline','journey','steps','sequence'].includes(kind);
+  return `<figure class="figure figure-${kind}${ordered ? ' figure-ordered' : ''}">${itemList(ordered ? 'ol' : 'ul')}</figure>`;
 }
 
 function originalArt(deck, art, eager) {
@@ -203,6 +204,10 @@ function slideBody(deck, slide, index, mode) {
     : graphicMarkup;
   const effect = photo ? 'photo' : layout === 'cinema' ? 'cinema' : effects[(+deck.id + index) % effects.length];
   const action = closing ? `<p class="identity-takeaway"><strong>Next step</strong> ${h(closing.takeaway)}</p>` : '';
+  if (opening && rendered && editorialComposition(deck)) {
+    return editorialOpening(deck, { title:displayTitle, art:hasIdentityPhoto(opening) ? art : undefined, diagram:diagram(opening.diagram),
+      exhibit:exhibit(opening), body:slide.body });
+  }
   if (opening && rendered) {
     return `<article class="slide-frame identity-opening" data-frame data-layout="identity" data-effect="identity"
       data-treatment="${opening.layout}"${opening.diagram ? ' data-diagram' : ''}>

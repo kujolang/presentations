@@ -620,3 +620,22 @@
   box-shadow: 0 0 0 1px var(--layout-rule);
   overflow-wrap: anywhere;
 }
+
+/* Process connectors follow the authored steps. Geographic and network lists use no inferred path. */
+.viewer-page .figure-ordered ol {
+  list-style: none;
+  counter-reset: process-step;
+  padding-inline: 0;
+}
+.viewer-page .figure-ordered li {
+  counter-increment: process-step;
+  position: relative;
+  padding-inline-start: 3rem;
+  background: color-mix(in srgb,var(--ink) 4%,var(--paper));
+}
+.viewer-page .figure-ordered li::before {
+  content: counter(process-step,decimal-leading-zero);
+  position: absolute;
+  inset-inline-start: .85rem;
+  font: 650 .85rem/1.65 Inter,Arial,sans-serif;
+}

@@ -140,6 +140,7 @@ test('trade proposals use distinct, credited full-width photos with Tabler servi
 test('reworked decks have their own exhibit, visible scene and actionable closing', async () => {
   const { identityCover } = await import('../scripts/showcase-art.mjs');
   const { identityTitle, hasIdentityPhoto } = await import('../scripts/showcase-identities.mjs');
+  const { editorialComposition } = await import('../scripts/showcase-editorial.mjs');
   const { loadSequences } = await import('../scripts/showcase-sequences.mjs');
   const { decks } = loadShowcase({ requireComplete: true });
   const prompts = JSON.parse(readFileSync('showcase/art/prompts.json'));
@@ -165,6 +166,12 @@ test('reworked decks have their own exhibit, visible scene and actionable closin
     const screen = deckPage(deck, entry, 'slide', { index });
     assert(screen.includes('data-treatment="' + identity.layout + '"'));
     assert(screen.includes(escape(identityTitle(deck, index))));
+    const editorial = editorialComposition(deck);
+    if (editorial) {
+      assert(screen.includes('data-editorial="' + editorial[0] + '"'));
+      assert(screen.includes('<summary>Exhibit notes</summary>'));
+      assert(screen.includes(escape(deck.slides[index].body)));
+    }
     if (identity.diagram) {
       assert.match(screen, /class="identity-diagram"[\s\S]*?<figcaption>[^<]+<\/figcaption>/);
       assert.match(screen, /class="diagram-plot" tabindex="0"/);
