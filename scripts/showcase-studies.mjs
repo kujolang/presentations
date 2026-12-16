@@ -4,10 +4,14 @@ import { escape as h, readArt } from './showcase-art.mjs';
 import { carbon } from './showcase-editorial.mjs';
 
 const studies = new Map();
+const ledgerPlots = {
+  '13/9': 'waterfall', '17/2': 'mix', '17/15': 'mix', '87/12': 'mix',
+};
 function scene(deck, slide, kind, title, rows, artwork) {
   const key = deck + '/' + slide;
   if (studies.has(key)) throw new Error('Duplicate study ' + key);
-  studies.set(key, { kind, title, rows, artwork });
+  const plot = kind === 'balance' ? ledgerPlots[key] : undefined;
+  studies.set(key, { kind, title, rows, artwork, plot });
 }
 
 function plate(deck, slide, artwork, title, note) {
@@ -22,9 +26,24 @@ function timeline(deck, slide, title, ...rows) {
 function matrix(deck, slide, title, ...rows) {
   scene(deck, slide, 'matrix', title, rows);
 }
+// Positions follow the subjects in the individual frames, in shooting order.
+// Keep packaging and posters intact where the edges are part of the story.
+const framing = {
+  21: ['floor', 'crown', 'horizon'], 41: ['proof', 'floor', 'center'],
+  42: ['crown', 'center', 'horizon'], 43: ['center', 'crown', 'floor'],
+  44: ['horizon', 'floor', 'proof'], 46: ['floor', 'center', 'crown'],
+  49: ['proof', 'proof', 'floor'], 51: ['horizon', 'floor'],
+  56: ['proof', 'proof', 'proof'], 58: ['floor', 'crown', 'center'],
+  66: ['crown', 'horizon', 'floor'], 68: ['center', 'floor', 'crown'],
+  83: ['horizon', 'crown', 'floor'], 88: ['center', 'horizon', 'floor'],
+  89: ['floor', 'crown', 'center'], 92: ['horizon', 'floor', 'crown'],
+  94: ['floor', 'center', 'horizon'], 95: ['center', 'proof', 'floor'],
+  99: ['crown', 'horizon', 'center'],
+};
 function series(deck, slides, captions) {
   slides.forEach((slide, index) => {
-    scene(deck, slide, 'photograph', captions[index], [slides.length === 1 ? 'all' : index], 'series');
+    const whole = slides.length === 1;
+    scene(deck, slide, 'photograph', captions[index], [whole ? 'all' : index, whole ? 'strip' : framing[deck][index]], 'series');
   });
 }
 
@@ -208,7 +227,19 @@ export function loadStudies(deck, prompts) {
     const panel = study.kind === 'photograph' ? study.rows[0] : undefined;
     const description = Number.isInteger(panel) ? prompts[source].panels[panel] : art.alt;
     if (!description) throw new Error('Missing panel description for ' + source);
-    deck.studyArt.set(index, { ...art, suffix, description });
+    const earlier = [];
+    if (study.kind === 'plate' && suffix.endsWith('-3') && !quantitativePlates[suffix]) {
+      // Compare endpoints for text-heavy examples. Keep the intermediate
+      // state for spatial sequences where the route changes in stages.
+      const steps = ['dispatch','drain','ingress','detour','availability','parallel','report','take-home','room-event','substitution','human-reference','cycles'].includes(suffix.slice(0,-2)) ? [1] : [1,2];
+      for (const step of steps) {
+        const name = suffix.slice(0, -1) + step;
+        const frame = readArt(deck.id + '-' + name, prompts);
+        if (!frame?.alt) throw new Error('Missing comparison frame ' + name);
+        earlier.push({ ...frame, suffix: name, description: frame.alt });
+      }
+    }
+    deck.studyArt.set(index, { ...art, suffix, description, earlier });
   }
 }
 
@@ -248,6 +279,68 @@ function chart(study) {
     '<circle cx="60" cy="95" r="8"/><circle cx="580" cy="95" r="8"/><text x="35" y="64">Library</text><text x="485" y="64">Grocery</text><text x="195" y="278">Pedestrian crossing</text>');
 }
 
+// The values match the illustrated examples in the named sequence assets.
+const quantitativePlates = {
+  'waiting-time-3': { rows: ['Hands-on work|4 h', 'Waiting for review|96 h'] },
+  'commitments-3': { plot: 'mix', rows: ['Initial checks|48%', 'Follow-on reserve|37%', 'Expenses and fees|15%', 'Illustrative commitments|100%'] },
+  'rent-3': { plot: 'mix', rows: ['Reserved for rent|$900', 'Spendable|$1,500', 'Balance before rent|$2,400'] },
+  'offset-3': { plot: 'mix', rows: ['Left support|75 N', 'Right support|25 N', 'Total upward force|100 N'] },
+  'splits-3': { plot: 'lap' },
+};
+
+function lapChart() {
+  const reps = [[15,19,20],[17,19,18]];
+  return `<div class="lap-chart">${reps.map((times,i) =>
+    `<div><strong>Rep ${i ? 'B' : 'A'}</strong>${times.map((time, segment) =>
+      `<span data-mark style="flex:${time}"><small>Segment ${segment+1}</small>${time} s</span>`).join('')}<b>${times.reduce((a,b) => a+b)} s</b></div>`
+  ).join('')}<p>Rep B lost two seconds in the first segment and gained them back in the last.</p></div>`;
+}
+
+// Use the signed, formatted amounts from the ledger for both labels and geometry.
+function ledger(study) {
+  const entries = study.rows.map(row => {
+    const [label, amount] = row.split('|');
+    const unit = amount.endsWith('m') ? 1e6 : amount.endsWith('k') ? 1e3 : 1;
+    return {label, amount, value: Number(amount.replace('−', '-').replace(/[$,mk% hN]/g, '')) * unit};
+  });
+  const bar = (entry, start, span, direction = '') =>
+    `<div class="measure" data-direction="${direction}"><dt>${h(entry.label)}</dt>
+      <dd><span aria-hidden="true"><i data-bar style="left:${start}%;width:${span}%"></i></span><b>${h(entry.amount)}</b></dd></div>`;
+  if (study.plot === 'waterfall') {
+    let sum = 0;
+    const levels = entries.map(({value}, i) => {
+      const total = i === entries.length - 1;
+      const from = total ? 0 : sum;
+      if (total && sum !== value) throw new Error('Unbalanced cash flow');
+      sum = from + value;
+      return [Math.min(from, sum), Math.max(from, sum)];
+    });
+    const peak = Math.max(...levels.flat());
+    return `<dl class="cash-bridge">${entries.map(({label, amount, value}, i) => {
+      const [low, high] = levels[i];
+      return `<div><dt>${h(label)}</dt><dd style="--level:${(value < 0 ? low : high)/peak*100}%;--previous:${(i === entries.length - 1 || value < 0 ? high : low)/peak*100}%"><b style="bottom:${high/peak*100}%">${h(amount)}</b>
+        <i data-mark style="bottom:${low/peak*100}%;height:${(high-low)/peak*100}%" data-fall="${value < 0}"></i></dd></div>`;
+    }).join('')}</dl>`;
+  }
+  if (study.plot === 'mix') {
+    const total = entries.pop();
+    if (entries.reduce((sum, e) => sum + e.value, 0) !== total.value) throw new Error('Unbalanced mix');
+    return `<div class="mix-total">${h(total.label)} <b>${h(total.amount)}</b></div>
+      <dl class="mix-strip">${entries.map(e => `<div style="flex:${e.value}" data-mark><dt>${h(e.label)}</dt><dd>${h(e.amount)}</dd></div>`).join('')}</dl>`;
+  }
+  const signed = entries.some(e => e.value < 0);
+  const peak = Math.max(...entries.map(e => Math.abs(e.value)));
+  return `<dl class="measures" data-signed="${signed}">${entries.map(e => {
+    const span = Math.abs(e.value) / peak * (signed ? 50 : 100);
+    return bar(e, signed ? 50 - (e.value < 0 ? span : 0) : 0, span, e.value < 0 ? 'loss' : 'gain');
+  }).join('')}</dl>`;
+}
+
+function seating() {
+  return `<div class="seat-plan" role="img" aria-label="27 occupied seats and 9 empty seats out of 36">
+    ${Array.from({length:36}, (_, i) => `<i data-filled="${i < 27}"></i>`).join('')}</div>`;
+}
+
 function comparison(study) {
   if (study.kind === 'booking') {
     return `<div class="booking-bars" aria-hidden="true">${[2,5,3].map(n => `<i data-bar style="--size:${n*20}%"></i>`).join('')}</div>
@@ -262,9 +355,10 @@ function comparison(study) {
 function exhibitContent(study, image) {
   const { kind, rows } = study;
   switch (kind) {
-    case 'photograph': return `<div class="study-photo" data-panel="${rows[0]}">${image}</div>`;
+    case 'photograph': return `<div class="study-photo" data-panel="${rows[0]}" data-crop="${rows[1]}">${image}</div>`;
     case 'plate': return image + `<p>${h(rows[0])}</p>`;
     case 'matrix': return matrixTable(rows);
+    case 'balance': return ledger(study);
     case 'curve':
     case 'waves':
     case 'crossing': return chart(study);
@@ -286,8 +380,19 @@ export function studyFigure(deck, index) {
   const study = studyAt(deck, index);
   if (!study) return '';
   const art = deck.studyArt?.get(index);
-  const image = art ? `<img src="/assets/catalog/${deck.slug}-${art.suffix}.${art.extension}" alt="${h(art.description)}" width="${art.width}" height="${art.height}">` : '';
+  const picture = art => `<img src="/assets/catalog/${deck.slug}-${art.suffix}.${art.extension}" alt="${h(art.description)}" width="${art.width}" height="${art.height}">`;
+  let image = art ? picture(art) : '';
+  const quantitative = quantitativePlates[art?.suffix];
+  if (quantitative) {
+    image = (quantitative.plot === 'lap' ? lapChart() : ledger(quantitative)) +
+      `<details class="source-plate"><summary>View the original diagram</summary>${image}</details>`;
+  } else if (art?.earlier.length) {
+    image = `<div class="study-sequence">${[...art.earlier, art].map(frame =>
+      `<div data-mark>${picture(frame)}</div>`).join('')}</div>`;
+  } else if (art?.extension === 'webp' && study.kind === 'plate') {
+    image = `<div class="study-photo" data-crop="floor" data-panel="single">${image}</div>`;
+  }
   return `<figure class="study-figure" data-format="${study.kind}">
-    <figcaption>${h(study.title)}</figcaption>${exhibitContent(study, image)}
+    <figcaption>${h(study.title)}</figcaption>${deck.id === '097' && index === 11 ? seating() : ''}${exhibitContent(study, image)}
   </figure>`;
 }
