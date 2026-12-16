@@ -7,6 +7,10 @@ import { execFileSync } from 'node:child_process';
 process.chdir(resolve(dirname(fileURLToPath(import.meta.url)), '..'));
 const lock = JSON.parse(readFileSync('dependencies.json', 'utf8'));
 
+// Only the explicit upgrade command may move the previous managed checkout.
+const previousSiteKit = '4a28746e952273ab671fd600403382e9b523b192';
+const upgrade = process.argv.slice(2).includes('--upgrade-sitekit');
+
 function directory(path) {
   const entry = lstatSync(path, { throwIfNoEntry: false });
   if (entry && !entry.isDirectory()) throw new Error('Dependency path must be a real directory: ' + path);
@@ -37,7 +41,18 @@ for (const [name, dep] of Object.entries(lock)) {
     throw new Error('Invalid pinned dependency: ' + name);
   }
   const path = '.deps/' + (name === 'sitekit' ? 'site-kit' : name);
-  if (directory(path)) {
+  const backup = path + '.pre-0.4.0';
+  const migrate = directory(path) && name === 'sitekit' && upgrade &&
+    git(['rev-parse', 'HEAD'], path) === previousSiteKit;
+  if (migrate) {
+    verify(path, previousSiteKit);
+    if (!directory(path + '/.git') || directory(backup)) {
+      throw new Error('Keep your existing checkout and use a fresh install. See docs/upgrade.md');
+    }
+  } else if (directory(path)) {
+    if (name === 'sitekit' && git(['rev-parse', 'HEAD'], path) === previousSiteKit) {
+      throw new Error('Previous SiteKit detected. See docs/upgrade.md and run npm run upgrade:sitekit to keep a backup and upgrade.');
+    }
     verify(path, dep.commit);
     buildIfNeeded(name, path);
     continue;
@@ -51,7 +66,19 @@ for (const [name, dep] of Object.entries(lock)) {
     git(['checkout', '--detach', 'FETCH_HEAD'], temporary);
     verify(temporary, dep.commit);
     buildIfNeeded(name, temporary);
-    if (directory(path)) {
+    if (migrate) {
+      // Stage and verify first. A failed fetch must leave the old build usable.
+      verify(path, previousSiteKit);
+      if (directory(backup)) throw new Error('Backup already exists: ' + backup);
+      renameSync(path, backup);
+      try {
+        renameSync(temporary, path);
+      } catch (error) {
+        renameSync(backup, path);
+        throw error;
+      }
+      console.log('Saved the previous SiteKit checkout in ' + backup);
+    } else if (directory(path)) {
       verify(path, dep.commit);
     } else {
       try {

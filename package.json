@@ -11,6 +11,7 @@
     "deck": "node scripts/deck.mjs",
     "build:starters": "node scripts/build-starters.mjs",
     "bundle:motion": "node scripts/bundle-motion.mjs",
+    "upgrade:sitekit": "node scripts/setup-dependencies.mjs --upgrade-sitekit",
     "verify:release": "node scripts/verify-release.mjs",
     "benchmark": "node scripts/benchmark.mjs",
     "diagnose:preview": "node scripts/diagnose-preview.mjs",

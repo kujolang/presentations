@@ -6,7 +6,8 @@
   },
   "sitekit": {
     "repository": "https://github.com/kujolang/site-kit",
-    "commit": "4a28746e952273ab671fd600403382e9b523b192",
+    "commit": "dec41e1fcca03b145272c6291a5c04049b7c59b6",
+    "version": "1.3.0",
     "contract": "dist/ copied whole, CSS tokens and semantic utilities"
   }
 }

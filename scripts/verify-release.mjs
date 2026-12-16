@@ -13,6 +13,13 @@ const deps=read('dependencies.json'),report={project:{name:pkg.name,version,tag:
 for(const [name,dep] of Object.entries(deps)) {
  const path=`.deps/${name==='sitekit'?'site-kit':name}`;
  if(run('git',['-C',path,'rev-parse','HEAD'])!==dep.commit||run('git',['-C',path,'status','--porcelain'])) throw Error(`${name}: dependency revision or working tree differs`);
+ if(name==='sitekit'){
+   const manifest=read(path+'/dist/sitekit-manifest.json');
+   if(manifest.version!==dep.version)throw Error('SiteKit distribution version differs from the pin');
+   for(const [file,digest] of Object.entries(manifest.files)){
+     if(hash(readFileSync(path+'/dist/'+file))!==digest)throw Error('SiteKit asset differs: '+file);
+   }
+ }
  report.dependencies.push({name,...dep});
 }
 for(const [file,source] of [['motion-mini.js','export { animate } from "motion/mini";'],['motion-hybrid.js','export { animate, stagger, frame } from "motion";']]){
