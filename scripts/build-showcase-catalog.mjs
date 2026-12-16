@@ -1,3 +1,4 @@
+import { loadStudies } from './showcase-studies.mjs';
 import Ajv from 'ajv';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
@@ -21,6 +22,7 @@ export function buildCatalog(target, { preview = false } = {}) {
   };
   const writeJSON = (path, record) => write(path, JSON.stringify(record, null, 2) + '\n');
   const entries = published.map(deck => {
+    loadStudies(deck, prompts);
     deck.art = readArt(deck.id, prompts);
     deck.slideArt = new Map();
     if (deck.art) {

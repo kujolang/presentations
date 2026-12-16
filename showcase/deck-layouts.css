@@ -639,3 +639,148 @@
   inset-inline-start: .85rem;
   font: 650 .85rem/1.65 Inter,Arial,sans-serif;
 }
+
+/* Leave complete words intact in the narrower columns of exhibit layouts. */
+.viewer-page .player .slide-frame[data-layout] .slide-copy h1 {
+  word-break: normal;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+@media (min-width: 900px) {
+  .viewer-page .player .slide-frame:is([data-layout="workspace"],[data-layout="atlas"],[data-layout="evidence"],[data-layout="gallery"]) .slide-copy h1 {
+    font-size: clamp(1.8rem, 3.18vw, 4.6rem);
+  }
+}
+.viewer-page .player .slide-frame.study-page {
+  grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
+  background: var(--paper);
+  color: var(--ink);
+  gap: 5vw;
+  padding: 4svh 5vw;
+  text-align: left;
+}
+.viewer-page .player .study-page .slide-copy h1 {
+  font-size: clamp(2rem, 4vw, 5.7rem);
+  line-height: 1.04;
+}
+.viewer-page .player .study-page .slide-copy p { max-width: 50ch; }
+.viewer-page .study-page:has(.study-photo) .study-figure {
+  display: flex; flex-direction: column-reverse; justify-self: center;
+  width: min(100%, 64svh);
+}
+.viewer-page .study-page:has(.study-photo) figcaption {
+  border: none; padding-block: .8em 0; text-transform: none; letter-spacing: .01em;
+}
+.viewer-page .study-page:has([data-panel="0"]) .study-figure { order: -1; }
+.viewer-page .player .study-page:has([data-panel="all"]) .study-figure { width: 100%; order: -1; }
+.viewer-page .study-page:has([data-panel="all"]) .slide-copy { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.viewer-page .slide-frame[data-photo] .study-figure {
+  color: var(--ink); background: var(--paper); padding: 1em 1.3em; font-size: 1rem; margin-top: 1.2em;
+}
+.viewer-page .slide-frame[data-photo="band"]:has(.study-figure) > .story-art { height: 36svh; }
+.viewer-page .slide-frame[data-photo="band"] .study-figure { grid-column: 1 / -1; margin: 0; padding: 0; }
+.viewer-page .slide-frame[data-photo="band"] .study-figure dl { display: flex; gap: 2em; border: none; }
+.viewer-page .slide-frame[data-photo="band"] .study-figure dl > div { display: block; flex: 1; }
+.viewer-page .slide-frame[data-photo="band"] .study-figure dt::before { left: 0; }
+@media (max-width: 850px) {
+  .viewer-page .player .slide-frame.study-page,
+  .viewer-page .player .study-page:has([data-panel="all"]) .slide-copy { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .viewer-page .study-page:has([data-panel="0"]) .study-figure { order: initial; }
+  .viewer-page .slide-frame[data-photo="band"] .study-figure dl { display: block; }
+}
+.viewer-page .player .slide-frame.study-page:has(.study-photo) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.viewer-page .player .slide-frame.study-page:has([data-panel="all"]) {
+  grid-template-columns: minmax(0,1fr);
+  gap: 1.2rem;
+}
+@media (max-width: 850px) {
+  .viewer-page .player .slide-frame.study-page:has(.study-photo) { grid-template-columns: minmax(0,1fr); }
+}
+
+/* A photo essay can carry the copy on the image. Product plates keep their edges. */
+@media (min-width: 900px) {
+  .viewer-page .player:is([data-player="city-in-layers"],[data-player="blue-planet"],[data-player="after-hours"],[data-player="boreal"],[data-player="elsewhere"],[data-player="house-no-9"],[data-player="trailmark"]) .study-page:has(.study-photo) {
+    position: relative;
+    grid-template-columns: minmax(0, 46%);
+    align-content: end;
+    color: white;
+    background: #091920;
+    padding: 7svh 6vw;
+  }
+  .viewer-page .player:is([data-player="city-in-layers"],[data-player="blue-planet"],[data-player="after-hours"],[data-player="boreal"],[data-player="elsewhere"],[data-player="house-no-9"],[data-player="trailmark"]) .study-page:has(.study-photo) .study-figure {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    z-index: -1;
+  }
+  .study-page .study-figure:has(.study-photo)::after { pointer-events: none; }
+  .viewer-page .player:is([data-player="city-in-layers"],[data-player="blue-planet"],[data-player="after-hours"],[data-player="boreal"],[data-player="elsewhere"],[data-player="house-no-9"],[data-player="trailmark"]) .study-page .study-figure:has(.study-photo) {
+    & .study-photo { position: absolute; inset: 0; aspect-ratio: auto; }
+    & .study-photo img { height: auto; top: 50%; transform: translateY(-50%); }
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, #061018e8, #061018b8 43%, #0610180d 80%);
+    }
+    & figcaption { position: absolute; right: 4vw; bottom: 4svh; z-index: 1; background: #061018db; padding: .5em .8em; }
+  }
+  .viewer-page .player .study-page:has([data-format="matrix"],[data-format="timeline"],[data-format="waves"]) {
+    grid-template-columns: 1fr;
+    gap: 4svh;
+  }
+  .viewer-page .player .study-page:has([data-format="matrix"],[data-format="timeline"],[data-format="waves"]) .slide-copy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4vw;
+    align-items: center;
+  }
+  .viewer-page .study-page .study-figure[data-format="timeline"] dl {
+    display: flex; border: 0; margin: .8em 0 0; gap: 1.5em;
+  }
+  .viewer-page .study-page .study-figure[data-format="timeline"] dl > div {
+    display: block; border-top: 2px solid; border-bottom: 0; padding: 1.2em 0; flex: 1;
+  }
+  .viewer-page .study-page .study-figure[data-format="timeline"] dt { font-size: 1.5em; margin-bottom: .4em; }
+  .viewer-page .study-page .study-figure[data-format="timeline"] dt::before { top: calc(-.4em - 1px); left: 0; }
+  .viewer-page .study-page .study-figure[data-format="waves"] svg { max-height: 31svh; }
+  .viewer-page .player .study-page:has([data-panel="all"]) .slide-copy { grid-template-columns: 1fr 1fr 1fr; align-items: start; }
+  .viewer-page .player .study-page:has([data-panel="all"]) .slide-copy > p { margin-top: 0; }
+  .viewer-page .player .study-page:has([data-panel="all"]) .slide-copy h1 { font-size: 3.2vw; }
+  .viewer-page .player .slide-frame[data-photo="bottom"]:has(.study-figure) {
+    align-content: center;
+    background: #071924;
+  }
+  .viewer-page .player .slide-frame[data-photo="bottom"]:has(.study-figure)::before {
+    background: linear-gradient(90deg,#061018e6, #061018ae 48%, #06101822);
+  }
+  .viewer-page .player .slide-frame[data-photo="bottom"]:has(.study-figure) .slide-copy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6vw;
+    align-items: center;
+  }
+  .viewer-page .player .slide-frame[data-photo="bottom"] .slide-copy .study-figure {
+    grid-area: 1 / 2 / 4 / 3;
+    margin: 0;
+  }
+  .viewer-page .player[data-player="market-house"] .slide-frame[data-layout="workspace"] .sequence-figure {
+    width: min(100%, 70svh); justify-self: center;
+  }
+}
+.viewer-page .player .slide-frame[data-photo="bottom"]:has(.study-figure) h1 {
+  font-size: clamp(2.3rem, 4.3vw, 5.5rem);
+}
+@media (min-width: 900px) {
+  .viewer-page .player[data-player="maison-vale"] .slide-frame[data-layout="cabinet"]:has(.identity-takeaway) {
+    grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+  }
+  .viewer-page .player[data-player="maison-vale"] .slide-frame:has(.identity-takeaway) > .story-art {
+    width: 100%;
+    max-width: none;
+    height: 62svh;
+    object-fit: cover;
+  }
+}

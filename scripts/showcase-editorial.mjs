@@ -40,7 +40,7 @@ function inventory() {
   `);
 }
 
-function carbon() {
+export function carbon() {
   return svg('Carbon enters via photosynthesis. Plant respiration and decomposition can return carbon to the air.',`
     <path class="plate-leaf" d="M342 285C146 217 197 98 477 52c21 118-49 213-135 233Z"/>
     <path class="plate-line" d="M306 327 446 93m-61 98-105-43m127 10 24 58m-87-39-62-76m65 165 72-39"/>

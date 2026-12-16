@@ -1,3 +1,4 @@
+import { studyFigure } from './showcase-studies.mjs';
 import { editorialComposition, editorialOpening } from './showcase-editorial.mjs';
 import { escape as h, fontFamily } from './showcase-art.mjs';
 import { origin } from './showcase-model.mjs';
@@ -208,7 +209,8 @@ function slideBody(deck, slide, index, mode) {
     return editorialOpening(deck, { title:displayTitle, art:hasIdentityPhoto(opening) ? art : undefined, diagram:diagram(opening.diagram),
       exhibit:exhibit(opening), body:slide.body });
   }
-  if (opening && rendered) {
+  const study = studyFigure(deck, index);
+  if (opening && rendered && !study) {
     return `<article class="slide-frame identity-opening" data-frame data-layout="identity" data-effect="identity"
       data-treatment="${opening.layout}"${opening.diagram ? ' data-diagram' : ''}>
       <header class="identity-header"><p class="identity-label">${h(opening.label)}</p>
@@ -219,11 +221,22 @@ function slideBody(deck, slide, index, mode) {
       <p class="identity-context">${h(slide.body)}</p>${action}
     </article>`;
   }
+  if (study && !photo) {
+    const heading = rendered ? 'h1' : 'h2';
+    const attributes = rendered ? ' data-frame data-layout="study" data-effect="study"' : '';
+    const supporting = opening ? exhibit(opening) : graphicMarkup;
+    const details = supporting ? `<details class="study-details"${rendered ? '' : ' open'}><summary>Supporting details</summary>${supporting}</details>` : '';
+    const treatment = opening ? ` data-treatment="${h(opening.layout)}"` : '';
+    return `<article class="slide-frame study-page"${attributes}${treatment}>
+      <div class="slide-copy">${mode === 'reading' ? `<p class="eyebrow">Slide ${index + 1}</p>` : ''}
+        <${heading}${rendered ? ' tabindex="-1" data-slide-title' : ''}>${h(displayTitle)}</${heading}>
+        <p>${h(slide.body)}</p>${action}${details}</div>${study}</article>`;
+  }
   const badge = photo?.icon ? `<svg class="slide-icon" aria-hidden="true" width="64" height="64" viewBox="0 0 24 24"><use href="/assets/catalog/service-icons.svg#${h(photo.icon)}"/></svg>` : '';
   return `<article class="slide-frame layout-${composition}${art ? ' with-art' : ''}${art && slide.visual ? ' with-art-and-figure' : ''}"${rendered ? ` data-frame data-layout="${layout}" data-effect="${effect}"${photo ? ` data-photo="${photo.composition}"` : ''}` : ''}>
     <div class="slide-copy">${mode === 'reading' ? `<p class="eyebrow">Slide ${index + 1}</p>` : ''}${badge}
     <${rendered ? 'h1' : 'h2'}${rendered ? ' tabindex="-1" data-slide-title' : ''}>${h(displayTitle)}</${rendered ? 'h1' : 'h2'}>
-    <p>${h(slide.body)}</p>${action}</div>${opening ? exhibit(opening) : ''}${sequence ? sequenceGraphic(deck, sequence, index, rendered) : ''}${supplement}${art}</article>`;
+    <p>${h(slide.body)}</p>${action}${study}</div>${opening ? exhibit(opening) : ''}${sequence ? sequenceGraphic(deck, sequence, index, rendered) : ''}${supplement}${art}</article>`;
 }
 
 function sources(deck) {

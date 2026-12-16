@@ -52,6 +52,7 @@ export function deckArtwork(deck) {
     else known.slides.add(slide + 1);
   }
   for (const [slide, art] of deck.slideArt || []) add(art, slide);
+  for (const [slide, art] of deck.studyArt || []) add(art, slide);
   for (const [slide, sequence] of deck.sequences || []) {
     for (const step of sequence.steps) add(step.art, slide);
   }

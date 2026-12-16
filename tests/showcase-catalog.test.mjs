@@ -200,3 +200,33 @@ test('explicit trade publication authorization preserves independent review stat
     assert.equal(eligibleForPublication({ ...deck, review: { status: 'revise' } }), false);
   }
 });
+
+test('each showcase deck has a study with registered artwork and accessible text in every edition', async () => {
+  const { loadStudies, studyAt } = await import('../scripts/showcase-studies.mjs');
+  const { loadSequences } = await import('../scripts/showcase-sequences.mjs');
+  const { decks } = loadShowcase({ requireComplete: true });
+  const prompts = JSON.parse(readFileSync('showcase/art/prompts.json'));
+  loadSequences(decks, prompts);
+  for (const deck of decks) {
+    loadStudies(deck, prompts);
+    deck.slideArt = new Map();
+    const entry = registryEntry(deck);
+    const indices = [...deck.slides.keys()].filter(index => studyAt(deck, index));
+    assert(indices.length, deck.slug);
+    const editions = ['reading', 'print'].map(mode => deckPage(deck, entry, mode));
+    for (const index of indices) {
+      const study = studyAt(deck, index);
+      assert(!deck.sequences?.has(index), 'A study cannot replace a playable sequence');
+      const screen = deckPage(deck, entry, 'slide', { index });
+      for (const page of [screen, ...editions]) {
+        assert(page.includes('<figcaption>' + escape(study.title) + '</figcaption>'), deck.slug);
+        assert(page.includes(escape(deck.slides[index].body)), deck.slug);
+      }
+      if (study.artwork) {
+        const art = deck.studyArt.get(index);
+        assert(entry.assets.includes(art.suffix + '-' + deck.id));
+        assert(screen.includes('/assets/catalog/' + deck.slug + '-' + art.suffix + '.' + art.extension));
+      }
+    }
+  }
+});

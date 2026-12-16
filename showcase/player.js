@@ -136,7 +136,10 @@ function enhance(player) {
         trace: [title, {transform: ['translateY(12px)', 'none'], opacity: [.66, 1]}],
         sweep: [artwork || title, {clipPath: ['inset(12% 0 12% 100%)', 'inset(0 0 0 0)']}],
       };
-      if (frame.dataset.effect === 'identity') {
+      if (frame.dataset.effect === 'study') {
+        queue(frame.querySelector('.study-figure'), {opacity: [0, 1], transform: ['translateY(18px)', 'none']}, {duration: .55});
+        queue(frame.querySelector('.study-photo'), {clipPath: ['inset(0 12% 0 0)', 'inset(0)']}, {duration: .8});
+      } else if (frame.dataset.effect === 'identity') {
         queue(artwork, {transform: ['scale(1.05)', 'none'], opacity: [.48, 1]}, {duration: .88});
         queue(frame.querySelector('.identity-header'), {transform: ['translateY(25px)', 'none'], opacity: [0, 1]}, {duration: .65});
         frame.querySelectorAll('[data-identity-mark]').forEach((item, index) => queue(item,
