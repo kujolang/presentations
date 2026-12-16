@@ -252,3 +252,11 @@ test('photo crops, sequence comparisons and plotted examples preserve their sour
   assert.equal(figure(91, 9).match(/<b>54 s<\/b>/g).length, 2);
   assert.equal(figure(97, 12).match(/data-filled="true"/g).length, 27);
 });
+
+test('monospace cover titles wrap within the artwork margins', async () => {
+  const { identityCover } = await import('../scripts/showcase-art.mjs');
+  const deck = loadShowcase().decks.find(d => d.slug === 'the-internet-archive-of-tomorrow');
+  const lines = [...identityCover(deck).matchAll(/<tspan [^>]*>([^<]+)<\/tspan>/g)].map(m => m[1]);
+  assert.equal(lines.join(' '), deck.title);
+  assert(lines.every(line => line.length <= 20));
+});

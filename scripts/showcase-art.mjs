@@ -115,7 +115,8 @@ export function identityCover(deck, photograph) {
   const base = inverted ? ink : paper;
   const text = inverted ? paper : ink;
   const fontKey = font === 'grotesk' || font === 'humanist' ? 'sans' : font;
-  const lines = titleLines(deck.title.split(' — ')[0], 23);
+  // Leave both 46px margins clear at 56px monospace (about 34px per glyph).
+  const lines = titleLines(deck.title.split(' — ')[0], fontKey === 'mono' ? 20 : 23);
   const photo = photograph ? `<image width="800" height="450" preserveAspectRatio="xMidYMid slice"
     href="data:${photograph.type};base64,${photograph.body.toString('base64')}"/>
     <path fill="${base}" d="M0 218h800v232H0Z"/>` : '';

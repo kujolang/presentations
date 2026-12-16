@@ -1616,10 +1616,12 @@ html:has(.viewer-page) {
 .seat-plan { display: grid; grid-template-columns: repeat(9,1fr); gap: .5em; max-width: 17em; margin: 0 auto 1em; }
 .seat-plan i { aspect-ratio: 1; border: 2px solid; border-radius: 50%; }
 .seat-plan [data-filled="true"] { background: currentColor; }
-@media (max-width: 760px), print {
+/* Keep the steps together in print. Stacking full-width images can consume
+   several sheets and separate the explanation from the drawing. */
+@media screen and (max-width: 760px) {
   .study-sequence { grid-template-columns: 1fr; gap: 1rem; }
-  .study-sequence > div { break-inside: avoid; }
-  .study-figure:has(.study-sequence) { break-inside: auto; }
+}
+@media (max-width: 760px), print {
   .study-figure .mix-strip { display: block; }
   .study-figure .mix-strip > div { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid; }
   .mix-strip > div::before { display: none; }
@@ -1633,8 +1635,10 @@ html:has(.viewer-page) {
 .lap-chart span { text-align: center; padding-block: .55em; font-size: 1.45em; font-weight: 700; background: var(--wash); }
 .lap-chart small { display: block; font-size: .55em; font-weight: 500; }
 .lap-chart span:last-of-type { background: var(--ink); color: var(--paper); }
-@media (max-width: 760px), print {
+@media screen and (max-width: 760px) {
   .study-sequence:has(> :nth-child(2):last-child) { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px), print {
   .lap-chart { font-size: .84em; }
   .lap-chart span { font-size: 1.14em; }
   .lap-chart small { font-size: .73em; }
