@@ -26,9 +26,19 @@ ${body}
 </body></html>`;
 }
 
-function masthead(preview) {
+// Only advertise published assets. A development version may not have a release yet.
+const releaseVersion = '0.4.0';
+const releases = 'https://github.com/kujolang/presentations/releases';
+function releaseLinks() {
+  return `<nav class="release-links" aria-label="Official release">
+    <a href="${releases}/tag/v${releaseVersion}">Release notes</a>
+    <a class="action primary" href="${releases}/download/v${releaseVersion}/Presentations-${releaseVersion}-source.zip">Download v${releaseVersion} (ZIP)</a>
+  </nav>`;
+}
+
+function masthead(preview, showRelease = false) {
   return `<header class="mast"><a href="/" class="brand"><img src="/assets/kujo-logomark.svg" alt="" width="28" height="28">Kujo Presentations</a>
-${preview ? '<span class="edition">Review preview</span>' : ''}</header>`;
+${preview ? '<span class="edition">Review preview</span>' : showRelease ? releaseLinks() : ''}</header>`;
 }
 
 function footer() {
@@ -66,7 +76,7 @@ export function gallery(entries, preview, collection) {
     ${featured[0] ? `<figure class="spotlight"><a href="${featured[0].route}"><img src="${featured[0].cover}" alt="" width="800" height="450" fetchpriority="high"><span class="spotlight-caption">${h(featured[0].title)} ${icon('arrow-up-right')}</span></a></figure>` : ''}`;
   return shell({ title, description, route: collection ? `/collections/${collection}/` : '/', preview, className: 'catalog', script: 'gallery',
     image: '/assets/social/kujo-presentations.png',
-    body: `${masthead(preview)}<main id="main" class="wrap">
+    body: `${masthead(preview, true)}<main id="main" class="wrap">
     <section class="intro${collection ? ' collection-intro' : ''}">${intro}</section>
     ${!collection && featured.length ? `<section class="feature-section"><h2>Featured presentations</h2><ul class="card-grid featured">${featured.slice(0, 6).map(entry => card(entry)).join('')}</ul></section>` : ''}
     ${!collection && groups.length ? `<nav class="collections" aria-label="Browse by industry"><h2>Browse by industry</h2><ul>${groups.map(([id, name]) => `<li>${link(`/collections/${id}/`, name)}</li>`).join('')}</ul></nav>` : ''}

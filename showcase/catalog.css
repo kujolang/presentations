@@ -114,6 +114,17 @@ button {
   border-block-end: 1px solid var(--bor);
 }
 
+.catalog .mast,.release-links {
+  flex-wrap: wrap;
+}
+
+.release-links {
+  display: flex;
+  align-items: center;
+  gap: .75rem 1.25rem;
+  font-size: .9rem;
+}
+
 .site-footer {
   border-block-end: 0;
   border-block-start: 1px solid var(--bor);
