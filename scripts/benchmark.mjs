@@ -27,13 +27,15 @@ try {
       throw Error('Slide 404 must keep its slide metadata and remain indexable');
   }
   row.outputBytes=bytes(`output/${id}`);
+  row.sitekitBytes=bytes(`output/${id}/assets/sitekit`);
+  row.presentationBytes=row.outputBytes-row.sitekitBytes;
   const page=await browser.newPage({viewport:{width:1440,height:1000}}),ready=performance.now();
   await page.goto(`http://127.0.0.1:8094/${id}/`,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);
   row.overviewReadyMs=Math.round(performance.now()-ready);
   row.scroll=await page.evaluate(async()=>{const intervals=[];let previous=performance.now();for(let i=0;i<60;i++){scrollTo(0,(document.documentElement.scrollHeight-innerHeight)*i/59);await new Promise(requestAnimationFrame);const now=performance.now();intervals.push(now-previous);previous=now;}return {frames:60,meanFrameMs:intervals.reduce((a,b)=>a+b)/60,maxFrameMs:Math.max(...intervals),lastVisible:document.querySelector('.p-thumbnail:last-child').getBoundingClientRect().top<innerHeight};});
   await page.close();
   row.budgetViolations=[];
-  for(const [key,limit] of [['buildMs',budgets.buildMs[n]||budgets.buildMs['500']],['peakRssBytes',budgets.peakRssBytes],['outputBytes',budgets.baseOutputBytes+n*budgets.outputBytesPerSlide],['overviewReadyMs',budgets.overviewReadyMs]])if(row[key]===null||row[key]>limit)row.budgetViolations.push(key);
+  for(const [key,limit] of [['buildMs',budgets.buildMs[n]||budgets.buildMs['500']],['peakRssBytes',budgets.peakRssBytes],['sitekitBytes',budgets.sitekitBytes],['presentationBytes',budgets.baseOutputBytes+n*budgets.outputBytesPerSlide],['overviewReadyMs',budgets.overviewReadyMs]])if(row[key]===null||row[key]>limit)row.budgetViolations.push(key);
   if(row.scroll.meanFrameMs>budgets.meanScrollFrameMs||row.scroll.maxFrameMs>budgets.maxScrollFrameMs||!row.scroll.lastVisible)row.budgetViolations.push('scroll');
   report.results.push(row);console.log(JSON.stringify(row));
   rmSync(source,{recursive:true,force:true});

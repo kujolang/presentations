@@ -28,3 +28,12 @@ claim about all presentations.
 The checked-in budgets are conservative regression limits, not latency promises.
 CI runs all three sizes. Change a budget only with recorded measurements and an
 explanation; never raise it merely to hide a failed run.
+
+## SiteKit distribution size in 0.4.0
+
+The ten-slide fixture produced 2,393,632 bytes with SiteKit 1.3.0. The complete
+vendored distribution grew from 228,914 to 2,044,124 bytes. The benchmark now
+caps SiteKit separately at its measured size and subtracts the previous
+228,914 bytes from the original 2,000,000-byte base allowance. This keeps the
+same allowance for the viewer and the same 20,000 bytes per slide. Output
+size counts files on disk, including optional modules a browser may never load.

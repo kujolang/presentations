@@ -7,7 +7,8 @@
       "500": 240000
     },
     "peakRssBytes": 268435456,
-    "baseOutputBytes": 2000000,
+    "baseOutputBytes": 1771086,
+    "sitekitBytes": 2044124,
     "outputBytesPerSlide": 20000,
     "overviewReadyMs": 10000,
     "meanScrollFrameMs": 100,
@@ -19,45 +20,51 @@
   "results": [
     {
       "slides": 10,
-      "buildMs": 2201,
+      "buildMs": 1314,
       "status": 0,
-      "peakRssBytes": 21286912,
-      "outputBytes": 576327,
-      "overviewReadyMs": 135,
+      "peakRssBytes": 20123648,
+      "outputBytes": 2393632,
+      "sitekitBytes": 2044124,
+      "presentationBytes": 349508,
+      "overviewReadyMs": 280,
       "scroll": {
         "frames": 60,
-        "meanFrameMs": 16.526666666567326,
-        "maxFrameMs": 17.700000017881393,
+        "meanFrameMs": 22.558333333333334,
+        "maxFrameMs": 76.19999998807907,
         "lastVisible": true
       },
       "budgetViolations": []
     },
     {
       "slides": 100,
-      "buildMs": 10765,
+      "buildMs": 4927,
       "status": 0,
-      "peakRssBytes": 22032384,
-      "outputBytes": 1071871,
-      "overviewReadyMs": 87,
+      "peakRssBytes": 21172224,
+      "outputBytes": 2895026,
+      "sitekitBytes": 2044124,
+      "presentationBytes": 850902,
+      "overviewReadyMs": 244,
       "scroll": {
         "frames": 60,
-        "meanFrameMs": 16.56999999980132,
-        "maxFrameMs": 17.599999994039536,
+        "meanFrameMs": 25.420000000298025,
+        "maxFrameMs": 205.7999999821186,
         "lastVisible": true
       },
       "budgetViolations": []
     },
     {
       "slides": 500,
-      "buildMs": 36086,
+      "buildMs": 17362,
       "status": 0,
-      "peakRssBytes": 24395776,
-      "outputBytes": 3286271,
-      "overviewReadyMs": 139,
+      "peakRssBytes": 23044096,
+      "outputBytes": 5135426,
+      "sitekitBytes": 2044124,
+      "presentationBytes": 3091302,
+      "overviewReadyMs": 567,
       "scroll": {
         "frames": 60,
-        "meanFrameMs": 16.90166666706403,
-        "maxFrameMs": 33.30000001192093,
+        "meanFrameMs": 32.829999999701975,
+        "maxFrameMs": 132.5,
         "lastVisible": true
       },
       "budgetViolations": []

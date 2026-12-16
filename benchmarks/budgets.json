@@ -1,7 +1,8 @@
 {
   "buildMs": {"10": 15000, "100": 45000, "500": 240000},
   "peakRssBytes": 268435456,
-  "baseOutputBytes": 2000000,
+  "baseOutputBytes": 1771086,
+  "sitekitBytes": 2044124,
   "outputBytesPerSlide": 20000,
   "overviewReadyMs": 10000,
   "meanScrollFrameMs": 100,
