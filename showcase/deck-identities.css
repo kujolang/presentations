@@ -1004,3 +1004,54 @@
   .editorial-timing { grid-template-columns: 1fr; }
   .editorial-notes > .identity-exhibit { grid-template-columns: 1fr; }
 }
+
+/* Give the title and explanation their own track beside the diagram.
+   The three supporting observations share a full row underneath. */
+@media (min-width: 1000px) {
+  .viewer-page .player .slide-frame.identity-opening[data-diagram] {
+    grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr);
+    grid-template-areas: "header diagram" "context diagram" "exhibit exhibit";
+    gap: clamp(1rem,2.7svh,2rem) 4vw;
+    padding: 3svh 5vw;
+    & .identity-header { align-self: end; justify-items: start; text-align: start; padding-inline: 0; }
+    & h1 { font-size: clamp(2rem,min(3.7vw,6.8svh),5rem); line-height: 1.06; }
+    & .identity-context { align-self: start; margin: 0; padding-inline: 0; }
+    & .identity-diagram { width: 100%; }
+    & .identity-exhibit { width: 100%; max-width: none; }
+    & .identity-exhibit > div { min-block-size: 0; }
+  }
+  .viewer-page .player .editorial-stage { min-block-size: calc(100svh - 12rem); padding-block: 3.5svh; }
+  .viewer-page .player .editorial-opening[data-layout] h1 { font-size: clamp(2.2rem,min(4.6vw,8svh),6.75rem); }
+  .viewer-page .player .identity-opening:not([data-diagram]) { min-block-size: 0; gap: 2.6svh; padding-block: 3svh; }
+}
+@media (max-width: 699px) {
+  .viewer-page .player .slide-frame:is(.identity-opening,.editorial-opening)[data-layout] h1 {
+    font-size: clamp(2rem,8.4vw,3.25rem); line-height: 1.07;
+    word-break: normal; hyphens: manual;
+  }
+}
+@media (min-width: 1000px) and (min-aspect-ratio: 3/2) {
+  .viewer-page .player .identity-opening:is([data-treatment="counters"],[data-treatment="split"]) {
+    & .identity-exhibit { gap: .75rem; }
+    & .identity-exhibit > div { padding-block: .8rem; min-height: 0; }
+    & .identity-exhibit dt { font-size: clamp(1.3rem,2vw,2.4rem); }
+    & h1 { font-size: clamp(2.6rem,4.8vw,6rem); }
+  }
+  .viewer-page .player .identity-opening[data-treatment="poster"] h1 {
+    font-size: clamp(2.8rem,min(7.5vw,11svh),8rem); max-inline-size: 18ch; line-height: 1;
+  }
+  .viewer-page .player .editorial-stage { min-block-size: calc(100svh - 13rem); gap: 2.5svh 3vw; }
+  .viewer-page .player .editorial-visual .diagram-plot svg { max-block-size: 30svh; }
+  .viewer-page .player .editorial-notes { padding-block: .65rem; }
+  .viewer-page .player .identity-opening[data-treatment="photo-top"] .story-art { block-size: 37svh; }
+  .viewer-page .player .identity-opening[data-treatment="photo-tall"] {
+    & .identity-header { padding-block-start: 1rem; }
+    & .identity-context { padding-block-end: .5rem; }
+    & .identity-exhibit { gap: .5rem; }
+  }
+  .viewer-page .player :is([data-editorial="dispatch"],[data-editorial="object"]) .editorial-visual {
+    max-block-size: 59svh;
+    min-block-size: 0;
+    justify-self: center;
+  }
+}
