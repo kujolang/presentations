@@ -4,7 +4,7 @@
     "layout": "handoff",
     "font": "grotesk",
     "label": "Retail rollout handoff",
-    "title": "Thursday’s approval should reach the people doing the work",
+    "title": "Relay sends approvals straight to installers",
     "subject": "Packaging → Installation",
     "exhibit": [
       {
@@ -20,14 +20,14 @@
         "text": "Capture who owns the response"
       }
     ],
-    "takeaway": "Pilot one approval-to-installation handoff and measure when the next owner actually sees it."
+    "takeaway": "Time the gap between approval and the installer opening the update at one store."
   },
   "002": {
     "slide": 1,
     "layout": "blueprint",
     "font": "mono",
     "label": "Service release map",
-    "title": "A release should have a visible boundary",
+    "title": "Where will this release run?",
     "subject": "Artifact → Runtime → Recovery",
     "exhibit": [
       {
@@ -43,7 +43,7 @@
         "text": "Identify who can stop the rollout"
       }
     ],
-    "takeaway": "Walk the on-call team through a single release and its return path.",
+    "takeaway": "Ask the on-call lead to show where they would stop the rollout and restore the previous release.",
     "diagram": "pipeline"
   },
   "003": {
@@ -51,7 +51,7 @@
     "layout": "photo-edge",
     "font": "grotesk",
     "label": "Freight invoice review",
-    "title": "One fee, three sources of evidence",
+    "title": "Should we pay this freight fee?",
     "subject": "Illustrative distributor case",
     "exhibit": [
       {
@@ -67,14 +67,14 @@
         "text": "Agreed commercial terms"
       }
     ],
-    "takeaway": "Authorize a read-only shadow trial with an owner and a date to review the findings."
+    "takeaway": "Compare the first set of recommendations with the decisions your reviewers made."
   },
   "004": {
     "slide": 1,
     "layout": "terminal",
     "font": "mono",
     "label": "Clean checkout walkthrough",
-    "title": "The first failed check should explain itself",
+    "title": "Forge shows why setup failed",
     "subject": "Forge developer demo",
     "exhibit": [
       {
@@ -90,14 +90,14 @@
         "text": "Carry the result into review"
       }
     ],
-    "takeaway": "Ask a new teammate to run the test task from a clean checkout and record the first missing instruction."
+    "takeaway": "Add the first missing instruction to the setup guide and have someone else try it."
   },
   "005": {
     "slide": 1,
     "layout": "docket",
     "font": "mono",
     "label": "Board exercise record",
-    "title": "Recovery needs a named witness",
+    "title": "Can dispatch run the next shift?",
     "subject": "Warehouse dispatch rehearsal",
     "exhibit": [
       {
@@ -113,14 +113,14 @@
         "text": "Identify who signs off on the result"
       }
     ],
-    "takeaway": "Bring one restored business activity, its validator and one untested dependency to the board."
+    "takeaway": "Set a date to repeat the drill for the service the team couldn’t verify."
   },
   "006": {
     "slide": 1,
     "layout": "poster",
     "font": "grotesk",
     "label": "Public web keynote",
-    "title": "Make the link do the work",
+    "title": "A timetable for every phone",
     "subject": "An evening bus schedule",
     "exhibit": [
       {
@@ -136,14 +136,14 @@
         "text": "Keep the source visible when the address travels"
       }
     ],
-    "takeaway": "Follow an old route link on a basic device and record where the journey stops."
+    "takeaway": "Try the link on a basic phone and flag the first missing direction."
   },
   "007": {
     "slide": 1,
     "layout": "shelf",
     "font": "serif",
     "label": "Replenishment pilot",
-    "title": "A stocked warehouse can still leave a shelf bare",
+    "title": "Why stocked warehouses still lose sales",
     "subject": "Fictional grocer case",
     "exhibit": [
       {
@@ -159,14 +159,14 @@
         "text": "Give a floor manager the next decision"
       }
     ],
-    "takeaway": "Review one missing-shelf record with the analyst and the floor manager who will act on it."
+    "takeaway": "Take one disputed count to the shelf with the floor lead and the analyst."
   },
   "008": {
     "slide": 1,
     "layout": "split",
     "font": "grotesk",
     "label": "Release design review",
-    "title": "Let search and billing ship on their own terms",
+    "title": "Why billing holds up search",
     "subject": "Booking suite release train",
     "exhibit": [
       {
@@ -182,14 +182,14 @@
         "text": "Verify that reconciliation stays stable"
       }
     ],
-    "takeaway": "Rehearse a rollback on search and have billing verify its routine independently."
+    "takeaway": "Agree on the signal that would send traffic back to the old version."
   },
   "009": {
     "slide": 2,
     "layout": "folio",
     "font": "serif",
     "label": "Local-first design principle",
-    "title": "The nearby copy needs to be useful",
+    "title": "Which copy can you trust?",
     "subject": "Notebook behavior",
     "exhibit": [
       {
@@ -205,14 +205,14 @@
         "text": "Keep a finished copy outside the app"
       }
     ],
-    "takeaway": "Try the offline edit, cross-device sync and export with the same paragraph."
+    "takeaway": "Compare the exported page with the two drafts, line by line."
   },
   "010": {
     "slide": 1,
     "layout": "path",
     "font": "humanist",
     "label": "Contributor journey",
-    "title": "A first contribution should have a route to release",
+    "title": "Can a newcomer get a fix released?",
     "subject": "Accessibility correction",
     "exhibit": [
       {
@@ -228,14 +228,14 @@
         "text": "Trace the change into a shipped version"
       }
     ],
-    "takeaway": "Ask a first-time contributor to follow one issue and fix the first barrier they encounter."
+    "takeaway": "Ask the contributor to try the revised instructions without a maintainer’s help."
   },
   "011": {
     "slide": 1,
     "layout": "letter",
     "font": "serif",
     "label": "Annual investor letter",
-    "title": "Where we held, added, and exited",
+    "title": "Why we raised cash to 23%",
     "subject": "Northmark Capital · Illustrative",
     "exhibit": [
       {
@@ -251,14 +251,14 @@
         "text": "Record what invalidated the decision"
       }
     ],
-    "takeaway": "Bring changed assumptions, concentration risk and the next verification question to the annual meeting."
+    "takeaway": "Bring one holding to the annual meeting and ask what would change our view of it."
   },
   "012": {
     "slide": 1,
     "layout": "photo-top",
     "font": "grotesk",
     "label": "First month with Harbor",
-    "title": "See what the first paycheck has to cover",
+    "title": "How much can Dani spend after rent?",
     "subject": "Dani’s month",
     "exhibit": [
       {
@@ -274,14 +274,14 @@
         "text": "Check what is left for groceries"
       }
     ],
-    "takeaway": "Demo the account application and the first rent decision as one continuous customer journey."
+    "takeaway": "Show a new customer where to find the amount they can spend after setting rent aside."
   },
   "013": {
     "slide": 1,
     "layout": "ledger",
     "font": "mono",
     "label": "Weekly cash worksheet",
-    "title": "Payroll comes before the invoice is paid",
+    "title": "Can the shop cover payroll?",
     "subject": "Bike shop workshop",
     "exhibit": [
       {
@@ -297,14 +297,14 @@
         "text": "Show when payment is expected to clear"
       }
     ],
-    "takeaway": "Reconcile actual receipts and payments against the next weekly forecast."
+    "takeaway": "Check Friday’s bank balance against the forecast and explain the largest difference."
   },
   "014": {
     "slide": 1,
     "layout": "photo-edge",
     "font": "serif",
     "label": "Investment thesis",
-    "title": "Back software that earns a place on the shop floor",
+    "title": "Which software earns a second order?",
     "subject": "Foundry Ventures · Fictional strategy",
     "exhibit": [
       {
@@ -320,14 +320,14 @@
         "text": "Check whether the first sale can be repeated"
       }
     ],
-    "takeaway": "Ask the buyer and operator what changed during a normal workday and what it is worth."
+    "takeaway": "Ask the buyer what the time saved on a typical workday is worth."
   },
   "015": {
     "slide": 1,
     "layout": "split",
     "font": "serif",
     "label": "Executive scenario briefing",
-    "title": "Three choices for the next capacity decision",
+    "title": "Hire, automate or partner?",
     "subject": "Illustrative 2030 planning case",
     "exhibit": [
       {
@@ -343,14 +343,14 @@
         "text": "Define the capability and the exit terms"
       }
     ],
-    "takeaway": "Approve reversible preparation first and name the trigger for a capacity commitment."
+    "takeaway": "Agree on how long queues must persist before we bring in a partner."
   },
   "016": {
     "slide": 1,
     "layout": "folder",
     "font": "humanist",
     "label": "Claims service walkthrough",
-    "title": "The claim should point back to the policy",
+    "title": "Does the policy cover water damage?",
     "subject": "Ceramics studio example",
     "exhibit": [
       {
@@ -366,14 +366,14 @@
         "text": "Return the summary to the same customer file"
       }
     ],
-    "takeaway": "Start renewal from the saved inventory, then see whether the same record helps with a claim."
+    "takeaway": "Try filing a claim with the saved inventory. Which details would you still have to look up?"
   },
   "017": {
     "slide": 1,
     "layout": "docket",
     "font": "serif",
     "label": "Acquisition committee decision",
-    "title": "Approve confirmatory work on Beacon Pump Service",
+    "title": "Should we spend $45,000 to review Beacon?",
     "subject": "Fictional investment case",
     "exhibit": [
       {
@@ -389,14 +389,14 @@
         "text": "Specify how service calls will be covered"
       }
     ],
-    "takeaway": "Return to committee with the renewal cohort, earnings reconciliation and service continuity plan."
+    "takeaway": "Ask the deal team to explain any gap between reported earnings and recurring revenue."
   },
   "018": {
     "slide": 1,
     "layout": "photo-tall",
     "font": "grotesk",
     "label": "Repair depot engagement",
-    "title": "Find the motor that is waiting",
+    "title": "Why is this motor still waiting?",
     "subject": "Fieldwork Consulting · Sample engagement",
     "exhibit": [
       {
@@ -412,14 +412,14 @@
         "text": "Name whether the blocker is a quote, part or inspection"
       }
     ],
-    "takeaway": "Bring a single waiting unit to the first workshop and identify who can move it."
+    "takeaway": "Bring the oldest stalled job to the workshop and call the person who can release it."
   },
   "019": {
     "slide": 1,
     "layout": "photo-edge",
     "font": "serif",
     "label": "Independent business field study",
-    "title": "What fits into a working Tuesday?",
+    "title": "Where does an owner’s day go?",
     "subject": "Four fictional businesses",
     "exhibit": [
       {
@@ -435,14 +435,14 @@
         "text": "Make each trip count"
       }
     ],
-    "takeaway": "Use a second diary to test whether the workflow change truly saved time."
+    "takeaway": "Keep a second diary next Tuesday and compare time spent on the same tasks."
   },
   "020": {
     "slide": 1,
     "layout": "counters",
     "font": "mono",
     "label": "Financial literacy workshop",
-    "title": "Interest earns interest",
+    "title": "How interest grows your balance",
     "subject": "Illustrative compounding example",
     "exhibit": [
       {
@@ -458,7 +458,7 @@
         "text": "$242 when the second year includes the first year’s return"
       }
     ],
-    "takeaway": "Write your prediction before revealing the result and name the assumptions behind it.",
+    "takeaway": "Write down your estimate and the rate you used before revealing the answer.",
     "diagram": "compounding"
   },
   "021": {
@@ -466,7 +466,7 @@
     "layout": "photo-edge",
     "font": "mono",
     "label": "Manufacturing keynote",
-    "title": "The first qualified part is the milestone",
+    "title": "When can Detroit ship the first casting?",
     "subject": "Detroit Works · Fictional redevelopment",
     "exhibit": [
       {
@@ -482,14 +482,14 @@
         "text": "Follow one traveler out the loading door"
       }
     ],
-    "takeaway": "Read the first batch’s traveler before committing to more capacity."
+    "takeaway": "Review the first batch record for missed checks before adding another shift."
   },
   "022": {
     "slide": 1,
     "layout": "photo-top",
     "font": "grotesk",
     "label": "Commercial fleet reveal",
-    "title": "Design the van around the last stop",
+    "title": "Will the van finish its route on time?",
     "subject": "Motive · Fictional electric van",
     "exhibit": [
       {
@@ -505,14 +505,14 @@
         "text": "Return with a charge plan and retrievable log"
       }
     ],
-    "takeaway": "Give fleet staff one representative route to evaluate before specifying the vehicle."
+    "takeaway": "Give the fleet team a typical day’s stops, payload and return deadline."
   },
   "023": {
     "slide": 1,
     "layout": "photo-tall",
     "font": "mono",
     "label": "Precision manufacturing capability",
-    "title": "The process should outlive the first machinist",
+    "title": "Can another machinist repeat the job?",
     "subject": "Valve carrier sample order",
     "exhibit": [
       {
@@ -528,14 +528,14 @@
         "text": "Ship the evidence with the parts"
       }
     ],
-    "takeaway": "Send the sample parts and process summary together for buyer review."
+    "takeaway": "Send both samples to the buyer with the inspection results for each."
   },
   "024": {
     "slide": 1,
     "layout": "signal",
     "font": "mono",
     "label": "Production event review",
-    "title": "Explain the lost minutes on a normal shift",
+    "title": "Where did the line lose time?",
     "subject": "Packaging line event record",
     "exhibit": [
       {
@@ -551,14 +551,14 @@
         "text": "Show the history to the next shift"
       }
     ],
-    "takeaway": "Pilot on the handoff supervisors usually have to reconstruct by phone."
+    "takeaway": "Start with the delay that sends supervisors to the phone most often."
   },
   "025": {
     "slide": 1,
     "layout": "photo-top",
     "font": "grotesk",
     "label": "Lean workshop observation sheet",
-    "title": "Follow the bracket through the floor",
+    "title": "How far does one bracket travel?",
     "subject": "Material movement exercise",
     "exhibit": [
       {
@@ -574,14 +574,14 @@
         "text": "Try the same measures during changeover"
       }
     ],
-    "takeaway": "Repeat the route on a different batch before drawing a conclusion."
+    "takeaway": "Record how far the next batch travels and compare it with the first."
   },
   "026": {
     "slide": 1,
     "layout": "photo-deep",
     "font": "grotesk",
     "label": "Robotics product reveal",
-    "title": "Design for the skewed tote and the full rack",
+    "title": "What happens when a bin arrives crooked?",
     "subject": "Northstar Robotics · Fictional work cell",
     "exhibit": [
       {
@@ -597,14 +597,14 @@
         "text": "Define what happens when the rack cannot accept a tote"
       }
     ],
-    "takeaway": "Draw the next tote route and traffic before planning another cell."
+    "takeaway": "Mark where the next tote route crosses foot traffic."
   },
   "027": {
     "slide": 1,
     "layout": "blueprint",
     "font": "serif",
     "label": "Pedestrian crossing proposal",
-    "title": "Keep the yard working while people cross",
+    "title": "A pedestrian bridge over a working yard",
     "subject": "Gridform · Fictional public commission",
     "exhibit": [
       {
@@ -620,7 +620,7 @@
         "text": "Show access for inspection after opening"
       }
     ],
-    "takeaway": "Hand off the component map and inspection access for the crossing as built.",
+    "takeaway": "Give the inspection crew a marked drawing of the completed crossing.",
     "diagram": "bridge"
   },
   "028": {
@@ -628,7 +628,7 @@
     "layout": "specimen",
     "font": "serif",
     "label": "Materials lab comparison",
-    "title": "Stiffness and toughness answer different questions",
+    "title": "Which sample bends, and which resists fracture?",
     "subject": "Two equal test coupons",
     "exhibit": [
       {
@@ -644,14 +644,14 @@
         "text": "Compare energy absorbed before breaking"
       }
     ],
-    "takeaway": "Select a candidate for a spring clip and a separate candidate for a fixture, then name the missing test."
+    "takeaway": "Choose a material for each part and name the test you still need."
   },
   "029": {
     "slide": 1,
     "layout": "ticket",
     "font": "mono",
     "label": "Freight exception review",
-    "title": "A missed transfer reaches the repair bay",
+    "title": "One missed transfer costs the repair bay two hours",
     "subject": "Spare-parts crate · Illustrative route",
     "exhibit": [
       {
@@ -667,14 +667,14 @@
         "text": "Tell the repair customer what is changing"
       }
     ],
-    "takeaway": "Trace the next crate on one screen with its owner at each exchange."
+    "takeaway": "Ask the person receiving the crate to confirm the time and location."
   },
   "030": {
     "slide": 1,
     "layout": "banner",
     "font": "grotesk",
     "label": "Quality-at-the-line lesson",
-    "title": "Make the stop signal actionable",
+    "title": "Catch a loose lens before it leaves the station",
     "subject": "Jidoka training scenario",
     "exhibit": [
       {
@@ -690,7 +690,7 @@
         "text": "Agree when the team can restart"
       }
     ],
-    "takeaway": "Bring one actual abnormality back to the cell for a team walk-through.",
+    "takeaway": "Take the team to the station where the fault first appeared.",
     "diagram": "stop"
   },
   "031": {
@@ -698,7 +698,7 @@
     "layout": "folio",
     "font": "humanist",
     "label": "Outpatient appointment service",
-    "title": "Give the patient a route they can plan",
+    "title": "What Jo needs when she arrives",
     "subject": "Wellward · Fictional care journey",
     "exhibit": [
       {
@@ -714,14 +714,14 @@
         "text": "Leave one next step and a useful contact"
       }
     ],
-    "takeaway": "Walk through the plan with a patient before testing it at the front desk."
+    "takeaway": "Ask Jo to explain the plan in her own words before she leaves."
   },
   "032": {
     "slide": 4,
     "layout": "specimen",
     "font": "mono",
     "label": "Genome education exhibit",
-    "title": "The same genome can support different jobs",
+    "title": "Why cells with the same DNA do different jobs",
     "subject": "Sequence and context",
     "exhibit": [
       {
@@ -737,7 +737,7 @@
         "text": "Connect activity with the job the cell is doing"
       }
     ],
-    "takeaway": "Trace a diagram from the cell back to the sequence and name what it leaves out.",
+    "takeaway": "Point to the measurement that supports the reported difference.",
     "diagram": "genome"
   },
   "033": {
@@ -745,7 +745,7 @@
     "layout": "photo-deep",
     "font": "serif",
     "label": "Sleep education session",
-    "title": "Give an ordinary night a shape",
+    "title": "What a sleep study records",
     "subject": "An illustrative night",
     "exhibit": [
       {
@@ -761,14 +761,14 @@
         "text": "Compare the whole night before judging one moment"
       }
     ],
-    "takeaway": "Use a full-night sketch to explain the difference between a single stage and a pattern."
+    "takeaway": "Mark where a single reading would give the wrong impression about the night."
   },
   "035": {
     "slide": 2,
     "layout": "handoff",
     "font": "humanist",
     "label": "Hospital coordination proposal",
-    "title": "Confirmed departure can release the next task",
+    "title": "When a room is ready for cleaning",
     "subject": "Pulse · Fictional order handoff",
     "exhibit": [
       {
@@ -784,14 +784,14 @@
         "text": "Give the receiving team a clear duty"
       }
     ],
-    "takeaway": "Commission one handoff with its owners and check the exceptions before expanding."
+    "takeaway": "Ask the incoming shift to flag anything they still have to look up."
   },
   "036": {
     "slide": 1,
     "layout": "photo-tall",
     "font": "humanist",
     "label": "Microbial world exhibit",
-    "title": "A spoonful of water contains many ways to live",
+    "title": "Life in a spoonful of seawater",
     "subject": "Terra Lab science education",
     "exhibit": [
       {
@@ -807,14 +807,14 @@
         "text": "Ask how the organism makes a living"
       }
     ],
-    "takeaway": "Return to the first sample and describe which jobs you can infer and which require another observation."
+    "takeaway": "Choose one job you think the organisms perform and describe how you would check."
   },
   "037": {
     "slide": 1,
     "layout": "photo-edge",
     "font": "humanist",
     "label": "Community access planning",
-    "title": "Start with a trip that did not happen",
+    "title": "Why a resident missed a screening",
     "subject": "Horizon Health · Illustrative strategy",
     "exhibit": [
       {
@@ -830,14 +830,14 @@
         "text": "Choose the barrier the pilot can change"
       }
     ],
-    "takeaway": "Describe the next trip from a resident’s perspective and identify the evidence of improvement."
+    "takeaway": "Ask a resident what changed on the trip from home to the clinic."
   },
   "038": {
     "slide": 1,
     "layout": "blueprint",
     "font": "humanist",
     "label": "Movement lesson",
-    "title": "Trace the joints when a cup leaves the table",
+    "title": "How your arm lifts a cup",
     "subject": "Classroom movement study",
     "exhibit": [
       {
@@ -853,7 +853,7 @@
         "text": "Compare what changes when the cup goes back"
       }
     ],
-    "takeaway": "Have learners redraw the motion from another view and use the same terms.",
+    "takeaway": "Sketch the same movement from the side and label each joint again.",
     "diagram": "joint"
   },
   "039": {
@@ -861,7 +861,7 @@
     "layout": "ledger",
     "font": "serif",
     "label": "Research development briefing",
-    "title": "Be precise about the question each study answers",
+    "title": "What each study can establish",
     "subject": "Aster Research education",
     "exhibit": [
       {
@@ -877,14 +877,14 @@
         "text": "Keep the separate decision visible"
       }
     ],
-    "takeaway": "Share the verified result and the next open question in the same review."
+    "takeaway": "Bring the strongest result to the review alongside the question it leaves open."
   },
   "047": {
     "slide": 1,
     "layout": "photo-tall",
     "font": "serif",
     "label": "Fragrance presentation",
-    "title": "A bottle should feel right before it is opened",
+    "title": "Cabinet No. 1, before the first spray",
     "subject": "Maison Vale · Fictional fragrance",
     "exhibit": [
       {
@@ -900,14 +900,14 @@
         "text": "Use light that makes the material visible"
       }
     ],
-    "takeaway": "Stage the bottle on the actual surface where customers will meet it."
+    "takeaway": "Check the label from a shopper’s eye level under the store lights."
   },
   "048": {
     "slide": 1,
     "layout": "photo-top",
     "font": "grotesk",
     "label": "Retail concept demonstration",
-    "title": "Answer the product question where it starts",
+    "title": "Will it fit, and when can I pick it up?",
     "subject": "Market House · Fictional shop",
     "exhibit": [
       {
@@ -923,14 +923,14 @@
         "text": "Give staff a way to retrieve the same answer"
       }
     ],
-    "takeaway": "Test one product question with a customer and the person who handles follow-up."
+    "takeaway": "Trace one customer’s question from the first conversation to the reply."
   },
   "050": {
     "slide": 1,
     "layout": "photo-edge",
     "font": "grotesk",
     "label": "Public product development diary",
-    "title": "Put the first prototype in someone’s hands",
+    "title": "A desk tray shaped by its first users",
     "subject": "Chapter One · Version 0.1",
     "exhibit": [
       {
@@ -946,14 +946,14 @@
         "text": "Set a date for what changes next"
       }
     ],
-    "takeaway": "Publish the observed issue, the chosen revision and when you will test it again."
+    "takeaway": "Tell the team which change you chose and when you’ll test it again."
   },
   "052": {
     "slide": 1,
     "layout": "signal",
     "font": "mono",
     "label": "Sound interpretation lesson",
-    "title": "Read the trace before naming the sound",
+    "title": "What can a waveform tell us?",
     "subject": "Frequency · Listening exercise",
     "exhibit": [
       {
@@ -969,7 +969,7 @@
         "text": "Ask how the recording position changed the result"
       }
     ],
-    "takeaway": "Choose the next observation that would distinguish two plausible sound sources.",
+    "takeaway": "Choose a second recording position that could help rule out one source.",
     "diagram": "waveform"
   },
   "053": {
@@ -977,7 +977,7 @@
     "layout": "typecase",
     "font": "serif",
     "label": "Letterform history lesson",
-    "title": "The same words can make a different first impression",
+    "title": "One notice in three typefaces",
     "subject": "Type Foundry · Composition study",
     "exhibit": [
       {
@@ -993,7 +993,7 @@
         "text": "Make the first reading decision deliberate"
       }
     ],
-    "takeaway": "Show one announcement in two settings and ask a reader where they begin.",
+    "takeaway": "Ask a reader to point to the first words they notice in each version.",
     "diagram": "letterforms"
   },
   "055": {
@@ -1001,7 +1001,7 @@
     "layout": "photo-top",
     "font": "serif",
     "label": "Independent publisher media kit",
-    "title": "Build an issue readers will keep",
+    "title": "Why readers keep an issue of Echo",
     "subject": "Echo · Fictional publication",
     "exhibit": [
       {
@@ -1017,14 +1017,14 @@
         "text": "Give collaborators review dates and dimensions"
       }
     ],
-    "takeaway": "Give the next partner a realistic production calendar and keep room for corrections."
+    "takeaway": "Reserve time for the contributor to correct the proof before publication."
   },
   "056": {
     "slide": 1,
     "layout": "poster",
     "font": "grotesk",
     "label": "Agency portfolio",
-    "title": "The brief begins where the audience stands",
+    "title": "Three campaigns on site",
     "subject": "Studio North · Fictional casework",
     "exhibit": [
       {
@@ -1040,14 +1040,14 @@
         "text": "Run the first test where the work will live"
       }
     ],
-    "takeaway": "Bring a site image and the audience’s first question to the next client kickoff."
+    "takeaway": "Bring a photograph of the site and one question visitors ask when they arrive."
   },
   "057": {
     "slide": 14,
     "layout": "counters",
     "font": "grotesk",
     "label": "Motion design workshop",
-    "title": "Timing changes what the audience can read",
+    "title": "How much time do readers need?",
     "subject": "One shape, different timing",
     "exhibit": [
       {
@@ -1063,7 +1063,7 @@
         "text": "Hold the state long enough to understand it"
       }
     ],
-    "takeaway": "Replay the same movement at two timings and verify the final state with motion off.",
+    "takeaway": "Turn motion off. Can you still tell where the square ended up?",
     "diagram": "motion"
   },
   "059": {
@@ -1071,7 +1071,7 @@
     "layout": "photo-deep",
     "font": "mono",
     "label": "Independent release planning",
-    "title": "Separate a full room from a funded next release",
+    "title": "Will the show pay for the record?",
     "subject": "New Wave · Illustrative record release",
     "exhibit": [
       {
@@ -1087,14 +1087,14 @@
         "text": "Record what is held and what remains payable"
       }
     ],
-    "takeaway": "Decide what the next record can afford after agreed payments, not from attendance alone."
+    "takeaway": "List unpaid bills and unsold records before setting the next recording budget."
   },
   "060": {
     "slide": 1,
     "layout": "folder",
     "font": "mono",
     "label": "Digital preservation proposal",
-    "title": "A saved map should still tell the story",
+    "title": "What remains when the festival site closes?",
     "subject": "Neighborhood festival example",
     "exhibit": [
       {
@@ -1110,14 +1110,14 @@
         "text": "Make the changed parade route findable"
       }
     ],
-    "takeaway": "Ask a reader to reconstruct the event from the preserved materials."
+    "takeaway": "Give a new reader the archive and ask them to draw the route."
   },
   "061": {
     "slide": 4,
     "layout": "photo-tall",
     "font": "grotesk",
     "label": "Architecture portfolio briefing",
-    "title": "Design the room to work from both sides",
+    "title": "Two windows, two views",
     "subject": "Habitat · Fictional commissions",
     "exhibit": [
       {
@@ -1133,14 +1133,14 @@
         "text": "Show how closing and maintenance work"
       }
     ],
-    "takeaway": "Start the next brief with one ordinary weekday and mark the moments people need space."
+    "takeaway": "Mark the places where two people need to pass on a busy morning."
   },
   "062": {
     "slide": 2,
     "layout": "field",
     "font": "mono",
     "label": "Walkability proposal",
-    "title": "Walk the errand with the people who make it",
+    "title": "Walk the route with residents",
     "subject": "Eastbank · Illustrative crossing",
     "exhibit": [
       {
@@ -1156,7 +1156,7 @@
         "text": "Show what a better crossing must prove"
       }
     ],
-    "takeaway": "Walk the grocery-to-library route with a resident before choosing the final section.",
+    "takeaway": "Record where someone carrying groceries has to pause or change course.",
     "diagram": "crossing"
   },
   "065": {
@@ -1164,7 +1164,7 @@
     "layout": "blueprint",
     "font": "mono",
     "label": "District growth review",
-    "title": "A tower plan has to work at street level",
+    "title": "What happens at the tower entrance?",
     "subject": "Rook Harbor · Fictional scenario",
     "exhibit": [
       {
@@ -1180,14 +1180,14 @@
         "text": "Allow for waiting, errands and a child pickup"
       }
     ],
-    "takeaway": "Run the same door-to-kitchen route across the scenarios with the housing count held constant."
+    "takeaway": "Keep the housing count the same and time the walk to each kitchen."
   },
   "069": {
     "slide": 1,
     "layout": "photo-deep",
     "font": "mono",
     "label": "Adaptive reuse research",
-    "title": "Keep what still works in the old building",
+    "title": "Which parts of the building can stay?",
     "subject": "Rebuild · Fictional reuse study",
     "exhibit": [
       {
@@ -1203,14 +1203,14 @@
         "text": "Test a suitable area with permission"
       }
     ],
-    "takeaway": "Use a reversible pilot to learn how people arrive and which existing features support the use."
+    "takeaway": "Ask visitors where they got lost and what helped them find the entrance."
   },
   "070": {
     "slide": 2,
     "layout": "blueprint",
     "font": "mono",
     "label": "Structural mechanics lesson",
-    "title": "Label the forces before doing the arithmetic",
+    "title": "Which forces act on the bridge?",
     "subject": "Classroom bridge demonstrator",
     "exhibit": [
       {
@@ -1226,7 +1226,7 @@
         "text": "Predict how reactions change with load position"
       }
     ],
-    "takeaway": "Compare a drawn prediction with a measured classroom demonstration.",
+    "takeaway": "Measure the result and mark where it differs from your sketch.",
     "diagram": "load"
   },
   "071": {
@@ -1234,7 +1234,7 @@
     "layout": "photo-edge",
     "font": "humanist",
     "label": "Founding school open house",
-    "title": "What does a useful school morning look like?",
+    "title": "A morning of fieldwork and quiet study",
     "subject": "Tomorrow School · Fictional model",
     "exhibit": [
       {
@@ -1250,14 +1250,14 @@
         "text": "Capture the individual student’s next step"
       }
     ],
-    "takeaway": "Invite families to try the mapping lesson and inspect a sample portfolio."
+    "takeaway": "Invite families to follow the map and compare it with a student’s field notes."
   },
   "072": {
     "slide": 1,
     "layout": "typecase",
     "font": "mono",
     "label": "Computing history exhibition",
-    "title": "Follow the instructions through the machine",
+    "title": "From punched cards to phone screens",
     "subject": "Museum exhibition",
     "exhibit": [
       {
@@ -1273,7 +1273,7 @@
         "text": "Ask who can change the instructions now"
       }
     ],
-    "takeaway": "Pick a device and classify what it stores, requests and lets a user change.",
+    "takeaway": "Choose one phone app. Which features still work when you go offline?",
     "diagram": "computing"
   },
   "073": {
@@ -1281,7 +1281,7 @@
     "layout": "folder",
     "font": "humanist",
     "label": "Curriculum platform proposal",
-    "title": "A missed day should still leave a lesson a student can use",
+    "title": "A lesson students can finish after an absence",
     "subject": "Open Classroom · Fictional proposal",
     "exhibit": [
       {
@@ -1297,14 +1297,14 @@
         "text": "Provide the same work in print"
       }
     ],
-    "takeaway": "Test one lesson using a browser, an assistive reading setup and paper."
+    "takeaway": "Ask three learners to complete the same task online, with a screen reader and on paper."
   },
   "075": {
     "slide": 1,
     "layout": "ticket",
     "font": "humanist",
     "label": "Street-use service proposal",
-    "title": "Answer the permit question before showing the form",
+    "title": "Does the event need a street permit?",
     "subject": "Civic Lab · Fictional public service",
     "exhibit": [
       {
@@ -1320,14 +1320,14 @@
         "text": "Give applicants a record that works by phone"
       }
     ],
-    "takeaway": "Keep phone and counter help available during the pilot and rehearse an online outage."
+    "takeaway": "Have a staff member take a test application by phone while the site is offline."
   },
   "076": {
     "slide": 2,
     "layout": "counters",
     "font": "humanist",
     "label": "Independent study workshop",
-    "title": "Try to remember before checking the page",
+    "title": "What can you recall?",
     "subject": "Retrieval practice",
     "exhibit": [
       {
@@ -1343,14 +1343,14 @@
         "text": "Compare and set the next practice time"
       }
     ],
-    "takeaway": "Schedule the first unassisted check before leaving the workshop."
+    "takeaway": "Put a time on the calendar to try the task without help."
   },
   "077": {
     "slide": 1,
     "layout": "photo-deep",
     "font": "humanist",
     "label": "Ocean science classroom",
-    "title": "Follow the light down through the ocean",
+    "title": "How sunlight shapes ocean life",
     "subject": "Water-column lesson",
     "exhibit": [
       {
@@ -1366,14 +1366,14 @@
         "text": "Ask how organisms and instruments supply light"
       }
     ],
-    "takeaway": "Ask learners to rebuild the depth diagram from memory and explain their observations."
+    "takeaway": "Sketch the zones from memory and give one observation that distinguishes each."
   },
   "078": {
     "slide": 1,
     "layout": "terminal",
     "font": "mono",
     "label": "Inclusive product testing keynote",
-    "title": "Test the whole library booking",
+    "title": "Can everyone book a library room?",
     "subject": "Accessible booking walkthrough",
     "exhibit": [
       {
@@ -1389,14 +1389,14 @@
         "text": "See a status and learn how to cancel"
       }
     ],
-    "takeaway": "Save the steps, expected confirmation and cancellation path for future regression checks."
+    "takeaway": "Save the booking confirmation and the steps you took to cancel."
   },
   "080": {
     "slide": 1,
     "layout": "letter",
     "font": "serif",
     "label": "Community annual report",
-    "title": "Show who reached the program and who could not",
+    "title": "Who could take part at Bridge Room?",
     "subject": "Bridge Room · Illustrative impact report",
     "exhibit": [
       {
@@ -1412,14 +1412,14 @@
         "text": "Choose which part of the service should grow"
       }
     ],
-    "takeaway": "Discuss the proposed schedule alongside the impact dashboard and accounting detail."
+    "takeaway": "Ask residents which course they would expand within the available budget."
   },
   "082": {
     "slide": 1,
     "layout": "field",
     "font": "mono",
     "label": "Marine energy briefing",
-    "title": "The current comes before the turbine",
+    "title": "Can this passage support a tidal pilot?",
     "subject": "Tidal · Fictional siting proposal",
     "exhibit": [
       {
@@ -1435,14 +1435,14 @@
         "text": "Bring local partners into the permission decision"
       }
     ],
-    "takeaway": "Set the evidence and operating conditions before asking for a demonstration."
+    "takeaway": "Agree with local partners on where and when to measure the current."
   },
   "084": {
     "slide": 3,
     "layout": "specimen",
     "font": "mono",
     "label": "Carbon cycle education",
-    "title": "Follow one leaf through a year",
+    "title": "A year in the life of a leaf",
     "subject": "Stocks and flows",
     "exhibit": [
       {
@@ -1458,14 +1458,14 @@
         "text": "State which reservoir you are measuring"
       }
     ],
-    "takeaway": "Change one flow in the teaching example and explain the net change and measurement needs."
+    "takeaway": "Increase one flow by a unit and calculate how much the leaf keeps."
   },
   "085": {
     "slide": 1,
     "layout": "signal",
     "font": "mono",
     "label": "Utility infrastructure proposal",
-    "title": "Read the feeder across a full day",
+    "title": "One feeder, two districts",
     "subject": "TerraGrid · Fictional shared feeder",
     "exhibit": [
       {
@@ -1481,7 +1481,7 @@
         "text": "Tie the pilot to usable capacity and reliable operation"
       }
     ],
-    "takeaway": "Use the pilot to verify both service duration and reliability before selecting equipment.",
+    "takeaway": "Record how long the equipment delivers the required output on each run.",
     "diagram": "feeder"
   },
   "087": {
@@ -1489,7 +1489,7 @@
     "layout": "photo-tall",
     "font": "humanist",
     "label": "Circular product strategy",
-    "title": "A repairable chair needs a service path",
+    "title": "Can the service team repair this chair?",
     "subject": "Second Life · Illustrative product",
     "exhibit": [
       {
@@ -1505,14 +1505,14 @@
         "text": "Test the instructions with a real team"
       }
     ],
-    "takeaway": "Pilot one documented spare and watch service teams complete repeat repairs."
+    "takeaway": "Have a second technician repeat the repair using only the spare and its instructions."
   },
   "089": {
     "slide": 1,
     "layout": "field",
     "font": "humanist",
     "label": "Ocean observation keynote",
-    "title": "A drifting instrument makes the ocean’s movement visible",
+    "title": "How a drifting float reveals ocean currents",
     "subject": "Blue Planet · Imagined voyage",
     "exhibit": [
       {
@@ -1528,14 +1528,14 @@
         "text": "Compare observations across times and places"
       }
     ],
-    "takeaway": "Ask which observations separate changes in heat, motion and life."
+    "takeaway": "Pick a depth and name the measurements that distinguish warming from water movement."
   },
   "090": {
     "slide": 1,
     "layout": "lineup",
     "font": "mono",
     "label": "Community outage exercise",
-    "title": "Choose the services that need to stay available",
+    "title": "Which services must stay open during an outage?",
     "subject": "Moss Junction · Fictional scenario",
     "exhibit": [
       {
@@ -1551,14 +1551,14 @@
         "text": "Name who can reach the shared room and who needs transport"
       }
     ],
-    "takeaway": "Bring a verified demand profile to the community, designers and utility before selecting equipment."
+    "takeaway": "Ask the utility and community partners to check when demand peaks."
   },
   "091": {
     "slide": 6,
     "layout": "banner",
     "font": "grotesk",
     "label": "Coaching workshop",
-    "title": "Train the part of the lap where rhythm changes",
+    "title": "How track conditions affect lap times",
     "subject": "Velocity · Practice review",
     "exhibit": [
       {
@@ -1574,7 +1574,7 @@
         "text": "Choose one observable cue"
       }
     ],
-    "takeaway": "Save the video with the date, conditions and cue so the next session is comparable.",
+    "takeaway": "Label the video with the date, conditions and coaching cue for the next session.",
     "diagram": "track"
   },
   "092": {
@@ -1582,7 +1582,7 @@
     "layout": "photo-deep",
     "font": "grotesk",
     "label": "Sports operations strategy",
-    "title": "A good matchday begins before the turnstile",
+    "title": "Can a first-time fan find a seat?",
     "subject": "Port City Breakers · Fictional club",
     "exhibit": [
       {
@@ -1598,14 +1598,14 @@
         "text": "Connect each investment with something observed on matchday"
       }
     ],
-    "takeaway": "Run the route with a new visitor and record the first sign or instruction that fails."
+    "takeaway": "Walk the route with a first-time visitor and note where they ask for directions."
   },
   "096": {
     "slide": 1,
     "layout": "photo-edge",
     "font": "serif",
     "label": "Travel essay",
-    "title": "Follow the road by the texture of a day",
+    "title": "From the Great Lakes to the Pacific",
     "subject": "An imagined Great Lakes to Pacific drive",
     "exhibit": [
       {
@@ -1621,14 +1621,14 @@
         "text": "End at the seawall and trace the route from memory"
       }
     ],
-    "takeaway": "Name one stop worth staying for before adding another mile."
+    "takeaway": "Pick one stop where you would trade another mile for another hour."
   },
   "100": {
     "slide": 1,
     "layout": "photo-deep",
     "font": "serif",
     "label": "Design showcase keynote",
-    "title": "Start with the person trying to get home",
+    "title": "Can Jules catch the last bus home?",
     "subject": "Jules · Fictional evening commute",
     "exhibit": [
       {
@@ -1644,6 +1644,6 @@
         "text": "Keep the field notes beside the result"
       }
     ],
-    "takeaway": "End with one decision the audience can inspect and the evidence they can take with them."
+    "takeaway": "Add the inspector’s name and the date of the first evening check to the work order."
   }
 }

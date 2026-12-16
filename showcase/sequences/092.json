@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A ticket starts a chain of decisions",
+    "slide": "What fans need after buying a ticket",
     "label": "Follow the same ticket before and after entry",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Build around the half-hour wave",
+    "slide": "When most fans arrive",
     "label": "Turn one arrival count into a realistic rehearsal",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Design for two different regulars",
+    "slide": "Two regulars with different needs",
     "label": "Compare familiar standing with a reliable quiet route",
     "transition": "dissolve",
     "steps": [

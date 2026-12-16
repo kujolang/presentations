@@ -1,167 +1,167 @@
 {
   "100": {
-    "The diagram marks a place to act": "stop-plan",
-    "Let the place keep talking": "display"
+    "Where the repair belongs": "stop-plan",
+    "What the evening visit reveals": "display"
   },
   "096": {
-    "The borrowed atlas": "atlas",
-    "How the plains make room": "elevators",
-    "What gets carried forward": "keepsakes"
+    "A map borrowed for the trip": "atlas",
+    "Grain elevators on the horizon": "elevators",
+    "Keepsakes from the road": "keepsakes"
   },
   "047": {
-    "The cap gets its own frame": "cap",
-    "The package opens in one direction": "box",
-    "Place the objects in reach": "objects",
-    "Paper can set the tempo": "card",
-    "Leave the light on the object": "art"
+    "The shape and finish of the cap": "cap",
+    "How the box opens": "box",
+    "Three objects within reach": "objects",
+    "How the paper guides the opening": "card",
+    "How the display frames the bottle": "art"
   },
   "003": {
-    "A finding needs a reason": "evidence",
-    "Three teams share the result": "recipients",
-    "The freight invoice that reached three desks": "story"
+    "Trace each finding to a document": "evidence",
+    "Who needs the decision?": "recipients",
+    "Should we pay this freight fee?": "story"
   },
   "008": {
-    "Place a boundary on ownership": "ownership",
-    "Separate migration from deployment": "migration",
-    "Assign the platform contract": "platform-contract",
-    "Schedule removal of the old path": "retire-path"
+    "Who owns each service?": "ownership",
+    "Move traffic after deployment": "migration",
+    "Who maintains the shared platform?": "platform-contract",
+    "When can we retire the old route?": "retire-path"
   },
   "065": {
-    "Draw the floodable edge first": "flood-edge",
-    "Put the tower on the ground": "ground-floor",
-    "Scenario B shares the line": "station-streets"
+    "Where flooding limits construction": "flood-edge",
+    "What happens at the tower entrance?": "ground-floor",
+    "Plan B puts homes near three stations": "station-streets"
   },
   "072": {
-    "Take a card in your hand": "punched-card",
-    "A wired program has a geography": "wired-program",
-    "Memory changes its materials": "memory-materials",
-    "Disks move the project between sessions": "removable-disk",
-    "The server room never left": "server-room"
+    "How a card stores a pattern": "punched-card",
+    "Where wires held the program": "wired-program",
+    "The materials that stored a bit": "memory-materials",
+    "How a disk saved the day’s work": "removable-disk",
+    "What still runs in a server room": "server-room"
   },
   "017": {
-    "The business in one job": "pump",
-    "Show the earnings bridge": "earnings",
-    "Track the source of price changes": "price-shift",
-    "Ask what the seller will retain": "retained-assets"
+    "What Beacon does on a service call": "pump",
+    "How adjustments affect earnings": "earnings",
+    "Why prices changed": "price-shift",
+    "What stays with the seller?": "retained-assets"
   },
   "021": {
-    "The plan begins with an object": "casting",
-    "Photograph the work in progress": "fixture"
+    "What the customer needs us to make": "casting",
+    "What each production photo records": "fixture"
   },
   "040": {
-    "Wait for another crossing": "crossing",
-    "Let starlight skim the atmosphere": "atmosphere",
-    "Compare light in and out of transit": "spectrum"
+    "When will the next transit occur?": "crossing",
+    "How light passes through an atmosphere": "atmosphere",
+    "Starlight during and between transits": "spectrum"
   },
   "057": {
-    "Carry an accent across a cut": "match-cut"
+    "How color links two shots": "match-cut"
   },
   "058": {
-    "The lane belongs to deliveries": "delivery",
-    "The corner changes at the school bell": "crosswalk",
-    "Rain relocates the evening": "rain"
+    "Delivery time in the lane": "delivery",
+    "The corner after school": "crosswalk",
+    "Where people gather in the rain": "rain"
   },
   "089": {
-    "Feel the change beneath the surface": "thermocline",
-    "Follow a deep water mass": "deep-circulation",
-    "Let a float build the middle view": "float-cycle"
+    "What changes below the surface?": "thermocline",
+    "Where deep water travels": "deep-circulation",
+    "What the float records between ship visits": "float-cycle"
   },
   "037": {
-    "Put appointment supply on the same page": "population",
-    "Draw the missed trip": "story"
+    "When appointments and buses line up": "population",
+    "Why a resident missed a screening": "story"
   },
   "039": {
-    "Name the question under study": "early-signal"
+    "What each study can establish": "early-signal"
   },
   "061": {
-    "Put borrowed light to work": "borrowed-light",
-    "A room with two fronts": "art"
+    "How daylight reaches an interior room": "borrowed-light",
+    "Two windows, two views": "art"
   },
   "067": {
-    "Treat the enclosed phase as a milestone": "art"
+    "When the building is weathertight": "art"
   },
   "073": {
-    "Design around the pause": "library-study"
+    "How students pick up where they stopped": "library-study"
   },
   "079": {
-    "Let the front door explain the building": "front-room"
+    "What visitors can find from the entrance": "front-room"
   },
   "080": {
-    "Follow one composite household": "bridge-room"
+    "One household’s experience": "bridge-room"
   },
   "097": {
-    "One menu, several useful limits": "menu-card"
+    "How much variety can the kitchen handle?": "menu-card"
   },
   "101": {
-    "Time work around trading": "retail",
-    "Give each unit a record": "gauges",
-    "A service visit with clear scope": "filters",
-    "Compare two service plans": "airflow",
-    "Agree on the decision before repairs": "access",
-    "Leave a record the next shift can use": "office",
-    "Book the site walk": "handback"
+    "When can we work on the roof?": "retail",
+    "A service history for every unit": "gauges",
+    "What a routine visit covers": "filters",
+    "Seasonal visits or ongoing service?": "airflow",
+    "You approve repairs before we start": "access",
+    "What the opening manager needs to know": "office",
+    "Choose a time for the site visit": "handback"
   },
   "102": {
-    "Tell us what the shift is seeing": "van",
-    "Trace the fault to the affected branch": "leak",
-    "Agree on the water interruption": "isolate",
-    "Choose the service window": "schedule",
-    "Check the affected fixture before handover": "proof",
-    "Prevent repeat call-outs": "meter",
-    "Schedule the first walk-through": "reopen"
+    "What to tell our dispatcher": "van",
+    "What our technician can confirm": "leak",
+    "When can the kitchen pause water use?": "isolate",
+    "A planned visit or the earliest assessment?": "schedule",
+    "We check the fixture with your shift lead": "proof",
+    "How we track recurring leaks": "meter",
+    "What we need to prepare a quote": "reopen"
   },
   "019": {
-    "One business, four Tuesdays": "campaign"
+    "Where does an owner’s day go?": "campaign"
   },
   "022": {
-    "The last delivery sets the brief": "campaign"
+    "Will the van finish its route on time?": "campaign"
   },
   "023": {
-    "The part one customer could not replace": "campaign"
+    "Can another machinist repeat the job?": "campaign"
   },
   "026": {
-    "Move a bin without losing sight of the work": "campaign"
+    "What happens when a bin arrives crooked?": "campaign"
   },
   "050": {
-    "Version 0.1 is on the table": "campaign"
+    "A desk tray shaped by its first users": "campaign"
   },
   "055": {
-    "One subject covers the table": "campaign"
+    "Why readers keep an issue of Echo": "campaign"
   },
   "069": {
-    "The working life left in a building": "campaign"
+    "Which parts of the building can stay?": "campaign"
   },
   "012": {
-    "The first paycheck should make sense": "story"
+    "How much can Dani spend after rent?": "story"
   },
   "014": {
-    "An operating fund for physical work": "story"
+    "Which software earns a second order?": "story"
   },
   "018": {
-    "The repair that disappears in a queue": "story"
+    "Why is this motor still waiting?": "story"
   },
   "025": {
-    "Follow the bracket": "story"
+    "How far does one bracket travel?": "story"
   },
   "033": {
-    "An ordinary night in cross section": "story"
+    "What a sleep study records": "story"
   },
   "036": {
-    "A teaspoon of blue": "story"
+    "Life in a spoonful of seawater": "story"
   },
   "048": {
-    "The shop begins with a product question": "story"
+    "Will it fit, and when can I pick it up?": "story"
   },
   "059": {
-    "Start with one fictional release": "story"
+    "Will the show pay for the record?": "story"
   },
   "071": {
-    "Begin with a school day worth repeating": "story"
+    "A morning of fieldwork and quiet study": "story"
   },
   "087": {
-    "Begin with a chair built to be used again": "story"
+    "Can the service team repair this chair?": "story"
   },
   "092": {
-    "Start the season outside the gate": "story"
+    "Can a first-time fan find a seat?": "story"
   }
 }

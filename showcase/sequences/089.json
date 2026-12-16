@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Follow a deep water mass",
+    "slide": "Where deep water travels",
     "label": "Surface transport, sinking, and return",
     "steps": [
       {
@@ -34,7 +34,7 @@
     "marker": "Illustrative water parcel"
   },
   {
-    "slide": "Find the edge of useful sunlight",
+    "slide": "How far sunlight reaches",
     "label": "Follow the change in usable light",
     "steps": [
       {
@@ -68,7 +68,7 @@
     "marker": "Depth being viewed"
   },
   {
-    "slide": "Let a float build the middle view",
+    "slide": "What the float records between ship visits",
     "label": "Three acts in one Argo-style profile",
     "steps": [
       {

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Draw the decision at the right size",
+    "slide": "A sign at walking distance",
     "label": "Move the same route across two sizes",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Let the system accept exceptions",
+    "slide": "When a title needs extra space",
     "label": "Replace a changed program without rebuilding the identity",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Use motion to transfer attention",
+    "slide": "Where the moving poster draws the eye",
     "label": "Let the square guide attention then come to rest",
     "transition": "push",
     "steps": [

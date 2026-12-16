@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Walk to the first junction together",
+    "slide": "Where the group makes its first choice",
     "label": "Trace a route a beginner can learn during the trip",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Let weather choose the route",
+    "slide": "How weather changes the day",
     "label": "Rehearse where a route can change",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Make the kit list concrete",
+    "slide": "What to bring and what we provide",
     "label": "Separate what is loaned, brought and weather-dependent",
     "transition": "wipe",
     "steps": [

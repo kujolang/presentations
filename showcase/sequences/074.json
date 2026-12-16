@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Map the places water is collected",
+    "slide": "Where households collect water",
     "label": "Show both the network and the walk to it",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Pipe and access check"
   },
   {
-    "slide": "Fund the system and its care",
+    "slide": "What it costs to keep water flowing",
     "label": "Budget for setup and care after the ribbon",
     "transition": "dissolve",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Ask the operators for a trial report",
+    "slide": "What operators learned in the trial",
     "label": "Follow one issue through local operations",
     "transition": "cut",
     "steps": [

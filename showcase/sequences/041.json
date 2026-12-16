@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A refill that needs little explanation",
+    "slide": "How the refill fits",
     "label": "Match the vessel, then check the label",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "The case should open into a fixture",
+    "slide": "A shipping case that doubles as a display",
     "label": "Remove the top and preserve the divider",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Follow the bottle after checkout",
+    "slide": "What happens when the bottle runs low?",
     "label": "Count the original kit and each later refill",
     "transition": "wipe",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Start with the arrangement",
+    "slide": "How the layers fit together",
     "label": "Carry layers that match the route",
     "transition": "dissolve",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Crew position"
   },
   {
-    "slide": "A pocket where the map belongs",
+    "slide": "A map within reach",
     "label": "Place the map above the loaded hip belt",
     "transition": "wipe",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Use a field test with familiar work",
+    "slide": "How a trail crew tests the clothing",
     "label": "Record where actual tasks change the layers",
     "transition": "cut",
     "steps": [

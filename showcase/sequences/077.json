@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Follow light as it thins",
+    "slide": "Why light fades with depth",
     "label": "Follow the usable light, then the trace that is left",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Illustrative point of observation"
   },
   {
-    "slide": "Up at night, down by day",
+    "slide": "Why animals rise at night",
     "label": "Trace one possible daily movement",
     "transition": "push",
     "steps": [
@@ -70,7 +70,7 @@
     "marker": "One migrating animal"
   },
   {
-    "slide": "Compare a vent community",
+    "slide": "How life near a vent gets energy",
     "label": "Connect vent chemistry to an ecosystem",
     "transition": "dissolve",
     "steps": [

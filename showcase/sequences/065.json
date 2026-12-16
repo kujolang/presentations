@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Hold the program constant",
+    "slide": "The same housing target in every plan",
     "label": "One housing program, three footprints",
     "steps": [
       {
@@ -21,7 +21,7 @@
     ]
   },
   {
-    "slide": "Trace one delivery",
+    "slide": "How a delivery reaches the door",
     "label": "Follow a parcel and two competing trips",
     "steps": [
       {
@@ -55,7 +55,7 @@
     "marker": "Parcel position"
   },
   {
-    "slide": "Watch one stop grow",
+    "slide": "What changes around one station?",
     "label": "Open the station route before closing the frontage",
     "steps": [
       {
@@ -76,7 +76,7 @@
     ]
   },
   {
-    "slide": "What does 2040 feel like at 5:40?",
+    "slide": "The trip home at 5:40",
     "label": "A weekday lasts beyond the drawing",
     "marker": "Traveler on the common path",
     "steps": [

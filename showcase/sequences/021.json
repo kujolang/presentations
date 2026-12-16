@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Carry the casting through the plant",
+    "slide": "How the casting moves through the plant",
     "label": "See one housing become a traceable product",
     "steps": [
       {
@@ -44,7 +44,7 @@
     "marker": "Housing bearing seat"
   },
   {
-    "slide": "Plan a stop before production",
+    "slide": "When to stop the line",
     "label": "Resolve an out-of-range part without losing the record",
     "steps": [
       {
@@ -66,7 +66,7 @@
     "transition": "cut"
   },
   {
-    "slide": "Prove one whole batch",
+    "slide": "Can an entire batch pass inspection?",
     "label": "Trace one lot from its receipt to shipment",
     "steps": [
       {

@@ -173,7 +173,7 @@ export function registryEntry(deck) {
     cover: '/assets/catalog/' + deck.slug + '.svg', coverAlt: 'Cover of ' + deck.title,
     route: '/' + deck.slug + '/', reading: '/' + deck.slug + '/reading/', print: '/' + deck.slug + '/print/',
     motionIntensity: deck.length === 'Flagship' ? 'High' : 'Moderate', interactive: deck.interactive,
-    dataVisualization: deck.data, featured: deck.featured, fictional: /fictional|illustrative|synthetic|simulated/i.test(deck.brief + " " + deck.slides.map(slide => slide.body).join(" ")),
+    dataVisualization: deck.data, featured: deck.featured, fictional: deck.fictional === true || /fictional|illustrative|synthetic|simulated/i.test(deck.brief + " " + deck.slides.map(slide => slide.body).join(" ")),
     sources: deck.sources, assets: ['cover-' + deck.id, ...deckArtwork(deck).map(({art}) => art.suffix + '-' + deck.id)],
     review: deck.review, publication: eligibleForPublication(deck) ? 'eligible' : 'preview',
   };

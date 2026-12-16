@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Wait for another crossing",
+    "slide": "When will the next transit occur?",
     "label": "Match the planet position to the observed light level",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Illustrated planet position"
   },
   {
-    "slide": "Let starlight skim the atmosphere",
+    "slide": "How light passes through an atmosphere",
     "label": "Connect grazing starlight to a measured spectrum",
     "transition": "dissolve",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Keep three bins open",
+    "slide": "Which explanations still fit?",
     "label": "Revisit an interpretation when a new observation arrives",
     "transition": "cut",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "The diagram marks a place to act",
+    "slide": "Where the repair belongs",
     "label": "Follow the crossing to the timetable",
     "transition": "wipe",
     "marker": "Rider position",
@@ -35,7 +35,7 @@
     ]
   },
   {
-    "slide": "Let the place keep talking",
+    "slide": "What the evening visit reveals",
     "label": "Three sightlines around the same stop",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Another late shift",
+    "slide": "Jules returns after another shift",
     "label": "A return after the trial fitting turns",
     "transition": "dissolve",
     "steps": [

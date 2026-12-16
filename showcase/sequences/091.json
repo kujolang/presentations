@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Put the clock in the right place",
+    "slide": "Where each split starts and ends",
     "label": "Time separate sections of the same lap",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Read the splits as a conversation",
+    "slide": "Where the two laps diverge",
     "label": "Compare two identical totals on one shared clock",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Start with the video at normal speed",
+    "slide": "What the coach sees at full speed",
     "label": "Read one movement cue without changing the camera",
     "transition": "push",
     "steps": [

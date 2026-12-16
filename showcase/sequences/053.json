@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Metal letters move between pages",
+    "slide": "How printers reused individual letters",
     "label": "Reuse movable sorts across two lines",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Put the type off center",
+    "slide": "What changes when type moves off center?",
     "label": "See how a left anchor changes the reading path",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Letters can respond to context",
+    "slide": "How neighboring letters affect the shape",
     "label": "Compare a weight axis without moving the specimen",
     "transition": "dissolve",
     "steps": [

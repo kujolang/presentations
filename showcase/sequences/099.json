@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Draw approaches at walking speed",
+    "slide": "What pedestrians see on the approach",
     "label": "Read the plaza from three street approaches",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "The concourse works in two directions",
+    "slide": "How crowds move in both directions",
     "label": "Compare arrival, interval and departure on the same plan",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Wheelchair locations serve a range of budgets",
+    "slide": "Wheelchair spaces at different prices",
     "label": "Walk the same view reference across three sections",
     "transition": "wipe",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Make an aisle map",
+    "slide": "Where staff cross the aisle",
     "label": "Trace the bracket through the floor",
     "transition": "push",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Bracket position"
   },
   {
-    "slide": "Compare two arrangements",
+    "slide": "Which layout cuts travel?",
     "label": "Change the reach before changing the rule",
     "transition": "wipe",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Repeat with a different bracket",
+    "slide": "Test the layout on a second part",
     "label": "Try the same arrangement under new work",
     "transition": "cut",
     "steps": [

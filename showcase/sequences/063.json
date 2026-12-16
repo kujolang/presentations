@@ -1,6 +1,6 @@
 [
   {
-    "slide": "See who already pays rent",
+    "slide": "Where the rental income comes from",
     "label": "Separate rented space from vacant space",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Bridge the first year's operations",
+    "slide": "First-year income after expenses",
     "label": "Bridge illustrative effective income to operating income",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Model a slow leasing case",
+    "slide": "What if the empty floor leases slowly?",
     "label": "Compare base and slow leasing on a common scale",
     "transition": "dissolve",
     "steps": [

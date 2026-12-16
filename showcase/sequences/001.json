@@ -1,6 +1,6 @@
 [
   {
-    "slide": "The seam between teams",
+    "slide": "Where the installation notice gets lost",
     "label": "Give an approved task a destination",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Branch without guessing",
+    "slide": "Two stores can open while one waits",
     "label": "Keep independent store launches moving",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     "marker": "Current routing decision"
   },
   {
-    "slide": "What the coordinator sees",
+    "slide": "Start the day with overdue replies",
     "label": "Repair the exception queue before morning dispatch",
     "transition": "push",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A release date drives the sequence",
+    "slide": "Working back from release day",
     "label": "Make fulfillment visible before announcing a release",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Stage receipts can help fund the run",
+    "slide": "What the show contributes",
     "label": "Show how the funding gap is calculated",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Try the alternate release plan",
+    "slide": "What a smaller run changes",
     "label": "Choose according to upfront risk and expected sales",
     "transition": "cut",
     "steps": [

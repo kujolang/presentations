@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A capture has a date",
+    "slide": "When did the archive save this page?",
     "label": "Read the page as a dated record",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "A page depends on other files",
+    "slide": "Which files make the map work?",
     "label": "Distinguish HTML from the resources it needs",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Look for the missing turn",
+    "slide": "Which turn is missing from the saved map?",
     "label": "Find the route detail the existing replay missed",
     "transition": "push",
     "steps": [

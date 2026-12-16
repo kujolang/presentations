@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Express the job as an event",
+    "slide": "What the cleaning team receives",
     "label": "Trace one room-cleaning request through its states",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Design the paper fallback first",
+    "slide": "How staff work during an outage",
     "label": "Move the active queue through a controlled feed outage",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Compare transitions, not just a mean",
+    "slide": "Where handoffs take longest",
     "label": "Read the handoff by its component waits",
     "transition": "dissolve",
     "steps": [

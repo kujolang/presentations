@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Participation depends on understanding",
+    "slide": "What volunteers need to understand",
     "label": "Separate receiving information from choosing to enroll",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Comparison clarifies the result",
+    "slide": "What the comparison group tells us",
     "label": "Answer one question under documented comparison rules",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Review includes the entire record",
+    "slide": "What reviewers examine",
     "label": "Distinguish clinical evidence from a regulatory decision",
     "transition": "cut",
     "steps": [

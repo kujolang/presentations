@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A screen may be the second view",
+    "slide": "How riders get the same information",
     "label": "Publish one timetable in several usable forms",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Distinguish service time from update time",
+    "slide": "When does the bus arrive?",
     "label": "Help readers see two different clocks",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Explain a temporary stop clearly",
+    "slide": "Where to board during a detour",
     "label": "Show a temporary detour from the original route",
     "transition": "wipe",
     "steps": [

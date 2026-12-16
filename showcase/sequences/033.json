@@ -1,6 +1,6 @@
 [
   {
-    "slide": "The clock keeps a separate schedule",
+    "slide": "How the body clock tracks time",
     "label": "Compare time awake with time of day",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "A cycle repeats with variation",
+    "slide": "How cycles change through the night",
     "label": "Read repeating stages across an illustrative night",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Move one night by three hours",
+    "slide": "A bedtime three hours later",
     "label": "Keep duration fixed and move the sleep window",
     "transition": "wipe",
     "steps": [

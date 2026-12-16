@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Draw the service yard in section",
+    "slide": "How much clearance do vehicles need?",
     "label": "A section answers three clearance questions",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Coordinate drainage with adjacent work",
+    "slide": "Where rainwater will drain",
     "label": "Keep water clear of working entrances",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Rehearse the temporary closure",
+    "slide": "What happens during a closure?",
     "label": "Rehearse access before the closure notice",
     "transition": "push",
     "steps": [

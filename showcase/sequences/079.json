@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Make a quiet route past the busy hour",
+    "slide": "A quiet path through the busiest hour",
     "label": "Hold two library journeys in the same floor plan",
     "transition": "push",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Visitor route"
   },
   {
-    "slide": "Build the after-hours boundary deliberately",
+    "slide": "Which rooms stay open late?",
     "label": "Close the collections without closing civic space",
     "transition": "wipe",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Trial the library before building",
+    "slide": "A full-scale trial before construction",
     "label": "Check a room plan with the people who run it",
     "transition": "cut",
     "steps": [

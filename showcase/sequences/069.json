@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Warehouse to rehearsal hall",
+    "slide": "A rehearsal hall inside a warehouse",
     "label": "Keep the warehouse shell legible as the inner room changes",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Post office to advice center",
+    "slide": "An advice center in a former post office",
     "label": "Follow the public approach and separate private interviews",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "School to market",
+    "slide": "A market in a former school",
     "label": "Reassign rooms while keeping street-facing clues",
     "transition": "dissolve",
     "steps": [

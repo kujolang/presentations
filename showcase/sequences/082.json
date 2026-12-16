@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Follow the rotor's work",
+    "slide": "How the rotor captures energy",
     "label": "Current, rotor, generator and shore",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Observe the quiet interval",
+    "slide": "What happens at slack water?",
     "label": "One passage through a reversal",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Make a seabed case for installation",
+    "slide": "Where the seabed could support equipment",
     "label": "Add constraints to the same seabed plan",
     "transition": "wipe",
     "steps": [

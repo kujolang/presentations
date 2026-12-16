@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Make the ledger explicit",
+    "slide": "How to account for carbon transfers",
     "label": "A carbon stock changes by its net flow",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Follow another bit into the ocean",
+    "slide": "Where carbon enters the ocean",
     "label": "Exchange across the sea surface",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Read a fast exchange and a slow transfer",
+    "slide": "Which transfers take longest?",
     "label": "Follow transfers across different timescales",
     "transition": "wipe",
     "steps": [

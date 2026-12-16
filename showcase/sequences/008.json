@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Prefer a measured split",
+    "slide": "Where separate releases would help",
     "label": "Separate the release clocks",
     "steps": [
       {
@@ -22,7 +22,7 @@
     "transition": "push"
   },
   {
-    "slide": "Separate migration from deployment",
+    "slide": "Move traffic after deployment",
     "label": "Change a schema without a synchronized release",
     "steps": [
       {
@@ -66,7 +66,7 @@
     "marker": "Current schema checkpoint"
   },
   {
-    "slide": "Show customer-visible measures",
+    "slide": "What changed for customers?",
     "label": "Put each deployment beside the clock it can change",
     "transition": "push",
     "steps": [
@@ -88,7 +88,7 @@
     ]
   },
   {
-    "slide": "Trace shared-code risk",
+    "slide": "Which products depend on this code?",
     "label": "Follow a shared change across separate rollouts",
     "steps": [
       {

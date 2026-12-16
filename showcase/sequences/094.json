@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Book a first morning",
+    "slide": "What to expect on your first morning",
     "label": "Follow one morning without filling the whole day",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Pick a route that fits the day",
+    "slide": "How far can we go before dinner?",
     "label": "Compare river and hill choices from one meeting point",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Print the essentials",
+    "slide": "A paper guide for the day",
     "label": "Build a field card that still works offline",
     "transition": "wipe",
     "steps": [

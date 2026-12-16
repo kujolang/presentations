@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Show before and after",
+    "slide": "The median intake wait fell by 12 hours",
     "label": "Compare like handoffs on a shared scale",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Explain queue time to the room",
+    "slide": "How long did the repair actually take?",
     "label": "Give waiting and hands-on work their own measures",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Close the feedback loop with a return",
+    "slide": "What a returned motor tells us",
     "label": "Trace a returned unit into the original evidence",
     "transition": "push",
     "steps": [

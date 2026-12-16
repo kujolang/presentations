@@ -1,6 +1,6 @@
 [
   {
-    "slide": "An agent can assemble the case",
+    "slide": "One case file for three teams",
     "label": "Assemble the evidence",
     "steps": [
       {
@@ -22,7 +22,7 @@
     "transition": "wipe"
   },
   {
-    "slide": "Make pause a daily tool",
+    "slide": "When should operators pause the agent?",
     "label": "Keep invoice work moving during a pause",
     "steps": [
       {
@@ -57,7 +57,7 @@
     "marker": "Current intake route"
   },
   {
-    "slide": "Test the quiet errors",
+    "slide": "Which errors would reviewers miss?",
     "label": "Follow the evidence past a plausible match",
     "transition": "wipe",
     "steps": [

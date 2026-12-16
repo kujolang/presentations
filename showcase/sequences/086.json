@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Measure a zone before making a map",
+    "slide": "Which parts of the field are alike?",
     "label": "One trial zone from probe to log",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Compare decisions rather than screen time",
+    "slide": "Did the reading change the decision?",
     "label": "Compare two irrigation decision routines",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Make the cost of missing data visible",
+    "slide": "What missing readings cost",
     "label": "Leave unavailable readings visibly absent",
     "transition": "dissolve",
     "steps": [

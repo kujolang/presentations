@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Follow a unit of power to its load",
+    "slide": "Where electricity goes after the feeder",
     "label": "Place storage on a named feeder branch",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Schedule around the evening peak",
+    "slide": "How to reduce the evening peak",
     "label": "Power over time gives delivered energy",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Compare a different investment",
+    "slide": "When an upgrade makes sense",
     "label": "Compare alternatives on service terms",
     "transition": "dissolve",
     "steps": [

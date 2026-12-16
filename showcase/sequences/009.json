@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Open the notebook on a train",
+    "slide": "Keep writing without a connection",
     "label": "Make an edit before the connection returns",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Export enough to move",
+    "slide": "Can you take your notes elsewhere?",
     "label": "Pack an independent copy",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Put collaboration under a routine test",
+    "slide": "Test what happens on reconnect",
     "label": "Check two edits during a network gap",
     "transition": "cut",
     "steps": [

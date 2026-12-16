@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Year two includes year one",
+    "slide": "What earns interest in year two?",
     "label": "Count the earnings that stay in the balance",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Compare the two kinds of increase",
+    "slide": "Simple and compound interest compared",
     "label": "Simple and compound growth on the same axes",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Predict the next result",
+    "slide": "How much will next year add?",
     "label": "Test the same rule on a new starting amount",
     "transition": "cut",
     "steps": [

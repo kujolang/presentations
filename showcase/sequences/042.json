@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Start with walking space",
+    "slide": "Space to walk around the furniture",
     "label": "Draw a route with a chair in use",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "The underside belongs in the catalog",
+    "slide": "What the underside reveals",
     "label": "Read the frame, legs and service point",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "What two layouts cost",
+    "slide": "The price of each layout",
     "label": "Follow one room through two uses",
     "transition": "cut",
     "steps": [

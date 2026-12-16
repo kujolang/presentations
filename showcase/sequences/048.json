@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Give pickup and browsing separate paths",
+    "slide": "A shorter route to pickup",
     "label": "Separate handoff traffic from time at the table",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Handle substitutions visibly",
+    "slide": "Choose whether to accept a replacement",
     "label": "Make one explicit choice before changing an order",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Compare fictional service times",
+    "slide": "A three-minute drop in pickup time",
     "label": "Compare two medians against the same clock",
     "transition": "wipe",
     "steps": [

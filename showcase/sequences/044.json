@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Make the top work alone",
+    "slide": "A flavor mark above the ice",
     "label": "Read the rim while the cooler hides the front",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Film the actual reveal",
+    "slide": "What customers see as the can comes out",
     "label": "Move from waterline to a readable label",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Give the shelf a clear face",
+    "slide": "How the cans line up on the shelf",
     "label": "Make the mixed tray readable without opening it",
     "transition": "cut",
     "steps": [

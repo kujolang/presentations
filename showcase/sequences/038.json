@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Look for a changing angle",
+    "slide": "How the elbow angle changes",
     "label": "Use the elbow as a fixed reference in one drawing",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Turn the palm",
+    "slide": "How the forearm turns the palm",
     "label": "Compare forearm rotation with the elbow held steady",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "A longer reach changes the leverage",
+    "slide": "Why a longer reach changes the effort",
     "label": "Move the same illustrated cup farther from its reference joint",
     "transition": "wipe",
     "steps": [

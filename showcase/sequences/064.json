@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Show how one joint fits together",
+    "slide": "Where the beam meets the column",
     "label": "Build the column-head concept in three layers",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Protect the working deck through rain",
+    "slide": "Where rain could reach the timber",
     "label": "Make temporary water protection visible before enclosure",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Keep the building stable between lifts",
+    "slide": "What holds the frame between lifts?",
     "label": "Consider the incomplete structure at each stage",
     "transition": "cut",
     "steps": [

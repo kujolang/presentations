@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Follow sunlight to the meter",
+    "slide": "From rooftop panels to the meter",
     "label": "From sunlight to the facility meter",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Read the production curve beside the workday",
+    "slide": "When production matches the working day",
     "label": "The plant and array share the same clock",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Give shade hours their own drawing",
+    "slide": "When the roof falls into shade",
     "label": "One stack casts three different shadows",
     "transition": "dissolve",
     "steps": [

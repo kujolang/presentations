@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Start with the repeat visits",
+    "slide": "How many people came back?",
     "label": "Keep the denominator visible when reporting repeat visits",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Show one outcome with its denominator",
+    "slide": "How many learners met the criteria?",
     "label": "Report task outcomes against the right group",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Put next year's promise on a calendar",
+    "slide": "When residents can expect the changes",
     "label": "Give the promise a date and evidence",
     "transition": "cut",
     "steps": [

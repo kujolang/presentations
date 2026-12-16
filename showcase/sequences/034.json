@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Ask without assigning a label",
+    "slide": "How to ask about someone’s week",
     "label": "Use observation, an open question and room to answer",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "A useful offer has a time",
+    "slide": "An offer with a specific time",
     "label": "Turn a general offer into a choice someone can answer",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Remove one administrative hurdle",
+    "slide": "One less form to manage",
     "label": "Check that a published service detail helps someone act",
     "transition": "wipe",
     "steps": [

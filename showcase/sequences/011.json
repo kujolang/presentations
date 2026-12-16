@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Begin with the opening allocation",
+    "slide": "How we invested the opening balance",
     "label": "One hundred points of opening exposure",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Profit figures need a bridge",
+    "slide": "How reported profit changed",
     "label": "Build a directional explanation of the margin move",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Read valuation as a range",
+    "slide": "What the business could be worth",
     "label": "What the range asks the manager to verify",
     "transition": "cut",
     "steps": [

@@ -1,12 +1,12 @@
 [
   {
-    "slide": "The first question is outside",
+    "slide": "What students notice outside",
     "label": "Walk the block before drawing the water map",
     "transition": "push",
     "steps": [
       {
-        "title": "Start where the group can meet",
-        "text": "Leave the school gate with a common question. Mark where the group starts so the resulting map can be followed by somebody who did not join the walk.",
+        "title": "Mark the gate",
+        "text": "Mark the school gate so another class can follow your route.",
         "art": "field-gate",
         "point": [
           242,
@@ -14,8 +14,8 @@
         ]
       },
       {
-        "title": "Stop and record what is heard",
-        "text": "At the pocket park, write the sound or movement the group noticed. Keep the observation separate from an explanation the class will test later.",
+        "title": "Listen at the park",
+        "text": "At the park, write down what you hear. Save your explanation for class.",
         "art": "field-park",
         "point": [
           470,
@@ -23,8 +23,8 @@
         ]
       },
       {
-        "title": "Compare another place on the same map",
-        "text": "The storm drain gives the group a second place to observe. In the next lesson, compare the two observations and find a way to explain differences.",
+        "title": "Compare the drain",
+        "text": "Listen at the storm drain. How does the sound differ from the park?",
         "art": "field-drain",
         "point": [
           508,
@@ -35,7 +35,7 @@
     "marker": "Student field group"
   },
   {
-    "slide": "Ask families what the map leaves out",
+    "slide": "What families know about the neighborhood",
     "label": "Invite a family observation without choosing the medium",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Show the revision",
+    "slide": "What students changed after feedback",
     "label": "Make the revision part of the work",
     "transition": "wipe",
     "steps": [

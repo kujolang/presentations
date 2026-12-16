@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Protect intact forest where feasible",
+    "slide": "Where mature forest can stay intact",
     "label": "Protect a stand in its wider watershed",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Read the corridor below the canopy",
+    "slide": "How the stream connects forest patches",
     "label": "One corridor has different jobs along it",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Ask what can regenerate",
+    "slide": "Where trees can return on their own",
     "label": "Compare regeneration and targeted planting",
     "transition": "wipe",
     "steps": [

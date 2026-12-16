@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Follow the screen by keyboard",
+    "slide": "Book a room using only the keyboard",
     "label": "Keep the visible focus aligned to the next task",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Focused booking control"
   },
   {
-    "slide": "Give error text an address",
+    "slide": "Which field needs a correction?",
     "label": "Show the error where recovery is possible",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Close the calendar without a detour",
+    "slide": "Where focus goes when the calendar closes",
     "label": "Return keyboard focus to a predictable place",
     "transition": "dissolve",
     "steps": [

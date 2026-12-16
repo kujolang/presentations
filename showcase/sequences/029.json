@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Build the illustration from legs",
+    "slide": "Which trip takes the longest?",
     "label": "Keep a record at every handoff",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Spare-parts crate"
   },
   {
-    "slide": "Draw two feasible alternatives",
+    "slide": "Two routes that can meet the deadline",
     "label": "Compare options against the same promise",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Compare routes with a returning load",
+    "slide": "How a return load changes the route",
     "label": "Include the vehicle after delivery",
     "transition": "dissolve",
     "steps": [

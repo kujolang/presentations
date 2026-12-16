@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Draw the assembly in reverse",
+    "slide": "How the chair comes apart",
     "label": "A chair stays in service through one part",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Allow for imperfect returns",
+    "slide": "What if a return arrives damaged?",
     "label": "Returned chairs do not all take the same route",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Design the return as part of delivery",
+    "slide": "How to collect chairs on a delivery run",
     "label": "A return loop has actual stops",
     "transition": "dissolve",
     "steps": [

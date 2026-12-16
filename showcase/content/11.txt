@@ -1,41 +1,41 @@
 @101 | Commercial HVAC proposal | Facilities managers and site owners | Dark industrial campaign with edge-to-edge photography | #0b1826 #f5f4ef #aeeaff | sans | Rooftop systems, uptime and service windows
 ! https://www.energy.gov/cmei/femp/equipment-operations-and-maintenance-summaries
 ! https://www.energystar.gov/buildings/save-energy-commercial-buildings/ways-save/checklists
-## Keep the building in business
-A commercial HVAC service proposal from fictional contractor Northline Mechanical. Start with one rooftop unit and a maintenance plan that puts the store’s trading hours first.
-## Time work around trading
-Walk the site with the manager. Agree on the busy periods, roof access, areas served by each unit, and who can authorize work during a visit.
-## Give each unit a record
-Capture the equipment model, condition and rooms served. Separate a confirmed fault from a suspected issue so the customer can see what the visit established.
-## A service visit with clear scope
-The proposed routine visit covers accessible filters, coils, condensate drainage and operating checks appropriate to the equipment. Confirm the equipment list and exclusions before quoting.
-## Compare two service plans
-Choose a seasonal visit with a written condition report, or a scheduled program that also reviews recurring faults between visits. Agree on call-out terms and excluded repairs in writing.
+## HVAC service around your store hours
+Northline Mechanical proposes starting with one rooftop unit. We’ll plan the work around your busiest hours and tell you which areas of the store the visit could affect.
+## When can we work on the roof?
+Walk the site with us. We’ll mark which rooms each unit serves, when the store is busiest and who can grant roof access and approve work.
+## A service history for every unit
+For each unit, we’ll record the model, its condition and the rooms it serves. You’ll see which faults we confirmed and which still need investigation.
+## What a routine visit covers
+We’ll check accessible filters, coils and condensate drains, then run the checks your equipment requires. Before we quote, you’ll see which units and tasks the visit covers.
+## Seasonal visits or ongoing service?
+A seasonal visit includes a written condition report. With scheduled visits, we also review repeat faults between calls. Both options spell out callout terms and excluded repairs.
 + compare | Seasonal visit: scheduled service and a condition report | Scheduled program: recurring visits and a review of repeat faults
-## Agree on the decision before repairs
-For each issue, show the observed condition, the effect on operations, and the proposed next action. Quote parts or additional labor separately and obtain approval before beginning.
-## Leave a record the next shift can use
-Give the manager one report with the units checked, work completed, items deferred and the owner of each next step. Flag anything the opening team needs to know.
-## Book the site walk
-Choose a visit window and share the equipment list, roof-access requirements and site contact. Northline will prepare a written scope for review after the walk.
+## You approve repairs before we start
+We’ll explain what we found, how it affects the store and what we recommend. You’ll receive a separate quote for parts or extra labor before you decide whether to proceed.
+## What the opening manager needs to know
+Your manager gets one report listing the units we checked, the work we finished and who will handle anything we deferred. We flag issues that could affect opening.
+## Choose a time for the site visit
+Send your equipment list, roof access requirements and site contact along with a time that works for you. After the walk, we’ll send a written scope for your review.
 
 @102 | Commercial plumbing service proposal | Restaurant operators and property managers | Warm restaurant editorial with large photographs and cream caption bands | #f5ecd9 #192820 #176247 | serif | Restaurant water reliability and service handover
 ! https://www.epa.gov/watersense/types-facilities
 ! https://www.epa.gov/watersense/leak-detection-and-flow-monitoring-devices
-## Keep service moving
-A commercial plumbing service proposal from fictional contractor Brassline Plumbing. Plan the visit around a restaurant’s prep and service schedule.
-## Tell us what the shift is seeing
-Share the location, time and symptoms, plus which fixtures can still be used. Identify the shift lead and the person who can approve work.
-## Trace the fault to the affected branch
-A technician inspects the reported fixture and accessible connections. The findings identify what was confirmed, what still needs access, and whether more work needs approval.
-## Agree on the water interruption
-Confirm which fixtures an interruption could affect, who needs advance notice and when the restaurant can release the area. The shift lead gets a clear point of contact.
-## Choose the service window
-Use a planned window for a manageable fault or ask the dispatcher for the earliest available assessment if a leak is disrupting operations. Emergency availability is confirmed when you call.
+## Plumbing visits between prep and service
+Brassline Plumbing plans visits around your kitchen schedule. Before we interrupt the water supply, we’ll agree on a time with your shift lead and identify the fixtures you’ll need.
+## What to tell our dispatcher
+Tell us where and when the problem started, what you noticed and which fixtures still work. Give us the names of the shift lead and whoever can approve repairs.
+## What our technician can confirm
+We’ll inspect the fixture and the connections we can reach. We’ll explain what we found, where we still need access and which work needs your approval.
+## When can the kitchen pause water use?
+Before shutting off water, we’ll confirm which fixtures will be unavailable, who needs notice and when the kitchen can spare the area. Your shift lead will know whom to call.
+## A planned visit or the earliest assessment?
+If service can continue, book a visit outside the rush. If a leak is disrupting the kitchen, call for the earliest assessment. Dispatch will confirm whether emergency service is available.
 + compare | Planned visit: reserve access outside the rush | Active disruption: request the earliest available assessment
-## Check the affected fixture before handover
-After approved work, the technician checks the serviced fixture and confirms the result with the shift lead. The report lists any separate faults or inaccessible areas that still need attention.
-## Prevent repeat call-outs
-Document where staff should report leaks and which recurring signs deserve attention. Use the service history to plan follow-up inspections for the fixtures that matter most to opening.
-## Schedule the first walk-through
-Send the location, operating hours, current symptoms and preferred service window. Brassline will use the walk-through to agree on scope and access before quoting.
+## We check the fixture with your shift lead
+After the approved work, we’ll test the fixture with your shift lead. The report will flag other faults and any areas we couldn’t reach.
+## How we track recurring leaks
+Give staff one place to report leaks. We’ll use that history to identify repeat problems and plan checks for the fixtures you need at opening.
+## What we need to prepare a quote
+Send the address, operating hours, symptoms and preferred visit time. We’ll walk the site with you and agree on access and scope before quoting.

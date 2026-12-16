@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Watch a test begin",
+    "slide": "How the pull test starts",
     "label": "Connect the specimen to the plotted curve",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Keep direction in the label",
+    "slide": "Which way does the grain run?",
     "label": "Put direction next to every result",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Pick material and shape together",
+    "slide": "How shape affects material choice",
     "label": "Compare two levers before choosing",
     "transition": "cut",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Run a small memory experiment",
+    "slide": "How many words will you remember?",
     "label": "Read, cover, and retrieve",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Turn a heading into a question",
+    "slide": "A question for each section",
     "label": "Build a card you can answer before turning over",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Spread the work over more than one day",
+    "slide": "Why practice on different days?",
     "label": "Return to the same question after a gap",
     "transition": "wipe",
     "steps": [

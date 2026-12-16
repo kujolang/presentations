@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Take a card in your hand",
+    "slide": "How a card stores a pattern",
     "label": "From blank positions to machine-readable marks",
     "steps": [
       {
@@ -22,7 +22,7 @@
     "transition": "cut"
   },
   {
-    "slide": "Put the instructions in memory",
+    "slide": "When programs moved into memory",
     "label": "An instruction moves from input to execution",
     "steps": [
       {
@@ -57,7 +57,7 @@
     "marker": "Highlighted instruction location"
   },
   {
-    "slide": "Follow a reference across machines",
+    "slide": "How a link reaches another computer",
     "label": "A link becomes a document request",
     "steps": [
       {
@@ -79,7 +79,7 @@
     "transition": "wipe"
   },
   {
-    "slide": "A handset changes the threshold",
+    "slide": "Computing within reach of a thumb",
     "label": "One pocket computer across one ordinary day",
     "transition": "push",
     "steps": [

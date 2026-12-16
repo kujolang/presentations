@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Plan the three moves",
+    "slide": "From conveyor to rack",
     "label": "One tote, three controlled positions",
     "transition": "dissolve",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Inspection tote"
   },
   {
-    "slide": "Recover from a shifted bin",
+    "slide": "When a bin moves out of position",
     "label": "Make the abnormal pickup visible",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Model site acceptance",
+    "slide": "How the customer checks the cell",
     "label": "Leave evidence the site can repeat",
     "transition": "wipe",
     "steps": [

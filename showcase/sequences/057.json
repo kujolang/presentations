@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Let the object stay the same",
+    "slide": "How viewers recognize the same object",
     "label": "Preserve a subject through three layouts",
     "steps": [
       {
@@ -35,7 +35,7 @@
     "marker": "Tracking point for the orange square"
   },
   {
-    "slide": "An opposite movement can divide the field",
+    "slide": "When two movements compete",
     "label": "Use opposing directions to show divergence",
     "steps": [
       {
@@ -57,7 +57,7 @@
     "transition": "cut"
   },
   {
-    "slide": "Give the environment a stable part",
+    "slide": "What stays still as the scene changes",
     "label": "Three depth layers, one reference line",
     "steps": [
       {
@@ -79,7 +79,7 @@
     "transition": "cut"
   },
   {
-    "slide": "Split a phrase at the decision",
+    "slide": "When the words should pause",
     "label": "A question, a held beat and a reply",
     "transition": "cut",
     "steps": [

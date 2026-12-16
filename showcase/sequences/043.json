@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Give each bag one strong cue",
+    "slide": "How customers recognize each bag",
     "label": "Keep the roast choice visible on the bag",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Read the purchase backwards",
+    "slide": "From a cup of coffee back to its source",
     "label": "Follow a cup to a recorded source",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Compare two fictional counter plans",
+    "slide": "How two counter layouts compare",
     "label": "Choose the service rhythm before changing the coffee",
     "transition": "cut",
     "steps": [

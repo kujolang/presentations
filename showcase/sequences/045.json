@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A peg has one good job",
+    "slide": "What the peg holds",
     "label": "Study the grip, opening and hold",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Show a mark earned through use",
+    "slide": "Where daily use leaves a mark",
     "label": "Compare the same spoon under unchanged light",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Use a system the stockist can repair",
+    "slide": "A display the shop can repair",
     "label": "Replace one part without redressing the shelf",
     "transition": "push",
     "steps": [

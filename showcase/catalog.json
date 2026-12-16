@@ -5,7 +5,8 @@
     "title": "Relay — The Future of Connected Work",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "SaaS product launch. Electric blue, charcoal and clean interface compositions. Animate connected systems and workflow handoffs."
+    "brief": "SaaS product launch. Electric blue, charcoal and clean interface compositions. Animate connected systems and workflow handoffs.",
+    "fictional": true
   },
   {
     "id": "002",
@@ -13,7 +14,8 @@
     "title": "Atlas Compute — Infrastructure Without Boundaries",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "Cloud infrastructure company overview. Monochrome technical diagrams, architectural grids and animated distributed network topology."
+    "brief": "Cloud infrastructure company overview. Monochrome technical diagrams, architectural grids and animated distributed network topology.",
+    "fictional": true
   },
   {
     "id": "003",
@@ -21,7 +23,8 @@
     "title": "Vector Intelligence — The Agentic Enterprise",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "AI transformation keynote. Dark technical editorial style with animated agent workflows, evidence trails and approval checkpoints."
+    "brief": "AI transformation keynote. Dark technical editorial style with animated agent workflows, evidence trails and approval checkpoints.",
+    "fictional": true
   },
   {
     "id": "004",
@@ -29,7 +32,8 @@
     "title": "Forge — Developer Experience Reimagined",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "Developer tooling launch. Terminal-inspired typography, code demonstrations and animated build pipelines."
+    "brief": "Developer tooling launch. Terminal-inspired typography, code demonstrations and animated build pipelines.",
+    "fictional": true
   },
   {
     "id": "005",
@@ -37,7 +41,8 @@
     "title": "Sentinel — The State of Cyber Resilience",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "Defensive cybersecurity research report. Restrained dark palette, defensive architecture diagrams and simulated incident-response visualizations."
+    "brief": "Defensive cybersecurity research report. Restrained dark palette, defensive architecture diagrams and simulated incident-response visualizations.",
+    "fictional": true
   },
   {
     "id": "006",
@@ -53,7 +58,8 @@
     "title": "Meridian Data — From Signals to Decisions",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "Analytics platform sales deck. Sophisticated data visualizations, animated data transformations and product interface compositions."
+    "brief": "Analytics platform sales deck. Sophisticated data visualizations, animated data transformations and product interface compositions.",
+    "fictional": true
   },
   {
     "id": "008",
@@ -61,7 +67,8 @@
     "title": "Parallel — Building Software at Scale",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "Engineering leadership presentation. Technical diagrams, delivery pipelines, architecture comparisons and operational metrics."
+    "brief": "Engineering leadership presentation. Technical diagrams, delivery pipelines, architecture comparisons and operational metrics.",
+    "fictional": true
   },
   {
     "id": "009",
@@ -77,7 +84,8 @@
     "title": "The Open Source Operating Model",
     "industry": "Technology, software and AI",
     "collection": 1,
-    "brief": "Open-source community strategy presentation. Community maps, contribution pathways, governance diagrams and distinctive typographic design."
+    "brief": "Open-source community strategy presentation. Community maps, contribution pathways, governance diagrams and distinctive typographic design.",
+    "fictional": true
   },
   {
     "id": "011",
@@ -85,7 +93,8 @@
     "title": "Northmark Capital — Annual Investor Letter",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Premium financial presentation. Deep navy, ivory, serif typography and restrained chart animation."
+    "brief": "Premium financial presentation. Deep navy, ivory, serif typography and restrained chart animation.",
+    "fictional": true
   },
   {
     "id": "012",
@@ -93,7 +102,8 @@
     "title": "Harbor — A Better Way to Bank",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Digital banking product launch. Modern financial product imagery and interactive customer journey diagrams."
+    "brief": "Digital banking product launch. Modern financial product imagery and interactive customer journey diagrams.",
+    "fictional": true
   },
   {
     "id": "013",
@@ -101,7 +111,8 @@
     "title": "Union Ledger — Understanding Cash Flow",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Small-business financial education. Animated waterfalls, cash-flow diagrams and approachable illustrations."
+    "brief": "Small-business financial education. Animated waterfalls, cash-flow diagrams and approachable illustrations.",
+    "fictional": true
   },
   {
     "id": "014",
@@ -109,7 +120,8 @@
     "title": "Foundry Ventures — Fund Strategy",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Venture capital fund overview. Institutional editorial design with portfolio maps, investment stages and allocation graphics."
+    "brief": "Venture capital fund overview. Institutional editorial design with portfolio maps, investment stages and allocation graphics.",
+    "fictional": true
   },
   {
     "id": "015",
@@ -117,7 +129,8 @@
     "title": "Sterling Advisory — The 2030 Business Outlook",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Management consulting report. Executive typography, decision matrices, scenario comparisons and animated forecasts using illustrative data."
+    "brief": "Management consulting report. Executive typography, decision matrices, scenario comparisons and animated forecasts using illustrative data.",
+    "fictional": true
   },
   {
     "id": "016",
@@ -125,7 +138,8 @@
     "title": "Clearline — The Modern Insurance Experience",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Insurance product overview. Human-centered imagery, coverage diagrams and customer onboarding sequences."
+    "brief": "Insurance product overview. Human-centered imagery, coverage diagrams and customer onboarding sequences.",
+    "fictional": true
   },
   {
     "id": "017",
@@ -133,7 +147,8 @@
     "title": "Summit Partners — Acquisition Opportunity",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Fictional acquisition investment memorandum. High-density financial layouts with financial bridges and risk matrices."
+    "brief": "Fictional acquisition investment memorandum. High-density financial layouts with financial bridges and risk matrices.",
+    "fictional": true
   },
   {
     "id": "018",
@@ -141,7 +156,8 @@
     "title": "Fieldwork Consulting — How We Transform Operations",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Professional services capability deck. Process maps, before-and-after comparisons and operating model diagrams."
+    "brief": "Professional services capability deck. Process maps, before-and-after comparisons and operating model diagrams.",
+    "fictional": true
   },
   {
     "id": "019",
@@ -149,7 +165,8 @@
     "title": "The Independent Economy",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Research presentation about freelancers and independent businesses. Magazine-inspired layouts and illustrated work scenarios."
+    "brief": "Research presentation about freelancers and independent businesses. Magazine-inspired layouts and illustrated work scenarios.",
+    "fictional": true
   },
   {
     "id": "020",
@@ -157,7 +174,8 @@
     "title": "Compound — The Long View",
     "industry": "Finance, business and professional services",
     "collection": 2,
-    "brief": "Financial literacy presentation about compound growth. Animated mathematical relationships and interactive illustrative scenarios."
+    "brief": "Financial literacy presentation about compound growth. Animated mathematical relationships and interactive illustrative scenarios.",
+    "fictional": true
   },
   {
     "id": "021",
@@ -165,7 +183,8 @@
     "title": "Detroit Works — The Next Industrial Revolution",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Flagship manufacturing keynote. Industrial photography, mechanical typography, factory schematics and automotive heritage imagery."
+    "brief": "Flagship manufacturing keynote. Industrial photography, mechanical typography, factory schematics and automotive heritage imagery.",
+    "fictional": true
   },
   {
     "id": "022",
@@ -173,7 +192,8 @@
     "title": "Motive — Electric Mobility Platform",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Electric vehicle product reveal. Cinematic vehicle imagery, animated specifications and layered engineering diagrams."
+    "brief": "Electric vehicle product reveal. Cinematic vehicle imagery, animated specifications and layered engineering diagrams.",
+    "fictional": true
   },
   {
     "id": "023",
@@ -181,7 +201,8 @@
     "title": "Ironline — Precision Manufacturing",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Industrial manufacturing sales presentation. Technical drawings, steel textures, exploded component diagrams and quality workflows."
+    "brief": "Industrial manufacturing sales presentation. Technical drawings, steel textures, exploded component diagrams and quality workflows.",
+    "fictional": true
   },
   {
     "id": "024",
@@ -189,7 +210,8 @@
     "title": "Shift Systems — The Connected Factory",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Industrial automation presentation. Animated production lines, connected machinery and operating dashboards."
+    "brief": "Industrial automation presentation. Animated production lines, connected machinery and operating dashboards.",
+    "fictional": true
   },
   {
     "id": "025",
@@ -197,7 +219,8 @@
     "title": "Assembly — A Better Production Floor",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Lean manufacturing training deck. Process diagrams, visual management systems and educational sequences."
+    "brief": "Lean manufacturing training deck. Process diagrams, visual management systems and educational sequences.",
+    "fictional": true
   },
   {
     "id": "026",
@@ -205,7 +228,8 @@
     "title": "Northstar Robotics — Machines That Move Work Forward",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Robotics product launch. Custom robot renders, animated mechanical paths and capability comparisons."
+    "brief": "Robotics product launch. Custom robot renders, animated mechanical paths and capability comparisons.",
+    "fictional": true
   },
   {
     "id": "027",
@@ -213,7 +237,8 @@
     "title": "Gridform — Engineering the Built World",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Engineering consultancy overview. Architectural plans, structural illustrations and project timelines."
+    "brief": "Engineering consultancy overview. Architectural plans, structural illustrations and project timelines.",
+    "fictional": true
   },
   {
     "id": "028",
@@ -221,7 +246,8 @@
     "title": "Apex Materials — The Science of Stronger Materials",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Materials science presentation. Macro photography, molecular illustrations and comparative material properties."
+    "brief": "Materials science presentation. Macro photography, molecular illustrations and comparative material properties.",
+    "fictional": true
   },
   {
     "id": "029",
@@ -229,7 +255,8 @@
     "title": "Freightline — Moving the World",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Logistics network presentation. Animated routes, transportation illustrations and supply-chain diagrams."
+    "brief": "Logistics network presentation. Animated routes, transportation illustrations and supply-chain diagrams.",
+    "fictional": true
   },
   {
     "id": "030",
@@ -237,7 +264,8 @@
     "title": "Jidoka — Quality Built Into the Process",
     "industry": "Manufacturing, automotive and engineering",
     "collection": 3,
-    "brief": "Manufacturing philosophy keynote. Japanese-inspired minimalism, animated quality checkpoints and production-stop concepts."
+    "brief": "Manufacturing philosophy keynote. Japanese-inspired minimalism, animated quality checkpoints and production-stop concepts.",
+    "fictional": true
   },
   {
     "id": "031",
@@ -245,7 +273,8 @@
     "title": "Wellward — A More Human Healthcare Experience",
     "industry": "Healthcare, science and research",
     "collection": 4,
-    "brief": "Healthcare organization overview. Warm clinical photography and patient journey visualizations."
+    "brief": "Healthcare organization overview. Warm clinical photography and patient journey visualizations.",
+    "fictional": true
   },
   {
     "id": "032",
@@ -277,7 +306,8 @@
     "title": "Pulse — The Connected Hospital",
     "industry": "Healthcare, science and research",
     "collection": 4,
-    "brief": "Healthcare technology proposal. Facility diagrams, system integrations and patient-flow visualizations."
+    "brief": "Healthcare technology proposal. Facility diagrams, system integrations and patient-flow visualizations.",
+    "fictional": true
   },
   {
     "id": "036",
@@ -285,7 +315,8 @@
     "title": "Terra Lab — The Microbial World",
     "industry": "Healthcare, science and research",
     "collection": 4,
-    "brief": "Scientific discovery presentation. Custom microscopic illustrations, organic forms and animated ecological relationships."
+    "brief": "Scientific discovery presentation. Custom microscopic illustrations, organic forms and animated ecological relationships.",
+    "fictional": true
   },
   {
     "id": "037",
@@ -293,7 +324,8 @@
     "title": "Horizon Health — A Community Health Strategy",
     "industry": "Healthcare, science and research",
     "collection": 4,
-    "brief": "Public health planning deck. Demographic maps, fictional program metrics and service access diagrams."
+    "brief": "Public health planning deck. Demographic maps, fictional program metrics and service access diagrams.",
+    "fictional": true
   },
   {
     "id": "038",
@@ -309,7 +341,8 @@
     "title": "Aster Research — From Discovery to Treatment",
     "industry": "Healthcare, science and research",
     "collection": 4,
-    "brief": "Biotechnology research overview. Research-stage timelines, molecular imagery and carefully sourced scientific explanations."
+    "brief": "Biotechnology research overview. Research-stage timelines, molecular imagery and carefully sourced scientific explanations.",
+    "fictional": true
   },
   {
     "id": "040",
@@ -325,7 +358,8 @@
     "title": "Good Earth — Better Everyday Essentials",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Sustainable consumer brand launch. Natural materials, tactile imagery and organic editorial design."
+    "brief": "Sustainable consumer brand launch. Natural materials, tactile imagery and organic editorial design.",
+    "fictional": true
   },
   {
     "id": "042",
@@ -333,7 +367,8 @@
     "title": "Form & Function — Furniture for Modern Living",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Furniture collection launch. Architectural interiors, product detail imagery and minimalist typography."
+    "brief": "Furniture collection launch. Architectural interiors, product detail imagery and minimalist typography.",
+    "fictional": true
   },
   {
     "id": "043",
@@ -341,7 +376,8 @@
     "title": "After Hours — Coffee Culture Reimagined",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Specialty coffee brand presentation. Earth tones, custom packaging imagery and illustrated sourcing journeys."
+    "brief": "Specialty coffee brand presentation. Earth tones, custom packaging imagery and illustrated sourcing journeys.",
+    "fictional": true
   },
   {
     "id": "044",
@@ -349,7 +385,8 @@
     "title": "Wildwater — A New Kind of Hydration",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Beverage launch campaign. Colorful packaging renders, animated product reveals and energetic typography."
+    "brief": "Beverage launch campaign. Colorful packaging renders, animated product reveals and energetic typography.",
+    "fictional": true
   },
   {
     "id": "045",
@@ -357,7 +394,8 @@
     "title": "Ordinary Goods — The Beauty of Everyday Objects",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Lifestyle retail brand manifesto. Minimalist still-life photography and carefully composed product storytelling."
+    "brief": "Lifestyle retail brand manifesto. Minimalist still-life photography and carefully composed product storytelling.",
+    "fictional": true
   },
   {
     "id": "046",
@@ -365,7 +403,8 @@
     "title": "Trailmark — Built for the Outside",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Outdoor apparel collection. Adventure photography, technical product diagrams and terrain-inspired motion."
+    "brief": "Outdoor apparel collection. Adventure photography, technical product diagrams and terrain-inspired motion.",
+    "fictional": true
   },
   {
     "id": "047",
@@ -373,7 +412,8 @@
     "title": "Maison Vale — Objects of Distinction",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Luxury fragrance brand launch. Dramatic lighting, elegant serif typography and slow cinematic transitions."
+    "brief": "Luxury fragrance brand launch. Dramatic lighting, elegant serif typography and slow cinematic transitions.",
+    "fictional": true
   },
   {
     "id": "048",
@@ -381,7 +421,8 @@
     "title": "Market House — The Next Retail Experience",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Retail strategy presentation. Store concepts, customer journey maps and omnichannel diagrams."
+    "brief": "Retail strategy presentation. Store concepts, customer journey maps and omnichannel diagrams.",
+    "fictional": true
   },
   {
     "id": "049",
@@ -389,7 +430,8 @@
     "title": "Sunday Kitchen — Food Made for Real Life",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Consumer food brand overview. Custom food photography, packaging concepts and illustrated meal occasions."
+    "brief": "Consumer food brand overview. Custom food photography, packaging concepts and illustrated meal occasions.",
+    "fictional": true
   },
   {
     "id": "050",
@@ -397,7 +439,8 @@
     "title": "Chapter One — A Brand Built in Public",
     "industry": "Consumer brands, retail and ecommerce",
     "collection": 5,
-    "brief": "Direct-to-consumer startup launch. Bold typography, product prototypes and a transparent growth narrative."
+    "brief": "Direct-to-consumer startup launch. Bold typography, product prototypes and a transparent growth narrative.",
+    "fictional": true
   },
   {
     "id": "051",
@@ -405,7 +448,8 @@
     "title": "Frame — The Art of Moving Images",
     "industry": "Creative industries, media and culture",
     "collection": 6,
-    "brief": "Film production studio portfolio. Cinematic compositions, storyboard sequences and film-inspired transitions."
+    "brief": "Film production studio portfolio. Cinematic compositions, storyboard sequences and film-inspired transitions.",
+    "fictional": true
   },
   {
     "id": "052",
@@ -429,7 +473,8 @@
     "title": "The Modern Museum",
     "industry": "Creative industries, media and culture",
     "collection": 6,
-    "brief": "Museum exhibition concept. Curatorial typography, original artwork and gallery-inspired storytelling."
+    "brief": "Museum exhibition concept. Curatorial typography, original artwork and gallery-inspired storytelling.",
+    "fictional": true
   },
   {
     "id": "055",
@@ -437,7 +482,8 @@
     "title": "Echo — Independent Publishing",
     "industry": "Creative industries, media and culture",
     "collection": 6,
-    "brief": "Editorial publisher media kit. Magazine layouts, readership graphics and animated page compositions."
+    "brief": "Editorial publisher media kit. Magazine layouts, readership graphics and animated page compositions.",
+    "fictional": true
   },
   {
     "id": "056",
@@ -445,7 +491,8 @@
     "title": "Studio North — Selected Works",
     "industry": "Creative industries, media and culture",
     "collection": 6,
-    "brief": "Creative agency portfolio. Original fictional campaigns, experimental layout and case-study storytelling."
+    "brief": "Creative agency portfolio. Original fictional campaigns, experimental layout and case-study storytelling.",
+    "fictional": true
   },
   {
     "id": "057",
@@ -461,7 +508,8 @@
     "title": "City in Layers — An Urban Photography Essay",
     "industry": "Creative industries, media and culture",
     "collection": 6,
-    "brief": "Visual storytelling presentation. Original street photography-style imagery, minimal text and cinematic pacing."
+    "brief": "Visual storytelling presentation. Original street photography-style imagery, minimal text and cinematic pacing.",
+    "fictional": true
   },
   {
     "id": "059",
@@ -469,7 +517,8 @@
     "title": "New Wave — The Future of Independent Music",
     "industry": "Creative industries, media and culture",
     "collection": 6,
-    "brief": "Music industry research report. Poster graphics, simulated industry data and cultural storytelling."
+    "brief": "Music industry research report. Poster graphics, simulated industry data and cultural storytelling.",
+    "fictional": true
   },
   {
     "id": "060",
@@ -477,7 +526,8 @@
     "title": "The Internet Archive of Tomorrow",
     "industry": "Creative industries, media and culture",
     "collection": 6,
-    "brief": "Digital preservation concept. Retro-futurist editorial direction, timelines and animated information structures."
+    "brief": "Digital preservation concept. Retro-futurist editorial direction, timelines and animated information structures.",
+    "fictional": true
   },
   {
     "id": "061",
@@ -485,7 +535,8 @@
     "title": "Habitat — Spaces for Human Life",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Architecture studio portfolio. Full-bleed architectural renders, floor plans and restrained typography."
+    "brief": "Architecture studio portfolio. Full-bleed architectural renders, floor plans and restrained typography.",
+    "fictional": true
   },
   {
     "id": "062",
@@ -493,7 +544,8 @@
     "title": "Common Ground — Designing a Walkable City",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Urban planning proposal. Illustrative maps, animated street transformations and pedestrian circulation diagrams."
+    "brief": "Urban planning proposal. Illustrative maps, animated street transformations and pedestrian circulation diagrams.",
+    "fictional": true
   },
   {
     "id": "063",
@@ -501,7 +553,8 @@
     "title": "Meridian Properties — Investment Overview",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Commercial real estate investor deck. Premium building imagery, occupancy charts and illustrative financial models."
+    "brief": "Commercial real estate investor deck. Premium building imagery, occupancy charts and illustrative financial models.",
+    "fictional": true
   },
   {
     "id": "064",
@@ -509,7 +562,8 @@
     "title": "Timberline — Building with Wood",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Sustainable construction keynote. Material textures, exploded construction diagrams and structural illustrations."
+    "brief": "Sustainable construction keynote. Material textures, exploded construction diagrams and structural illustrations.",
+    "fictional": true
   },
   {
     "id": "065",
@@ -517,7 +571,8 @@
     "title": "Skyline 2040 — Reimagining Urban Density",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Flagship urban development presentation. Conceptual cityscapes, layered maps and long-term planning scenarios."
+    "brief": "Flagship urban development presentation. Conceptual cityscapes, layered maps and long-term planning scenarios.",
+    "fictional": true
   },
   {
     "id": "066",
@@ -525,7 +580,8 @@
     "title": "Northlight — Residential Development",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Residential property development presentation. Interior renders, floor plans and neighborhood visualizations."
+    "brief": "Residential property development presentation. Interior renders, floor plans and neighborhood visualizations.",
+    "fictional": true
   },
   {
     "id": "067",
@@ -533,7 +589,8 @@
     "title": "Buildwell — From Blueprint to Building",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Construction company capability deck. Project progression, site imagery and animated construction timelines."
+    "brief": "Construction company capability deck. Project progression, site imagery and animated construction timelines.",
+    "fictional": true
   },
   {
     "id": "068",
@@ -541,7 +598,8 @@
     "title": "Quiet Spaces — The Architecture of Calm",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Interior design portfolio. Natural textures, soft photography and refined editorial compositions."
+    "brief": "Interior design portfolio. Natural textures, soft photography and refined editorial compositions.",
+    "fictional": true
   },
   {
     "id": "069",
@@ -549,7 +607,8 @@
     "title": "Rebuild — Adaptive Reuse and the Modern City",
     "industry": "Architecture, real estate and construction",
     "collection": 7,
-    "brief": "Architecture research presentation. Before-and-after building concepts and adaptive reuse case studies."
+    "brief": "Architecture research presentation. Before-and-after building concepts and adaptive reuse case studies.",
+    "fictional": true
   },
   {
     "id": "070",
@@ -565,7 +624,8 @@
     "title": "Tomorrow School — Learning for the Next Generation",
     "industry": "Education, nonprofit and public service",
     "collection": 8,
-    "brief": "Education institution vision deck. Playful illustration, accessible typography and learning journey diagrams."
+    "brief": "Education institution vision deck. Playful illustration, accessible typography and learning journey diagrams.",
+    "fictional": true
   },
   {
     "id": "072",
@@ -581,7 +641,8 @@
     "title": "Open Classroom — Making Knowledge Accessible",
     "industry": "Education, nonprofit and public service",
     "collection": 8,
-    "brief": "Education technology proposal. Inclusive imagery, product demonstrations and curriculum pathways."
+    "brief": "Education technology proposal. Inclusive imagery, product demonstrations and curriculum pathways.",
+    "fictional": true
   },
   {
     "id": "074",
@@ -589,7 +650,8 @@
     "title": "Water for All — A Community Infrastructure Mission",
     "industry": "Education, nonprofit and public service",
     "collection": 8,
-    "brief": "Nonprofit fundraising presentation. Documentary-style imagery, impact diagrams and transparent illustrative budgets."
+    "brief": "Nonprofit fundraising presentation. Documentary-style imagery, impact diagrams and transparent illustrative budgets.",
+    "fictional": true
   },
   {
     "id": "075",
@@ -597,7 +659,8 @@
     "title": "Civic Lab — A Better Digital Government",
     "industry": "Education, nonprofit and public service",
     "collection": 8,
-    "brief": "Public sector modernization proposal. Accessible government design, service maps and process comparisons."
+    "brief": "Public sector modernization proposal. Accessible government design, service maps and process comparisons.",
+    "fictional": true
   },
   {
     "id": "076",
@@ -629,7 +692,8 @@
     "title": "The Community Library of 2035",
     "industry": "Education, nonprofit and public service",
     "collection": 8,
-    "brief": "Public institution vision presentation. Architectural concepts, program planning and community-centered storytelling."
+    "brief": "Public institution vision presentation. Architectural concepts, program planning and community-centered storytelling.",
+    "fictional": true
   },
   {
     "id": "080",
@@ -637,7 +701,8 @@
     "title": "Small Actions, Lasting Change",
     "industry": "Education, nonprofit and public service",
     "collection": 8,
-    "brief": "Nonprofit annual impact report. Human stories, fictional program outcomes and responsible impact visualization."
+    "brief": "Nonprofit annual impact report. Human stories, fictional program outcomes and responsible impact visualization.",
+    "fictional": true
   },
   {
     "id": "081",
@@ -645,7 +710,8 @@
     "title": "Solstice — The Future of Solar Energy",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Renewable energy company overview. Warm light, solar farm imagery and animated energy-generation diagrams."
+    "brief": "Renewable energy company overview. Warm light, solar farm imagery and animated energy-generation diagrams.",
+    "fictional": true
   },
   {
     "id": "082",
@@ -653,7 +719,8 @@
     "title": "Tidal — Power from the Ocean",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Clean energy technology presentation. Ocean-inspired visual design and simplified turbine illustrations."
+    "brief": "Clean energy technology presentation. Ocean-inspired visual design and simplified turbine illustrations.",
+    "fictional": true
   },
   {
     "id": "083",
@@ -661,7 +728,8 @@
     "title": "Evergreen — Regenerative Agriculture",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Agricultural sustainability presentation. Farm imagery, seasonal timelines and soil ecosystem diagrams."
+    "brief": "Agricultural sustainability presentation. Farm imagery, seasonal timelines and soil ecosystem diagrams.",
+    "fictional": true
   },
   {
     "id": "084",
@@ -677,7 +745,8 @@
     "title": "TerraGrid — The Connected Energy Network",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Energy infrastructure proposal. Animated electricity distribution, storage diagrams and operating scenarios."
+    "brief": "Energy infrastructure proposal. Animated electricity distribution, storage diagrams and operating scenarios.",
+    "fictional": true
   },
   {
     "id": "086",
@@ -685,7 +754,8 @@
     "title": "Field Notes — The Future of Farming",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Agricultural technology report. Documentary-style photography, sensor illustrations and operational dashboards."
+    "brief": "Agricultural technology report. Documentary-style photography, sensor illustrations and operational dashboards.",
+    "fictional": true
   },
   {
     "id": "087",
@@ -693,7 +763,8 @@
     "title": "Second Life — Designing a Circular Economy",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Sustainability strategy deck. Animated material loops, lifecycle diagrams and product redesign concepts."
+    "brief": "Sustainability strategy deck. Animated material loops, lifecycle diagrams and product redesign concepts.",
+    "fictional": true
   },
   {
     "id": "088",
@@ -701,7 +772,8 @@
     "title": "Boreal — Protecting the World's Forests",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Conservation organization presentation. Forest imagery, ecosystem diagrams and geographic illustrations."
+    "brief": "Conservation organization presentation. Forest imagery, ecosystem diagrams and geographic illustrations.",
+    "fictional": true
   },
   {
     "id": "089",
@@ -717,7 +789,8 @@
     "title": "Beyond the Grid — Resilient Communities",
     "industry": "Energy, environment and agriculture",
     "collection": 9,
-    "brief": "Community energy planning proposal. Illustrative microgrids, infrastructure scenarios and resilience frameworks."
+    "brief": "Community energy planning proposal. Illustrative microgrids, infrastructure scenarios and resilience frameworks.",
+    "fictional": true
   },
   {
     "id": "091",
@@ -725,7 +798,8 @@
     "title": "Velocity — The Science of Performance",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Sports performance presentation. Kinetic typography, athlete imagery and movement visualizations."
+    "brief": "Sports performance presentation. Kinetic typography, athlete imagery and movement visualizations.",
+    "fictional": true
   },
   {
     "id": "092",
@@ -733,7 +807,8 @@
     "title": "Matchday — Building the Modern Sports Franchise",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Sports business strategy deck. Stadium concepts, fan journey diagrams and illustrative business metrics."
+    "brief": "Sports business strategy deck. Stadium concepts, fan journey diagrams and illustrative business metrics.",
+    "fictional": true
   },
   {
     "id": "093",
@@ -749,7 +824,8 @@
     "title": "Elsewhere — A Different Way to Travel",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Travel brand launch. Magazine-style destination imagery, animated maps and experience storytelling."
+    "brief": "Travel brand launch. Magazine-style destination imagery, animated maps and experience storytelling.",
+    "fictional": true
   },
   {
     "id": "095",
@@ -757,7 +833,8 @@
     "title": "House No. 9 — Boutique Hospitality",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Luxury hospitality brand concept. Interior photography, refined typography and slow visual transitions."
+    "brief": "Luxury hospitality brand concept. Interior photography, refined typography and slow visual transitions.",
+    "fictional": true
   },
   {
     "id": "096",
@@ -765,7 +842,8 @@
     "title": "The Great American Road Trip",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Flagship travel storytelling presentation. Retro-inspired illustrations, route maps and animated geographic progression."
+    "brief": "Flagship travel storytelling presentation. Retro-inspired illustrations, route maps and animated geographic progression.",
+    "fictional": true
   },
   {
     "id": "097",
@@ -773,7 +851,8 @@
     "title": "Beyond the Plate — A Culinary Experience",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Restaurant concept and investor presentation. Custom culinary imagery, menu design and restaurant experience storytelling."
+    "brief": "Restaurant concept and investor presentation. Custom culinary imagery, menu design and restaurant experience storytelling.",
+    "fictional": true
   },
   {
     "id": "098",
@@ -781,7 +860,8 @@
     "title": "Basecamp — Adventure as a Way of Life",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Adventure travel company overview. Outdoor photography, itinerary diagrams and terrain visualizations."
+    "brief": "Adventure travel company overview. Outdoor photography, itinerary diagrams and terrain visualizations.",
+    "fictional": true
   },
   {
     "id": "099",
@@ -789,7 +869,8 @@
     "title": "Stadium of Tomorrow",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "Sports architecture and fan experience proposal. Original stadium renders, circulation diagrams and interactive facility concepts."
+    "brief": "Sports architecture and fan experience proposal. Original stadium renders, circulation diagrams and interactive facility concepts.",
+    "fictional": true
   },
   {
     "id": "100",
@@ -797,7 +878,8 @@
     "title": "The Human Experience — A Kujo Presentations Showcase",
     "industry": "Sports, travel, hospitality and experiences",
     "collection": 10,
-    "brief": "The final flagship presentation. A cinematic, multidisciplinary demonstration of the best capabilities developed throughout this project. It should integrate photography, typography, data visualization, diagrams, motion, narrative and interactivity without becoming an incoherent collection of effects."
+    "brief": "The final flagship presentation. A cinematic, multidisciplinary demonstration of the best capabilities developed throughout this project. It should integrate photography, typography, data visualization, diagrams, motion, narrative and interactivity without becoming an incoherent collection of effects.",
+    "fictional": true
   },
   {
     "id": "101",
@@ -805,7 +887,8 @@
     "title": "Northline Mechanical — Commercial HVAC Service",
     "industry": "Trade services",
     "collection": 11,
-    "brief": "Fictional client-facing commercial HVAC service proposal for shops and food businesses, covering scope, access, operating windows and handover."
+    "brief": "Fictional client-facing commercial HVAC service proposal for shops and food businesses, covering scope, access, operating windows and handover.",
+    "fictional": true
   },
   {
     "id": "102",
@@ -813,6 +896,7 @@
     "title": "Brassline Plumbing — Restaurant Service Plan",
     "industry": "Trade services",
     "collection": 11,
-    "brief": "Fictional client-facing restaurant plumbing service proposal for planned maintenance, leak investigation and water interruption planning."
+    "brief": "Fictional client-facing restaurant plumbing service proposal for planned maintenance, leak investigation and water interruption planning.",
+    "fictional": true
   }
 ]

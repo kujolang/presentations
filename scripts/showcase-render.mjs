@@ -8,7 +8,7 @@ import { screenLayout } from './showcase-layouts.mjs';
 
 const icon = id => `<svg aria-hidden="true" width="18" height="18"><use href="/assets/catalog/tabler.svg#${id}"/></svg>`;
 const link = (path, text, cls = '') => `<a ${cls} href="${h(path)}">${h(text)}</a>`;
-const disclosure = 'Named organizations, scenarios and datasets are illustrative where indicated. Source notes accompany factual material.';
+const disclosure = 'The scenarios in this example are fictional. Sample figures do not represent actual results.';
 const indexPath = '/#collection';
 
 function shell({ title, description, route, image, body, script, preview, utility, className, theme, deckLayouts = false, identity = false, css = '/assets/catalog/catalog.css' }) {
@@ -240,7 +240,7 @@ function slideBody(deck, slide, index, mode) {
 }
 
 function sources(deck) {
-  return `<aside class="notes"><h2>Content and sources</h2><p>${disclosure}</p>${deck.sources.length
+  return `<aside class="notes"><h2>Content and sources</h2>${deck.fictional ? '<p>' + disclosure + '</p>' : ''}${deck.sources.length
     ? `<ul>${deck.sources.map(url => `<li>${link(url, new URL(url).hostname + new URL(url).pathname)}</li>`).join('')}</ul>` : ''}</aside>`;
 }
 

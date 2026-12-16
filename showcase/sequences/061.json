@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Alder House starts at the boot bench",
+    "slide": "Where wet boots go at Alder House",
     "label": "Follow a covered arrival into the garden view",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Arrival sequence"
   },
   {
-    "slide": "Access from the same door",
+    "slide": "One entrance everyone can use",
     "label": "Make one shared approach serve the residences",
     "transition": "push",
     "steps": [
@@ -70,7 +70,7 @@
     "marker": "Point on the common approach"
   },
   {
-    "slide": "One building fits three tempos",
+    "slide": "Three schedules under one roof",
     "label": "Read the Beacon Room in quiet, workshop and meeting modes",
     "transition": "cut",
     "steps": [

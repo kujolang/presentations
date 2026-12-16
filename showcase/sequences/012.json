@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Let the customer leave and return",
+    "slide": "Save an unfinished application",
     "label": "Recover an application at the point of interruption",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Make a rent set-aside",
+    "slide": "Reserve rent before spending",
     "label": "A set-aside changes the spendable view",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Label waiting money",
+    "slide": "Which deposits are still pending?",
     "label": "States tell customers what has and has not happened",
     "transition": "cut",
     "steps": [

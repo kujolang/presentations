@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A check-in with a chair",
+    "slide": "A seat while you check in",
     "label": "Follow three paths to the same welcome",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "An unhurried room",
+    "slide": "A room for a quiet morning",
     "label": "Unfold a room by the quiet tasks it has to support",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Ask the overnight host to draw the route",
+    "slide": "The overnight host’s route through the house",
     "label": "Follow a late arrival without the daytime desk",
     "transition": "wipe",
     "steps": [

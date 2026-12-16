@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A storyboard can keep a crew small",
+    "slide": "A storyboard for a smaller crew",
     "label": "Build the film from three affordable setups",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "The bridge supplies its own transition",
+    "slide": "Where the bridge joins two shots",
     "label": "Keep the diagonal across a change of place",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Deliver the frame in three windows",
+    "slide": "Three crops for three screens",
     "label": "Test one master in real delivery shapes",
     "transition": "wipe",
     "steps": [

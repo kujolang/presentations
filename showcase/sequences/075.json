@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Turn the checklist into a handoff",
+    "slide": "What applicants need to bring",
     "label": "Turn preparation into an actionable handoff",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Simulate an incomplete request",
+    "slide": "When a required item is missing",
     "label": "Revise one part without restarting the packet",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Decide who updates a date",
+    "slide": "Who keeps dates current?",
     "label": "Track a postponement without breaking the record",
     "transition": "cut",
     "steps": [

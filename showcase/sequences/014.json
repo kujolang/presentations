@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Avoid overlapping exposure",
+    "slide": "Where portfolio risks overlap",
     "label": "Different tools, some of the same customers",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Example allocation of commitments",
+    "slide": "How we divide fund commitments",
     "label": "Separate commitment, reserve and cost",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Write the case for declining",
+    "slide": "Why we pass on a deal",
     "label": "A committee record that shows how to reopen the case",
     "transition": "cut",
     "steps": [

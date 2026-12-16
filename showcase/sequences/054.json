@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Repeat a shape at several scales",
+    "slide": "One shape at different scales",
     "label": "Keep the arch constant as its place changes",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "A room can supply a frame",
+    "slide": "What the doorway frames",
     "label": "Let the room provide more than one viewpoint",
     "transition": "push",
     "steps": [
@@ -57,7 +57,7 @@
     "marker": "Gallery visitor"
   },
   {
-    "slide": "Let the mock-up expose problems",
+    "slide": "What the trial installation revealed",
     "label": "Use the mock-up to reveal competing sightlines",
     "transition": "cut",
     "steps": [

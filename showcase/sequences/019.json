@@ -1,6 +1,6 @@
 [
   {
-    "slide": "An illustrative day of work",
+    "slide": "How one owner spent Tuesday",
     "label": "Allocate eight sample hours to distinct purposes",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Find the cash bottleneck",
+    "slide": "Where payments stall",
     "label": "Distinguish when work happens from when payment clears",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "End with one more Tuesday",
+    "slide": "Did the change save time on Tuesday?",
     "label": "Compare the same work before and after a change",
     "transition": "push",
     "steps": [

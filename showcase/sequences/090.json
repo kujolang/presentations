@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Draw the places that deliver those services",
+    "slide": "Where residents can find help",
     "label": "Locate the services people need first",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Separate momentary and sustained demand",
+    "slide": "Starting demand and sustained demand",
     "label": "One service window on a power scale",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Compare ways to maintain the service",
+    "slide": "Ways to keep essential services running",
     "label": "What a local boundary can support",
     "transition": "dissolve",
     "steps": [

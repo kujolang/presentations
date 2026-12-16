@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Make the fixture explain itself",
+    "slide": "How the fixture locates the part",
     "label": "Explain repeatability in three contacts",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Design inspection around uncertainty",
+    "slide": "How much can the measurement vary?",
     "label": "Read the gauge separately from the part",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Preserve the rework boundary",
+    "slide": "Which defects can we correct?",
     "label": "Keep the original inspection in the file",
     "transition": "cut",
     "steps": [

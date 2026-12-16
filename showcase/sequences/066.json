@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Give the entry a place to land",
+    "slide": "Space for bags and coats",
     "label": "Follow an apartment entry from storage to daylight",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Three plans share the same priorities",
+    "slide": "What all three floor plans share",
     "label": "Keep three useful places visible in different home types",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Trace a trip home without steps",
+    "slide": "A step-free route home",
     "label": "Test the shared entry from pavement to lift",
     "transition": "push",
     "steps": [

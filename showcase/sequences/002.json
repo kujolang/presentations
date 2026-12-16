@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Separate control from execution",
+    "slide": "How regions report what they run",
     "label": "From desired state to observed state",
     "transition": "dissolve",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Active responsibility plane"
   },
   {
-    "slide": "A request chooses a nearby entry",
+    "slide": "Route requests to a healthy endpoint",
     "label": "Direct requests through viable regional entrances",
     "transition": "wipe",
     "steps": [
@@ -70,7 +70,7 @@
     "marker": "Current ingress choice"
   },
   {
-    "slide": "Remove a region in rehearsal",
+    "slide": "Rehearse a regional shutdown",
     "label": "Show the operator where traffic moves",
     "transition": "cut",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Offer a short route into the work",
+    "slide": "A first task for a new contributor",
     "label": "Turn a small accessibility issue into a contribution",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Match permission to responsibility",
+    "slide": "Who needs release access?",
     "label": "Earn authority by doing visible work",
     "transition": "dissolve",
     "steps": [
@@ -57,7 +57,7 @@
     "marker": "Current responsibility"
   },
   {
-    "slide": "A welcome that can be tested",
+    "slide": "Try the process with a first-time contributor",
     "label": "Watch one new contributor cross the project boundary",
     "transition": "cut",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Start where the light reaches",
+    "slide": "Where sunlight feeds the food web",
     "label": "Read the lighted surface as a living layer",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "A grazer changes the scale",
+    "slide": "What a grazer eats",
     "label": "Follow one possible flow through a marine food web",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Small things can sink",
+    "slide": "How particles carry material deeper",
     "label": "Follow organic particles below the surface",
     "transition": "cut",
     "steps": [

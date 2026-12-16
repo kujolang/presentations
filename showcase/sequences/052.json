@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Count a recurring cycle",
+    "slide": "How often does the wave repeat?",
     "label": "Read frequency without changing the axes",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Listen for the room",
+    "slide": "What the room adds to a recording",
     "label": "Follow direct sound and one reflection",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Separate a view in time from one in frequency",
+    "slide": "Time and frequency show different details",
     "label": "Connect two named components to their spectrum",
     "transition": "dissolve",
     "steps": [

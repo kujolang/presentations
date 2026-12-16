@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Define shared clock rules",
+    "slide": "Which clock sets event times?",
     "label": "Preserve native time and compare events",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Make the history local",
+    "slide": "Where shift records live",
     "label": "Keep local evidence during a link outage",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Test an apparent improvement",
+    "slide": "Did the line actually improve?",
     "label": "Challenge a quieter dashboard",
     "transition": "dissolve",
     "steps": [

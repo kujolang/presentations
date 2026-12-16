@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Give gravity a route to the ground",
+    "slide": "How a bridge carries weight to the ground",
     "label": "Trace a load from the deck into the support system",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "A beam bends under a transverse load",
+    "slide": "Why the beam bends",
     "label": "Keep external forces separate from the deflected shape",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Check an offset point load",
+    "slide": "Why one support carries 75 N",
     "label": "Move the same 100 N load toward the left support",
     "transition": "cut",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Turn preparation into a map",
+    "slide": "Where each course takes shape",
     "label": "Follow an ingredient through prep and service",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Test the table math",
+    "slide": "How many guests can we serve?",
     "label": "Use a consistent scale for all three seating scenarios",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Draft two launch sequences",
+    "slide": "Two ways to open the restaurant",
     "label": "Compare what each pilot can prove",
     "transition": "dissolve",
     "steps": [

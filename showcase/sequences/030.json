@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Stop before passing the defect onward",
+    "slide": "Where to hold the faulty lamp",
     "label": "Hold the defect in its context",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Discover why the lens shifted",
+    "slide": "Why the lens slipped",
     "label": "Investigate the difference beside a reference",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Restart against a reference",
+    "slide": "What to check before restarting",
     "label": "Restart against a repeatable reference",
     "transition": "wipe",
     "steps": [

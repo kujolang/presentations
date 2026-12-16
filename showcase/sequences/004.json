@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Carry the same task into CI",
+    "slide": "Run the same task in CI",
     "label": "One task contract from laptop to runner",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Compare two failed builds",
+    "slide": "Why did these two builds fail?",
     "label": "A setup failure and a test failure need different owners",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "A clean checkout is the demo",
+    "slide": "From a clean checkout to a tested build",
     "label": "Leave a package and a verification receipt",
     "transition": "push",
     "steps": [

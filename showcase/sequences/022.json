@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Reveal the layers",
+    "slide": "What sits beneath the cargo floor",
     "label": "Reveal the packages beneath the load",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Let braking energy return",
+    "slide": "How braking recovers energy",
     "label": "The motor changes jobs while slowing",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Roll the van back into the depot",
+    "slide": "Did the van make it back on time?",
     "label": "Return, charge, and reconfigure",
     "transition": "push",
     "steps": [

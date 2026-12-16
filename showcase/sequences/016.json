@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Make coverage boundaries visible",
+    "slide": "What the policy excludes",
     "label": "Separate three questions before inspecting the policy",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Capture the incident once",
+    "slide": "Report the incident once",
     "label": "Build one case from report to review",
     "transition": "push",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Handle an unavailable file",
+    "slide": "What if a document is missing?",
     "label": "A file error should not erase a claim",
     "transition": "cut",
     "steps": [

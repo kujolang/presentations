@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A consolidation case",
+    "slide": "If competitors merge",
     "label": "Match the response to the evidence",
     "transition": "cut",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Stage the investment",
+    "slide": "What to fund first",
     "label": "Keep the second commitment gated",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Design a procurement fallback",
+    "slide": "A second source for critical supplies",
     "label": "A substitute must survive the same quality gate",
     "transition": "push",
     "steps": [
@@ -66,7 +66,7 @@
     ]
   },
   {
-    "slide": "Define a stable baseline",
+    "slide": "What happens at current demand?",
     "label": "Four illustrative paths on a common service completion index",
     "transition": "wipe",
     "steps": [

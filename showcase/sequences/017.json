@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Show the earnings bridge",
+    "slide": "How adjustments affect earnings",
     "label": "Reconcile reported and adjusted earnings",
     "steps": [
       {
@@ -35,7 +35,7 @@
     "marker": "Running earnings total"
   },
   {
-    "slide": "Agree on a service transition",
+    "slide": "Who serves customers after closing?",
     "label": "Keep customer and employee services open",
     "steps": [
       {
@@ -57,7 +57,7 @@
     "transition": "cut"
   },
   {
-    "slide": "Put contract flags in the model",
+    "slide": "How contract terms affect price",
     "label": "Make consent visible in both underwriting cases",
     "transition": "cut",
     "steps": [
@@ -79,7 +79,7 @@
     ]
   },
   {
-    "slide": "Stress the first winter",
+    "slide": "Can Beacon cover winter demand?",
     "label": "Test the winter downside before pricing the deal",
     "steps": [
       {

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Draw the site before pricing the work",
+    "slide": "Keeping Cedar Hall open during construction",
     "label": "Map the working entry and construction service areas",
     "transition": "wipe",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Sequence the noisy work",
+    "slide": "When noisy work can begin",
     "label": "Put occupied use beside construction operations",
     "transition": "cut",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Commission alongside the future operators",
+    "slide": "How operators test the systems",
     "label": "Give building operators an active role before handover",
     "transition": "dissolve",
     "steps": [

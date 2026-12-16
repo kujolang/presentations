@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Make one change between trials",
+    "slide": "One change per prototype",
     "label": "Test a molded foot against the original on one desk",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Publish a short cost breakdown",
+    "slide": "What it costs to make a tray",
     "label": "Account for the same $30 unit from cost through margin",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "The defect path is part of launch",
+    "slide": "How to report a faulty tray",
     "label": "Tie one reported defect to the part and response",
     "transition": "push",
     "steps": [

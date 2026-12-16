@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Map delay at the crossing",
+    "slide": "How long pedestrians wait to cross",
     "label": "Follow a crossing from approach through delay to the far curb",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Illustrated pedestrian position"
   },
   {
-    "slide": "Pilot one corner",
+    "slide": "A trial at the grocery corner",
     "label": "Compare an existing wide turn with a reversible corner pilot",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Give shade a route",
+    "slide": "Where walkers need shade",
     "label": "Grow a sheltered route without closing the clear path",
     "transition": "dissolve",
     "steps": [

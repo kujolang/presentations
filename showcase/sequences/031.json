@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Which door do I use?",
+    "slide": "Finding the right entrance",
     "label": "Follow an arrival from the street to a person",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Arrival position"
   },
   {
-    "slide": "A plan the patient can carry",
+    "slide": "A written plan to take home",
     "label": "Put the next action at the top of the visit summary",
     "transition": "dissolve",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "The handoff has a destination",
+    "slide": "Who takes over after the visit?",
     "label": "Keep a referral visible until Jo has an outcome",
     "transition": "cut",
     "steps": [

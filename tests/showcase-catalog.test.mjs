@@ -156,6 +156,7 @@ test('reworked decks have their own exhibit, visible scene and actionable closin
   for (const deck of identities) {
     const { identity } = deck;
     const index = identity.slide - 1;
+    assert.equal(identity.title, deck.slides[index].title, deck.id);
     const suffix = illustrations[deck.id]?.[deck.slides[index].title];
     const source = suffix && suffix !== 'art' ? deck.id + '-' + suffix : deck.id;
     const art = hasIdentityPhoto(identity) ? readArt(source, prompts, ['webp']) : undefined;

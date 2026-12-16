@@ -1,6 +1,6 @@
 [
   {
-    "slide": "The route starts on a workday",
+    "slide": "Leaving town on a workday",
     "label": "From the waterfront to the county road",
     "steps": [
       {
@@ -34,7 +34,7 @@
     "marker": "Travelers’ position"
   },
   {
-    "slide": "The first mountain reads as a cloud",
+    "slide": "A mountain that looks like a cloud",
     "label": "Three views from the same road",
     "steps": [
       {
@@ -55,7 +55,7 @@
     ]
   },
   {
-    "slide": "Follow the river toward heavier air",
+    "slide": "Downriver into humid air",
     "label": "Track the river from terrace to tidewater",
     "steps": [
       {
@@ -89,7 +89,7 @@
     "marker": "Travelers’ position"
   },
   {
-    "slide": "Carry the line home",
+    "slide": "The route we brought home",
     "label": "Reconstruct the line to the seawall",
     "marker": "Travelers along the schematic route",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Name a decision owner before the drill",
+    "slide": "Who can authorize recovery?",
     "label": "Route exercise decisions to accountable roles",
     "transition": "dissolve",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Current exercise responsibility"
   },
   {
-    "slide": "Rehearse a manual fallback",
+    "slide": "How would staff dispatch by hand?",
     "label": "Keep dispatch moving during a service exercise",
     "transition": "cut",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Follow through after the exercise",
+    "slide": "Who will retest the fixes?",
     "label": "From observed gap to a verified retest",
     "transition": "wipe",
     "steps": [

@@ -1,303 +1,303 @@
 @041 | Brand launch | Household goods buyers and refill retailers | Tactile modern craft | #E8E6D5 #283126 #516537 | serif | Concentric stamp marks track one vessel through reuse
-## The bottle stays
-Good Earth imagines a household cleaning range built around an object you keep. The launch starts with one counter, one reusable bottle and a refill you can find again.
-## One bottle by the kitchen sink
+## Keep the bottle and refill it
+Keep the bottle beside the sink. When the cleaner runs low, buy a refill that fits the pump you already own.
+## A bottle for the kitchen sink
 The first bottle has broad shoulders, a flat resting surface and a trigger that can be replaced. Its embossed volume mark stays readable after the label scuffs.
-## See the contents at a glance
-A translucent strip shows how much remains. Pack copy identifies the use, cautions and refill instructions before it introduces the brand story.
-## A refill that needs little explanation
-The pouch and bottle share a product name, a simple shape mark and a plain-language compatibility statement. A person with two similar products can check the fit twice.
+## See what’s inside before you pour
+A clear strip shows when you’re running low. The label tells you where to use the cleaner, what precautions to take and how to refill the bottle.
+## How the refill fits
+Match the name and symbol on the pouch to the bottle. The label also lists which bottles the refill fits.
 + flow | Match the mark | Check the label | Refill the vessel
-## Make the starter shelf obvious
-Offer one kit with the durable components and a separate refill facing at eye level. Introduce the pair together so the future shopping trip is easy to imagine.
-## Keep the pump in circulation
-When the trigger breaks, sell the replacement next to the refill. Customers can find the small part through the same store and catalog links that sell the kit.
-## The case should open into a fixture
+## Find the starter kit on the shelf
+Put the starter kit and refill together at eye level. A first-time buyer can see what to take home today and what to buy next time.
+## Keep the pump when you refill
+If the trigger breaks, buy a replacement beside the refills or use the same catalog link you used for the kit.
+## A shipping case that doubles as a display
 The retailer tears away the top of the shipping case and retains the shaped divider. The facing makes the bottle and its refill visible from the same aisle position.
-## Follow the bottle after checkout
+## What happens when the bottle runs low?
 A fictional household uses one bottle for its next three fills. The comparison counts packages the household bought, including the original kit and every refill.
 + compare | First purchase | Second fill | Third fill
-## A claim needs a unit
-Any later packaging comparison needs denominators, component weights and assumptions about actual refill use. The launch keeps environmental claims scoped to features the team can demonstrate.
-## Offer one replacement path
+## How we’ll measure packaging use
+We’ll weigh the bottle, pump and pouches and count how often households refill. Until we have those figures, we can describe what customers reuse but can’t say how much packaging they save.
+## Replace the pump without buying a bottle
 Bring a damaged trigger to the stockist or identify it with the part code. The replacement gets its own label, instructions and fitting check.
-## Pilot proof you can hold
+## What we’ll check in the store trial
 Give six households the set without a verbal demo. Observe what they buy on the second trip and what they do when the package runs out.
-## Build the range around a habit
+## Make the next refill easy to find
 Only add another household product once the pilot can show repeat purchases and reliable part availability. The reusable bottle earns its space through the next refill.
 
 @042 | Collection launch | Interior trade and small-space homeowners | Measured architectural minimalism | #E8E0D5 #201C17 #865128 | sans | Joinery axonometric turns into a room plan
-## Rooms within reach
-Form & Function is a fictional three-piece collection designed around a 3.6 by 4.2 metre living room that also serves as a workspace.
-## Start with walking space
+## Three pieces for a room that doubles as an office
+Our three pieces share a 3.6 by 4.2 metre living room. The challenge is to make space for work during the day and still leave a clear path around the table at dinner.
+## Space to walk around the furniture
 The plan begins at the door and draws a clear way through the room. The furniture moves until the path works with someone seated at the table.
 + map | Entry | Table | Window
-## A table with an edge worth touching
+## How the table edge feels
 A softened front profile invites wrists to rest while typing. The reverse edge remains squared so two tables can meet cleanly in the trade setting.
-## The underside belongs in the catalog
-An axonometric shows where the legs connect to the frame and which fastener can be accessed from below. Buyers see that assembly can be inspected after delivery.
-## The bench leaves the view open
+## What the underside reveals
+The drawing shows how the legs fit the frame and which fastener you can reach from below. You can check the connection after delivery.
+## A bench that preserves the view
 A low backless bench sits below the window when the room is quiet. Move it to the table to make one side available to more guests.
-## Place the cabinet first
+## Where the cabinet fits
 The cabinet marks the storage side of the room. Set it close to the doorway to collect bags without crossing the room and blocking the window light.
-## The part the hand touches
+## How the handle meets your hand
 Fittings sit flush so clothes can pass close to the cabinet. A recessed grip remains wide enough for a hand from either side.
-## Joinery repeats with purpose
+## One fitting serves the bench and table
 The bench and table share a leg connection. Installers learn one adjustment, and the service catalog stocks one fitting for both designs.
-## Three finishes on one substrate
+## Three finishes on the same surface
 The specification pairs pale ash, smoked ash and a colored stain with samples cut from the same material. Look at them in the intended room before choosing.
 + compare | Pale ash | Smoked ash | Red-brown stain
-## Leave the floor visible
+## Why the floor stays in view
 A raised cabinet body shows the floor line below. The foot can be adjusted to support the body evenly on an older, irregular surface.
-## What two layouts cost
+## The price of each layout
 A workday layout keeps the table near an outlet and frees the window. A dinner layout centers the table and takes a little more room from the circulation path.
 + scenario | Workday: clear window | Dinner: centered table
-## Measure the turn as well as the room
+## Will the furniture turn through the door?
 Check corridor corners and elevator doors before delivery. The same drawing shows the package dimensions and the assembled object.
-## Give installers a handoff
+## What the installer needs on arrival
 Each box carries the fitting sequence, the tools required and a destination for unused packaging. Publish the latest version with the product record.
-## Sell a replacement by its part
+## Order a single replacement part
 Put part names and identifiers next to the exploded drawing. Customers can describe the damaged piece even if they no longer have their original receipt.
-## Take the samples into real light
+## How finishes look in daylight
 Invite local designers to use the room set at midday and in the evening. Record which surfaces glare or look different enough to change a specification.
-## One room, several days
+## One room for work and dinner
 The collection succeeds when a room switches between work, a meal and a quiet hour with a single move each time.
 
 @043 | Brand presentation | Independent café owners and coffee drinkers | Late-night earth-tone packaging | #2F221E #F9E7D3 #F1A456 | serif | Folded bag panels become a route to the cup
-## Coffee after the rush
-After Hours is a fictional roaster for the quiet stretch between a closed laptop and dinner. Its range asks how cafés can make that hour their own.
-## Sell an occasion
-The menu introduces each coffee by a time and format. First Light is a filter option and Last Tram is a decaf choice for late service.
-## Give each bag one strong cue
+## Coffee between work and dinner
+We’re testing a coffee menu for the quiet stretch between work and dinner. The pilot asks whether guests will come back for a second evening visit.
+## Why guests stop in after work
+First Light is our filter coffee. Last Tram gives evening guests a decaf option they can ask for by name.
+## How customers recognize each bag
 A square stamped at the top identifies regular coffee. A circle marks decaf. Both labels repeat the word in large type below the mark.
-## Read the purchase backwards
-Start at the cup and work through the roast batch to the sourcing record. Each link has a name, a date and a reference the roaster can look up.
+## From a cup of coffee back to its source
+The name on a bag leads to a dated roast batch. From there, the roaster can look up the supplier and answer a guest’s question about origin.
 + flow | Cup | Roast batch | Lot | Producer record
-## What a fictional lot card holds
-A lot card summarizes origin, processing, harvest window and relationship notes. When the origin changes, the printed insert changes with it.
-## Tasting as an invitation
+## Where this coffee came from
+The lot card names the origin, processing method and harvest window. It also describes our relationship with the supplier. We change the insert when we change origins.
+## A first taste at the counter
 The public menu says roasted almond and dried cherry as sensory descriptions. Guests can ask for a small sample without knowing the language of the cupping table.
-## A café can train in five minutes
+## Five minutes to teach the evening menu
 Open the bag, identify the coffee and set up a simple calibration conversation. The wholesale card links to a longer recipe and a named person for questions.
-## Protect the late shift
-The crew sets a decaf offer and a stopping time for batch brewing. A short menu lets one barista explain and serve it during a quieter hour.
-## The parcel fits the return trip
+## What the closing crew can manage
+One barista can explain and serve the shorter evening menu. The crew agrees when to stop brewing batches and which decaf to offer after that.
+## A parcel customers can carry home
 A carry band keeps the bag together and leaves the label visible. It needs to survive a bike ride home and fit into an ordinary cupboard.
-## Compare two fictional counter plans
+## How two counter layouts compare
 An after-work counter serves a small menu quickly. The weekend counter offers a guided pairing. Both feature the same coffee and use a different service rhythm.
 + scenario | After-work counter: pace | Saturday counter: tasting
-## Make the return trip easy
+## How to order the same coffee again
 Save the menu name and bag mark between visits. A guest can find Last Tram next week without having to remember a roast batch number.
-## Taste it after four
+## A two-week trial in three cafés
 Invite three partner cafés to run a two-week evening menu. Ask staff which explanation people remembered and which service step slowed the room down.
 
 @044 | Launch campaign | Beverage retailers and event organizers | High-chroma package design | #172B59 #FFF8D9 #C4F664 | sans | A can rotates against offset blocks of flavor color
-## A bright can at the bottom of the cooler
-Wildwater is a fictional sparkling water range. Its launch takes place at a neighborhood outdoor film series where shoppers reach into a crowded ice tub.
-## Make the top work alone
-A large word and a bold flavor shape appear near the rim where a hand can see them. The front of the can repeats both when it reaches a shelf.
+## Can you spot Wildwater in the ice?
+At an outdoor film screening, most of a Wildwater can sits under ice. The color on top helps guests find lime, peach or berry before they reach into the cooler.
+## A flavor mark above the ice
+A flavor name and bold shape sit near the rim, above the ice. Shoppers can find the same marks on the front of the can in a store.
 + compare | Lime: circle | Peach: wedge | Berry: arch
-## The three flavors share an outline
-The can geometry stays constant. Separate bands of color, label text and shapes identify flavors under colored lights or when the can turns.
-## Film the actual reveal
+## Three flavors, one can shape
+Each can has the same shape. We pair a color band with a name and symbol so guests can still tell flavors apart under colored lights.
+## What customers see as the can comes out
 The campaign image follows one cold can out of water. Condensation changes the texture while the product name stays sharp for the full hold.
-## Put the sampling cart at the exit
-Guests pass the cart on their way out with free hands. Staff can pour quickly while pointing someone to the retailer that stocks a full pack.
-## Give the shelf a clear face
+## A first taste on the way out
+Guests have a hand free as they leave the screening. At the exit, staff can offer a taste and point out the nearest store that sells the pack.
+## How the cans line up on the shelf
 In a mixed tray the three symbols alternate in a known order. A shopper can tell which single flavors are also available without opening the box.
-## Ask a choice a retailer can use
-Offer a taste of lime, peach or berry and ask which the guest would buy again. Tally choices separately by event so weather and crowd differences stay visible.
-## Use the pack as the media kit
+## Which flavor should the store stock?
+Ask which flavor guests would buy again after tasting lime, peach or berry. Keep a separate tally for each screening so one crowd doesn’t decide the whole order.
+## How retailers can use the packaging
 The retailer receives one pack photo, one ingredient panel and the three flavor icons. The launch artwork remains recognizable in a storefront window or small printed ad.
-## Take the best tray to the next screening
-Start with a single mixed tray and let observed sell-through shape the next order. A reliable second purchase is the purpose of the first weekend.
+## Which tray goes to the next screening?
+Start with one mixed tray. Use sales from the first weekend to choose the next order, then check whether customers come back for the same flavor.
 
 @045 | Brand manifesto | Design shops and everyday-object collectors | Spare product still life | #EAE5DC #25221F #725542 | serif | Paired objects under morning window shadows
-## Inventory a kitchen drawer
-Ordinary Goods begins with three fictional objects found within arm's reach. A peg, a clip and a measuring spoon let us consider what earns a place in the drawer.
-## A peg has one good job
+## Three tools worth keeping in a kitchen drawer
+A peg, a clip and a measuring spoon compete for space in one drawer. We kept the features that make each tool easier to pick up, use and put away.
+## What the peg holds
 The grip is wide enough to catch from either side. The edge is rounded so the user can open it with one hand while holding a towel in the other.
-## Let the spoon sit flat
+## A measuring spoon that rests flat
 The handle balances on the counter without its bowl rolling over. A stamped measurement remains readable in a shallow drawer.
-## Show a mark earned through use
+## Where daily use leaves a mark
 A synthetic still life pairs a new spoon with an equally usable worn one. The same side light reveals scratches and the parts of the surface still polished by fingers.
 + compare | Unused | Repeated use
-## Buy one at a time
+## Replace one tool at a time
 The most useful object can stand alone. A display card lists the price and material for a single unit before presenting any boxed set.
-## Use a system the stockist can repair
+## A display the shop can repair
 Each item has a product card small enough to reprint at the shop. Hooks are sized so customers can pick up the object and put it back without help.
-## Give the thing a second read
+## A closer look at the finish
 The opposite side of the card shows dimensions and care. Customers should know whether the spoon fits their jar before they carry it home.
-## Keep the photograph accountable
+## What the photograph must show
 Shoot the actual object, include a scale cue and show it in use. A large image cannot substitute for the detail a person needs when choosing it.
-## Choose what belongs
+## Which tools earn their space?
 The range grows by testing a familiar task and improving the part people touch repeatedly. The next object needs to justify the space it takes.
 
 @046 | Collection launch | Outdoor specialty buyers and trail crews | Layered contour editorial | #23372F #F4EED8 #D8E881 | sans | Terrain contours unwrap into garment panels
-## A day with three kinds of weather
-Trailmark's fictional collection follows a trail crew from a cold trailhead through a windy ridge to warm work in the valley. The same clothing stays in use all day.
-## Start with the arrangement
+## One outfit from a cold start to a warm valley
+A trail crew starts in the cold, crosses a windy ridge and works in a warm valley. We designed the layers to stay useful through all three conditions.
+## How the layers fit together
 The range features a base layer, a light overshirt and a shell. The crew chooses what to carry based on that route and expected conditions.
 + flow | Trailhead | Ridge | Valley
-## Make the shoulder visible
+## Where the shoulder needs to move
 A seam drawing shows where a pack strap crosses the shell. Move bulky seam allowances away from that area so a tester can judge the difference under load.
-## A pocket where the map belongs
+## A map within reach
 Place the map pocket above the hip belt. Test whether someone can open the zip while wearing a pack and holding gloves.
-## Put the hand in the drawing
+## Can a cold hand reach the pocket?
 A technical cutaway shows the width and orientation of the opening. Photos of zipped pockets tell little about how fast a cold hand can find them.
-## Add room for the switchback
-A pattern detail shows extra room at the elbow and back. Fit trials include reaching uphill and lifting a pack onto a shoulder.
-## Layer with the cuffs out
+## Room to move on a steep turn
+We added room at the elbows and across the back. During fittings, crew members reach uphill and swing a loaded pack onto one shoulder.
+## How the cuffs fit over each other
 A folded cuff lets the wearer pull the inner sleeve back out after adding the shell. Label illustrations show what the parts look like in that arrangement.
-## Show the texture wet and dry
+## The fabric in rain and sun
 Shoot both cloth states under the same light. Use testing records for any performance claims and the images for observable differences.
 + compare | Dry swatch | Wet swatch
-## Explain what can be repaired
+## Which parts can we mend?
 The repair sheet distinguishes a zipper pull from a zipper tape and labels the replaceable components. Retail staff can point to the right service path.
-## Use a field test with familiar work
+## How a trail crew tests the clothing
 Ask a trail crew to chop, carry and mark under ordinary working conditions. Record where a layer was removed, stored or changed, and what prompted that decision.
-## Give buyers a reliable size view
+## What buyers need to choose a size
 Show each sample on several bodies, include sizes and explain how layering affects fit. A buyer can compare the silhouettes without guessing which garment each image uses.
-## Return to the trailhead
+## What held up on the trail?
 Review the three moments the clothing needed to change with the route. Keep only the features that helped at the trailhead, on the ridge or during warm work.
 
 @047 | Flagship luxury launch | Fragrance buyers and boutique partners | Low-key still life with ivory typography | #1F171B #FAEAD8 #DBA570 | serif | A narrow beam travels across amber glass and a folded scent card
-## The cabinet after dusk
-Maison Vale is a fictional fragrance house. Its first release, Cabinet No. 1, is introduced through three ordinary objects set in a dark room.
-## Place the objects in reach
+## Cabinet No. 1, before the first spray
+Before guests try Cabinet No. 1, they encounter three familiar objects in a dark room. Each gives them a way to describe part of the fragrance.
+## Three objects within reach
 A cedar offcut sits beside a peel and a cool piece of glazed ceramic. Each object gives the visitor something familiar to think about while sampling the fragrance.
-## Take away the overhead light
-Light the studio set from one side. The edge of the bottle appears before the label, and the bottle reads as glass before it reads as a package.
-## Amber belongs to the liquid
+## How side light changes the display
+Side light catches the glass before it reaches the label. Guests see the outline of the bottle first.
+## The fragrance gives the glass its color
 Use neutral glass with an amber-toned composition in the scene. Keep the backdrop dark enough for the object's fine rim to survive on a small screen.
-## Name the first impression
+## What the guest notices first
 The tasting note opens with bitter orange peel. The launch describes a sensory impression and gives the guest permission to notice something else.
-## Let the second moment take its time
+## How the scent develops
 As the story moves inward, show a warmer cedar piece laid flat on linen. Give that composition more time than the initial closeup of the orange.
 + timeline | Peel | Cedar | Warm textile
-## The third object is cool
+## The feel of the third object
 A light moves across the glazed ceramic and stops. Its cool finish provides a point of comparison for the softer impression left on the scent card.
-## Use the bottle straight on
+## The bottle at eye level
 The front image aligns the shoulders, label and cap on one vertical axis. Let the texture and spacing create the luxury instead of adding extra marks.
-## Turn only for a reason
+## What a side view reveals
 A slow quarter turn reveals the lettering on the side and the thickness of the base. Hold the final view long enough for a visitor to read it.
-## The cap gets its own frame
+## The shape and finish of the cap
 A side view shows the broad base and the ribbed surface a person grips. A counter display invites someone to handle a dedicated sample.
-## Paper can set the tempo
+## How the paper guides the opening
 The scent card begins blank and folds open to reveal a place for a first impression and a later one. Two fields make room for the way an impression changes.
 + compare | First impression | After a pause
-## Use a name the guest can remember
+## A name guests can ask for again
 The boutique associate says Cabinet No. 1 once, then describes a single note. A printed label reinforces the name on the card that goes home.
-## Make room for unscented air
+## A pause between scents
 Provide a quiet sample station and one card at a time. Keep the walkway open so visitors can choose whether to approach or keep walking.
-## Set a good conversation length
+## How long guests spend at the counter
 Offer one sentence about the reference objects. Staff can expand if a guest asks why cedar sits beside ceramic, or hand over a card and give the guest time.
-## Compare the two fixture sizes
+## Two counter sizes compared
 A narrow counter holds one bottle and scent cards. The larger version adds the objects in deep shadows and keeps its preparation space hidden from the aisle.
 + scenario | Narrow counter: bottle and cards | Large counter: annotated objects
-## The package opens in one direction
+## How the box opens
 The box lifts from a fitted lip and presents the bottle upright. Small blind-embossed marks identify the lid by touch.
-## Give the back its full width
+## What guests see on the back
 The back panel holds the product details and use information legibly. The front carries the name and volume, so the buyer does not search the edges for essential facts.
-## A photograph for each decision
+## Which image helps the buyer decide?
 The front view verifies the bottle. The detail view shows the cap. The in-hand view makes volume legible through scale. Each image has a distinct job.
-## Give buyers an edit they can reuse
+## Photographs retailers can use again
 Send the boutique a wide, portrait and square crop from the same original scene. The object and name stay within the center so retail layouts can keep both.
-## Open in four fictional rooms
+## Four rooms for the launch
 One gallery shop, a design hotel and two boutiques test where guests sample, pause and ask questions. Record staff observations before declaring a preferred fixture.
-## Read the cards the next day
+## What guests remember the next day
 Invite sample guests to revisit their impressions at home. A delayed response can reveal which parts of the encounter persisted beyond the store.
-## Leave the light on the object
+## How the display frames the bottle
 End on the first frame again. The bottle is the same, while the visitor can now name the objects, the three impressions and where to try the fragrance.
 
 @048 | Retail strategy | Store operators and merchandising leaders | Modular storefront plans | #DBE3EA #202F45 #36558B | mono | A shopping ticket follows a line through three store zones
-## The shop begins with a product question
-Market House proposes a fictional retail format for customers who want to tell whether something will fit, feel right or arrive on time.
-## Give pickup and browsing separate paths
+## Will it fit, and when can I pick it up?
+A shopper wants to know whether an item will fit and when it will be ready. Our proposed store lets them check the product in person and confirm pickup before they pay.
+## A shorter route to pickup
 A pickup guest heads toward a visible counter. A browsing guest can slow down near a table without standing in the collection queue.
 + map | Entry | Pickup counter | Sample tables
-## One item record, several ways in
+## One product record in every channel
 A tag links customers to dimensions, images and availability. Staff can find the same item by typing the visible identifier when a phone cannot scan it.
-## Let a customer compare in person
+## What shoppers can try in store
 Set out sample materials next to the stocked colors. Give staff a short lookup path for the options that cannot fit on the shelf.
-## Before checkout, make a promise
+## What we promise before payment
 The store confirms whether the item is present, available to collect later or scheduled to ship. Each promise has a date and someone responsible for a change.
-## The clock starts at confirmation
+## When the pickup clock starts
 The pickup process records when the promised item is ready. Comparing promised and actual times shows whether guests received reliable information.
-## Keep the collection handoff small
+## What to bring to the counter
 Ask for the order reference and follow the established identity check for the transaction. Avoid reading item names and personal details across the queue.
-## Handle substitutions visibly
+## Choose whether to accept a replacement
 If the ordered item is unavailable, staff offer explicit choices before making a replacement. The customer selects one and receives a revised confirmation.
 + scenario | Keep the order | Choose a substitute | Cancel the item
-## Assign the display one purpose
+## What the pickup desk confirms
 Put tactile decisions near sample tables and delivery decisions near collection. The main aisle can stay free for people heading straight for an item.
-## Let the receipt start a return
+## Start a return from the receipt
 The receipt includes the item reference, return window and a reachable help path. Online and in-store service can look up the same status.
-## Make the checkout route testable
+## Can every shopper finish checkout?
 Walk the store with a guest who uses a mobility aid and one who relies on spoken directions. Mark where a sign or fixture interrupts the intended route.
-## Compare fictional service times
-For a sample of simulated pickups, the chart compares median minutes from counter arrival to handoff before and after moving prepared orders nearer the desk.
+## A three-minute drop in pickup time
+In this simulated pickup trial, we moved prepared orders closer to the desk. The median time from arrival to handoff fell from eight minutes to five.
 + bars | Initial layout:8 | Revised layout:5
-## Decide where to keep slack
+## Where extra staff would help
 Reserve some collection space for orders whose owners are delayed. Define when staff contact the customer and which inventory state applies after that call.
-## Prepare for a stale inventory feed
+## When the stock count is out of date
 If the store cannot verify inventory, show the time of the last update and direct staff to confirm locally before promising a collection slot.
-## Pilot one route on weekdays
+## A weekday pickup trial
 Give pickup guests a staffed route and test a short weekend before widening the schedule. Openings can grow when service quality holds under the busiest window.
-## Bring back the question
+## Did the customer get an answer?
 At the end of a visit, a customer should know what they chose, when they receive it and where to return if it does not work.
 
 @049 | Consumer brand overview | Grocery buyers and time-pressed households | Produce-market kitchen editorial | #FFF0D9 #382521 #9B4A2F | serif | Three dinner plates share a rotating kitchen timer
-## Tuesday at 6:12
-Sunday Kitchen is a fictional prepared-food range for a weeknight when several people arrive hungry at different times. The meal starts with a base and a few choices.
-## Put the ready time on the front
+## Dinner when everyone gets home at different times
+It’s 6:12 on Tuesday. One person is home and the others are running late. Start with the same base and finish each serving when someone is ready to eat.
+## How soon can dinner be ready?
 The front panel shows servings and estimated preparation time under the stated method. People can compare tonight's options while the freezer is open.
-## Begin with lentils and lemon
+## Lentils and lemon as a starting point
 The first meal combines lentils, a lemon dressing and grains. A separate sachet stays optional so each household can finish the serving as it likes.
-## Give vegetables room of their own
+## Vegetables to serve on the side
 One component holds chopped vegetables in a distinct section. The photograph shows what the included meal contains and distinguishes suggested additions.
-## Show the three ways to serve it
+## Three ways to finish the meal
 A solo bowl uses the full base. A family dinner pairs it with a side. Leftovers become tomorrow's lunch if cooled and stored according to the instructions.
 + compare | Solo bowl | Dinner with a side | Next-day lunch
-## Make ingredients easy to locate
+## Where to check the ingredients
 Put ingredient and allergen information in a clearly marked panel. Test the print size against a frozen package under actual store lighting.
-## A recipe card can stay on the fridge
+## A recipe to keep for next week
 A simple illustrated serving suggestion and ingredient list fit on one card. The card's name matches the product so it is easy to find again.
-## Separate tasting from preference
+## What people tried and what they liked
 In a small fictional test, each guest tries a spoonful before ranking the meal occasions. Ask which preparation step looked easiest and why.
-## Use the freezer door as a test
+## Can shoppers spot dinner through the freezer door?
 Shoot the three products together from the aisle. Check that the product names remain recognizable and that instructions can be found without turning several boxes.
-## Plan for a store that stocks two items
+## Which two items belong in a small store?
 Each dish has a clear identity alone. A narrow retailer can start with the lentils and one other option without breaking the logic of the range.
-## See whether people come back Tuesday
+## Will households buy it again next week?
 Ask pilot stores for a second order after the first promotion. Compare which dishes sell on a regular week and how much handling they require.
-## Keep dinner recognizable
+## The meal inside should match the pack
 The product stays close to the meal pictured on the package. The household owns the finishing touches and the decision about what happens tomorrow.
 
 @050 | Startup launch | Early customers and product collaborators | Open workshop bulletin | #F5EBF2 #281E2D #8B3565 | mono | Version labels peel off a modular organizer
-## Version 0.1 is on the table
-Chapter One is a fictional hardware startup. It starts with a stackable desk tray and publishes what changed between the first rough model and the first sellable one.
-## There is room for a single object
+## A desk tray shaped by its first users
+We’re sharing the first desk tray with people who will use it every day. They can see which problems we fixed and what each change costs before we sell the first batch.
+## Why we started with one tray
 The tray holds a pen, a card or a set of earbuds. The first run tests whether shelving a few small things reduces clutter people notice every day.
-## Show the drawing and the shipped part
+## What changed between sketch and shipment
 A drawing specifies size and edge angle. A photograph shows how the first prototype actually sits on a desk with items inside.
 + compare | Intended profile | First prototype
-## The feet squeak
+## The tray slips on a varnished desk
 The first printed feet shift, squeak and lose contact on a varnished desk. Record it in the build note and photograph the next version on the same surface.
-## Make one change between trials
+## One change per prototype
 Test a molded foot without changing the tray's angle. Residents try both versions to see which one stays in place when they remove a pen.
-## Publish a short cost breakdown
-In a fictional 30-dollar retail example, twelve dollars cover the tray, three packaging, five local handling and ten operating margin before broader overhead.
+## What it costs to make a tray
+In our $30 example, the tray costs $12, packaging costs $3 and local handling costs $5. That leaves $10 before we cover overhead.
 + bars | Tray:12 | Packaging:3 | Handling:5 | Operating margin:10
-## Give contributors a usable question
+## What we need testers to try
 Ask which objects tend to disappear in the tray. A public form shows the current dimensions so suggestions can point to a specific edge or compartment.
-## A promise belongs next to the date
+## What we can ship by the promised date
 The site sells an in-stock first batch with a clear ship window. Future versions have an interest list and a separate release note when production is confirmed.
-## The defect path is part of launch
+## How to report a faulty tray
 A part code and order reference let someone describe a defect in one message. The service response records whether a spare part or full replacement was sent.
-## Protect the people who share a desk
+## What stays private at a shared desk
 Ask explicit permission before publishing household photos or quoting feedback by name. Keep source photos away from the public issue list unless approved.
-## Review the version when the batch ends
+## What the first batch taught us
 Compare returns, repeat use and support questions with the initial assumptions. Mark which changes have enough evidence to warrant a second run.
-## Put a date on the next decision
+## Friday’s decision on the next batch
 Set the next public update after the run closes. Show what shipped, what failed and which physical trial will answer the remaining question.

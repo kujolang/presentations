@@ -1,294 +1,294 @@
 @011 | Annual investor letter | Existing and prospective fund limited partners | Ivory prospectus with navy folio rules | #f5f0e6 #172745 #265a80 | serif | Capital allocation columns
-## A year of fewer decisions
-Northmark Capital’s fictional annual letter follows a portfolio manager who spent the year deciding where to hold cash, where to add and which thesis no longer deserved capital.
-## Read the mandate first
+## Why we raised cash to 23%
+In this illustrative portfolio, we cut developing positions from 19% to 12%. We moved four percentage points into established holdings and kept three in cash for new investments.
+## What clients asked us to protect
 The example strategy owns a small set of businesses whose economics can be explained in a page. Managers assess purchase price and operating durability before considering a position size.
-## Begin with the opening allocation
-Illustrative opening exposure reflects a preference for liquid securities and a reserve for new ideas. The figures are percentages of starting portfolio value and sum to one hundred.
+## How we invested the opening balance
+We began the year with 61% in established holdings and 19% in developing positions. The remaining 20% gave us cash for withdrawals or new investments.
 + bars | Established holdings:61 | Developing holdings:19 | Cash reserve:20
-## Where conviction became evidence
-One hypothetical distributor demonstrated that its customers renewed service agreements after a change to the price schedule. That observation supported a prior claim about the value of maintenance reliability.
-## What the board got wrong
-The portfolio team assumed a regional supplier could borrow its way through a weak season. An increase in inventory exposed how many customer commitments were cancellable.
-## The exit was a process decision
+## What renewals told us
+A distributor raised prices and customers still renewed their service agreements. That gave us more confidence that they valued dependable maintenance.
+## Where our assumptions failed
+We thought a regional supplier could borrow through a slow season. When inventory piled up, we learned how many buyers could cancel their orders.
+## Why we sold the position
 The team wrote down what changed in the thesis, reviewed trading capacity and sold in the ordinary execution window. The memo separated observations from the relative movement of the share price.
-## Profit figures need a bridge
+## How reported profit changed
 For one illustrative business, higher shipment volume grew gross profit while overtime and returns absorbed some of the improvement. The company’s margin alone would not reveal why.
-## Hold cash with a stated purpose
-The reserve covers potential withdrawals and allows diligence without an immediate need to sell other holdings. The investment letter reports the policy alongside the level held.
-## Look for paired risks
+## What the cash reserve lets us buy
+Cash lets us meet withdrawals and investigate a new investment without having to sell another holding first.
+## Which holdings share a risk?
 Two companies with different products may still sell to the same set of end customers. The portfolio review maps common buyers and financing sources before assessing concentration.
-## Read valuation as a range
+## What the business could be worth
 The fictional distributor has different value under expected, slower and faster renewal scenarios. Position sizing uses the range and the portfolio’s ability to tolerate the downside.
-## Account for what clients experienced
-An example fund return would need the calculation period, fee convention and comparison benchmark stated together. This letter leaves out performance figures because it demonstrates review and communication.
-## Three questions for the annual meeting
+## What a return figure needs to include
+To judge a return, clients need the period, fees and benchmark. This example covers investment decisions and includes no performance figures.
+## What investors should ask us
 Ask whose assumptions changed, which risks became more concentrated and what the manager needs to verify next. Take those questions to the record of purchase and sale decisions.
 @012 | Digital banking launch | Product leaders and consumer banking teams | Bright harbor signage with colored journey tiles | #dff5fb #102f46 #005f89 | sans | Account opening docks
-## The first paycheck should make sense
-A fictional customer called Dani accepts a first salaried job and needs to see when rent, transport and groceries will use the new balance. Harbor follows their first month.
-## Prepare the account application
+## How much can Dani spend after rent?
+Dani just got a first paycheck. In this example, Harbor shows how much is left for travel and groceries once Dani sets aside the rent.
+## What you need to apply
 Before asking for information, the service lists what the customer needs to have nearby and how long the current step usually takes in the fictional service.
-## Let the customer leave and return
+## Save an unfinished application
 Dani pauses at identity verification and resumes at the same stage. The interface summarizes what was saved and what still needs to be confirmed.
-## Explain why a review takes time
+## Why a review can take longer
 A message tells Dani their application is under review and where to check its status. A support contact can see the same stage and explain what happens next.
-## Open with a useful welcome
+## Your first steps with Harbor
 The new account screen shows a balance, a way to move money and the current state of the debit card order. A short checklist points to optional next steps.
-## See the paycheck in context
+## When bills fall between paydays
 The incoming payment has a clear status and date. Dani can set aside money when funds are available and retain a record of the transfer.
-## Make a rent set-aside
-A named amount stays visible inside the account overview. Before moving it back, Dani can see the next rent date they entered and decide how much to release.
+## Reserve rent before spending
+Dani can see how much is set aside and when rent is due. Before moving money back into spending, Dani can check whether enough will remain for rent.
 + flow | Paycheck arrives | Set aside rent | Review spendable balance
-## Make the warning actionable
+## What to do about a low balance
 An upcoming bill may exceed the currently available budget. The warning shows the expected timing and offers a simple route to inspect the bill and transfer history.
-## Label waiting money
+## Which deposits are still pending?
 The activity view distinguishes signed commitments, pending card authorizations and settled payments in words. A screen reader announces the status in the same order as the amount.
-## Request help from the transaction
+## Get help with a specific charge
 A support request begins with the chosen transaction and asks Dani to describe the issue. The conversation history records what was requested and when a response is expected.
-## Choose the first measure
+## How we measure a successful first month
 In a supervised usability session, ask new customers to explain available money and scheduled bills. Observe whether each person can locate and correct a mistaken bill date.
-## Bring the story back to the front door
-Harbor opens its first product demonstration with the account application and closes on the customer making a rent decision after the first paycheck.
+## $1,500 remains after reserving rent
+Dani can spend $1,500 while keeping $900 for rent. Harbor shows the due date beside the reserve so Dani knows the rent still needs to be paid.
 @013 | Financial education | Small shop owners and workshop participants | Cafeteria ledger with hand-ruled dollar columns | #fcf4da #303129 #8a4e17 | mono | Cash bridge
-## A profitable week can run short
-An illustrative bike shop installs ten repair kits and bills its biggest customer at the end of the week. The payroll run is due before that customer pays, so the cash calendar tells a different story from the order book.
-## Start with the bank balance
+## Can the shop cover payroll?
+A bike shop fits ten repair kits but owes wages before its biggest customer pays. This example shows which day the shop needs cash, even with a full order book.
+## Cash available today
 Monday opens with $3,600 available. Record the starting balance before listing transactions so the rest of the calculation has an anchor.
-## Count receipts when they arrive
+## When customers will pay
 Counter sales deposit $2,400 during the week. A $3,000 invoice sent to the fleet customer stays in a receivables list while the shop waits for payment.
-## Put the bills on their dates
+## When each bill comes due
 Suppliers take $1,800 and payroll takes $2,700. The shop needs each amount on its payment date even though the fleet repair generated an invoice.
-## Add the week’s cash bridge
+## How receipts and payments change cash
 Starting at $3,600, add $2,400 of receipts and subtract $4,500 in payments. The fictional week closes at $1,500.
 + flow | Open with $3,600 | Receive $2,400 | Pay $4,500 | Close at $1,500
-## Watch Thursday and Friday separately
+## Which day has the lowest balance?
 A single closing balance hides the possibility that a large payment settles before the day’s receipts. List known withdraw dates separately from uncertain customer dates.
-## Try a late-payment case
+## What if the customer pays late?
 Move the fleet invoice one more week out and recalculate the expected running balance. Then locate the first date at which the shop would need a different collection or purchasing plan.
 + scenario | On time: The $3,000 receipt raises available cash from $1,500 to $4,500 before new activity. | One week late: Cash stays at $1,500 before new activity and the invoice remains open.
-## Choose a weekly practice
+## A weekly check before payroll
 Set a recurring check halfway through the week, mark expected dates and note which customers or vendors to contact. Pay particular attention to the first day with little room for error.
-## Reconcile the forecast
-At the next check, mark which timing estimates were right and update the remaining weeks. A useful forecast should show what changed since the prior one.
+## The shop ends the week with $1,500
+We started with $3,600, collected $2,400 and paid $4,500. Compare those dates with the forecast before you update next week’s payroll plan.
 @014 | Venture fund overview | Institutional allocators and founder referral partners | Clay-toned institutional ledger with inset folios | #eee5d9 #252733 #8b4634 | serif | Investment stages
-## An operating fund for physical work
-The fictional Foundry Ventures strategy backs software firms selling to trades, distribution and manufacturing teams. Investors in this example look for businesses whose value can be observed on a customer’s workday.
-## Start with the costly coordination step
+## Which software earns a second order?
+We look for software that saves tradespeople, distributors and manufacturers time on an ordinary shift. This illustrative fund tests that claim with the people who use the product.
+## Where coordination costs customers time
 The fund’s sample diligence follows a labor scheduling tool at a regional contractor. Dispatchers explain which decisions were delayed and when overtime became expensive.
-## Check who pays and who uses
+## Who signs and who uses the product?
 A facility manager can approve a purchase while a foreman determines if staff use it. A founder explains how each user learns the tool and what each group expects from it.
-## Look for a first repeatable sale
+## Can another customer buy the same offer?
 Several product champions may value the same type of rollout, with similar support demands. Fund diligence compares those rollouts and identifies which work still depends on the founders.
-## Plan the first check
-The example team reserves capital for young businesses that need to prove a narrow sales motion. Managers stage commitments around new evidence and avoid assuming every company earns follow-on funding.
-## Example allocation of commitments
-These shares of hypothetical commitments add to one hundred. Initial checks, follow-ons and operating expenses occupy distinct planning lines.
+## What would justify a second investment?
+Our first check gives a young business time to show it can repeat a sale. We look at what it learned before committing more money.
+## How we divide fund commitments
+In this example, we put 48% into first investments and keep 37% for later rounds. Fees and operating costs account for the other 15%.
 + bars | Initial checks:48 | Follow-on reserve:37 | Expenses and fees:15
-## Review the price of every expansion
+## What does expansion cost?
 Expansion into a new customer segment can require more integrations, training or service. The operating partner asks which work is reusable and which would need paid implementation capacity.
-## Pair founders with operators
+## What operators can teach founders
 A warehouse supervisor and a product team spend time observing the same customer workflow. Their first shared project defines one friction point to remove during onboarding.
-## Avoid overlapping exposure
+## Where portfolio risks overlap
 Several portfolio businesses may sell into the same maintenance budget. A customer-overlap view adds context to the industry labels on the investment map.
-## Write the case for declining
+## Why we pass on a deal
 The fictional committee declines a promising tool because interviews suggest one buyer requires substantial services before paying. Its memo records what evidence could reopen the decision.
-## Give LPs a reporting calendar
+## When investors hear from us
 Quarterly updates summarize activity, changes to assumptions and examples of operating work. Material policy changes get separate notice and context.
-## Take the same test to the next pipeline
+## How the next investment changes our mix
 Ask what the customer can do tomorrow that took too long yesterday. Then test whether the buyer sees enough benefit to make that change permanent.
 @015 | Management consulting outlook | Executive planning teams and strategy leads | Deep green board papers with architectural charts | #182b28 #eef1df #d6c082 | serif | Interlocking 2030 cases
-## A date is a planning constraint
-The illustrative 2030 outlook follows a regional service firm deciding whether to add capacity, automate a manual queue or form a partnership. It treats each choice as a commitment with costs and an exit path.
-## Establish the starting position
+## Hire, automate or partner?
+A regional service firm needs more capacity. Our 2030 scenarios compare the cost of adding a crew, automating a queue and hiring a partner, including what it would take to reverse each choice.
+## How much work can we handle today?
 The fictional company starts with two service regions, limited implementation capacity and a yearly budgeting cycle. It measures success through completed work, repeat customers and operating margin.
-## Separate outside conditions from choices
+## What management can control
 Demand, input costs and customer consolidation sit outside managers’ direct control. Capacity, contract mix and investment pace remain in their hands.
-## Define a stable baseline
+## What happens at current demand?
 In the reference case, request volume increases gradually and current contracts remain in place. For the model, completed requests start at a synthetic index of 100 in 2027. Compare them on the same scale through 2030 before looking separately at margin and staffing.
-## A faster-demand case
+## If orders grow faster
 A cluster of larger customers opens new work in the eastern region. Meeting that demand requires additional setup teams and scheduling coverage on a particular date.
-## An input-squeeze case
+## If supplies run short
 Parts suppliers raise costs and revise delivery windows. The company can negotiate order terms, redesign parts of its service package or reprice new contracts.
-## A consolidation case
+## If competitors merge
 Regional buyers merge and centralize procurement. A national partner can help reach procurement while reducing the firm’s influence over contract terms.
 + scenario | Faster demand: Set a trigger for adding setup capacity. | Input squeeze: Validate alternative parts and reopen terms. | Consolidation: Compare direct sales with a national partnership.
-## Build choices that work in two cases
+## Which choice works in two scenarios?
 Cross-training intake and dispatch workers helps address higher volume or a more complicated parts mix. Document the training cost and the conditions under which it stops being enough.
-## Stage the investment
+## What to fund first
 A leasing option can meet a short-term equipment need while a capital purchase remains under review. The company compares duration, capacity and service commitments before exercising it.
-## Use measures with a threshold
+## When to add capacity
 Track quote-stage demand, repeat sales and materials lead time. The decision owner can point to a specific change that moved the company from waiting into planning.
-## Put a price on delay
+## What another month of waiting costs
 When installation capacity takes months to build, a late commitment can cost the next season. Add the supplier lead times and recruiting period to the decision calendar.
-## Give digital change a concrete purpose
+## Which queue should we automate?
 A quotation tool improves coordination by making the same price version visible to sales and dispatch. Its pilot tracks correction time and incomplete orders rather than counting feature releases.
-## Design a procurement fallback
+## A second source for critical supplies
 For a constrained component, approve a second source through the same quality process. Record which jobs can accept the qualified alternative and which require customer review.
-## Assign scenario owners
+## Who watches each risk?
 Commercial planning updates buyer behavior. Operations verifies delivery constraints. Finance keeps the comparison between scenarios consistent and tracks cash requirements.
-## Set a date to revisit
+## When to review the forecast
 A quarterly review starts with observed changes since the last meeting and asks whether any investment trigger has occurred. Update the model when the evidence changes.
-## Commit to a prepared option
+## Cross-train staff before buying equipment
 Approve training and supplier evaluation now, then set terms for the capacity decision. Each owner knows what to bring to the next review.
 @016 | Insurance product overview | Product teams and customer service leads | Soft mint service manual with document frames | #e8f3eb #203832 #21705d | sans | From coverage to claim
-## A claim begins before an incident
-Clearline is a fictional insurance experience shown through a ceramics studio. The owner needs to find the limits and exclusions when equipment is installed, then retrieve that same information after water damage.
-## Place plain language near the contract
+## Does the policy cover water damage?
+A ceramics studio owner needs to know what the policy covers before installing equipment. In this example, Clearline brings the same limits and exclusions into view after water damage.
+## Where to find the contract terms
 The studio sees a description of a coverage category alongside the policy document. An example loss points to the relevant section and identifies when an agent should clarify its application.
-## Make coverage boundaries visible
+## What the policy excludes
 A summary groups property, interruption and liability separately. It states that coverage decisions depend on the contract and circumstances.
-## Describe the evidence needed
+## What to send with a claim
 The studio sees which records could support a property claim. It may already have invoices and equipment photos, so the service accepts them at the point of reporting.
-## Explain the date that matters
+## Which date affects coverage?
 Show policy effective dates in the same area as recent changes. A record of an update tells the owner when it was requested and when it was applied.
-## Capture the incident once
+## Report the incident once
 A single claim report carries the damaged equipment, the time and available records. A staff contact can ask follow-up questions from the open case.
 + flow | Report damage | Attach existing records | Review case status
-## Provide the next human contact
+## Who will call about the claim?
 The customer knows the name or role of the person reviewing the incident and can see which questions are outstanding. A staff transfer preserves the ongoing discussion.
-## Resolve ambiguity with an example
+## How the rule applies to the studio
 A claim reviewer distinguishes damage to owned equipment from damage to a customer’s piece left at the studio. Each line points to the relevant policy section for review.
-## Show the decision in parts
+## How Clearline reached its decision
 The example disposition identifies the reported items, the facts considered and what the decision means for those items. The correspondence offers a route to submit additional information.
-## Handle an unavailable file
+## What if a document is missing?
 If a receipt fails to upload, retain other completed fields and explain the next step. Tell the customer which formats are accepted before they try again.
-## Test the unpleasant moment
+## Can the owner get help after a loss?
 Ask a participant to file a sample claim on a small phone while managing another interruption. Observe whether they can recover their place and understand what they submitted.
-## End with the supporting record
+## One record from policy to claim
 Open a saved annual inventory at renewal, then revisit the fictional claim summary. Both use the same policy references and customer file.
 @017 | Acquisition memorandum | Investment committees and corporate development leads | Dense oxblood memorandum with ruled tables | #f9f2eb #33242a #8d304c | serif | Acquisition bridge
-## Decision before discussion
-Summit Partners presents a fictional acquisition of Beacon Pump Service. The decision is whether to authorize confirmatory work and a bounded preparation budget.
-## The business in one job
-A commercial building calls about a failing circulation pump. Beacon dispatches a technician, sources a replacement component and documents service for the customer’s maintenance file.
-## Know which revenue repeats
+## Should we spend $45,000 to review Beacon?
+We’re asking for up to $45,000 to check Beacon’s earnings, renewals and operating permits. This illustrative vote covers the review only. Buying the business would require a separate decision.
+## What Beacon does on a service call
+A building manager reports a failing circulation pump. Beacon sends a technician, sources the part and gives the manager a service record for the next inspection.
+## Which customers pay every year?
 Some contracts schedule annual inspections. Emergency services respond to unpredictable demand, and replacement projects depend on building budgets.
-## Revenue mix in the example year
-The fictional target records $24 million of sales. Service agreements, callouts and projects differ in predictability and cash timing.
+## Where the $24 million came from
+In the example year, $11 million came from agreements, $8 million from emergency calls and $5 million from replacements. Only the agreements give us a renewal date to check.
 + bars | Service agreements $m:11 | Emergency callouts $m:8 | Replacement projects $m:5
-## Test the renewal premise
+## Will contract customers renew?
 Collect contract dates and customer history. Confirm how often service agreements renew automatically and what was offered to customers who recently left.
-## Rebuild gross profit by work type
+## Gross profit by service line
 Estimate job-level labor, parts and dispatch costs using representative examples. Match revenue and direct costs across open and completed jobs before comparing margins.
-## Inspect recorded earnings
+## What the accounts show
 Illustrative reported operating earnings total $3.2 million. A recurring professional fee should stay in recurring costs, even when prior owners discussed removing it.
-## Show the earnings bridge
+## How adjustments affect earnings
 The example adds back $0.3 million of documented one-time relocation expense. Recruiting budget for an essential vacant position subtracts $0.2 million, leaving adjusted illustrative operating earnings of $3.3 million.
 + flow | Reported $3.2m | Relocation adds $0.3m | Recruiting deducts $0.2m | Adjusted $3.3m
-## Put inventory in the cash model
+## How parts inventory ties up cash
 The business holds rebuilt parts for urgent calls. A diligence visit checks whether aging inventory can still be used and how long key units take to replenish.
-## Ask who knows the dispatch system
+## Who can run dispatch?
 A dispatcher may carry crucial customer and market knowledge. The team tests whether staff could keep operating under normal absences and where training needs investment.
-## Find the licensure dependency
+## Which permits depend on one manager?
 An illustrative regional operating permit is tied to a specific responsible manager. Counsel and local operations verify the conditions required before any planned transfer.
-## Compare deal paths
+## What each deal structure entails
 A direct acquisition can transfer the business on a chosen date subject to required consents. A staged arrangement changes the timing and risk of how control moves.
-## Put contract flags in the model
+## How contract terms affect price
 A customer consent affects whether a contract persists after a transaction. Flag those earnings in scenario analysis and verify materiality with the accounting team.
-## Agree on a service transition
+## Who serves customers after closing?
 The same technician should be able to see today’s jobs after closing. Plan payroll, dispatch and phone continuity before announcing back-office changes.
-## Bound the preparation spend
+## How we would spend the review budget
 Set an illustrative work budget across earnings review, operational diligence and legal advice. Require a fresh decision if the central renewal assumption changes.
-## Read the warranty queue
+## What warranty work remains?
 Open warranty claims may tie technicians to older installations without immediate revenue. Estimate future labor from the recorded claims and check who bears the obligation after closing.
-## Check working capital by month
+## How much cash does each month require?
 A year-end balance may miss seasonal rebuilding of inventory. Review monthly working capital and document how the closing comparison handles unusual orders or late collections.
-## Track the source of price changes
+## Why prices changed
 A larger invoice can reflect equipment prices rather than more calls. Review units, labor hours and pass-through costs separately before forecasting the combined business.
-## Ask what the seller will retain
+## What stays with the seller?
 The owner may retain a building or lease vehicle fleet assets to the business. The example team checks that the operating agreements can remain available on supportable terms.
-## Stress the first winter
+## Can Beacon cover winter demand?
 In a slow illustrative winter, projects slip and emergency calls rise. Test whether staffing and liquidity still cover the service agreements the buyer hopes to retain.
-## Protect the first message
+## What employees should hear first
 Draft separate communications for employees, customers and lenders. The orders they receive should describe named contacts, decision dates and how current service requests will be handled.
-## Bring three documents back
-Return with the renewal cohort, the earnings reconciliation and a continuity plan. Each answers a specific question the fictional committee must resolve.
+## What the committee needs before a vote
+Before a vote, we need to know which customers renewed, how reported earnings reconcile to $3.3 million and who can keep the business operating after a sale.
 @018 | Professional services capability deck | Operations directors and service managers | Brick workshop wall with cream process blocks | #f4e9dc #342424 #994626 | sans | Service work queue
-## The repair that disappears in a queue
-Fieldwork Consulting studies a fictional repair depot that knows a unit has arrived, but loses sight of it whenever it waits for a quote, a part or an inspection.
-## Walk through one object
+## Why is this motor still waiting?
+A depot logs every motor on arrival but loses track of jobs waiting for parts, prices or inspection. In this example, we show the bench lead which delay to tackle first.
+## Follow one repair through the depot
 Follow an electric motor from the intake cage to the outbound rack. Each pause gets a timestamp and a reason described by the worker who handled it.
-## Explain queue time to the room
+## How long did the repair actually take?
 A motor can spend four hours in hands-on work and wait four days for review. The project records both durations so teams can improve the right part of the process.
-## Separate intake from diagnosis
+## Who logs the motor and who inspects it?
 Intake confirms the customer, serial number and promised date. Diagnosis follows with the test necessary to identify the repair scope.
-## Route the exception
+## Who can clear a stalled job?
 An obsolete component prompts a customer decision about replacement. That case leaves the ordinary work queue with a due date for sales follow-up.
 + flow | Diagnosis | Replacement decision | Customer response
-## Test a single location first
+## A trial at one repair bench
 Move the most recent inspection status into a shared queue at one depot. Leave the other locations on their normal practice until the team can find and fix operational issues.
-## Clarify decisions in the daily meeting
+## What the shift lead decides each morning
 The shift lead reviews jobs due soon that cannot proceed. The meeting ends with a named action for each blocked unit and a time for the next check.
-## Design a visual owner
+## A repair tag names the next owner
 Each waiting unit displays its current owner, expected handoff and the last update. A facilitator can explain the board to the night crew using a single active job.
-## Show before and after
-The illustrative comparison reports the median hours units waited at the same handoff. The figures demonstrate a measurement approach for the fictional pilot.
+## The median intake wait fell by 12 hours
+In this illustrative pilot, the median wait at intake fell from 21 hours to nine. Inspection waits fell from 17 hours to 11. We’ll check whether the mix of jobs changed before expanding the trial.
 + bars | Intake baseline:21 | Intake pilot:9 | Inspection baseline:17 | Inspection pilot:11
-## Ask how the pilot could mislead
+## What could skew the trial?
 Different work orders may require different testing time and parts availability. Inspect job types and missed updates before interpreting a change in the median.
-## Build the transfer into the service
+## How the depot can run its own reviews
 The depot supervisor gets a board manual and time to teach the night crew. Fieldwork returns to observe a shift with the consultant outside the workflow.
-## Give the parts counter one shared signal
+## When a part is ready for pickup
 Once a part is requested, the desk can tell whether it is reserved, ordered or waiting for a supplier date. Mechanics see the status on the repair record before starting another diagnosis.
-## Separate urgent work without hiding the cost
+## What gets delayed by a rush job?
 A rush order can move to an agreed priority lane when a named owner approves it. The board records which scheduled job moves later so the supervisor can update its customer.
-## Close the feedback loop with a return
+## What a returned motor tells us
 When a repaired motor comes back, the depot links the new condition to the original inspection. Technicians can check whether the recurrence points to the original diagnosis, the replacement part or a new operating condition.
-## Start from the next waiting unit
-Invite the team to identify one motor in the queue and state its next owner. That single example will shape the first workshop.
+## Four hours of work, 96 hours of waiting
+In this example, the motor spent four hours on the bench and four days waiting for review. At the next shift meeting, name the person who can release the job.
 @019 | Research presentation | Independent business advocates and local economic researchers | Sunlit magazine with calendar strips | #ffefd6 #362743 #874e6f | serif | Independent work calendar
-## One business, four Tuesdays
-This fictional field study follows four independent businesses through one Tuesday each. The purpose is to examine how work, administration and collecting payment compete for the same hours.
-## Start with the upholsterer
+## Where does an owner’s day go?
+Four fictional business owners kept a Tuesday diary. Their entries show how much of the day goes to paid work, paperwork and chasing payment.
+## An upholsterer’s hours at the bench
 An upholsterer finishes a set of dining chairs but cannot send them back until the customer replies. The unanswered decision occupies the shipping station and delays the next item.
-## A translator handles invisible work
+## The work behind a translation
 The translator revises the glossary, reconciles feedback and documents decisions before sending the final file. A bill showing only pages obscures much of the coordination.
-## The electrician makes a trip count
+## What an electrician can do in one trip
 A local electrician batches estimates around a paid service visit. Travel time changes the value of a small job even when the rate and materials are familiar.
-## A photographer waits on a license
+## Why a photographer waits for permission
 A bakery’s campaign pauses until both usage and image delivery are approved. The photographer can finish editing in parallel, while a deposit supports part of the cash outlay.
-## Compare time by purpose
+## Billable hours and business chores
 The four fictional diaries group tasks into making, selling, administration and waiting on a decision. These categories show how the schedule changes across businesses without treating the cases as a representative sample.
-## An illustrative day of work
-Here are the upholsterer’s sample hours across common categories. The eight recorded hours exclude off-hours messages and travel home.
+## How one owner spent Tuesday
+The upholsterer spent four hours at the bench and two with customers. Administration and planning took an hour each. The diary excludes evening messages and the trip home.
 + bars | Production:4 | Customer work:2 | Administration:1 | Planning:1
-## Find the cash bottleneck
+## Where payments stall
 A deposit can cover materials while a milestone payment aligns with work completed. A contract that relies on one final invoice concentrates arrival risk at the end.
-## Observe tools during real work
+## Which tools save time on the job?
 An invoicing app can save time when it matches the job sequence. It can create another copy step when estimates, changes and receipts cannot travel with the same job.
-## Protect the diary participant
+## What stays out of the diary
 The field notes record process and time categories and remove identifying customer information. The fictional study illustrates a research protocol rather than reporting survey results.
-## Give the participant time to disagree
+## Let owners correct our account
 Share a short interpretation with the working owner and ask what was missed. Compare printed schedules, message activity and memory with the consent of those involved.
-## Put the evening in the picture
+## Work that continues after closing
 After-hours replies can keep a job going, but they also create service expectations. A response window and a clear emergency route give both sides a predictable agreement.
-## Learn from shared services
+## Which services could owners share?
 A group of tradespeople might share booking support or negotiate materials delivery together. A study can observe how the arrangement distributes savings and coordination effort.
-## Treat downtime as part of the business
+## What an idle hour costs
 Uncommitted hours can absorb rework and urgent requests. Record when flexibility creates value and when it reflects the loss of a regular contract.
-## Build a useful local program
+## What a local program could provide
 A small-business resource center can test late-hour help for invoicing and deposits. Invite participants to bring one real workflow and identify whether the service shortens their next attempt.
-## End with one more Tuesday
+## Did the change save time on Tuesday?
 Return to all four businesses after a change to their workflow. The second diary tests whether the intervention conserved time or moved the same difficulty elsewhere.
 @020 | Financial literacy workshop | Adult learners and community finance educators | Violet schoolbook with growing number forms | #291c46 #f8f1ff #dec784 | mono | Compounding rings
-## Begin with ten counters
-This workshop uses an imaginary account, an annual rate and no fees or contributions. Watch how one extra counter changes what can be earned next year.
-## Name the starting amount
+## How interest grows your balance
+Start with $100 at 10% annual interest. This example assumes no fees or additional deposits, so you can see exactly what the interest itself earns each year.
+## Start with $100
 An illustrative $100 balance increases at 10% per year. In the first year $10 is added, bringing the balance to $110.
-## Year two includes year one
+## What earns interest in year two?
 The same rate applies to $110, so the account earns $11 in the second year. The total is now $121.
 + flow | Start $100 | Year one $110 | Year two $121
-## Compare the two kinds of increase
+## Simple and compound interest compared
 A simple-interest demonstration adds $10 every year. The compounding example adds 10% of the latest balance, so its annual increase changes each year.
-## Raise the number of years
-After three years the illustrative compounding balance is $133.10. Continuing the same arithmetic through ten years gives about $259.37.
-## See what an early start changes
+## At 10%, $100 grows to $259.37 in ten years
+At 10% a year, $100 grows to $133.10 after three years. Leave the interest in the account for seven more years and the balance reaches about $259.37.
+## What an extra year earns
 Two participants use the same assumed 10% rate, while one begins five years earlier. Calculate the balances on the same end date to isolate the timing of their example.
-## Add a change in assumptions
+## What if the rate changes?
 Compare an example with 5% annual growth to an example with 10%. Both are fixed inputs for the exercise and say nothing about what an actual investment might earn.
 + scenario | 5% assumed rate: $100 grows to approximately $162.89 after ten years. | 10% assumed rate: $100 grows to approximately $259.37 after ten years.
-## Include costs when the model grows
+## How fees affect the final balance
 Fees, account rules and taxes can change the amount that keeps earning. Use a separate line in a later exercise so each participant can see how those assumptions enter the arithmetic.
-## Predict the next result
+## How much will next year add?
 Write down the balance after two years on $200 at 10% before running the example. The first year gives $220 and the second adds $22, making $242.

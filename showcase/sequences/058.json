@@ -1,6 +1,6 @@
 [
   {
-    "slide": "The bus redraws the frame",
+    "slide": "A passing bus cuts across the view",
     "label": "Stay with one fixed view as a bus passes",
     "transition": "push",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Rain relocates the evening",
+    "slide": "Where people gather in the rain",
     "label": "How rain moves people and light in a synthetic street essay",
     "transition": "dissolve",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "An open door becomes a light meter",
+    "slide": "Light spills through the doorway",
     "label": "Let one doorway set the exposure change",
     "transition": "cut",
     "steps": [

@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Map the route people take",
+    "slide": "The route from home to the clinic",
     "label": "Follow the actual appointment journey on the atlas",
     "transition": "wipe",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Resident’s position"
   },
   {
-    "slide": "Watch the return journey",
+    "slide": "How residents get home",
     "label": "Put the trip home beside the trip to care",
     "transition": "push",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "An illustrative starting point",
+    "slide": "Residents completed 26 of 40 referrals",
     "label": "Keep terminal and pending outcomes separate",
     "transition": "cut",
     "steps": [

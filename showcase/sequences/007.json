@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Follow a single unit",
+    "slide": "Where the missing item went",
     "label": "The gap between shipment and shelf",
     "transition": "dissolve",
     "steps": [
@@ -35,7 +35,7 @@
     "marker": "Observed item location"
   },
   {
-    "slide": "Compare two store decisions",
+    "slide": "How two stores respond to a gap",
     "label": "Use the same observation to choose the right work",
     "transition": "wipe",
     "steps": [
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "slide": "Illustrative availability",
+    "slide": "Shelf availability rose from 72% to 87%",
     "label": "Use a measured change to plan the next test",
     "transition": "cut",
     "steps": [

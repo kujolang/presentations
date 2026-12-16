@@ -1,6 +1,6 @@
 [
   {
-    "slide": "One lesson, several legitimate routes",
+    "slide": "Ways to complete the same assignment",
     "label": "Offer a real route through the same lesson",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Limit where a connection is required",
+    "slide": "Which steps work offline?",
     "label": "Keep the moment that needs a connection explicit",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "Show the same lesson three ways",
+    "slide": "How the lesson works in three formats",
     "label": "Ask whether every route produces comparable work",
     "transition": "cut",
     "steps": [

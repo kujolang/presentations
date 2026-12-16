@@ -1,6 +1,6 @@
 [
   {
-    "slide": "A chromosome is packed DNA",
+    "slide": "How chromosomes package DNA",
     "label": "Change scale from a cell nucleus to chromosomal DNA",
     "transition": "dissolve",
     "steps": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "slide": "Sequencing produces reads",
+    "slide": "How a sequencer reads fragments",
     "label": "From local observations to overlapping evidence",
     "transition": "wipe",
     "steps": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "slide": "A reference supplies coordinates",
+    "slide": "How researchers locate a sequence",
     "label": "Separate a reference location from a person’s variation",
     "transition": "cut",
     "steps": [

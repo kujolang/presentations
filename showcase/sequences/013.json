@@ -1,6 +1,6 @@
 [
   {
-    "slide": "Add the week’s cash bridge",
+    "slide": "How receipts and payments change cash",
     "label": "Opening balance, receipts, payments and close",
     "transition": "wipe",
     "steps": [
@@ -27,7 +27,7 @@
     ]
   },
   {
-    "slide": "Count receipts when they arrive",
+    "slide": "When customers will pay",
     "label": "Distinguish cash from an invoice raised",
     "transition": "push",
     "steps": [
@@ -49,7 +49,7 @@
     ]
   },
   {
-    "slide": "Try a late-payment case",
+    "slide": "What if the customer pays late?",
     "label": "Compare a planned and a later collection",
     "transition": "cut",
     "steps": [
