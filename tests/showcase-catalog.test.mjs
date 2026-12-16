@@ -230,3 +230,24 @@ test('each showcase deck has a study with registered artwork and accessible text
     }
   }
 });
+
+test('photo crops, sequence comparisons and plotted examples preserve their source data', async () => {
+  const { loadStudies, studyFigure } = await import('../scripts/showcase-studies.mjs');
+  const { decks } = loadShowcase({ requireComplete: true });
+  const prompts = JSON.parse(readFileSync('showcase/art/prompts.json'));
+  const figure = (id, number) => {
+    const deck = decks.find(item => Number(item.id) === id);
+    loadStudies(deck, prompts);
+    const markup = studyFigure(deck, number - 1);
+    assert.doesNotMatch(markup, /NaN|undefined|Infinity/);
+    return markup;
+  };
+  assert.match(figure(44, 5), /data-panel="1" data-crop="floor"/);
+  assert.match(figure(49, 2), /data-crop="proof"/);
+  assert.match(figure(1, 9), /dispatch-1.svg.*dispatch-3.svg/s);
+  assert.match(figure(13, 9), /cash-bridge.*height:60%.*height:40%.*bottom:25%;height:75%.*\$1,500/s);
+  assert.match(figure(63, 12), /data-signed="true".*data-direction="loss".*−\$600k/s);
+  assert.match(figure(14, 12), /flex:48.*flex:37.*flex:15/s);
+  assert.equal(figure(91, 9).match(/<b>54 s<\/b>/g).length, 2);
+  assert.equal(figure(97, 12).match(/data-filled="true"/g).length, 27);
+});
