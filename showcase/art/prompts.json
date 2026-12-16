@@ -385,5 +385,176 @@
   "003-story": {
     "prompt": "Original full-bleed rectangular 16:9 documentary editorial photograph for a fictional logistics company case study. A dispatch coworker and finance coworker compare a largely unreadable freight invoice at a real shipping desk with cartons and shipment paperwork, inactive background loading area. Authentic side lighting and normal workwear. Keep people and objects near middle of frame for wide crop. Contemporary commercial reportage, not abstract, no GUI overlay, blank logos, no readable writing, no borders or mat.",
     "alt": "A shipping team compares a freight document beside cartons on a dispatch desk"
+  },
+  "021-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Industrial editorial photography inside a Detroit factory. Follow the same small cast aluminum circular pump housing with a four bolt flange and wide bore. First raw casting on a technical drawing; second machinist measuring its bore with a gauge; third finished parts nestled in a custom shipping crate.",
+    "alt": "A cast housing rests on its engineering drawing. A machinist checks the inner bore with a dial gauge. A row of finished housings sits in a shipping crate.",
+    "panels": [
+      "A cast housing rests on its engineering drawing",
+      "A machinist checks the inner bore with a dial gauge",
+      "A row of finished housings sits in a shipping crate"
+    ]
+  },
+  "041-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Refill product industrial design shoot. Clean amber soap bottle, macro of detached black pump with tube, kraft brown pouch next to bottle on an oak retail shelf.",
+    "alt": "An amber dispenser on a sunny counter. The detachable pump and its tube. A refill pouch displayed beside the amber bottle.",
+    "panels": [
+      "An amber dispenser on a sunny counter",
+      "The detachable pump and its tube",
+      "A refill pouch displayed beside the amber bottle"
+    ]
+  },
+  "042-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Museum quality Danish furniture catalog, warm honey oak. First low angle view under a solid oak table showing its inset leg fitting, second macro wood joint revealing interlocking dovetail grain, third three oak finish samples natural honey and smoked walnut on linen in raking sunlight.",
+    "alt": "Oak legs fitted into the underside of a table. Close detail of interlocking wooden joints. Three wood samples range from pale oak to dark brown.",
+    "panels": [
+      "Oak legs fitted into the underside of a table",
+      "Close detail of interlocking wooden joints",
+      "Three wood samples range from pale oak to dark brown"
+    ]
+  },
+  "043-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. After Hours artisan coffee bar in a copper and walnut room at dusk. First side-lit pour over into a ceramic cup; second still life of the served coffee, small menu card titled AFTER HOURS, dried cherries and almonds on a tray; third wide twilight view of the warmly lit late cafe counter.",
+    "alt": "Hot water pours through a coffee filter. A tasting tray with coffee and a menu. Evening light at the café counter.",
+    "panels": [
+      "Hot water pours through a coffee filter",
+      "A tasting tray with coffee and a menu",
+      "Evening light at the café counter"
+    ]
+  },
+  "044-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Wildwater sparkling water campaign. Bold cobalt blue and lime slim cans with a single large white abstract wave and WILDWATER text. First three flavor cans closeup in ice, second branded mobile sampling cart with awning in an outdoor summer cinema, third retail tray packed with cans on a store shelf.",
+    "alt": "Blue and lime cans resting in ice. A server offers a drink from a branded cart at an outdoor screening. A blue tray displays three can colors at retail.",
+    "panels": [
+      "Blue and lime cans resting in ice",
+      "A server offers a drink from a branded cart at an outdoor screening",
+      "A blue tray displays three can colors at retail"
+    ]
+  },
+  "046-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Same hiker's olive yellow shell jacket in alpine terrain: wide rainy mountain pass in downpour, tight macro of taped zipper with water droplets, side view climbing windy ridge with hood.",
+    "alt": "A hiker wearing a rain shell in a mountainous valley. Water beads along a sealed zipper. The hooded hiker climbs an exposed slope.",
+    "panels": [
+      "A hiker wearing a rain shell in a mountainous valley",
+      "Water beads along a sealed zipper",
+      "The hooded hiker climbs an exposed slope"
+    ]
+  },
+  "049-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Sunday Kitchen frozen dinner premium grocery design with cream and terracotta block serif packaging. Three product photos: front of lentil and lemon dinner pack with food photo titled SUNDAY KITCHEN; back of matching terracotta pack with a legible bold Ingredients heading and panel; two matching varieties merchandised in glass-door supermarket freezer.",
+    "alt": "A lentil and lemon dinner carton with a plated meal. The back of the carton groups ingredients beside nutrition information. Two products share a freezer shelf.",
+    "panels": [
+      "A lentil and lemon dinner carton with a plated meal",
+      "The back of the carton groups ingredients beside nutrition information",
+      "Two products share a freezer shelf"
+    ]
+  },
+  "051-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Cinematic film strip: three moments of one carpenter hand planing the same oak beam in a sunlit workshop, three different shot sizes. First wide establishing shot with focused craftsperson, second waist-level hands pushing the plane, third extreme macro of curling shaving and blade against wood.",
+    "alt": "A carpenter stands at a long bench. Both hands guide the plane over the wood. A thin shaving curls from the plane.",
+    "panels": [
+      "A carpenter stands at a long bench",
+      "Both hands guide the plane over the wood",
+      "A thin shaving curls from the plane"
+    ]
+  },
+  "056-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. A creative studio's meticulously art-directed Swiss typography portfolio, turquoise black cream, giant playful geometric shapes and bold sans type. Three installed commissions: River Room entry wayfinding with bold directional arrow on concrete; real library glass window bearing a stunning graphic poster titled LIBRARY AFTER FIVE; Little Stage event poster beside a theatre door.",
+    "alt": "River Room signage points right. A library window poster pairs black geometric shapes with turquoise. A Little Stage poster is mounted beside the entrance.",
+    "panels": [
+      "River Room signage points right",
+      "A library window poster pairs black geometric shapes with turquoise",
+      "A Little Stage poster is mounted beside the entrance"
+    ]
+  },
+  "058-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Exactly same urban corner from locked camera, historic elevated railway over brick storefront with tall glass windows in Chicago, cinematic Kodachrome. Three moments: empty street before dawn, bright noon window reflections of a passing bus, golden lit interior at blue hour dusk.",
+    "alt": "A street beneath the elevated tracks before dawn. A passing bus reflects in a sunlit corner window. The same storefront glows at dusk.",
+    "panels": [
+      "A street beneath the elevated tracks before dawn",
+      "A passing bus reflects in a sunlit corner window",
+      "The same storefront glows at dusk"
+    ]
+  },
+  "066-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Accurate architectural photography locked camera of same residential courtyard with red brick arch, accessible curved path and one maple. Early morning long shadows, midday, sunset lanterns.",
+    "alt": "Early light illuminates a curved path through a brick courtyard. The courtyard at midday. Lamps mark the path at dusk.",
+    "panels": [
+      "Early light illuminates a curved path through a brick courtyard",
+      "The courtyard at midday",
+      "Lamps mark the path at dusk"
+    ]
+  },
+  "068-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Warm minimalist interiors, fixed camera in identical modern quiet reading room, window left. Two oak chairs facing each other; same chairs turned out to face the garden for solitude; macro of layered upholstery swatches against oak in that room.",
+    "alt": "Two chairs face each other. Both chairs face the garden. Fabric samples rest on a timber surface.",
+    "panels": [
+      "Two chairs face each other",
+      "Both chairs face the garden",
+      "Fabric samples rest on a timber surface"
+    ]
+  },
+  "088-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Natural color aerial forestry monitoring of a sinuous stream through boreal forest: high altitude river backbone winding through conifers; close overhead of a bare rectangular comparison plot at boundary of trees; regeneration of understory saplings near water.",
+    "alt": "A river winds through continuous forest. A clearing sits inside the tree line. Young trees grow near the water.",
+    "panels": [
+      "A river winds through continuous forest",
+      "A clearing sits inside the tree line",
+      "Young trees grow near the water"
+    ]
+  },
+  "089-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Oceanographic research, luminous dark blue water. A bright orange autonomous profiler float drifting at the sea surface seen from above, a close underwater macro of tiny translucent krill, deep ocean lit by a shaft of sunlight with a scattering of marine snow.",
+    "alt": "An orange instrument drifts on the ocean surface. A translucent krill seen underwater. Particles sink through a shaft of light.",
+    "panels": [
+      "An orange instrument drifts on the ocean surface",
+      "A translucent krill seen underwater",
+      "Particles sink through a shaft of light"
+    ]
+  },
+  "092-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Professional football stadium project. Packed upper stands facing field at twilight, giant stadium screen showing replay of footballer scoring, wide shot of pitch-side advertising screen in use from spectator seat.",
+    "alt": "Spectators face the football pitch. An overhead screen shows a replay. Advertising boards line the pitch.",
+    "panels": [
+      "Spectators face the football pitch",
+      "An overhead screen shows a replay",
+      "Advertising boards line the pitch"
+    ]
+  },
+  "094-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. A slow travel editorial in a sunlit Portuguese hill town. Early cafe table outdoors, late afternoon pink stucco alley with clotheslines, same cafe window glowing at dusk.",
+    "alt": "A table outside a café. Warm afternoon light in a narrow alley. Café windows lit after sunset.",
+    "panels": [
+      "A table outside a café",
+      "Warm afternoon light in a narrow alley",
+      "Café windows lit after sunset"
+    ]
+  },
+  "095-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Luxury boutique hotel with walnut, travertine and bronze palette. First atmospheric corridor with warm wall sconces and brass number 9 on a door, second tactile close up of bronze door numeral 9 and textured fluted oak, third refined boutique hotel guest room with warm light through linen curtains.",
+    "alt": "Wall lights lead down a timber corridor. A raised metal numeral beside a door. Window light falls across the guest bed.",
+    "panels": [
+      "Wall lights lead down a timber corridor",
+      "A raised metal numeral beside a door",
+      "Window light falls across the guest bed"
+    ]
+  },
+  "099-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Contemporary football arena inclusive design. From spectator seat watching a game, large scoreboard in view, clear accessible viewing deck edge with companion seating.",
+    "alt": "A view of the field from the stands. Spectators face the stadium screen. A wheelchair user and companion share a sightline to the field.",
+    "panels": [
+      "A view of the field from the stands",
+      "Spectators face the stadium screen",
+      "A wheelchair user and companion share a sightline to the field"
+    ]
+  },
+  "083-series": {
+    "prompt": "Three equal vertical editorial photographs side by side, edge to edge. Agricultural field trial after rain. Drone overhead aerial of adjacent long test strips and a narrow boundary road; muddy wheel tracks and disturbed wet earth; neighboring no-traffic plot with cover crop and pooled droplets.",
+    "alt": "A field boundary runs between long planted strips. Wet wheel ruts in disturbed soil. Low crops cover the neighboring plot.",
+    "panels": [
+      "A field boundary runs between long planted strips",
+      "Wet wheel ruts in disturbed soil",
+      "Low crops cover the neighboring plot"
+    ]
   }
 }
