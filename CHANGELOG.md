@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 — 2026-12-16
+
+- Add 102 editable showcase decks and 1,354 slides across 11 collections, including HVAC and plumbing. Keep the four established public demos.
+- Add photo layouts, charts, interactive sequences and responsive spacing for desktop and mobile.
+- Pin SiteKit 1.3.0 and add an explicit [upgrade and rollback path](docs/upgrade.md) for existing 0.3.1 installations.
+- Harden build paths and asset validation. Keep private files, hidden files and symlinks outside deck assets.
+
 ## 0.3.1 — 2026-10-22
 
 - Require patched Node.js release lines for deck builds and verification.

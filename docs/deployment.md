@@ -110,9 +110,9 @@ Verify each deployment with:
 npm run verify:site -- https://presentations.kujolang.ai/
 ```
 
-For the 104-deck release, record the currently deployed Worker version before
+For the 106-deck release, record the currently deployed Worker version before
 publishing. After the authorized deployment, verify the four established routes,
-then confirm that the public registry contains 104 entries and that all ten
+then confirm that the public registry contains 106 entries and that all eleven
 collection links open from the gallery. Spot-check a new overview, numbered
 slide, reading page and print page through the custom domain. Confirm that the
 new numbered slide carries `noindex,follow`.

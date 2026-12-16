@@ -6,24 +6,24 @@ Run `npm ci` and use the dependency setup in [the deployment guide](deployment.m
 
 ## Add a deck
 
-1. Add a stable ID, slug, title, industry, collection number and brief to `showcase/catalog.json`. IDs 001–100 are reserved by the mission. For example, give deck 101 the slug `the-lunch-hour`, title “The Lunch Hour”, collection 11 and industry “Food and public space”.
-2. Create `showcase/content/11.txt`. The header records format, audience, style, background, foreground, accent, display type and a visual motif. Write a title and body for each slide. For an eight-slide deck, this could lead into observations about queues, shade, seating and how visitors cross the block.
+1. Add a stable ID, slug, title, industry, collection number and brief to `showcase/catalog.json`. IDs 001–102 are in use. For example, give deck 103 the slug `the-lunch-hour`, title “The Lunch Hour”, collection 11 and industry “Food and public space”.
+2. Append to `showcase/content/11.txt`. The header records format, audience, style, background, foreground, accent, display type and a visual motif. Write a title and body for each slide. For an eight-slide deck, this could lead into observations about queues, shade, seating and how visitors cross the block.
 
    ```text
-   @101 | Field report | Main street operators | Daylight editorial | #faf1dd #23221f #673d33 | serif | Lunch counter and sunlight
+   @103 | Field report | Main street operators | Daylight editorial | #faf1dd #23221f #673d33 | serif | Lunch counter and sunlight
    ## The block at noon
    People cross the block for lunch in different ways. We observed the order in which they find the menu, a place in the queue and somewhere to sit.
    + flow | See a menu | Join a queue | Find a seat
    ```
 
 3. Add a line beginning with `! ` for each primary HTTPS reference. Explain what sourced data measures and label hypothetical organizations, counts and outcomes in the text. Numeric graphics use values like `+ bars | Covered seats:12 | Open seats:18`. Include units in the labels or body. Use a shared maximum such as `+ bars 40 | Covered seats:12 | Open seats:18` for charts that will be compared across slides. Use `+ scenario | First choice: consequence | Second choice: consequence` when a decision helps the audience. The fieldset uses native radio controls and both alternatives appear in the text and print editions.
-4. Add `showcase/art/101.svg` for a self-contained vector illustration with a meaningful title and viewBox. For a generated bitmap, add `101.webp` and an entry in `showcase/art/prompts.json` with the actual prompt and visual alternative. Inspect original artwork before saving the optimized variant. In this project, `cwebp -q 76 -resize 880 0 input.png -o 101.webp` produced the web variants. The build records dimensions, bytes, file hash and slide usage. Map an exact slide title to a filename suffix in `showcase/illustrations.json` for a separate interior illustration such as `101-crossing.svg`.
+4. Add `showcase/art/103.svg` for a self-contained vector illustration with a meaningful title and viewBox. For a generated bitmap, add `103.webp` and an entry in `showcase/art/prompts.json` with the actual prompt and visual alternative. Inspect original artwork before saving the optimized variant. In this project, `cwebp -q 76 -resize 880 0 input.png -o 101.webp` produced the web variants. The build records dimensions, bytes, file hash and slide usage. Map an exact slide title to a filename suffix in `showcase/illustrations.json` for a separate interior illustration such as `103-crossing.svg`.
 5. Run `npm run build:mission`, then `npm run preview:mission`. Check the title, outline and direct slide links. Verify the text and print editions, keyboard navigation, reduced motion, visible focus and charts at mobile and desktop sizes.
 6. Run `npm run verify:mission` while the preview server is running to capture Chromium reports, thumbnails and slide screenshots in `.build/mission-evidence/expanded`. Make contact sheets with `python3 scripts/showcase-contact-sheets.py .build/mission-evidence/expanded .build/mission-preview/presentation-registry.json` in an environment with Pillow. Run `npm test` for the project regression suite. Independent reviewers record scores and evidence in `showcase/review.json`. Acceptance requires passing marks for content, visual, accessibility and technical review and the score threshold for the deck’s length.
 
 ## Animate a subject through successive states
 
-Add `showcase/sequences/101.json` to a deck with a slide titled “The block at noon.” Stages use owned artwork and written explanations. A dissolve can bridge changing light, a cut can move between viewpoints, and a wipe can expose a progressive diagram.
+Add `showcase/sequences/103.json` to a deck with a slide titled “The block at noon.” Stages use owned artwork and written explanations. A dissolve can bridge changing light, a cut can move between viewpoints, and a wipe can expose a progressive diagram.
 
 ```json
 [
@@ -41,7 +41,7 @@ Add `showcase/sequences/101.json` to a deck with a slide titled “The block at 
 ]
 ```
 
-Create `101-menu.svg`, `101-queue.svg` and `101-seats.svg` under `showcase/art/` with descriptive titles and a shared 640 × 400 viewBox. Use a marker only if each step supplies a point in the common viewBox. Sequences without markers can use described WebP photos with provenance. The suffix `art` uses the deck’s primary artwork. The sequence finishes automatically and can be stepped by keyboard. Reduced motion, no JavaScript, text and print editions preserve the final state and complete ordered transcript. An existing chart or scenario remains available as supporting slide details.
+Create `103-menu.svg`, `103-queue.svg` and `103-seats.svg` under `showcase/art/` with descriptive titles and a shared 640 × 400 viewBox. Use a marker only if each step supplies a point in the common viewBox. Sequences without markers can use described WebP photos with provenance. The suffix `art` uses the deck’s primary artwork. The sequence finishes automatically and can be stepped by keyboard. Reduced motion, no JavaScript, text and print editions preserve the final state and complete ordered transcript. An existing chart or scenario remains available as supporting slide details.
 
 Run `npm run verify:sequences` against the running preview for keyboard, accessibility, playback and print checks on all signature sequences.
 

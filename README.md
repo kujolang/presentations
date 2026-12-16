@@ -1,6 +1,6 @@
 # Presentations
 
-[![Version](https://img.shields.io/badge/version-0.3.1-black)](https://github.com/kujolang/presentations)
+[![Version](https://img.shields.io/badge/version-0.4.0-black)](https://github.com/kujolang/presentations)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![built with Kujo](https://img.shields.io/badge/built%20with-Kujo-white.svg)](https://github.com/kujolang/kujo)
 
@@ -11,12 +11,25 @@ Add Motion presets or write custom layouts and CSS without locking your content
 inside a presentation app. Speaker notes stay local to the presenter tab.
 
 Presentations is an optional package. It adds no code or dependencies to SSG or
-SiteKit. Version 0.3.1 is a preview; the content and extension APIs may change.
+SiteKit. Version 0.4.0 is a preview; the content and extension APIs may change.
 See [release status](docs/release.md) and the [support matrix](docs/support-matrix.md)
 for verified platforms and known limits. GitHub releases distribute the source;
 `package.json` keeps `private: true` to prevent accidental npm publication.
 
 [Explore the live presentations](https://presentations.kujolang.ai/).
+
+## The 102-deck showcase
+
+[Download 0.4.0](https://github.com/kujolang/presentations/releases/tag/v0.4.0)
+or [upgrade an existing installation](docs/upgrade.md). The full source includes
+1,354 showcase slides across 11 collections, including commercial HVAC and
+restaurant plumbing proposals. SiteKit 1.3.0 is pinned locally. Your other
+sites can keep their existing SiteKit versions.
+
+Run `npm ci`, `npm run deck -- setup` and `npm run build:site`, then
+`node scripts/serve-showcase.mjs .build/public-site 8089`. Open
+http://127.0.0.1:8089/. Edit the [showcase sources](docs/showcase-authoring.md)
+under `showcase/`. The standalone demos and starters below use `deck.json`.
 
 ![Nine-slide media example](docs/images/reference-overview.webp)
 
