@@ -1,14 +1,14 @@
 {
   "project": {
     "name": "kujo-presentations",
-    "version": "0.4.0",
-    "tag": "v0.4.0"
+    "version": "0.4.1",
+    "tag": "v0.4.1"
   },
   "dependencies": [
     {
       "name": "ssg",
       "repository": "https://github.com/kujolang/ssg",
-      "commit": "a33489848209316c8e3ad68f0d89f3c8581256dd",
+      "commit": "6e7d9d5008aebc54e1b97a3837b5344271d0d88c",
       "contract": "build.kujo CLI, page-*.html, layout.html, assets"
     },
     {

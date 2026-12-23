@@ -2,7 +2,7 @@
 
 | Surface | Verified automatically | Limit |
 | --- | --- | --- |
-| Native author/build tools | macOS with Kujo 1.5; Ubuntu CI on the pinned compiler | Windows is unsupported; the build uses POSIX filesystem commands |
+| Native author/build tools | macOS and Ubuntu CI target Kujo 1.11.0 | Windows is unsupported; the build uses POSIX filesystem commands |
 | Viewer, reading and overview | Playwright Chromium, Firefox, WebKit; package-lock pins the versions | Browser emulation is not an exhaustive device matrix |
 | Fullscreen | Chromium | Firefox/WebKit headless fullscreen cases are named skips |
 | Static-host fixture | All three engines, direct/mounted routes, MIME, cache and CSP | A real host needs its own test, especially authentication |

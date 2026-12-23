@@ -35,7 +35,7 @@ remain optional. Private notes are distinct from public slide annotations.
 4. **Repository history:** generated artwork replaces photographs in the current
    tree, while old revisions retain previous images. The owner accepted that
    retained history for public release; no history rewrite was performed.
-5. **Release verification:** verify the exact v0.4.0 tag before publication. No
+5. **Release verification:** verify the exact v0.4.1 tag before publication. No
    npm publication is part of this release.
 
 ```sh

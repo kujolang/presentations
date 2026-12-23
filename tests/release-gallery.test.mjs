@@ -33,7 +33,7 @@ test('the gallery and every collection link to the published source ZIP and rele
   const base = 'https://github.com/kujolang/presentations/releases';
   for (const route of ['', ...Array.from(collections, id => 'collections/' + id)]) {
     const html = readFileSync(join(site, route, 'index.html'), 'utf8');
-    assert(html.includes(`href="${base}/tag/v0.4.0"`), route);
-    assert(html.includes(`href="${base}/download/v0.4.0/Presentations-0.4.0-source.zip"`), route);
+    assert(html.includes(`href="${base}/tag/v0.4.1"`), route);
+    assert(html.includes(`href="${base}/download/v0.4.1/Presentations-0.4.1-source.zip"`), route);
   }
 });

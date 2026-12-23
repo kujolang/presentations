@@ -27,7 +27,7 @@ ${body}
 }
 
 // Only advertise published assets. A development version may not have a release yet.
-const releaseVersion = '0.4.0';
+const releaseVersion = '0.4.1';
 const releases = 'https://github.com/kujolang/presentations/releases';
 function releaseLinks() {
   return `<nav class="release-links" aria-label="Official release">

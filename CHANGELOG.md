@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1 — 2026-12-23
+
+- Verify compatibility with the official Kujo 1.11.0 release.
+- Build with SSG 1.2.2 and link the preview source archive and release notes from each gallery. Deployment and human accessibility and language acceptance remain unverified.
+
 ## 0.4.0 — 2026-12-16
 
 - Add 102 editable showcase decks and 1,354 slides across 11 collections, including HVAC and plumbing. Keep the four established public demos.

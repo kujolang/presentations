@@ -1,6 +1,6 @@
 # Release status
 
-Version **0.4.0** remains a preview. It is not certified for every enterprise,
+Version **0.4.1** remains a preview. It is not certified for every enterprise,
 host, language, or assistive technology. GitHub releases distribute source archives. The npm package remains private to
 prevent accidental registry publication. A release does not deploy user decks.
 
